@@ -1,0 +1,77 @@
+## rules_held is:issue
+2205 closed 2026-10-08 [Bug]: Stop hook pushes the agent on while it waits on the person: autonomy offer delivered as load-steering, verification-command question and cha
+## rules_held is:pr
+2257 closed 2026-10-09 fix(rules): a brief gets the stage's rules the one way step 2 says, rules_held included
+2443 closed 2026-10-13 fix(rules): the first chat after setup gets the rules once, not on every step
+2461 closed 2026-10-13 docs(reference): the sensor, rule and knowledge chapters match the code, with a manifest that loads and real output
+3647 closed 2026-11-06 fix(units): a lead's no to a thin slice first holds for teams before Construction, so no Unit waits on a walking skeleton
+1988 closed 2026-10-06 docs(kiro-ide): the brief, not steering, carries the stage's rules to a delegated agent
+2043 closed 2026-10-07 fix(rules): a step names the rules the chat already holds instead of sending them again (#2023)
+2123 closed 2026-10-07 fix(opencode): the memory include proof reads the team's opencode.jsonc as jsonc
+2345 closed 2026-10-11 fix(engine): a step opens with the words for the person and closes with the notes to the agent, so the Codex, Kiro CLI and opencode tool panels sho
+## rules_content repeated is:issue
+## full rules every step after practices is:issue
+4624 open 2026-12-23 [Feature]: Keep the AI-DLC manual out of Claude Code chats that never run /aidlc
+3413 open 2026-11-03 [RFC]: Opt-in review_granularity (stage | phase) — run Ideation/Inception reviews as one grouped pass per reviewer at the phase boundary
+970 open 2026-08-29 [RFC]: Integrate Construction through pull requests (pr-integration stage + aidlc-pr tool)
+649 open 2026-07-23 [RFC]: Opt-in per-stage/phase auto-commit for git-native review and handoff
+1055 open 2026-09-08 [RFC]: Refresh the CodeKB at the end of every code-producing intent (greenfield seed + brownfield merge)
+218 open 2026-04-24 RFC: Advanced Workflow Extensions for Greenfield and Brownfield AI-DLC Projects
+2410 open 2026-10-13 [RFC]: Several teams, several repos, one piece of work (draft)
+2167 closed 2026-10-08 [Bug]: Kiro IDE/Windows: the conductor captured every engine directive to root-level *.tmp for a whole run, and nothing refused it
+## practices discovery rules resent is:issue
+## log answer log decision fold is:issue
+4229 open 2026-12-01 [Feature]: Unit stages re-ask questions already answered during Inception
+1635 open 2026-10-02 [RFC]: A run-state contract: engine-written typed events, stage questions with option ids, and a resumable timeline
+4126 open 2026-11-23 [RFC]: Fewer and lighter model requests per step, measured in CI
+1643 open 2026-10-03 [RFC]: Fewer approvals for small work: "keep going" on the person's say-so
+1593 open 2026-10-02 guard refusals should name the command that satisfies them (0010)
+3343 open 2026-10-30 [RFC]: Observability-Driven Development — structured per-unit contracts, OTel enforcement, and SLI/SLO gates via the observability plugin
+1569 closed 2026-10-01 [Bug]: 2.10.0: concurrent hooks fail on `.aidlc-transaction.lock`, so `record-human-turn` never mints human turns
+1869 closed 2026-10-05 [Bug]: From Kiro Crew, no human-response-bound gate can be answered (Plan Approval, verification command, typed switches, break-glass), and /aidlc 
+## report returns next directive is:issue
+4465 open 2026-12-15 [Bug]: unit start says "(no diagnostic)" when its 5-minute route check times out
+4126 open 2026-11-23 [RFC]: Fewer and lighter model requests per step, measured in CI
+1635 open 2026-10-02 [RFC]: A run-state contract: engine-written typed events, stage questions with option ids, and a resumable timeline
+4225 closed 2026-12-01 [Bug]: continue never finishes a multi-part code-generation load when next adds unit_record_step, so the unit's completion step is never delivered
+4291 open 2026-12-04 [Bug]: During a Unit's review, AI-DLC unticks the Unit's plan by itself, then refuses the review over that change
+970 open 2026-08-29 [RFC]: Integrate Construction through pull requests (pr-integration stage + aidlc-pr tool)
+4507 closed 2026-12-17 [Bug]: orchestrate next and team-board re-walk the source tree 4-5 times per command and exceed the Copilot CLI tool-call limit
+4068 closed 2026-11-19 [Bug]: Under "Continue automatically", the Stop hook keeps the agent calling `next` while the workflow is waiting for the human (6–9 extra model 
+## orchestrate report next one call is:pr
+2213 open 2026-10-08 fix(stages): later stages no longer report the documents of a stage you took off the plan as missing
+2652 open 2026-10-15 fix(guards): every guard refusal names a step that works when run (#1593)
+4751 open 2026-12-29 feat(teams): you are asked whether to compare when the lead changes a file you changed too
+4319 open 2026-12-07 fix(review): wait for the approved Unit build to start
+3725 open 2026-11-08 feat(help): help --all lists every command, and every noun answers --help
+4511 closed 2026-12-17 fix(source): one orchestrate next or team-board walks the source tree once
+2600 open 2026-10-14 feat: Google Antigravity harness support (.agents)
+4373 closed 2026-12-11 test(codex): the workspace journey reads a chain of exact engine calls as those calls
+## kiro adapter drop stderr doctor is:issue
+1593 open 2026-10-02 guard refusals should name the command that satisfies them (0010)
+1249 closed 2026-09-19 [Bug]: three core hooks spawn a bare `bun` child, so on a native install the Stop hook crashes and stops enforcing, and the graph rebuild and senso
+688 closed 2026-07-30 [Bug]: Stop hook's conversational carve-out is inert on Kiro IDE / Kiro CLI / opencode — no transcript_path, so every chat turn mid-stage earns a 
+## hook drop kiro is:pr
+4191 open 2026-11-29 fix(hooks): read Windows hook payloads from piped stdin
+4005 open 2026-11-17 feat(plugins): a plugin can advertise its version in metrics and add its own tags from a metrics script
+4447 open 2026-12-15 feat(construction): a Code Review stage reviews each Unit's code after Code Generation in enterprise and feature, and its findings are shown at the U
+968 open 2026-08-28 feat: Devin harness support - one dist for Devin CLI + Devin Desktop
+1104 open 2026-09-10 feat(plugins): marketplace experience — registered marketplaces, search, verified install/update, catalog emission, graduation tombstones (RFC #723
+996 open 2026-09-01 feat: add the Devin harness — Devin CLI/Terminal and Devin Desktop
+2652 open 2026-10-15 fix(guards): every guard refusal names a step that works when run (#1593)
+4437 closed 2026-12-15 fix(kiro): a note kept for the person rides the step the Kiro CLI (V2) prompt hook hands over, and counts as said only when the hook writes it
+## copilot usage ledger is:issue
+4126 open 2026-11-23 [RFC]: Fewer and lighter model requests per step, measured in CI
+1420 closed 2026-09-26 [Bug]: under version-pin skew every `aidlc engine` invocation (so every hook) takes a machine-wide zero-wait lock to write its own version reservat
+742 closed 2026-08-12 [Bug]: Approval recovery deadlocks after confirmed artifacts invalidate the reviewer receipt
+722 closed 2026-08-06 RFC: Ship AI-DLC as a binary: one installer, one aidlc config, one release boundary
+## copilot token usage events.jsonl is:issue
+## harness.json read repeatedly is:issue
+## splitting compile binary is:pr
+968 open 2026-08-28 feat: Devin harness support - one dist for Devin CLI + Devin Desktop
+1666 closed 2026-10-03 fix(windows): replace the old launcher helper under an 8.3 install path, and say why when it cannot
+1766 closed 2026-10-04 fix(windows): a machine switched back to 2.10.0 can switch forward again
+1310 closed 2026-09-22 fix(markdown): replace the hand-rolled block parsers with one vendored CommonMark/GFM parser
+657 closed 2026-07-25 feat: GitHub Copilot harness - one dist for Copilot CLI + VS Code agent mode (2.5.46)
+667 closed 2026-07-28 fix(kiro): harden the execute_bash permission lists (2.5.17)
+1563 closed 2026-10-01 fix(copilot): keep every directive whole in VS Code's terminal result

@@ -1,0 +1,27 @@
+# spawn call sites in core/ and harness/ and whether windowsHide is set within the call (static read)
+call sites 247 with windowsHide in the call 7
+37 core/tools/aidlc-lib.ts
+19 core/tools/aidlc-unit.ts
+19 core/tools/aidlc-utility.ts
+18 core/tools/aidlc-unit-teams.ts
+16 core/tools/aidlc-swarm.ts
+9 core/tools/aidlc-git.ts
+8 core/tools/aidlc-orchestrate.ts
+8 core/tools/aidlc-worktree.ts
+8 harness/kiro/hooks/aidlc-kiro-adapter.ts
+5 core/tools/aidlc-kiro-session.ts
+5 core/tools/aidlc-knowledge.ts
+5 core/tools/aidlc-state.ts
+5 core/tools/aidlc-init.ts
+4 core/tools/aidlc.ts
+4 harness/kiro-ide/hooks/aidlc-kiro-adapter.ts
+3 core/tools/aidlc-workspace-manifest.ts
+3 core/tools/aidlc-swarm-source.ts
+3 core/tools/aidlc-config-diagnostics.ts
+3 core/tools/aidlc-plugin.ts
+3 core/tools/aidlc-plugin-test.ts
+2 core/skills/aidlc-issue-report/scripts/lib-archive.ts
+2 core/hooks/aidlc-session-start.ts
+2 core/tools/aidlc-release.ts
+2 core/tools/aidlc-log.ts
+2 core/tools/aidlc-construction-checkpoints.ts

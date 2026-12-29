@@ -39,13 +39,15 @@ if (dir) {
   });
   for (const f of ["writeFileSync", "appendFileSync", "statSync", "lstatSync", "existsSync", "readdirSync", "realpathSync", "openSync", "closeSync", "fsyncSync", "renameSync", "unlinkSync", "rmSync", "mkdirSync", "copyFileSync", "linkSync", "accessSync", "readlinkSync", "utimesSync", "chmodSync", "readSync", "writeSync"]) wrap(fs, f);
   const label = (argv: any): string => (Array.isArray(argv) ? argv : [String(argv)]).map(String).slice(0, 8).join(" ").slice(0, 200);
+  const spawnDepth = { n: 0 }; // execFileSync calls spawnSync inside: one child, one row
   const spawnWrap = (obj: any, name: string, argvOf: (a: any[]) => any) => {
     const original = obj[name];
     if (typeof original !== "function") return;
     obj[name] = function (this: unknown, ...args: any[]) {
       const t = Bun.nanoseconds();
+      spawnDepth.n++;
       try { return original.apply(this, args); } finally {
-        spawns.push({ cmd: label(argvOf(args)), ms: Math.round((Bun.nanoseconds() - t) / 1e4) / 100 });
+        if (--spawnDepth.n === 0) spawns.push({ cmd: label(argvOf(args)), ms: Math.round((Bun.nanoseconds() - t) / 1e4) / 100 });
       }
     };
   };
@@ -57,13 +59,16 @@ if (dir) {
   const bunArgv = (a: any[]) => (Array.isArray(a[0]) ? a[0] : a[0]?.cmd);
   spawnWrap(Bun, "spawnSync", bunArgv);
   spawnWrap(Bun, "spawn", bunArgv);
+  const slept = { n: 0, ms: 0 };
+  const sleepSync = Bun.sleepSync;
+  (Bun as any).sleepSync = (t: number) => { slept.n++; slept.ms += Number(t) || 0; return sleepSync(t); };
   process.on("exit", () => {
     try {
       const top = [...reads.entries()].filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]).slice(0, 12);
       append(`${dir}/io.ndjson`, `${JSON.stringify({
         pid: process.pid, ppid: process.ppid, argv: process.argv.slice(1, 9).map((s) => s.slice(0, 160)), wall_ms: Math.round(performance.now()),
         count, ms: Object.fromEntries(Object.entries(ms).map(([k, v]) => [k, Math.round(v * 100) / 100])),
-        read_bytes: readBytes.n, distinct_files_read: reads.size, repeated_reads: top, spawns,
+        read_bytes: readBytes.n, distinct_files_read: reads.size, repeated_reads: top, spawns, sleep_calls: slept.n, slept_ms: slept.ms,
       })}\n`);
     } catch { /* measurement only */ }
   });

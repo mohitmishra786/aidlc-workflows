@@ -1,0 +1,176 @@
+# grep over core/ and harness/ (tests and dist left out), 4a1e9e7
+
+## shell: true
+1
+harness/kiro-ide/hooks/aidlc-kiro-tool-names.ts:51:  execute_pwsh: { role: "shell", powershell: true },
+
+## /bin/sh|"sh", *"-c"|\["bash"
+20
+core/tools/aidlc-completions.ts:293:  const result = shell && ["bash", "zsh", "fish", "powershell"].includes(shell)
+core/tools/aidlc-launcher-voucher.ts:36:  return `#!/bin/sh\nexport ${LAUNCHER_ENV}="$0"\nexec ${invocation} engine "$@"\n`;
+core/tools/aidlc-install-paths.ts:183:// LF line endings: MSYS /bin/sh rejects a CRLF script (\r joins the shebang).
+core/tools/aidlc-install-paths.ts:199:// a POSIX /bin/sh test, not MINGW64 itself.
+core/tools/aidlc-install-paths.ts:202:    "#!/bin/sh",
+core/tools/aidlc-install-paths.ts:239:      "#!/bin/sh",
+core/tools/aidlc-swarm.ts:330://     /bin/sh, which on dash-default distros (Debian/Ubuntu) would regress
+core/tools/aidlc-swarm.ts:332://   - POSIX without /bin/bash: shell:true → /bin/sh (best available).
+core/tools/aidlc-construction-checkpoints.ts:294:  const child = spawn(watched ? "/bin/sh" : command, watched ? ["-c", watcher, "aidlc-check", command, ...args] : args, {
+core/tools/aidlc-construction-checkpoints.ts:1902:    : existsSync("/bin/bash") ? "/bin/bash" : "/bin/sh";
+core/tools/aidlc-lifecycle.ts:1668:    "#!/bin/sh",
+core/tools/aidlc-config-diagnostics.ts:574:      !["bash", "zsh", "fish", "powershell", "none"].includes(value.completions)
+core/tools/aidlc-config-diagnostics.ts:2746:    for (const key of ["bash", "edit"] as const) {
+core/tools/aidlc-config-diagnostics.ts:2753:  for (const [key, what] of [["bash", "shell command"], ["edit", "file edit"]] as const) {
+
+## process\.platform === "win32"
+91
+core/skills/aidlc-issue-report/scripts/lib-transcripts.ts:1421:    : process.platform === "win32"
+core/hooks/review-freeze-command.ts:1630:  return raw === "/dev/null" || (process.platform === "win32" && /^nul$/i.test(raw));
+core/hooks/review-freeze-command.ts:1894:  const operand = process.platform === "win32" && shell !== "powershell"
+core/hooks/review-freeze-command.ts:1900:    (process.platform === "win32" &&
+core/hooks/runtime-integrity.ts:1265:  const fold = (path: string) => process.platform === "win32" ? path.toLowerCase() : path;
+core/hooks/aidlc-plan-approval-guard.ts:2208:  const candidates = process.platform === "win32" && !/\.exe$/i.test(name)
+core/hooks/aidlc-plan-approval-guard.ts:2216:      return process.platform === "win32"
+core/hooks/aidlc-plan-approval-guard.ts:2441:      enginePaths: powerShellCommand !== null || process.platform === "win32",
+core/hooks/aidlc-plan-approval-guard.ts:3473:          process.platform === "win32" && runtimeHarnessName(projectDir) === "codex",
+core/hooks/aidlc-statusline.ts:187:  if (process.platform === "win32" && value.includes("\\")) return false;
+core/tools/aidlc-windows-uninstall.ts:254:  return process.platform === "win32" ? full.toLowerCase() : full;
+core/tools/aidlc-windows-uninstall.ts:1295:  if (process.platform === "win32") {
+core/tools/aidlc-plan-approval-ask.ts:807:  const folding = process.platform === "win32" && slashed.toLowerCase().length === slashed.length;
+core/tools/aidlc-runtime-paths.ts:580:  shell: "posix" | "powershell" | "windows" = process.platform === "win32" ? "windows" : "posix",
+
+## process\.platform === "darwin"
+4
+core/skills/aidlc-issue-report/scripts/lib-transcripts.ts:1419:  const appData = process.platform === "darwin"
+core/tools/aidlc-locks.ts:661:  if (process.platform === "darwin") {
+core/tools/aidlc-locks.ts:921:      : process.platform === "darwin"
+core/tools/aidlc-locks.ts:942:    } else if (process.platform === "darwin") {
+
+## "/tmp|/dev/null|/proc/
+11
+core/tools/aidlc-locks.ts:764:    const stat = readFileSync(`/proc/${pid}/stat`, "utf-8");
+core/tools/aidlc-locks.ts:947:      const boot = /^btime (\d+)$/m.exec(readFileSync("/proc/stat", "utf-8"));
+core/hooks/review-freeze-command.ts:1630:  return raw === "/dev/null" || (process.platform === "win32" && /^nul$/i.test(raw));
+core/hooks/review-freeze-command.ts:1662:// A segment with its redirections removed, so `cd 2>/dev/null` is read as a
+core/hooks/review-freeze-command.ts:1773: * removed, so `cd 2>/dev/null dir` moves to `dir`. Runtime integrity's
+core/tools/aidlc-record-core.ts:1054:    const raw = readFileSync(`/proc/${pid}/stat`, "utf-8");
+core/tools/aidlc-construction-checkpoints.ts:291:    '(if ! read -r aidlc_done <&3; then kill -s KILL -- "-$aidlc_group"; fi) >/dev/null 2>&1 &',
+core/tools/aidlc-transaction.ts:608:      boot = readFileSync("/proc/sys/kernel/random/boot_id", "utf-8").trim();
+core/tools/aidlc-uninstall-plan.ts:83:    : ["/usr", "/usr/local", "/opt", "/etc", "/var", "/tmp", "/var/tmp", "/bin", "/sbin", "/lib", "/lib64"];
+core/tools/aidlc-plugin-emit.ts:523:    "AIDLC=$(command -v aidlc 2>/dev/null || true); " +
+core/tools/aidlc-plugin-emit.ts:527:    "BUN=$(command -v bun 2>/dev/null || true); " +
+
+## chmodSync|mode: 0o
+53
+core/tools/aidlc-windows-uninstall.ts:1041:  writeFileSync(path, `${JSON.stringify(recovering, null, 2)}\n`, { mode: 0o600 });
+core/tools/aidlc-windows-uninstall.ts:1048:    writeFileSync(recovering.cleanupPath, script, { mode: 0o600 });
+core/tools/aidlc-windows-uninstall.ts:1100:      { mode: 0o600 },
+core/tools/aidlc-windows-uninstall.ts:1155:    writeFileSync(cleanupPath, `\uFEFF${windowsUninstallCleanupScript(journal)}`, { flag: "wx", mode: 0o600 });
+core/tools/aidlc-windows-uninstall.ts:1159:      mode: 0o600,
+core/tools/aidlc-windows-uninstall.ts:1246:  }, null, 2)}\n`, { mode: 0o600 });
+core/tools/aidlc-archive.ts:126:  mkdirSync(destination, { recursive: true, mode: 0o700 });
+core/tools/aidlc-archive.ts:132:    mkdirSync(dirname(target), { recursive: true, mode: 0o700 });
+core/tools/aidlc-transaction.ts:3:  chmodSync,
+core/tools/aidlc-transaction.ts:630:      mkdirSync(lockPath, { mode: 0o700 });
+core/tools/aidlc-transaction.ts:784:          chmodSync(target, 0o600);
+core/tools/aidlc-transaction.ts:891:  mkdirSync(dirname(backup), { recursive: true, mode: 0o700 });
+core/tools/aidlc-transaction.ts:900:  mkdirSync(dirname(candidate), { recursive: true, mode: 0o700 });
+core/tools/aidlc-transaction.ts:907:    if (operation.mode !== undefined) chmodSync(candidate, operation.mode);
+
+## split\("\\n"\)
+153
+core/skills/aidlc-issue-report/scripts/lib-project.ts:156:    return out.trim().split("\n")[0].slice(0, 80) || null;
+core/skills/aidlc-issue-report/scripts/lib-audit.ts:30:  for (const line of block.split("\n")) {
+core/skills/aidlc-issue-report/scripts/lib-audit.ts:173:        for (const line of readFileSync(path, "utf8").split("\n")) {
+core/skills/aidlc-issue-report/scripts/lib-transcripts.ts:551:  for (const line of text.split("\n")) {
+core/skills/aidlc-issue-report/scripts/redact.ts:173:  for (const remote of git(projectAbs, ["remote"]).split("\n").filter(Boolean)) {
+core/hooks/aidlc-continue-workflow.ts:410:      const lines = tail.toString("utf-8").split("\n");
+core/hooks/aidlc-continue-workflow.ts:1131:  const lines = raw.split("\n");
+core/hooks/aidlc-state-transition-guard.ts:299:  const lines = command.split("\n");
+core/hooks/aidlc-state-transition-guard.ts:678:  for (const line of command.split("\n")) {
+core/hooks/aidlc-session-start.ts:380:    .stdout.split("\n").map((line) => line.trim());
+core/tools/aidlc-plan-approval-ask.ts:991:    const lines = added.split("\n")
+core/tools/aidlc-workspace-sync.ts:265:    const rows = status.stdout.split("\n").filter((row) => row.length > 0);
+core/tools/aidlc-workspace-sync.ts:365:        .split("\n")
+core/tools/aidlc-workspace-sync.ts:398:  for (const url of urls.stdout.split("\n").filter((value) => value.length > 0)) {
+
+## split\("/"\)
+215
+core/skills/aidlc-issue-report/scripts/lib-rows.ts:155:  const base = rel.split("/").pop() ?? rel;
+core/skills/aidlc-issue-report/scripts/lib-rows.ts:194:  if (!p || /^[a-zA-Z]:\//.test(p) || p.startsWith("/") || p.startsWith("~") || p.split("/").includes("..") || /:\/
+core/skills/aidlc-issue-report/scripts/lib-rows.ts:198:  const parts = p.replace(/\/+$/, "").split("/");
+core/skills/aidlc-issue-report/scripts/redact.ts:128:  const parts = m[2].split("/").filter(Boolean);
+core/skills/aidlc-issue-report/scripts/redact.ts:178:    if (owner) for (const o of owner.split("/")) put(o, "<org>", "git-owner");
+core/hooks/aidlc-session-start.ts:311:    const drafted = existsSync(join(projectDir, ...file.split("/"))) || writeCommitDraft(projectDir, file, UPDATE_COMMIT_MESSAGE);
+core/hooks/aidlc-session-start.ts:374:      return lstatSync(join(repoTop, ...row.fromTop.split("/"))).isFile();
+core/hooks/aidlc-session-start.ts:626:          `${carried.inlined.map((path) => path.split("/").at(-1)).join(" and ")} is below; the others are there for a ` +
+core/hooks/runtime-integrity.ts:475:  return (path.replaceAll("\\", "/").split("/").pop() ?? "").replace(/\.(?:exe|cmd|bat)$/i, "").toLowerCase();
+core/hooks/aidlc-log-subagent.ts:232:          digest: reviewFileDigestOnDisk(join(open.record, ...request.reviewFile.split("/"))),
+core/hooks/aidlc-state-transition-guard.ts:776:  return (command ?? "").replace(/\\/g, "/").split("/").at(-1) ?? "";
+core/hooks/aidlc-reviewer-scope.ts:199:  for (const c of toPosix(p).split("/")) {
+core/hooks/aidlc-reviewer-scope.ts:375:  const comps = toPosix(text).split("/");
+core/hooks/aidlc-reviewer-scope.ts:391:  const comps = normalizeForCompare(resolvePathStrings(text, bases)[0]).split("/");
+
+## execSync\(
+0
+
+## pathToFileURL|new URL\(
+42
+core/skills/aidlc-issue-report/scripts/lib-project.ts:6:import { pathToFileURL } from "node:url";
+core/skills/aidlc-issue-report/scripts/lib-project.ts:310:    return existsSync(file) ? await import(pathToFileURL(file).href) : {};
+core/tools/aidlc-settings.ts:192:    const parsed = new URL(value);
+core/tools/aidlc-swarm.ts:1565:      return new URL(metadataUrl, base).toString();
+core/tools/aidlc-knowledge.ts:515:    : [process.execPath, ...bunLaunchFlags(), fileURLToPath(new URL("./aidlc-pdf.ts", import.meta.url)), "--page-cap", String(EXTRACT_PA
+core/tools/aidlc-knowledge.ts:901:    : [process.execPath, ...bunLaunchFlags(), fileURLToPath(new URL("./aidlc-ooxml.ts", import.meta.url)), ...args];
+core/tools/aidlc-construction-checkpoints.ts:1765:  ], fileURLToPath(new URL("./aidlc-state.ts", import.meta.url)));
+core/tools/aidlc-construction-checkpoints.ts:1791:  ], fileURLToPath(new URL("./aidlc-state.ts", import.meta.url)));
+core/tools/aidlc-bolt.ts:220:      ...bunLaunchFlags(), fileURLToPath(new URL(`./${toolName}`, import.meta.url)),
+core/tools/aidlc-unit.ts:12470:    : [process.execPath, ...bunLaunchFlags(), fileURLToPath(new URL("./aidlc-utility.ts", import.meta.url)), ...args];
+core/tools/aidlc-release.ts:212:  const parsed = new URL(baseUrl);
+core/tools/aidlc-release.ts:234:  const name = basename(new URL(url).pathname) || "release asset";
+core/tools/aidlc-release.ts:504:    const parsed = new URL(url);
+core/tools/aidlc-release.ts:526:  const parsed = new URL(url);
+
+## windowsHide
+8
+core/tools/aidlc-includes.ts:352:    windowsHide: true,
+core/tools/aidlc-construction-checkpoints.ts:296:    windowsHide: true, windowsVerbatimArguments: process.platform === "win32",
+core/tools/aidlc-construction-checkpoints.ts:329:          const killer = spawn("taskkill", ["/PID", String(pid), "/T", "/F"], { windowsHide: true, stdio: "ignore" });
+core/tools/aidlc-windows-uninstall.ts:110:      { env: process.env, stdin: "ignore", stdout: "pipe", stderr: "pipe", windowsHide: true, timeout: 30_000 },
+core/tools/aidlc-windows-uninstall.ts:1089:        windowsHide: true,
+core/tools/aidlc-doctor.ts:212:    windowsHide: true,
+core/tools/aidlc-folder-depth.ts:66:  const options = { encoding: "utf-8", windowsHide: true, timeout: 10_000 } as const;
+core/tools/aidlc-utility.ts:3127:      windowsHide: true,
+
+## timeout:
+89
+core/skills/aidlc-issue-report/scripts/lib-project.ts:155:    const out = execFileSync(file, args, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"], timeout: 8000,
+core/skills/aidlc-issue-report/scripts/collect.ts:280:      timeout: 180_000,
+core/hooks/aidlc-rebuild-stage-graph.ts:423:    timeout: LONG_SUBPROCESS_TIMEOUT_MS,
+core/hooks/aidlc-continue-workflow.ts:1517:    timeout: ENGINE_TIMEOUT_MS,
+core/hooks/aidlc-run-sensors.ts:260:        timeout: SUBPROCESS_TIMEOUT_MS,
+core/hooks/aidlc-run-sensors.ts:267:    //   - timeout: spawnSync sets BOTH `result.error.code === "ETIMEDOUT"`
+core/tools/aidlc-jump.ts:1140:    timeout: DEFAULT_SUBPROCESS_TIMEOUT_MS,
+core/tools/aidlc-unit-teams.ts:1040:  const run = (args: string[]) => spawnSync("git", ["-C", projectDir, ...args], { encoding: "utf-8", timeout: 10_000 });
+core/tools/aidlc-unit-teams.ts:1061:  const remotes = spawnSync("git", ["-C", projectDir, "remote"], { encoding: "utf-8", timeout: 10_000 });
+core/tools/aidlc-unit-teams.ts:1105:    const blob = spawnSync("git", ["-C", projectDir, "cat-file", "blob", `HEAD:${change.path}`], { encoding: "utf-8", timeout: 10_000 
+core/tools/aidlc-unit-teams.ts:1133:    timeout: 10_000,
+core/tools/aidlc-unit-teams.ts:1167:  const run = (args: string[]) => spawnSync("git", ["-C", dir, ...args], { encoding: "utf-8", timeout: 10_000 });
+core/tools/aidlc-unit-teams.ts:1218:  const run = (args: string[]) => spawnSync("git", ["-C", projectDir, ...args], { encoding: "utf-8", timeout: 10_000 });
+core/tools/aidlc-unit-teams.ts:1299:  const reflog = spawnSync("git", ["-C", projectDir, "reflog", "-n", "200", "--format=%H%x00%gs"], { encoding: "utf-8", timeout: 10_00
+
+## sleepSync
+27
+core/tools/aidlc-source-file-record.ts:227:    Bun.sleepSync(25);
+core/tools/aidlc-workspace-sync.ts:1054:      Bun.sleepSync(50);
+core/tools/aidlc-command.ts:902:        Bun.sleepSync(10);
+core/tools/aidlc-transaction.ts:384:      Bun.sleepSync(VANISHING_LOCK_RETRY_MS);
+core/tools/aidlc-transaction.ts:885:      Bun.sleepSync(STAGING_REMOVE_RETRY_MS);
+core/tools/aidlc-locks.ts:884:    if (attempt < maxRetries) Bun.sleepSync(retryMs);
+core/tools/aidlc-locks.ts:1261:      if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1283:      if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1347:      if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1476:        if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1485:        if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1542:      if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1558:      if (attempt < 100) Bun.sleepSync(5);
+core/tools/aidlc-locks.ts:1568:      if (attempt < 100) Bun.sleepSync(5);

@@ -1,0 +1,310 @@
+{
+ "bun": "1.4.5",
+ "revision": "a7733435cf40429e3b35c36072769df2052b80f1",
+ "platform": "linux",
+ "arch": "x64",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "cores": 4,
+ "n": 20,
+ "bun_options": null,
+ "native": true,
+ "date": "2026-12-29T20:50:26.510Z",
+ "seconds": 93,
+ "fanout": [],
+ "results": [
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "baseline",
+   "scenario": "bun, empty script",
+   "n": 20,
+   "first": 6.9,
+   "min": 3.6,
+   "p50": 4.4,
+   "p95": 6.4,
+   "p99": 6.9,
+   "max": 6.9,
+   "mean": 4.5,
+   "stdev": 0.8,
+   "cpu_p50": 4.1,
+   "peak_rss_mb": 18.7,
+   "exit": [
+    0
+   ],
+   "command": "bun /tmp/perf-empty-wilLZV/empty.ts"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "baseline",
+   "scenario": "git --version",
+   "n": 20,
+   "first": 2.8,
+   "min": 2.4,
+   "p50": 2.7,
+   "p95": 3.2,
+   "p99": 3.7,
+   "max": 3.7,
+   "mean": 2.8,
+   "stdev": 0.3,
+   "cpu_p50": 2.5,
+   "peak_rss_mb": 3.5,
+   "exit": [
+    0
+   ],
+   "command": "git --version"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "baseline",
+   "scenario": "import aidlc-lib.ts only",
+   "n": 20,
+   "first": 59.7,
+   "min": 58.7,
+   "p50": 61.5,
+   "p95": 65.1,
+   "p99": 81.3,
+   "max": 81.3,
+   "mean": 62.5,
+   "stdev": 4.6,
+   "cpu_p50": 67.3,
+   "peak_rss_mb": 48.3,
+   "exit": [
+    0
+   ],
+   "command": "bun /tmp/perf-empty-wilLZV/load-aidlc-lib.ts"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "baseline",
+   "scenario": "import aidlc-orchestrate.ts only",
+   "n": 20,
+   "first": 171.5,
+   "min": 163.8,
+   "p50": 170.6,
+   "p95": 182.4,
+   "p99": 184,
+   "max": 184,
+   "mean": 172,
+   "stdev": 5.4,
+   "cpu_p50": 188,
+   "peak_rss_mb": 66.3,
+   "exit": [
+    0
+   ],
+   "command": "bun /tmp/perf-empty-wilLZV/load-aidlc-orchestrate.ts"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "baseline",
+   "scenario": "import aidlc-lib.ts, transpiler cache off",
+   "n": 20,
+   "first": 126.1,
+   "min": 98.2,
+   "p50": 106.1,
+   "p95": 120.8,
+   "p99": 126.1,
+   "max": 126.1,
+   "mean": 108.3,
+   "stdev": 6.7,
+   "cpu_p50": 138.1,
+   "peak_rss_mb": 65.4,
+   "exit": [
+    0
+   ],
+   "command": "bun /tmp/perf-empty-wilLZV/load-aidlc-lib.ts"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "bun",
+   "scenario": "aidlc --version",
+   "n": 20,
+   "first": 29,
+   "min": 24.7,
+   "p50": 27.3,
+   "p95": 29.1,
+   "p99": 38.5,
+   "max": 38.5,
+   "mean": 27.9,
+   "stdev": 2.7,
+   "cpu_p50": 31.1,
+   "peak_rss_mb": 39.1,
+   "exit": [
+    0
+   ],
+   "command": "bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts --version"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "bun",
+   "scenario": "aidlc --status",
+   "n": 20,
+   "first": 263.8,
+   "min": 260.1,
+   "p50": 275.3,
+   "p95": 319.5,
+   "p99": 324.4,
+   "max": 324.4,
+   "mean": 279.7,
+   "stdev": 17.3,
+   "cpu_p50": 358.3,
+   "peak_rss_mb": 42,
+   "exit": [
+    0
+   ],
+   "command": "bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts --status"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "bun",
+   "scenario": "aidlc doctor",
+   "n": 20,
+   "first": 867.4,
+   "min": 817.1,
+   "p50": 869.4,
+   "p95": 924.5,
+   "p99": 961.3,
+   "max": 961.3,
+   "mean": 877.6,
+   "stdev": 38.1,
+   "cpu_p50": 972.6,
+   "peak_rss_mb": 41.4,
+   "exit": [
+    0
+   ],
+   "command": "bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts doctor"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "bun",
+   "scenario": "engine orchestrate next",
+   "n": 20,
+   "first": 481.4,
+   "min": 419.2,
+   "p50": 443.9,
+   "p95": 508.5,
+   "p99": 611.5,
+   "max": 611.5,
+   "mean": 463.1,
+   "stdev": 42.3,
+   "cpu_p50": 567.9,
+   "peak_rss_mb": 43.2,
+   "exit": [
+    0
+   ],
+   "command": "bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts engine orchestrate next"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "bun",
+   "scenario": "engine orchestrate next, transpiler cache off",
+   "n": 20,
+   "first": 499.3,
+   "min": 469.1,
+   "p50": 497.8,
+   "p95": 523.8,
+   "p99": 543.1,
+   "max": 543.1,
+   "mean": 500.8,
+   "stdev": 16.1,
+   "cpu_p50": 833.2,
+   "peak_rss_mb": 48,
+   "exit": [
+    0
+   ],
+   "command": "bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts engine orchestrate next"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "native",
+   "scenario": "aidlc --version",
+   "n": 20,
+   "first": 173.6,
+   "min": 164.4,
+   "p50": 172,
+   "p95": 178.4,
+   "p99": 186.7,
+   "max": 186.7,
+   "mean": 171.8,
+   "stdev": 5.2,
+   "cpu_p50": 174.2,
+   "peak_rss_mb": 56.3,
+   "exit": [
+    0
+   ],
+   "command": "aidlc --version"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "native",
+   "scenario": "aidlc --status",
+   "n": 20,
+   "first": 235.6,
+   "min": 227.9,
+   "p50": 233.1,
+   "p95": 279.6,
+   "p99": 298.8,
+   "max": 298.8,
+   "mean": 239.4,
+   "stdev": 17.2,
+   "cpu_p50": 284.9,
+   "peak_rss_mb": 84.7,
+   "exit": [
+    0
+   ],
+   "command": "aidlc --status"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "native",
+   "scenario": "aidlc doctor",
+   "n": 20,
+   "first": 837.6,
+   "min": 790.1,
+   "p50": 882.9,
+   "p95": 965.1,
+   "p99": 966.7,
+   "max": 966.7,
+   "mean": 878.9,
+   "stdev": 47.9,
+   "cpu_p50": 970.6,
+   "peak_rss_mb": 86.9,
+   "exit": [
+    1
+   ],
+   "command": "aidlc doctor"
+  },
+  {
+   "group": "cli",
+   "state": "active",
+   "channel": "native",
+   "scenario": "engine orchestrate next",
+   "n": 20,
+   "first": 596.4,
+   "min": 408.2,
+   "p50": 421.7,
+   "p95": 472.1,
+   "p99": 596.4,
+   "max": 596.4,
+   "mean": 438.1,
+   "stdev": 40.4,
+   "cpu_p50": 514,
+   "peak_rss_mb": 90.6,
+   "exit": [
+    0
+   ],
+   "command": "aidlc engine orchestrate next"
+  }
+ ]
+}

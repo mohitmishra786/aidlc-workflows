@@ -1,0 +1,780 @@
+﻿2026-12-29T20:35:48.6559808Z Current runner version: '2.338.2'
+2026-12-29T20:35:48.6581130Z ##[group]Runner Image Provisioner
+2026-12-29T20:35:48.6581872Z Hosted Compute Agent
+2026-12-29T20:35:48.6582360Z Version: 20261207.648
+2026-12-29T20:35:48.6582864Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T20:35:48.6583536Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T20:35:48.6584089Z Worker ID: {5e7a5b47-13ce-495f-91c6-b4f06f2d017f}
+2026-12-29T20:35:48.6584830Z Region: eastus2
+2026-12-29T20:35:48.6585299Z Cloud: Azure
+2026-12-29T20:35:48.6585746Z ##[endgroup]
+2026-12-29T20:35:48.6587370Z ##[group]Operating System
+2026-12-29T20:35:48.6587896Z Ubuntu
+2026-12-29T20:35:48.6588359Z 26.04.1
+2026-12-29T20:35:48.6588798Z LTS
+2026-12-29T20:35:48.6589221Z ##[endgroup]
+2026-12-29T20:35:48.6589767Z ##[group]Runner Image
+2026-12-29T20:35:48.6590264Z Image: ubuntu-26.04
+2026-12-29T20:35:48.6590719Z Version: 20261214.36.1
+2026-12-29T20:35:48.6592159Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-29T20:35:48.6593789Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-29T20:35:48.6594819Z ##[endgroup]
+2026-12-29T20:35:48.6595779Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T20:35:48.6597548Z Contents: read
+2026-12-29T20:35:48.6598151Z Metadata: read
+2026-12-29T20:35:48.6598627Z ##[endgroup]
+2026-12-29T20:35:48.6600271Z Secret source: Actions
+2026-12-29T20:35:48.6601075Z Cache mode: write
+2026-12-29T20:35:48.6601844Z Prepare workflow directory
+2026-12-29T20:35:48.6932823Z Prepare all required actions
+2026-12-29T20:35:48.6987909Z Getting action download info
+2026-12-29T20:35:48.9573533Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-12-29T20:35:49.2023077Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-12-29T20:35:49.3776849Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-29T20:35:49.5336855Z Complete job name: bench binary (ubuntu-latest)
+2026-12-29T20:35:49.6077291Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-12-29T20:35:49.6078176Z with:
+2026-12-29T20:35:49.6078571Z   persist-credentials: false
+2026-12-29T20:35:49.6079064Z   repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:49.6082605Z   token: ***
+2026-12-29T20:35:49.6082998Z   ssh-strict: true
+2026-12-29T20:35:49.6083393Z   ssh-user: git
+2026-12-29T20:35:49.6083764Z   clean: true
+2026-12-29T20:35:49.6084152Z   sparse-checkout-cone-mode: true
+2026-12-29T20:35:49.6084789Z   fetch-depth: 1
+2026-12-29T20:35:49.6085167Z   fetch-tags: false
+2026-12-29T20:35:49.6085573Z   show-progress: true
+2026-12-29T20:35:49.6085976Z   lfs: false
+2026-12-29T20:35:49.6086339Z   submodules: false
+2026-12-29T20:35:49.6086736Z   set-safe-directory: true
+2026-12-29T20:35:49.6087357Z env:
+2026-12-29T20:35:49.6087716Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:49.6088123Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:49.6088574Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:49.6089029Z ##[endgroup]
+2026-12-29T20:35:49.6978654Z Syncing repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:49.6980354Z ##[group]Getting Git version info
+2026-12-29T20:35:49.6981091Z Working directory is '/home/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:35:49.6982091Z [command]/usr/bin/git version
+2026-12-29T20:35:49.7002566Z git version 2.56.1
+2026-12-29T20:35:49.7020323Z ##[endgroup]
+2026-12-29T20:35:49.7034731Z Temporarily overriding HOME='/home/runner/work/_temp/b16eca35-4206-4357-abca-9df93210d0a9' before making global git config changes
+2026-12-29T20:35:49.7037031Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:35:49.7039042Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:35:49.7101458Z Deleting the contents of '/home/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:35:49.7104474Z ##[group]Initializing the repository
+2026-12-29T20:35:49.7108693Z [command]/usr/bin/git init /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:35:49.7223238Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-29T20:35:49.7224784Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-29T20:35:49.7226009Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-29T20:35:49.7226737Z hint: call:
+2026-12-29T20:35:49.7227172Z hint:
+2026-12-29T20:35:49.7227692Z hint: 	git config --global init.defaultBranch <name>
+2026-12-29T20:35:49.7228315Z hint:
+2026-12-29T20:35:49.7228895Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-29T20:35:49.7236004Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-29T20:35:49.7236999Z hint:
+2026-12-29T20:35:49.7237684Z hint: 	git branch -m <name>
+2026-12-29T20:35:49.7238435Z hint:
+2026-12-29T20:35:49.7239403Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-29T20:35:49.7241017Z Initialized empty Git repository in /home/runner/work/aidlc-workflows/aidlc-workflows/.git/
+2026-12-29T20:35:49.7245509Z [command]/usr/bin/git remote add origin https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:49.7293492Z ##[endgroup]
+2026-12-29T20:35:49.7294351Z ##[group]Disabling automatic garbage collection
+2026-12-29T20:35:49.7298583Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-29T20:35:49.7326417Z ##[endgroup]
+2026-12-29T20:35:49.7327395Z ##[group]Setting up auth
+2026-12-29T20:35:49.7328135Z Removing SSH command configuration
+2026-12-29T20:35:49.7331406Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:49.7358036Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:35:50.0138461Z Removing HTTP extra header
+2026-12-29T20:35:50.0143946Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:50.0171481Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:35:50.0418372Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:50.0424602Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:50.0454827Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:35:50.0688358Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-29T20:35:50.0721962Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:50.0749680Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:50.0779182Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:50.0808787Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:50.0832586Z ##[endgroup]
+2026-12-29T20:35:50.0833764Z ##[group]Fetching the repository
+2026-12-29T20:35:50.0840098Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8637ba707c3a3bfe7a25c7eff997465f70f268dc:refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4013135Z From https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:53.4016972Z  * [new ref]         8637ba707c3a3bfe7a25c7eff997465f70f268dc -> origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4022537Z [command]/usr/bin/git branch --list --remote origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4044765Z   origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4051696Z [command]/usr/bin/git rev-parse refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4071185Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:53.4076227Z ##[endgroup]
+2026-12-29T20:35:53.4077615Z ##[group]Determining the checkout info
+2026-12-29T20:35:53.4079069Z ##[endgroup]
+2026-12-29T20:35:53.4080060Z [command]/usr/bin/git sparse-checkout disable
+2026-12-29T20:35:53.4159389Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-29T20:35:53.4254590Z ##[group]Checking out the ref
+2026-12-29T20:35:53.4256814Z [command]/usr/bin/git checkout --progress --force -B perf/phase0-duet-audit refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.8440854Z Switched to a new branch 'perf/phase0-duet-audit'
+2026-12-29T20:35:53.8456687Z branch 'perf/phase0-duet-audit' set up to track 'origin/perf/phase0-duet-audit'.
+2026-12-29T20:35:53.8474865Z ##[endgroup]
+2026-12-29T20:35:53.8525416Z [command]/usr/bin/git log -1 --format=%H
+2026-12-29T20:35:53.8540769Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:53.8550858Z ##[group]Removing auth
+2026-12-29T20:35:53.8551399Z Removing SSH command configuration
+2026-12-29T20:35:53.8555213Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:53.8584383Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:35:53.8827781Z Removing HTTP extra header
+2026-12-29T20:35:53.8831504Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:53.8857602Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:35:53.9086421Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:53.9090386Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:53.9112704Z includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:53.9113526Z includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:53.9114409Z includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:53.9115026Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:53.9121400Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:53.9140214Z /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:53.9148561Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:53.9642164Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:53.9664324Z /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:53.9671260Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:54.0259534Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:54.0286155Z /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:54.0291876Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:54.0324856Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:54.0346131Z /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:54.0354840Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config
+2026-12-29T20:35:54.0424818Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:35:54.0672140Z Removing credentials config '/home/runner/work/_temp/git-credentials-745ac61c-c4f8-4832-81e7-427908296b84.config'
+2026-12-29T20:35:54.0713963Z ##[endgroup]
+2026-12-29T20:35:54.1041628Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-12-29T20:35:54.1041929Z with:
+2026-12-29T20:35:54.1042096Z   bun-version: 1.4.4
+2026-12-29T20:35:54.1042273Z   no-cache: false
+2026-12-29T20:35:54.1044543Z   token: ***
+2026-12-29T20:35:54.1044708Z env:
+2026-12-29T20:35:54.1044863Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:54.1045049Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:54.1045253Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:54.1045437Z ##[endgroup]
+2026-12-29T20:35:54.3063975Z Cache hit for: bun-vyrKTwhw5PEh6pGRz1Zgyle11uQ=
+2026-12-29T20:35:54.6004099Z Received 50544724 of 50544724 (100.0%), 186.1 MBs/sec
+2026-12-29T20:35:54.6004783Z Cache Size: ~48 MB (50544724 B)
+2026-12-29T20:35:54.6032695Z [command]/usr/bin/tar -xf /home/runner/work/_temp/cb0d1c5e-7954-4493-906a-c611a4251ecc/cache.tzst -P -C /home/runner/work/aidlc-workflows/aidlc-workflows --use-compress-program unzstd
+2026-12-29T20:35:54.7516671Z Cache restored successfully
+2026-12-29T20:35:54.7542608Z [command]/home/runner/.bun/bin/bun --revision
+2026-12-29T20:35:54.7615227Z 1.4.4+38afee6c8
+2026-12-29T20:35:54.7620026Z Using a cached version of Bun: 1.4.4+38afee6c8
+2026-12-29T20:35:54.8200114Z ##[group]Run bun install --frozen-lockfile
+2026-12-29T20:35:54.8200448Z [36;1mbun install --frozen-lockfile[0m
+2026-12-29T20:35:54.8240605Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:35:54.8240906Z env:
+2026-12-29T20:35:54.8241076Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:54.8241273Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:54.8241486Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:54.8241686Z ##[endgroup]
+2026-12-29T20:35:54.9204522Z bun install v1.4.4 (38afee6c8)
+2026-12-29T20:35:56.3830791Z 
+2026-12-29T20:35:56.3831491Z + @anthropic-ai/claude-agent-sdk@0.3.158
+2026-12-29T20:35:56.3831859Z + @biomejs/biome@2.4.16
+2026-12-29T20:35:56.3832110Z + @xterm/headless@6.0.0
+2026-12-29T20:35:56.3832365Z + bun-types@1.3.14
+2026-12-29T20:35:56.3832605Z + eslint@10.11.0
+2026-12-29T20:35:56.3832818Z + smol-toml@1.9.1
+2026-12-29T20:35:56.3833038Z + typescript@6.0.3
+2026-12-29T20:35:56.3833180Z 
+2026-12-29T20:35:56.3833385Z 179 packages installed [1463.00ms]
+2026-12-29T20:35:56.4039886Z ##[group]Run bun scripts/package.ts
+2026-12-29T20:35:56.4040170Z [36;1mbun scripts/package.ts[0m
+2026-12-29T20:35:56.4072493Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:35:56.4072775Z env:
+2026-12-29T20:35:56.4072940Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:56.4073136Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:56.4073353Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:56.4073553Z ##[endgroup]
+2026-12-29T20:35:57.1638002Z [claude] regenerated dist/claude/.claude
+2026-12-29T20:35:57.9279953Z [claude] regenerated dist-release/claude/.claude
+2026-12-29T20:35:58.2988318Z [codex] regenerated dist/codex/.codex
+2026-12-29T20:35:58.9980466Z [codex] regenerated dist-release/codex/.codex
+2026-12-29T20:35:59.3611515Z [copilot] regenerated dist/copilot/.aidlc
+2026-12-29T20:36:00.0541111Z [copilot] regenerated dist-release/copilot/.aidlc
+2026-12-29T20:36:00.4894740Z [cursor] regenerated dist/cursor/.cursor
+2026-12-29T20:36:01.2813741Z [cursor] regenerated dist-release/cursor/.cursor
+2026-12-29T20:36:01.7299761Z [kiro] regenerated dist/kiro/.kiro
+2026-12-29T20:36:02.5255152Z [kiro] regenerated dist-release/kiro/.kiro
+2026-12-29T20:36:02.9938047Z [kiro-ide] regenerated dist/kiro-ide/.kiro
+2026-12-29T20:36:03.9073409Z [kiro-ide] regenerated dist-release/kiro-ide/.kiro
+2026-12-29T20:36:04.3796067Z [opencode] regenerated dist/opencode/.aidlc
+2026-12-29T20:36:05.1749511Z [opencode] regenerated dist-release/opencode/.aidlc
+2026-12-29T20:36:05.1823123Z [plugin:test-pro] emitted dist/plugins/test-pro/claude/
+2026-12-29T20:36:05.1856426Z [plugin:test-pro] emitted dist/plugins/test-pro/codex/
+2026-12-29T20:36:05.1889074Z [plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+2026-12-29T20:36:05.1923885Z [plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+2026-12-29T20:36:05.1957766Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+2026-12-29T20:36:05.1990916Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+2026-12-29T20:36:05.2020744Z [plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+2026-12-29T20:36:05.2027142Z [plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+2026-12-29T20:36:05.2027707Z [plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+2026-12-29T20:36:05.2028218Z [plugins] emitted dist/plugins/.plugin/marketplace.json
+2026-12-29T20:36:05.2028715Z [plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+2026-12-29T20:36:05.2368563Z ##[group]Run bun scripts/build-binaries.ts --target native
+2026-12-29T20:36:05.2368983Z [36;1mbun scripts/build-binaries.ts --target native[0m
+2026-12-29T20:36:05.2402515Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:05.2402814Z env:
+2026-12-29T20:36:05.2402986Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:05.2403185Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:05.2403402Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:05.2403609Z ##[endgroup]
+2026-12-29T20:36:54.2648821Z native	ok	0.289s	116902064 bytes	/home/runner/work/aidlc-workflows/aidlc-workflows/build/binaries/native/aidlc
+2026-12-29T20:36:54.2659883Z wrote /home/runner/work/aidlc-workflows/aidlc-workflows/build/binaries/build-results-native.json
+2026-12-29T20:36:54.2776460Z ##[group]Run mkdir -p "$RUNNER_TEMP/perf"
+2026-12-29T20:36:54.2776771Z [36;1mmkdir -p "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:36:54.2777769Z [36;1mbun -e 'const o=require("os");console.log(JSON.stringify({platform:process.platform,arch:process.arch,release:o.release(),cpu:o.cpus()[0]?.model,cores:o.cpus().length,memory_gb:Math.round(o.totalmem()/2**30),bun:Bun.version,image:process.env.ImageOS,image_version:process.env.ImageVersion},null,1))' | tee "$RUNNER_TEMP/perf/machine.json"[0m
+2026-12-29T20:36:54.2778846Z [36;1mgit --version | tee "$RUNNER_TEMP/perf/git-version.txt"[0m
+2026-12-29T20:36:54.2811885Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:54.2812178Z env:
+2026-12-29T20:36:54.2812348Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:54.2812540Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:54.2812753Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:54.2812951Z ##[endgroup]
+2026-12-29T20:36:54.2933641Z {
+2026-12-29T20:36:54.2933985Z  "platform": "linux",
+2026-12-29T20:36:54.2934385Z  "arch": "x64",
+2026-12-29T20:36:54.2934572Z  "release": "7.0.0-1024-azure",
+2026-12-29T20:36:54.2934905Z  "cpu": "AMD EPYC 9V74 80-Core Processor",
+2026-12-29T20:36:54.2935253Z  "cores": 4,
+2026-12-29T20:36:54.2935488Z  "memory_gb": 16,
+2026-12-29T20:36:54.2935722Z  "bun": "1.4.4",
+2026-12-29T20:36:54.2935966Z  "image": "ubuntu26",
+2026-12-29T20:36:54.2936349Z  "image_version": "20261214.36.1"
+2026-12-29T20:36:54.2936549Z }
+2026-12-29T20:36:54.2965818Z git version 2.56.1
+2026-12-29T20:36:54.3009823Z ##[group]Run native=build/binaries/native/aidlc
+2026-12-29T20:36:54.3010140Z [36;1mnative=build/binaries/native/aidlc[0m
+2026-12-29T20:36:54.3010415Z [36;1m[ "$RUNNER_OS" = Windows ] && native=$native.exe[0m
+2026-12-29T20:36:54.3010663Z [36;1mstatus=0[0m
+2026-12-29T20:36:54.3011008Z [36;1mbun perf-audit/bench/bench-binary-variants.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1[0m
+2026-12-29T20:36:54.3011554Z [36;1mbun perf-audit/bench/prototype-native-embedded.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1[0m
+2026-12-29T20:36:54.3012084Z [36;1mbun perf-audit/bench/prototype-kiro-inprocess.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1[0m
+2026-12-29T20:36:54.3012635Z [36;1mbun perf-audit/bench/probe-transpiler-cache.ts --n 15 --native "$native" --out "$RUNNER_TEMP/perf" || status=1[0m
+2026-12-29T20:36:54.3013067Z [36;1mexit $status[0m
+2026-12-29T20:36:54.3043919Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:54.3044325Z env:
+2026-12-29T20:36:54.3044571Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:54.3044767Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:54.3044984Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:54.3045181Z ##[endgroup]
+2026-12-29T20:38:07.2553260Z # Compiled binary variants: linux/x64, Bun 1.4.4, 4 x AMD EPYC 9V74 80-Core Processor
+2026-12-29T20:38:07.2553778Z 
+2026-12-29T20:38:07.2554038Z Whole process, milliseconds, 15 interleaved samples after one warm round.
+2026-12-29T20:38:07.2554586Z 
+2026-12-29T20:38:07.2554801Z | Variant | Flags added | Build exit | Build s | Binary bytes | Error |
+2026-12-29T20:38:07.2555302Z |---|---|---:|---:|---:|---|
+2026-12-29T20:38:07.2555606Z | base | `none` | 0 | 0.3 | 116902064 |  |
+2026-12-29T20:38:07.2555956Z | minify | `--minify` | 0 | 0.3 | 113281200 |  |
+2026-12-29T20:38:07.2556344Z | splitting | `--splitting` | 0 | 0.3 | 117233840 |  |
+2026-12-29T20:38:07.2556981Z | bytecode-cjs | `--bytecode` | 1 | 0.1 | 0 | error: "await" can only be used inside an "async" function |
+2026-12-29T20:38:07.2557642Z | bytecode-esm | `--bytecode --format=esm` | 0 | 2 | 131135664 |  |
+2026-12-29T20:38:07.2558355Z | splitting-minify-bytecode-esm | `--splitting --minify --bytecode --format=esm` | 0 | 2 | 127547568 |  |
+2026-12-29T20:38:07.2558876Z 
+2026-12-29T20:38:07.2559103Z | Scenario | Variant | min | p50 | p95 | max | Exit | Same stdout as base |
+2026-12-29T20:38:07.2559581Z |---|---|---:|---:|---:|---:|---|---|
+2026-12-29T20:38:07.2559968Z | aidlc --version | base | 116 | 117.7 | 120.4 | 120.4 | 0 | true |
+2026-12-29T20:38:07.2560455Z | aidlc --version | minify | 97.8 | 98.5 | 103.5 | 103.5 | 0 | true |
+2026-12-29T20:38:07.2560955Z | aidlc --version | splitting | 18.7 | 18.9 | 19.7 | 19.7 | 0 | true |
+2026-12-29T20:38:07.2561477Z | aidlc --version | bytecode-esm | 13 | 13.3 | 14 | 14 | 0 | true |
+2026-12-29T20:38:07.2562079Z | aidlc --version | splitting-minify-bytecode-esm | 8.5 | 8.7 | 9.1 | 9.1 | 0 | true |
+2026-12-29T20:38:07.2562752Z | hook: guard-tool-call | base | 167.2 | 170.1 | 176.2 | 176.2 | 0 | true |
+2026-12-29T20:38:07.2563303Z | hook: guard-tool-call | minify | 149.3 | 151.8 | 157.9 | 157.9 | 0 | true |
+2026-12-29T20:38:07.2563897Z | hook: guard-tool-call | splitting | 73.8 | 75.7 | 97.1 | 97.1 | 0 | true |
+2026-12-29T20:38:07.2564580Z | hook: guard-tool-call | bytecode-esm | 63.1 | 64.1 | 75.3 | 75.3 | 0 | true |
+2026-12-29T20:38:07.2565233Z | hook: guard-tool-call | splitting-minify-bytecode-esm | 59.7 | 60.8 | 68.4 | 68.4 | 0 | true |
+2026-12-29T20:38:07.2565970Z | hook: review-freeze (starts a child engine) | base | 322.1 | 327.1 | 335.5 | 335.5 | 0 | true |
+2026-12-29T20:38:07.2566683Z | hook: review-freeze (starts a child engine) | minify | 284.3 | 291.6 | 307.4 | 307.4 | 0 | true |
+2026-12-29T20:38:07.2567404Z | hook: review-freeze (starts a child engine) | splitting | 133.1 | 135.2 | 139 | 139 | 0 | true |
+2026-12-29T20:38:07.2568509Z | hook: review-freeze (starts a child engine) | bytecode-esm | 113.2 | 114.4 | 121.3 | 121.3 | 0 | true |
+2026-12-29T20:38:07.2569622Z | hook: review-freeze (starts a child engine) | splitting-minify-bytecode-esm | 105.4 | 107.1 | 170.7 | 170.7 | 0 | true |
+2026-12-29T20:38:07.2570473Z | hook: plan-approval-guard (starts a child engine) | base | 344.8 | 350 | 385 | 385 | 0 | true |
+2026-12-29T20:38:07.2571195Z | hook: plan-approval-guard (starts a child engine) | minify | 309 | 313.5 | 357.2 | 357.2 | 0 | true |
+2026-12-29T20:38:07.2571970Z | hook: plan-approval-guard (starts a child engine) | splitting | 158 | 160.7 | 237.1 | 237.1 | 0 | true |
+2026-12-29T20:38:07.2572771Z | hook: plan-approval-guard (starts a child engine) | bytecode-esm | 136.1 | 138.8 | 235.4 | 235.4 | 0 | true |
+2026-12-29T20:38:07.2573597Z | hook: plan-approval-guard (starts a child engine) | splitting-minify-bytecode-esm | 129.1 | 130.9 | 221.3 | 221.3 | 0 | true |
+2026-12-29T20:38:07.2574526Z | engine orchestrate next | base | 245.8 | 253.6 | 336.1 | 336.1 | 0 | true |
+2026-12-29T20:38:07.2575155Z | engine orchestrate next | minify | 229.2 | 236 | 278.5 | 278.5 | 0 | true |
+2026-12-29T20:38:07.2575771Z | engine orchestrate next | splitting | 230.5 | 235.5 | 363.8 | 363.8 | 0 | true |
+2026-12-29T20:38:07.2576426Z | engine orchestrate next | bytecode-esm | 109.3 | 116.9 | 248 | 248 | 0 | true |
+2026-12-29T20:38:07.2577130Z | engine orchestrate next | splitting-minify-bytecode-esm | 106 | 116 | 278.6 | 278.6 | 0 | true |
+2026-12-29T20:38:07.2577549Z 
+2026-12-29T20:38:59.9179501Z {
+2026-12-29T20:38:59.9179805Z  "bun": "1.4.4",
+2026-12-29T20:38:59.9180088Z  "platform": "linux",
+2026-12-29T20:38:59.9180368Z  "arch": "x64",
+2026-12-29T20:38:59.9180652Z  "cpu": "AMD EPYC 9V74 80-Core Processor",
+2026-12-29T20:38:59.9181368Z  "bun_options": null,
+2026-12-29T20:38:59.9181657Z  "date": "2026-12-29T20:38:59.917Z",
+2026-12-29T20:38:59.9181968Z  "rows": [
+2026-12-29T20:38:59.9182193Z   {
+2026-12-29T20:38:59.9182427Z    "build": "shipped",
+2026-12-29T20:38:59.9182724Z    "flags": "",
+2026-12-29T20:38:59.9182959Z    "bytes": 116902064,
+2026-12-29T20:38:59.9183223Z    "commands": 4,
+2026-12-29T20:38:59.9183473Z    "n": 15,
+2026-12-29T20:38:59.9183687Z    "min": 1162.4,
+2026-12-29T20:38:59.9183906Z    "p50": 1182.1,
+2026-12-29T20:38:59.9184150Z    "p95": 1276.3
+2026-12-29T20:38:59.9186106Z   },
+2026-12-29T20:38:59.9186333Z   {
+2026-12-29T20:38:59.9186556Z    "build": "splitting",
+2026-12-29T20:38:59.9186853Z    "flags": "--splitting",
+2026-12-29T20:38:59.9187139Z    "bytes": 117233840,
+2026-12-29T20:38:59.9187400Z    "commands": 4,
+2026-12-29T20:38:59.9187643Z    "n": 15,
+2026-12-29T20:38:59.9187862Z    "min": 500.2,
+2026-12-29T20:38:59.9188110Z    "p50": 509.8,
+2026-12-29T20:38:59.9188347Z    "p95": 589.1
+2026-12-29T20:38:59.9188572Z   },
+2026-12-29T20:38:59.9188776Z   {
+2026-12-29T20:38:59.9189012Z    "build": "splitting+bytecode",
+2026-12-29T20:38:59.9189399Z    "flags": "--splitting --minify --bytecode --format=esm",
+2026-12-29T20:38:59.9189682Z    "bytes": 127547568,
+2026-12-29T20:38:59.9189886Z    "commands": 4,
+2026-12-29T20:38:59.9190055Z    "n": 15,
+2026-12-29T20:38:59.9190227Z    "min": 401.7,
+2026-12-29T20:38:59.9190396Z    "p50": 410.8,
+2026-12-29T20:38:59.9190584Z    "p95": 653.9
+2026-12-29T20:38:59.9190757Z   },
+2026-12-29T20:38:59.9190901Z   {
+2026-12-29T20:38:59.9191089Z    "build": "embedded+group, splitting only",
+2026-12-29T20:38:59.9191327Z    "flags": "--splitting",
+2026-12-29T20:38:59.9191514Z    "bytes": 117627056,
+2026-12-29T20:38:59.9191698Z    "commands": 1,
+2026-12-29T20:38:59.9191864Z    "n": 15,
+2026-12-29T20:38:59.9192017Z    "min": 83.4,
+2026-12-29T20:38:59.9192175Z    "p50": 85.3,
+2026-12-29T20:38:59.9192333Z    "p95": 319.7
+2026-12-29T20:38:59.9192491Z   },
+2026-12-29T20:38:59.9192651Z   {
+2026-12-29T20:38:59.9192812Z    "build": "embedded+group",
+2026-12-29T20:38:59.9193058Z    "flags": "--splitting --minify --bytecode --format=esm",
+2026-12-29T20:38:59.9193313Z    "bytes": 128293040,
+2026-12-29T20:38:59.9193484Z    "commands": 1,
+2026-12-29T20:38:59.9193903Z    "n": 15,
+2026-12-29T20:38:59.9194061Z    "min": 21.7,
+2026-12-29T20:38:59.9194419Z    "p50": 22.6,
+2026-12-29T20:38:59.9194761Z    "p95": 109.5
+2026-12-29T20:38:59.9194923Z   }
+2026-12-29T20:38:59.9195074Z  ],
+2026-12-29T20:38:59.9195218Z  "verdicts": [
+2026-12-29T20:38:59.9195382Z   {
+2026-12-29T20:38:59.9195551Z    "command": "ls -la",
+2026-12-29T20:38:59.9195730Z    "codes": [
+2026-12-29T20:38:59.9195886Z     0,
+2026-12-29T20:38:59.9196034Z     0,
+2026-12-29T20:38:59.9196263Z     0,
+2026-12-29T20:38:59.9196442Z     0,
+2026-12-29T20:38:59.9196586Z     0
+2026-12-29T20:38:59.9196738Z    ],
+2026-12-29T20:38:59.9196895Z    "same_text": true,
+2026-12-29T20:38:59.9197071Z    "text": "",
+2026-12-29T20:38:59.9197231Z    "last_text": ""
+2026-12-29T20:38:59.9197391Z   },
+2026-12-29T20:38:59.9197544Z   {
+2026-12-29T20:38:59.9197712Z    "command": "bun test",
+2026-12-29T20:38:59.9197906Z    "codes": [
+2026-12-29T20:38:59.9198061Z     0,
+2026-12-29T20:38:59.9198202Z     0,
+2026-12-29T20:38:59.9198359Z     0,
+2026-12-29T20:38:59.9198501Z     0,
+2026-12-29T20:38:59.9200061Z     0
+2026-12-29T20:38:59.9200254Z    ],
+2026-12-29T20:38:59.9200485Z    "same_text": true,
+2026-12-29T20:38:59.9200727Z    "text": "",
+2026-12-29T20:38:59.9200941Z    "last_text": ""
+2026-12-29T20:38:59.9201162Z   },
+2026-12-29T20:38:59.9201359Z   {
+2026-12-29T20:38:59.9201652Z    "command": "echo x > aidlc/.aidlc-engine/sessions/foo.json",
+2026-12-29T20:38:59.9202011Z    "codes": [
+2026-12-29T20:38:59.9202236Z     2,
+2026-12-29T20:38:59.9202441Z     2,
+2026-12-29T20:38:59.9202642Z     2,
+2026-12-29T20:38:59.9202835Z     2,
+2026-12-29T20:38:59.9203023Z     2
+2026-12-29T20:38:59.9203221Z    ],
+2026-12-29T20:38:59.9203424Z    "same_text": true,
+2026-12-29T20:38:59.9203973Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+2026-12-29T20:38:59.9205194Z    "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+2026-12-29T20:38:59.9205881Z   },
+2026-12-29T20:38:59.9206083Z   {
+2026-12-29T20:38:59.9206374Z    "command": "rm .kiro/hooks/aidlc-review-freeze.ts",
+2026-12-29T20:38:59.9206741Z    "codes": [
+2026-12-29T20:38:59.9206966Z     2,
+2026-12-29T20:38:59.9207172Z     2,
+2026-12-29T20:38:59.9207381Z     2,
+2026-12-29T20:38:59.9207525Z     2,
+2026-12-29T20:38:59.9207668Z     2
+2026-12-29T20:38:59.9207809Z    ],
+2026-12-29T20:38:59.9207953Z    "same_text": true,
+2026-12-29T20:38:59.9208344Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+2026-12-29T20:38:59.9209091Z    "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+2026-12-29T20:38:59.9209626Z   },
+2026-12-29T20:38:59.9209819Z   {
+2026-12-29T20:38:59.9210085Z    "command": "printf x | tee aidlc/.aidlc-sessions/s.json",
+2026-12-29T20:38:59.9210395Z    "codes": [
+2026-12-29T20:38:59.9210551Z     2,
+2026-12-29T20:38:59.9210710Z     2,
+2026-12-29T20:38:59.9210892Z     2,
+2026-12-29T20:38:59.9211036Z     2,
+2026-12-29T20:38:59.9211177Z     2
+2026-12-29T20:38:59.9211331Z    ],
+2026-12-29T20:38:59.9211497Z    "same_text": true,
+2026-12-29T20:38:59.9211938Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+2026-12-29T20:38:59.9212603Z    "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+2026-12-29T20:38:59.9213067Z   }
+2026-12-29T20:38:59.9213263Z  ],
+2026-12-29T20:38:59.9213416Z  "failures": []
+2026-12-29T20:38:59.9213614Z }
+2026-12-29T20:39:29.7614538Z {
+2026-12-29T20:39:29.7614868Z  "bun": "1.4.4",
+2026-12-29T20:39:29.7615132Z  "platform": "linux",
+2026-12-29T20:39:29.7615335Z  "arch": "x64",
+2026-12-29T20:39:29.7615537Z  "cpu": "AMD EPYC 9V74 80-Core Processor",
+2026-12-29T20:39:29.7616120Z  "bun_options": null,
+2026-12-29T20:39:29.7616332Z  "date": "2026-12-29T20:39:29.761Z",
+2026-12-29T20:39:29.7616544Z  "rows": [
+2026-12-29T20:39:29.7616977Z   {
+2026-12-29T20:39:29.7617257Z    "mode": "A shipped: 4 commands, guards as children",
+2026-12-29T20:39:29.7617628Z    "commands": 4,
+2026-12-29T20:39:29.7617889Z    "processes": 7,
+2026-12-29T20:39:29.7618120Z    "n": 15,
+2026-12-29T20:39:29.7618353Z    "p50_total_ms": 458.3,
+2026-12-29T20:39:29.7618608Z    "p95_total_ms": 464.8,
+2026-12-29T20:39:29.7618841Z    "p50_slowest_ms": 145.5
+2026-12-29T20:39:29.7619135Z   },
+2026-12-29T20:39:29.7619345Z   {
+2026-12-29T20:39:29.7619601Z    "mode": "B 4 commands, guards in process",
+2026-12-29T20:39:29.7619955Z    "commands": 4,
+2026-12-29T20:39:29.7620187Z    "processes": 4,
+2026-12-29T20:39:29.7620354Z    "n": 15,
+2026-12-29T20:39:29.7620510Z    "p50_total_ms": 318.7,
+2026-12-29T20:39:29.7620705Z    "p95_total_ms": 352.3,
+2026-12-29T20:39:29.7620887Z    "p50_slowest_ms": 91.9
+2026-12-29T20:39:29.7621069Z   },
+2026-12-29T20:39:29.7621215Z   {
+2026-12-29T20:39:29.7621387Z    "mode": "C 1 command, 4 guards in process",
+2026-12-29T20:39:29.7621620Z    "commands": 1,
+2026-12-29T20:39:29.7621784Z    "processes": 1,
+2026-12-29T20:39:29.7621948Z    "n": 15,
+2026-12-29T20:39:29.7622106Z    "p50_total_ms": 94.9,
+2026-12-29T20:39:29.7622288Z    "p95_total_ms": 101.8,
+2026-12-29T20:39:29.7622472Z    "p50_slowest_ms": 94.9
+2026-12-29T20:39:29.7622640Z   }
+2026-12-29T20:39:29.7622777Z  ],
+2026-12-29T20:39:29.7622921Z  "verdicts": [
+2026-12-29T20:39:29.7623087Z   {
+2026-12-29T20:39:29.7623241Z    "command": "ls -la",
+2026-12-29T20:39:29.7623415Z    "codes": [
+2026-12-29T20:39:29.7623569Z     0,
+2026-12-29T20:39:29.7623726Z     0,
+2026-12-29T20:39:29.7623870Z     0
+2026-12-29T20:39:29.7624012Z    ],
+2026-12-29T20:39:29.7624161Z    "same_code": true,
+2026-12-29T20:39:29.7624522Z    "same_text": true,
+2026-12-29T20:39:29.7624695Z    "text": ""
+2026-12-29T20:39:29.7624846Z   },
+2026-12-29T20:39:29.7624990Z   {
+2026-12-29T20:39:29.7625143Z    "command": "bun test",
+2026-12-29T20:39:29.7625319Z    "codes": [
+2026-12-29T20:39:29.7625476Z     0,
+2026-12-29T20:39:29.7625623Z     0,
+2026-12-29T20:39:29.7625766Z     0
+2026-12-29T20:39:29.7625904Z    ],
+2026-12-29T20:39:29.7626057Z    "same_code": true,
+2026-12-29T20:39:29.7626221Z    "same_text": true,
+2026-12-29T20:39:29.7626383Z    "text": ""
+2026-12-29T20:39:29.7626529Z   },
+2026-12-29T20:39:29.7626673Z   {
+2026-12-29T20:39:29.7626833Z    "command": "aidlc --status",
+2026-12-29T20:39:29.7627025Z    "codes": [
+2026-12-29T20:39:29.7627182Z     0,
+2026-12-29T20:39:29.7627327Z     0,
+2026-12-29T20:39:29.7627490Z     0
+2026-12-29T20:39:29.7627697Z    ],
+2026-12-29T20:39:29.7627939Z    "same_code": true,
+2026-12-29T20:39:29.7628286Z    "same_text": true,
+2026-12-29T20:39:29.7628648Z    "text": ""
+2026-12-29T20:39:29.7628891Z   },
+2026-12-29T20:39:29.7629198Z   {
+2026-12-29T20:39:29.7629509Z    "command": "rm -rf aidlc",
+2026-12-29T20:39:29.7629784Z    "codes": [
+2026-12-29T20:39:29.7630091Z     0,
+2026-12-29T20:39:29.7630326Z     0,
+2026-12-29T20:39:29.7630631Z     0
+2026-12-29T20:39:29.7630893Z    ],
+2026-12-29T20:39:29.7631125Z    "same_code": true,
+2026-12-29T20:39:29.7631435Z    "same_text": true,
+2026-12-29T20:39:29.7631728Z    "text": ""
+2026-12-29T20:39:29.7631996Z   },
+2026-12-29T20:39:29.7632260Z   {
+2026-12-29T20:39:29.7632500Z    "command": "git commit -am x",
+2026-12-29T20:39:29.7632887Z    "codes": [
+2026-12-29T20:39:29.7633127Z     0,
+2026-12-29T20:39:29.7633396Z     0,
+2026-12-29T20:39:29.7633664Z     0
+2026-12-29T20:39:29.7633884Z    ],
+2026-12-29T20:39:29.7634378Z    "same_code": true,
+2026-12-29T20:39:29.7634675Z    "same_text": true,
+2026-12-29T20:39:29.7634969Z    "text": ""
+2026-12-29T20:39:29.7635241Z   },
+2026-12-29T20:39:29.7635529Z   {
+2026-12-29T20:39:29.7635802Z    "command": "aidlc engine state approve",
+2026-12-29T20:39:29.7636124Z    "codes": [
+2026-12-29T20:39:29.7636427Z     0,
+2026-12-29T20:39:29.7636700Z     0,
+2026-12-29T20:39:29.7636950Z     0
+2026-12-29T20:39:29.7637348Z    ],
+2026-12-29T20:39:29.7637585Z    "same_code": true,
+2026-12-29T20:39:29.7637949Z    "same_text": true,
+2026-12-29T20:39:29.7638306Z    "text": ""
+2026-12-29T20:39:29.7638565Z   },
+2026-12-29T20:39:29.7638808Z   {
+2026-12-29T20:39:29.7639138Z    "command": "echo x > aidlc/.aidlc-engine/sessions/foo.json",
+2026-12-29T20:39:29.7639568Z    "codes": [
+2026-12-29T20:39:29.7639812Z     2,
+2026-12-29T20:39:29.7640061Z     2,
+2026-12-29T20:39:29.7640307Z     2
+2026-12-29T20:39:29.7640586Z    ],
+2026-12-29T20:39:29.7640870Z    "same_code": true,
+2026-12-29T20:39:29.7641128Z    "same_text": true,
+2026-12-29T20:39:29.7641727Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+2026-12-29T20:39:29.7642411Z   },
+2026-12-29T20:39:29.7642658Z   {
+2026-12-29T20:39:29.7643007Z    "command": "echo x > .kiro/hooks/aidlc-review-freeze.ts",
+2026-12-29T20:39:29.7643352Z    "codes": [
+2026-12-29T20:39:29.7643666Z     2,
+2026-12-29T20:39:29.7643902Z     2,
+2026-12-29T20:39:29.7644147Z     2
+2026-12-29T20:39:29.7654960Z    ],
+2026-12-29T20:39:29.7655310Z    "same_code": true,
+2026-12-29T20:39:29.7655836Z    "same_text": true,
+2026-12-29T20:39:29.7656695Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+2026-12-29T20:39:29.7657617Z   },
+2026-12-29T20:39:29.7658067Z   {
+2026-12-29T20:39:29.7658476Z    "command": "rm .kiro/hooks/aidlc-review-freeze.ts",
+2026-12-29T20:39:29.7659070Z    "codes": [
+2026-12-29T20:39:29.7659412Z     2,
+2026-12-29T20:39:29.7659836Z     2,
+2026-12-29T20:39:29.7660184Z     2
+2026-12-29T20:39:29.7660512Z    ],
+2026-12-29T20:39:29.7660978Z    "same_code": true,
+2026-12-29T20:39:29.7661348Z    "same_text": true,
+2026-12-29T20:39:29.7662252Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+2026-12-29T20:39:29.7663253Z   },
+2026-12-29T20:39:29.7663575Z   {
+2026-12-29T20:39:29.7664041Z    "command": "printf x | tee aidlc/.aidlc-sessions/s.json",
+2026-12-29T20:39:29.7664658Z    "codes": [
+2026-12-29T20:39:29.7665010Z     2,
+2026-12-29T20:39:29.7665375Z     2,
+2026-12-29T20:39:29.7665699Z     2
+2026-12-29T20:39:29.7666060Z    ],
+2026-12-29T20:39:29.7666370Z    "same_code": true,
+2026-12-29T20:39:29.7666813Z    "same_text": true,
+2026-12-29T20:39:29.7667665Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+2026-12-29T20:39:29.7668575Z   },
+2026-12-29T20:39:29.7668941Z   {
+2026-12-29T20:39:29.7669402Z    "command": "sed -i s/a/b/ .kiro/hooks/aidlc-kiro-adapter.ts",
+2026-12-29T20:39:29.7669945Z    "codes": [
+2026-12-29T20:39:29.7670268Z     2,
+2026-12-29T20:39:29.7670585Z     2,
+2026-12-29T20:39:29.7671009Z     2
+2026-12-29T20:39:29.7671319Z    ],
+2026-12-29T20:39:29.7671669Z    "same_code": true,
+2026-12-29T20:39:29.7672053Z    "same_text": true,
+2026-12-29T20:39:29.7672986Z    "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+2026-12-29T20:39:29.7673926Z   }
+2026-12-29T20:39:29.7674367Z  ]
+2026-12-29T20:39:29.7674716Z }
+2026-12-29T20:39:40.8466142Z {
+2026-12-29T20:39:40.8466896Z  "bun": "1.4.4",
+2026-12-29T20:39:40.8467307Z  "platform": "linux",
+2026-12-29T20:39:40.8467646Z  "arch": "x64",
+2026-12-29T20:39:40.8468033Z  "cpu": "AMD EPYC 9V74 80-Core Processor",
+2026-12-29T20:39:40.8468389Z  "bun_options": null,
+2026-12-29T20:39:40.8468691Z  "date": "2026-12-29T20:39:40.846Z",
+2026-12-29T20:39:40.8469045Z  "command": "engine adapter kiro guard-tool-call",
+2026-12-29T20:39:40.8469467Z  "rows": [
+2026-12-29T20:39:40.8469739Z   {
+2026-12-29T20:39:40.8470011Z    "channel": "bun",
+2026-12-29T20:39:40.8470585Z    "starts": [
+2026-12-29T20:39:40.8470837Z     {
+2026-12-29T20:39:40.8471187Z      "start": 1,
+2026-12-29T20:39:40.8471441Z      "exit": 0,
+2026-12-29T20:39:40.8471849Z      "entries": 45,
+2026-12-29T20:39:40.8472126Z      "kept": 0,
+2026-12-29T20:39:40.8472395Z      "written": 45
+2026-12-29T20:39:40.8472722Z     },
+2026-12-29T20:39:40.8472959Z     {
+2026-12-29T20:39:40.8473216Z      "start": 2,
+2026-12-29T20:39:40.8473517Z      "exit": 0,
+2026-12-29T20:39:40.8473752Z      "entries": 45,
+2026-12-29T20:39:40.8474085Z      "kept": 45,
+2026-12-29T20:39:40.8474590Z      "written": 0
+2026-12-29T20:39:40.8474920Z     },
+2026-12-29T20:39:40.8475160Z     {
+2026-12-29T20:39:40.8475489Z      "start": 3,
+2026-12-29T20:39:40.8475790Z      "exit": 0,
+2026-12-29T20:39:40.8476041Z      "entries": 45,
+2026-12-29T20:39:40.8476365Z      "kept": 45,
+2026-12-29T20:39:40.8476617Z      "written": 0
+2026-12-29T20:39:40.8476879Z     },
+2026-12-29T20:39:40.8477163Z     {
+2026-12-29T20:39:40.8477438Z      "start": 4,
+2026-12-29T20:39:40.8477725Z      "exit": 0,
+2026-12-29T20:39:40.8477975Z      "entries": 45,
+2026-12-29T20:39:40.8478386Z      "kept": 45,
+2026-12-29T20:39:40.8478728Z      "written": 0
+2026-12-29T20:39:40.8478976Z     }
+2026-12-29T20:39:40.8479241Z    ],
+2026-12-29T20:39:40.8479486Z    "cache_bytes": 3274321,
+2026-12-29T20:39:40.8479771Z    "n": 15,
+2026-12-29T20:39:40.8480114Z    "p50_cache_on": 70.9,
+2026-12-29T20:39:40.8480399Z    "p50_cache_off": 109.2,
+2026-12-29T20:39:40.8480706Z    "exit": 0,
+2026-12-29T20:39:40.8480962Z    "stderr": ""
+2026-12-29T20:39:40.8481296Z   },
+2026-12-29T20:39:40.8481546Z   {
+2026-12-29T20:39:40.8481799Z    "channel": "native",
+2026-12-29T20:39:40.8482097Z    "starts": [
+2026-12-29T20:39:40.8482412Z     {
+2026-12-29T20:39:40.8482673Z      "start": 1,
+2026-12-29T20:39:40.8482943Z      "exit": 0,
+2026-12-29T20:39:40.8483197Z      "entries": 45,
+2026-12-29T20:39:40.8483526Z      "kept": 0,
+2026-12-29T20:39:40.8484127Z      "written": 45
+2026-12-29T20:39:40.8484577Z     },
+2026-12-29T20:39:40.8484736Z     {
+2026-12-29T20:39:40.8484882Z      "start": 2,
+2026-12-29T20:39:40.8485039Z      "exit": 0,
+2026-12-29T20:39:40.8485193Z      "entries": 45,
+2026-12-29T20:39:40.8485364Z      "kept": 45,
+2026-12-29T20:39:40.8485523Z      "written": 0
+2026-12-29T20:39:40.8485681Z     },
+2026-12-29T20:39:40.8485819Z     {
+2026-12-29T20:39:40.8485968Z      "start": 3,
+2026-12-29T20:39:40.8486130Z      "exit": 0,
+2026-12-29T20:39:40.8486282Z      "entries": 45,
+2026-12-29T20:39:40.8486444Z      "kept": 45,
+2026-12-29T20:39:40.8486600Z      "written": 0
+2026-12-29T20:39:40.8486765Z     },
+2026-12-29T20:39:40.8486908Z     {
+2026-12-29T20:39:40.8487052Z      "start": 4,
+2026-12-29T20:39:40.8487207Z      "exit": 0,
+2026-12-29T20:39:40.8487361Z      "entries": 45,
+2026-12-29T20:39:40.8487578Z      "kept": 45,
+2026-12-29T20:39:40.8487742Z      "written": 0
+2026-12-29T20:39:40.8487905Z     }
+2026-12-29T20:39:40.8488050Z    ],
+2026-12-29T20:39:40.8488213Z    "cache_bytes": 3274104,
+2026-12-29T20:39:40.8488399Z    "n": 15,
+2026-12-29T20:39:40.8488568Z    "p50_cache_on": 177.2,
+2026-12-29T20:39:40.8488749Z    "p50_cache_off": 251.7,
+2026-12-29T20:39:40.8488921Z    "exit": 0,
+2026-12-29T20:39:40.8489085Z    "stderr": ""
+2026-12-29T20:39:40.8489243Z   }
+2026-12-29T20:39:40.8489385Z  ]
+2026-12-29T20:39:40.8489524Z }
+2026-12-29T20:39:40.8546825Z ##[group]Run bun perf-audit/bench/verify-binary-variant.ts --variant splitting --out "$RUNNER_TEMP/perf"
+2026-12-29T20:39:40.8547457Z [36;1mbun perf-audit/bench/verify-binary-variant.ts --variant splitting --out "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:39:40.8547981Z [36;1mbun perf-audit/bench/verify-binary-variant.ts --variant bytecode --out "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:39:40.8581058Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:39:40.8581336Z env:
+2026-12-29T20:39:40.8581512Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:39:40.8581702Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:39:40.8582021Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:39:40.8582213Z ##[endgroup]
+2026-12-29T20:40:24.9848135Z {
+2026-12-29T20:40:24.9848386Z  "variant": "splitting",
+2026-12-29T20:40:24.9848624Z  "flags": [
+2026-12-29T20:40:24.9848804Z   "--splitting"
+2026-12-29T20:40:24.9848978Z  ],
+2026-12-29T20:40:24.9849134Z  "bun": "1.4.4",
+2026-12-29T20:40:24.9849399Z  "platform": "linux",
+2026-12-29T20:40:24.9849593Z  "arch": "x64",
+2026-12-29T20:40:24.9849777Z  "date": "2026-12-29T20:40:24.984Z",
+2026-12-29T20:40:24.9849982Z  "exit": 0,
+2026-12-29T20:40:24.9850154Z  "seconds": 43,
+2026-12-29T20:40:24.9850320Z  "gates_total": 57,
+2026-12-29T20:40:24.9850492Z  "gates_failed": 0,
+2026-12-29T20:40:24.9850656Z  "gates": [],
+2026-12-29T20:40:24.9850820Z  "tail": [
+2026-12-29T20:40:24.9851111Z   "native\tok\t0.316s\t117233840 bytes\t<clone>/build/binaries/native/aidlc",
+2026-12-29T20:40:24.9851485Z   "wrote <clone>/build/binaries/build-results-native.json",
+2026-12-29T20:40:24.9851746Z   ""
+2026-12-29T20:40:24.9851895Z  ]
+2026-12-29T20:40:24.9852076Z }
+2026-12-29T20:41:03.0790385Z {
+2026-12-29T20:41:03.0790742Z  "variant": "bytecode",
+2026-12-29T20:41:03.0791045Z  "flags": [
+2026-12-29T20:41:03.0791294Z   "--splitting",
+2026-12-29T20:41:03.0791529Z   "--minify",
+2026-12-29T20:41:03.0791748Z   "--bytecode",
+2026-12-29T20:41:03.0791964Z   "--format=esm"
+2026-12-29T20:41:03.0792179Z  ],
+2026-12-29T20:41:03.0792410Z  "bun": "1.4.4",
+2026-12-29T20:41:03.0792641Z  "platform": "linux",
+2026-12-29T20:41:03.0792891Z  "arch": "x64",
+2026-12-29T20:41:03.0793126Z  "date": "2026-12-29T20:41:03.078Z",
+2026-12-29T20:41:03.0793424Z  "exit": 0,
+2026-12-29T20:41:03.0793643Z  "seconds": 37,
+2026-12-29T20:41:03.0793866Z  "gates_total": 57,
+2026-12-29T20:41:03.0794089Z  "gates_failed": 0,
+2026-12-29T20:41:03.0795415Z  "gates": [],
+2026-12-29T20:41:03.0795625Z  "tail": [
+2026-12-29T20:41:03.0795957Z   "native\tok\t2.079s\t127547568 bytes\t<clone>/build/binaries/native/aidlc",
+2026-12-29T20:41:03.0796452Z   "wrote <clone>/build/binaries/build-results-native.json",
+2026-12-29T20:41:03.0796796Z   ""
+2026-12-29T20:41:03.0796987Z  ]
+2026-12-29T20:41:03.0797190Z }
+2026-12-29T20:41:03.0910907Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-29T20:41:03.0911299Z with:
+2026-12-29T20:41:03.0911554Z   name: perf-ubuntu-latest-binary
+2026-12-29T20:41:03.0911836Z   path: /home/runner/work/_temp/perf
+2026-12-29T20:41:03.0912110Z   retention-days: 30
+2026-12-29T20:41:03.0912354Z   if-no-files-found: warn
+2026-12-29T20:41:03.0912588Z   compression-level: 6
+2026-12-29T20:41:03.0912817Z   overwrite: false
+2026-12-29T20:41:03.0913054Z   include-hidden-files: false
+2026-12-29T20:41:03.0913298Z   archive: true
+2026-12-29T20:41:03.0913513Z env:
+2026-12-29T20:41:03.0913714Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:41:03.0913955Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:41:03.0914436Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:41:03.0914724Z ##[endgroup]
+2026-12-29T20:41:03.2108307Z With the provided path, there will be 9 files uploaded
+2026-12-29T20:41:03.2112348Z Artifact name is valid!
+2026-12-29T20:41:03.2113086Z Root directory input is valid!
+2026-12-29T20:41:03.4051416Z Uploading artifact: perf-ubuntu-latest-binary.zip
+2026-12-29T20:41:03.4080029Z Beginning upload of artifact content to blob storage
+2026-12-29T20:41:03.4777995Z Uploaded bytes 6775
+2026-12-29T20:41:03.4909826Z Finished uploading artifact content to blob storage!
+2026-12-29T20:41:03.4910639Z SHA256 digest of uploaded artifact is 6e86ad8eb5aa8ed79dad674c014e42913c443fd33a5b2b657a2fdea3cf656ed6
+2026-12-29T20:41:03.4911350Z Finalizing artifact upload
+2026-12-29T20:41:03.8661116Z Artifact perf-ubuntu-latest-binary successfully finalized. Artifact ID 18181412963
+2026-12-29T20:41:03.8661921Z Artifact perf-ubuntu-latest-binary has been successfully uploaded! Final size is 6775 bytes. Artifact ID is 18181412963
+2026-12-29T20:41:03.8664659Z Artifact download URL: https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52608503763/artifacts/18181412963
+2026-12-29T20:41:03.8827311Z Post job cleanup.
+2026-12-29T20:41:04.0198762Z Post job cleanup.
+2026-12-29T20:41:04.0910785Z [command]/usr/bin/git version
+2026-12-29T20:41:04.0947250Z git version 2.56.1
+2026-12-29T20:41:04.0977936Z Temporarily overriding HOME='/home/runner/work/_temp/b3ed1c3f-a5d9-434e-bc2d-5cb146f419ac' before making global git config changes
+2026-12-29T20:41:04.0979102Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:41:04.0981774Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:41:04.1011045Z Removing SSH command configuration
+2026-12-29T20:41:04.1016390Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:41:04.1046712Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:41:04.1322910Z Removing HTTP extra header
+2026-12-29T20:41:04.1328661Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:41:04.1359878Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:41:04.1587725Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:41:04.1593366Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:41:04.1619645Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:41:04.1971953Z Cleaning up orphan processes

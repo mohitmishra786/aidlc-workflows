@@ -2436,6 +2436,590 @@
  ],
  "runs": [
   {
+   "run": "claude-enterprise",
+   "host": "claude",
+   "scope": "enterprise",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 338,
+   "engine_stdout": 761185,
+   "bookkeeping_calls": 280,
+   "bookkeeping_stdout": 107140,
+   "hook_processes": 652,
+   "hook_stdout": 37916,
+   "rules_bytes": 298898,
+   "rules_full_deliveries": 29,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 167043,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 53942,
+   "distinct_files_named": 105,
+   "distinct_file_bytes": 952944,
+   "named_file_bytes_with_repeats": 9396586,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 77683,
+     "stdout": 42705
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 60305,
+     "stdout": 623647
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 25315,
+     "stdout": 7188
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 25274,
+     "stdout": 38635
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 15696,
+     "stdout": 9619
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 5249,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3239,
+     "stdout": 6026
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1899,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1590,
+     "stdout": 271
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 846,
+     "stdout": 284
+    },
+    "aidlc-log.ts link": {
+     "calls": 2,
+     "ms": 476,
+     "stdout": 198
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 476,
+     "stdout": 199
+    },
+    "aidlc-orchestrate.ts continue CEz1G-3D": {
+     "calls": 1,
+     "ms": 365,
+     "stdout": 22437
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 314,
+     "stdout": 319
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 278,
+     "stdout": 372
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 276,
+     "stdout": 5103
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 241,
+     "stdout": 134
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 210,
+     "stdout": 52
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 179,
+     "stdout": 47
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 141,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 120,
+     "stdout": 2843
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 31423,
+     "rules_bytes": 8675,
+     "persona_bytes": 16880,
+     "notes_bytes": 2568,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 316633
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 8974,
+     "rules_bytes": 0,
+     "persona_bytes": 5353,
+     "notes_bytes": 1221,
+     "stage_file": 2978,
+     "knowledge": 62099,
+     "protocols": 136502,
+     "new_file_bytes": 2978
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 10601,
+     "rules_bytes": 0,
+     "persona_bytes": 6249,
+     "notes_bytes": 1280,
+     "stage_file": 3590,
+     "knowledge": 97643,
+     "protocols": 153155,
+     "new_file_bytes": 48331
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9423,
+     "rules_bytes": 0,
+     "persona_bytes": 5353,
+     "notes_bytes": 1280,
+     "stage_file": 3024,
+     "knowledge": 85099,
+     "protocols": 153155,
+     "new_file_bytes": 26024
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 8831,
+     "rules_bytes": 0,
+     "persona_bytes": 5367,
+     "notes_bytes": 1221,
+     "stage_file": 3183,
+     "knowledge": 35866,
+     "protocols": 136502,
+     "new_file_bytes": 3183
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 9083,
+     "rules_bytes": 0,
+     "persona_bytes": 4662,
+     "notes_bytes": 1405,
+     "stage_file": 3605,
+     "knowledge": 93898,
+     "protocols": 200205,
+     "new_file_bytes": 35404
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 9991,
+     "rules_bytes": 0,
+     "persona_bytes": 5367,
+     "notes_bytes": 1280,
+     "stage_file": 4295,
+     "knowledge": 85082,
+     "protocols": 153155,
+     "new_file_bytes": 4295
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 12287,
+     "rules_bytes": 8676,
+     "persona_bytes": 0,
+     "notes_bytes": 1270,
+     "stage_file": 30164,
+     "knowledge": 0,
+     "protocols": 151273,
+     "new_file_bytes": 34481
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3525,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1440,
+     "stage_file": 14561,
+     "knowledge": 0,
+     "protocols": 157472,
+     "new_file_bytes": 14561
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 19768,
+     "rules_bytes": 10311,
+     "persona_bytes": 5353,
+     "notes_bytes": 1226,
+     "stage_file": 13649,
+     "knowledge": 62099,
+     "protocols": 183552,
+     "new_file_bytes": 13649
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 20187,
+     "rules_bytes": 10311,
+     "persona_bytes": 5353,
+     "notes_bytes": 1609,
+     "stage_file": 10909,
+     "knowledge": 62099,
+     "protocols": 204522,
+     "new_file_bytes": 10909
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 19832,
+     "rules_bytes": 10311,
+     "persona_bytes": 4662,
+     "notes_bytes": 1285,
+     "stage_file": 8241,
+     "knowledge": 93898,
+     "protocols": 200205,
+     "new_file_bytes": 8241
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 21241,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1285,
+     "stage_file": 12158,
+     "knowledge": 114953,
+     "protocols": 200205,
+     "new_file_bytes": 16696
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 21149,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1285,
+     "stage_file": 16177,
+     "knowledge": 75902,
+     "protocols": 200205,
+     "new_file_bytes": 16177
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 20659,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1285,
+     "stage_file": 6596,
+     "knowledge": 83839,
+     "protocols": 200205,
+     "new_file_bytes": 6596
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 20392,
+     "rules_bytes": 10311,
+     "persona_bytes": 5367,
+     "notes_bytes": 1160,
+     "stage_file": 18471,
+     "knowledge": 76764,
+     "protocols": 153155,
+     "new_file_bytes": 18471
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 45744,
+     "rules_bytes": 20944,
+     "persona_bytes": 12498,
+     "notes_bytes": 3888,
+     "stage_file": 13734,
+     "knowledge": 96311,
+     "protocols": 237137,
+     "new_file_bytes": 100006
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 22232,
+     "rules_bytes": 10472,
+     "persona_bytes": 6249,
+     "notes_bytes": 1735,
+     "stage_file": 8214,
+     "knowledge": 122793,
+     "protocols": 243068,
+     "new_file_bytes": 64301
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 21715,
+     "rules_bytes": 10472,
+     "persona_bytes": 6249,
+     "notes_bytes": 1735,
+     "stage_file": 9484,
+     "knowledge": 83839,
+     "protocols": 243068,
+     "new_file_bytes": 9484
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 21013,
+     "rules_bytes": 10472,
+     "persona_bytes": 5495,
+     "notes_bytes": 1735,
+     "stage_file": 10692,
+     "knowledge": 87924,
+     "protocols": 243068,
+     "new_file_bytes": 10692
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 79996,
+     "rules_bytes": 52360,
+     "persona_bytes": 0,
+     "notes_bytes": 9174,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 252588,
+     "new_file_bytes": 74942
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 40762,
+     "rules_bytes": 20944,
+     "persona_bytes": 9038,
+     "notes_bytes": 3391,
+     "stage_file": 20816,
+     "knowledge": 69799,
+     "protocols": 199607,
+     "new_file_bytes": 20816
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21297,
+     "rules_bytes": 10472,
+     "persona_bytes": 7197,
+     "notes_bytes": 1220,
+     "stage_file": 4252,
+     "knowledge": 62759,
+     "protocols": 173434,
+     "new_file_bytes": 48905
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21584,
+     "rules_bytes": 10462,
+     "persona_bytes": 7197,
+     "notes_bytes": 1432,
+     "stage_file": 3701,
+     "knowledge": 62759,
+     "protocols": 136502,
+     "new_file_bytes": 3701
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 19948,
+     "rules_bytes": 10462,
+     "persona_bytes": 5495,
+     "notes_bytes": 1160,
+     "stage_file": 3223,
+     "knowledge": 87924,
+     "protocols": 153155,
+     "new_file_bytes": 3223
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 22214,
+     "rules_bytes": 10462,
+     "persona_bytes": 7197,
+     "notes_bytes": 1578,
+     "stage_file": 5843,
+     "knowledge": 106168,
+     "protocols": 153155,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 21089,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1432,
+     "stage_file": 3820,
+     "knowledge": 38703,
+     "protocols": 136502,
+     "new_file_bytes": 24417
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 20399,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1101,
+     "stage_file": 3101,
+     "knowledge": 38703,
+     "protocols": 136502,
+     "new_file_bytes": 3101
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 18734,
+     "rules_bytes": 10462,
+     "persona_bytes": 4519,
+     "notes_bytes": 1101,
+     "stage_file": 3366,
+     "knowledge": 39357,
+     "protocols": 136502,
+     "new_file_bytes": 3366
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 21017,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1160,
+     "stage_file": 3518,
+     "knowledge": 69640,
+     "protocols": 153155,
+     "new_file_bytes": 3518
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 348056
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 360008
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 418940
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 454387
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 466401
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 510888
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 525174
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 571942
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 590028
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 623445
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 654541
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 682614
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 720551
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 757877
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 785132
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 823995
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 969745
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 1056278
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 1087477
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 1119182
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1274120
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1335698
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1405900
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1431185
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1454356
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1482413
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1527919
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1551419
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1573519
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1598054
+    }
+   ]
+  },
+  {
    "run": "claude-express",
    "host": "claude",
    "scope": "express",
@@ -2626,6 +3210,1174 @@
     {
      "stage": "observability-setup",
      "cumulative_bytes": 491270
+    }
+   ]
+  },
+  {
+   "run": "claude-feature",
+   "host": "claude",
+   "scope": "feature",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 337,
+   "engine_stdout": 748110,
+   "bookkeeping_calls": 279,
+   "bookkeeping_stdout": 107004,
+   "hook_processes": 618,
+   "hook_stdout": 37916,
+   "rules_bytes": 298898,
+   "rules_full_deliveries": 29,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 167043,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 51900,
+   "distinct_files_named": 84,
+   "distinct_file_bytes": 830110,
+   "named_file_bytes_with_repeats": 8204786,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 98888,
+     "stdout": 42630
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 77939,
+     "stdout": 611321
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 32139,
+     "stdout": 38635
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 28961,
+     "stdout": 7188
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 20013,
+     "stdout": 9619
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 6819,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 4630,
+     "stdout": 6029
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 2235,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1610,
+     "stdout": 263
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1091,
+     "stdout": 284
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 653,
+     "stdout": 199
+    },
+    "aidlc-orchestrate.ts continue OjavqI-1": {
+     "calls": 1,
+     "ms": 440,
+     "stdout": 21829
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 372,
+     "stdout": 372
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 340,
+     "stdout": 319
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 325,
+     "stdout": 99
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 315,
+     "stdout": 5122
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 296,
+     "stdout": 134
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 293,
+     "stdout": 52
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 256,
+     "stdout": 47
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 206,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 152,
+     "stdout": 2862
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 30815,
+     "rules_bytes": 8675,
+     "persona_bytes": 16880,
+     "notes_bytes": 2443,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 256426
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 8965,
+     "rules_bytes": 0,
+     "persona_bytes": 5353,
+     "notes_bytes": 1221,
+     "stage_file": 2978,
+     "knowledge": 62099,
+     "protocols": 136502,
+     "new_file_bytes": 2978
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 9967,
+     "rules_bytes": 0,
+     "persona_bytes": 6249,
+     "notes_bytes": 1221,
+     "stage_file": 3590,
+     "knowledge": 52902,
+     "protocols": 136502,
+     "new_file_bytes": 38386
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9055,
+     "rules_bytes": 0,
+     "persona_bytes": 5353,
+     "notes_bytes": 1221,
+     "stage_file": 3024,
+     "knowledge": 62099,
+     "protocols": 136502,
+     "new_file_bytes": 3024
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 8822,
+     "rules_bytes": 0,
+     "persona_bytes": 5367,
+     "notes_bytes": 1221,
+     "stage_file": 3183,
+     "knowledge": 35866,
+     "protocols": 136502,
+     "new_file_bytes": 20943
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 8312,
+     "rules_bytes": 0,
+     "persona_bytes": 4662,
+     "notes_bytes": 1280,
+     "stage_file": 3605,
+     "knowledge": 44682,
+     "protocols": 180896,
+     "new_file_bytes": 30181
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 9304,
+     "rules_bytes": 0,
+     "persona_bytes": 5367,
+     "notes_bytes": 1221,
+     "stage_file": 4295,
+     "knowledge": 35866,
+     "protocols": 136502,
+     "new_file_bytes": 4295
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 11944,
+     "rules_bytes": 8676,
+     "persona_bytes": 0,
+     "notes_bytes": 1192,
+     "stage_file": 30164,
+     "knowledge": 0,
+     "protocols": 146956,
+     "new_file_bytes": 46817
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3353,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1362,
+     "stage_file": 14561,
+     "knowledge": 0,
+     "protocols": 153155,
+     "new_file_bytes": 14561
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 19675,
+     "rules_bytes": 10311,
+     "persona_bytes": 5353,
+     "notes_bytes": 1160,
+     "stage_file": 13649,
+     "knowledge": 62099,
+     "protocols": 180896,
+     "new_file_bytes": 13649
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 19858,
+     "rules_bytes": 10311,
+     "persona_bytes": 5353,
+     "notes_bytes": 1448,
+     "stage_file": 10909,
+     "knowledge": 62099,
+     "protocols": 197549,
+     "new_file_bytes": 10909
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 19061,
+     "rules_bytes": 10311,
+     "persona_bytes": 4662,
+     "notes_bytes": 1160,
+     "stage_file": 8241,
+     "knowledge": 44682,
+     "protocols": 180896,
+     "new_file_bytes": 8241
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 20304,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1160,
+     "stage_file": 12158,
+     "knowledge": 52902,
+     "protocols": 180896,
+     "new_file_bytes": 12158
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 20697,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1160,
+     "stage_file": 16177,
+     "knowledge": 52902,
+     "protocols": 180896,
+     "new_file_bytes": 16177
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 20103,
+     "rules_bytes": 10311,
+     "persona_bytes": 6249,
+     "notes_bytes": 1160,
+     "stage_file": 6596,
+     "knowledge": 52902,
+     "protocols": 180896,
+     "new_file_bytes": 6596
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 19846,
+     "rules_bytes": 10311,
+     "persona_bytes": 5367,
+     "notes_bytes": 1101,
+     "stage_file": 18471,
+     "knowledge": 35866,
+     "protocols": 136502,
+     "new_file_bytes": 18471
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 44674,
+     "rules_bytes": 20944,
+     "persona_bytes": 12498,
+     "notes_bytes": 3770,
+     "stage_file": 13734,
+     "knowledge": 52902,
+     "protocols": 220484,
+     "new_file_bytes": 59253
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 21366,
+     "rules_bytes": 10472,
+     "persona_bytes": 6249,
+     "notes_bytes": 1676,
+     "stage_file": 8214,
+     "knowledge": 52902,
+     "protocols": 226415,
+     "new_file_bytes": 8214
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 21279,
+     "rules_bytes": 10472,
+     "persona_bytes": 6249,
+     "notes_bytes": 1676,
+     "stage_file": 9484,
+     "knowledge": 52902,
+     "protocols": 226415,
+     "new_file_bytes": 9484
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 20463,
+     "rules_bytes": 10472,
+     "persona_bytes": 5495,
+     "notes_bytes": 1676,
+     "stage_file": 10692,
+     "knowledge": 43678,
+     "protocols": 226415,
+     "new_file_bytes": 36264
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 79955,
+     "rules_bytes": 52360,
+     "persona_bytes": 0,
+     "notes_bytes": 9178,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 252588,
+     "new_file_bytes": 74942
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 39862,
+     "rules_bytes": 20944,
+     "persona_bytes": 9038,
+     "notes_bytes": 3273,
+     "stage_file": 20816,
+     "knowledge": 39357,
+     "protocols": 182954,
+     "new_file_bytes": 42067
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21288,
+     "rules_bytes": 10472,
+     "persona_bytes": 7197,
+     "notes_bytes": 1220,
+     "stage_file": 4252,
+     "knowledge": 62759,
+     "protocols": 173434,
+     "new_file_bytes": 48905
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21575,
+     "rules_bytes": 10462,
+     "persona_bytes": 7197,
+     "notes_bytes": 1432,
+     "stage_file": 3701,
+     "knowledge": 62759,
+     "protocols": 136502,
+     "new_file_bytes": 3701
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 19336,
+     "rules_bytes": 10462,
+     "persona_bytes": 5495,
+     "notes_bytes": 1101,
+     "stage_file": 3223,
+     "knowledge": 43678,
+     "protocols": 136502,
+     "new_file_bytes": 3223
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 21563,
+     "rules_bytes": 10462,
+     "persona_bytes": 7197,
+     "notes_bytes": 1432,
+     "stage_file": 5843,
+     "knowledge": 62759,
+     "protocols": 136502,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 21080,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1432,
+     "stage_file": 3820,
+     "knowledge": 38703,
+     "protocols": 136502,
+     "new_file_bytes": 24417
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 20390,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1101,
+     "stage_file": 3101,
+     "knowledge": 38703,
+     "protocols": 136502,
+     "new_file_bytes": 3101
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 18725,
+     "rules_bytes": 10462,
+     "persona_bytes": 4519,
+     "notes_bytes": 1101,
+     "stage_file": 3366,
+     "knowledge": 39357,
+     "protocols": 136502,
+     "new_file_bytes": 3366
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 20545,
+     "rules_bytes": 10462,
+     "persona_bytes": 6241,
+     "notes_bytes": 1101,
+     "stage_file": 3518,
+     "knowledge": 38703,
+     "protocols": 136502,
+     "new_file_bytes": 3518
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 287241
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 299184
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 347537
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 359616
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 389381
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 427874
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 441473
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 500234
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 518148
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 551472
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 582239
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 609541
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 642003
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 678877
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 705576
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 743893
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 847820
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 877400
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 908163
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 964890
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1119787
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1201716
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1271909
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1297185
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1319744
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1347150
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1392647
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1416138
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1438229
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1462292
+    }
+   ]
+  },
+  {
+   "run": "copilot-enterprise",
+   "host": "copilot",
+   "scope": "enterprise",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 363,
+   "engine_stdout": 828096,
+   "bookkeeping_calls": 278,
+   "bookkeeping_stdout": 99813,
+   "hook_processes": 1428,
+   "hook_stdout": 656782,
+   "rules_bytes": 359588,
+   "rules_full_deliveries": 36,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 166418,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 54039,
+   "distinct_files_named": 105,
+   "distinct_file_bytes": 950967,
+   "named_file_bytes_with_repeats": 9356627,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 81010,
+     "stdout": 42772
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 58258,
+     "stdout": 442159
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 26296,
+     "stdout": 7205
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 25094,
+     "stdout": 39272
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 16901,
+     "stdout": 9595
+    },
+    "orchestrate continue": {
+     "calls": 26,
+     "ms": 16698,
+     "stdout": 270152
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 5077,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3639,
+     "stdout": 6065
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1854,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1665,
+     "stdout": 271
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1008,
+     "stdout": 271
+    },
+    "log link": {
+     "calls": 2,
+     "ms": 711,
+     "stdout": 198
+    },
+    "workspace codekb-publish": {
+     "calls": 1,
+     "ms": 574,
+     "stdout": 173
+    },
+    "workspace codekb-snapshot": {
+     "calls": 1,
+     "ms": 424,
+     "stdout": 293
+    },
+    "testing-posture brief": {
+     "calls": 1,
+     "ms": 319,
+     "stdout": 5103
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 284,
+     "stdout": 398
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 256,
+     "stdout": 52
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 242,
+     "stdout": 134
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 191,
+     "stdout": 34
+    },
+    "testing-posture render": {
+     "calls": 1,
+     "ms": 134,
+     "stdout": 2843
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 134,
+     "stdout": 68
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 3,
+     "directive_bytes": 31692,
+     "rules_bytes": 8674,
+     "persona_bytes": 16858,
+     "notes_bytes": 2565,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 314815
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 17398,
+     "rules_bytes": 8674,
+     "persona_bytes": 5331,
+     "notes_bytes": 1097,
+     "stage_file": 2978,
+     "knowledge": 62099,
+     "protocols": 136495,
+     "new_file_bytes": 2978
+    },
+    "feasibility": {
+     "directives": 2,
+     "directive_bytes": 19312,
+     "rules_bytes": 8674,
+     "persona_bytes": 6227,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 48293
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 17842,
+     "rules_bytes": 8674,
+     "persona_bytes": 5331,
+     "notes_bytes": 1155,
+     "stage_file": 3024,
+     "knowledge": 85080,
+     "protocols": 151911,
+     "new_file_bytes": 26005
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 17261,
+     "rules_bytes": 8674,
+     "persona_bytes": 5346,
+     "notes_bytes": 1097,
+     "stage_file": 3183,
+     "knowledge": 35866,
+     "protocols": 136495,
+     "new_file_bytes": 3183
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 17499,
+     "rules_bytes": 8674,
+     "persona_bytes": 4641,
+     "notes_bytes": 1278,
+     "stage_file": 3605,
+     "knowledge": 93878,
+     "protocols": 198407,
+     "new_file_bytes": 35384
+    },
+    "approval-handoff": {
+     "directives": 2,
+     "directive_bytes": 18709,
+     "rules_bytes": 8674,
+     "persona_bytes": 5346,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 4295
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 12166,
+     "rules_bytes": 8675,
+     "persona_bytes": 0,
+     "notes_bytes": 1265,
+     "stage_file": 30159,
+     "knowledge": 0,
+     "protocols": 150029,
+     "new_file_bytes": 34476
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 11905,
+     "rules_bytes": 8675,
+     "persona_bytes": 0,
+     "notes_bytes": 1314,
+     "stage_file": 14561,
+     "knowledge": 0,
+     "protocols": 156228,
+     "new_file_bytes": 14561
+    },
+    "requirements-analysis": {
+     "directives": 2,
+     "directive_bytes": 19988,
+     "rules_bytes": 10310,
+     "persona_bytes": 5331,
+     "notes_bytes": 1220,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 13648
+    },
+    "user-stories": {
+     "directives": 2,
+     "directive_bytes": 20409,
+     "rules_bytes": 10310,
+     "persona_bytes": 5331,
+     "notes_bytes": 1601,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 10909
+    },
+    "refined-mockups": {
+     "directives": 2,
+     "directive_bytes": 20066,
+     "rules_bytes": 10310,
+     "persona_bytes": 4641,
+     "notes_bytes": 1278,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 8240
+    },
+    "domain-design": {
+     "directives": 2,
+     "directive_bytes": 21456,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1278,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 16677
+    },
+    "units-generation": {
+     "directives": 2,
+     "directive_bytes": 21374,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1278,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 16177
+    },
+    "contract-design": {
+     "directives": 2,
+     "directive_bytes": 20908,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1278,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 6596
+    },
+    "delivery-planning": {
+     "directives": 2,
+     "directive_bytes": 20621,
+     "rules_bytes": 10310,
+     "persona_bytes": 5346,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 18471
+    },
+    "functional-design": {
+     "directives": 4,
+     "directive_bytes": 46243,
+     "rules_bytes": 20942,
+     "persona_bytes": 12454,
+     "notes_bytes": 3875,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 99988
+    },
+    "nfr-requirements": {
+     "directives": 2,
+     "directive_bytes": 22461,
+     "rules_bytes": 10471,
+     "persona_bytes": 6227,
+     "notes_bytes": 1727,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 64263
+    },
+    "nfr-design": {
+     "directives": 2,
+     "directive_bytes": 21958,
+     "rules_bytes": 10471,
+     "persona_bytes": 6227,
+     "notes_bytes": 1727,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 9484
+    },
+    "infrastructure-design": {
+     "directives": 2,
+     "directive_bytes": 21268,
+     "rules_bytes": 10471,
+     "persona_bytes": 5474,
+     "notes_bytes": 1727,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 10692
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 81140,
+     "rules_bytes": 52355,
+     "persona_bytes": 0,
+     "notes_bytes": 10288,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 250793,
+     "new_file_bytes": 74942
+    },
+    "build-and-test": {
+     "directives": 4,
+     "directive_bytes": 41288,
+     "rules_bytes": 20942,
+     "persona_bytes": 8996,
+     "notes_bytes": 3379,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 20816
+    },
+    "ci-pipeline": {
+     "directives": 2,
+     "directive_bytes": 21551,
+     "rules_bytes": 10471,
+     "persona_bytes": 7175,
+     "notes_bytes": 1214,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 48905
+    },
+    "deployment-pipeline": {
+     "directives": 2,
+     "directive_bytes": 21848,
+     "rules_bytes": 10461,
+     "persona_bytes": 7175,
+     "notes_bytes": 1428,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3701
+    },
+    "environment-provisioning": {
+     "directives": 2,
+     "directive_bytes": 20209,
+     "rules_bytes": 10461,
+     "persona_bytes": 5474,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3223
+    },
+    "deployment-execution": {
+     "directives": 2,
+     "directive_bytes": 22471,
+     "rules_bytes": 10461,
+     "persona_bytes": 7175,
+     "notes_bytes": 1573,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 2,
+     "directive_bytes": 21353,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1428,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 24417
+    },
+    "incident-response": {
+     "directives": 2,
+     "directive_bytes": 20661,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3101
+    },
+    "performance-validation": {
+     "directives": 2,
+     "directive_bytes": 19001,
+     "rules_bytes": 10461,
+     "persona_bytes": 4498,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3366
+    },
+    "feedback-optimization": {
+     "directives": 2,
+     "directive_bytes": 21277,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3518
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 346507
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 366883
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 434488
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 478335
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 498779
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 551662
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 574666
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 621308
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 647774
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 681410
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 712728
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 741034
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 779167
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 816718
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 844222
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 883314
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 1029545
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 1116269
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 1147711
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 1179671
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1335753
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1397857
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1468313
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1493862
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1517294
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1545608
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1591378
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1615140
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1637507
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1662302
     }
    ]
   },
@@ -2829,6 +4581,1174 @@
    ]
   },
   {
+   "run": "copilot-feature",
+   "host": "copilot",
+   "scope": "feature",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 361,
+   "engine_stdout": 814888,
+   "bookkeeping_calls": 277,
+   "bookkeeping_stdout": 99639,
+   "hook_processes": 1384,
+   "hook_stdout": 518026,
+   "rules_bytes": 359588,
+   "rules_full_deliveries": 36,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 166418,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 52028,
+   "distinct_files_named": 84,
+   "distinct_file_bytes": 828307,
+   "named_file_bytes_with_repeats": 8190069,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 84680,
+     "stdout": 42697
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 57892,
+     "stdout": 449201
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 29629,
+     "stdout": 39272
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 27129,
+     "stdout": 7205
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 18070,
+     "stdout": 9595
+    },
+    "orchestrate continue": {
+     "calls": 25,
+     "ms": 17708,
+     "stdout": 250046
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 5859,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3909,
+     "stdout": 6065
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1950,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1661,
+     "stdout": 263
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1007,
+     "stdout": 271
+    },
+    "workspace codekb-publish": {
+     "calls": 1,
+     "ms": 539,
+     "stdout": 173
+    },
+    "workspace codekb-snapshot": {
+     "calls": 1,
+     "ms": 457,
+     "stdout": 293
+    },
+    "testing-posture brief": {
+     "calls": 1,
+     "ms": 330,
+     "stdout": 5122
+    },
+    "log link": {
+     "calls": 1,
+     "ms": 325,
+     "stdout": 99
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 297,
+     "stdout": 398
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 249,
+     "stdout": 134
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 241,
+     "stdout": 34
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 225,
+     "stdout": 52
+    },
+    "testing-posture render": {
+     "calls": 1,
+     "ms": 134,
+     "stdout": 2862
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 124,
+     "stdout": 68
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 3,
+     "directive_bytes": 31093,
+     "rules_bytes": 8674,
+     "persona_bytes": 16858,
+     "notes_bytes": 2442,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 255865
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 17389,
+     "rules_bytes": 8674,
+     "persona_bytes": 5331,
+     "notes_bytes": 1097,
+     "stage_file": 2978,
+     "knowledge": 62099,
+     "protocols": 136495,
+     "new_file_bytes": 2978
+    },
+    "feasibility": {
+     "directives": 2,
+     "directive_bytes": 18686,
+     "rules_bytes": 8674,
+     "persona_bytes": 6227,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 38386
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 17479,
+     "rules_bytes": 8674,
+     "persona_bytes": 5331,
+     "notes_bytes": 1097,
+     "stage_file": 3024,
+     "knowledge": 62099,
+     "protocols": 136495,
+     "new_file_bytes": 3024
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 17252,
+     "rules_bytes": 8674,
+     "persona_bytes": 5346,
+     "notes_bytes": 1097,
+     "stage_file": 3183,
+     "knowledge": 35866,
+     "protocols": 136495,
+     "new_file_bytes": 20943
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 16739,
+     "rules_bytes": 8674,
+     "persona_bytes": 4641,
+     "notes_bytes": 1155,
+     "stage_file": 3605,
+     "knowledge": 44682,
+     "protocols": 180335,
+     "new_file_bytes": 30181
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 17734,
+     "rules_bytes": 8674,
+     "persona_bytes": 5346,
+     "notes_bytes": 1097,
+     "stage_file": 4295,
+     "knowledge": 35866,
+     "protocols": 136495,
+     "new_file_bytes": 4295
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 11822,
+     "rules_bytes": 8675,
+     "persona_bytes": 0,
+     "notes_bytes": 1188,
+     "stage_file": 30159,
+     "knowledge": 0,
+     "protocols": 145712,
+     "new_file_bytes": 45575
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 11734,
+     "rules_bytes": 8675,
+     "persona_bytes": 0,
+     "notes_bytes": 1237,
+     "stage_file": 14561,
+     "knowledge": 0,
+     "protocols": 151911,
+     "new_file_bytes": 14561
+    },
+    "requirements-analysis": {
+     "directives": 2,
+     "directive_bytes": 19896,
+     "rules_bytes": 10310,
+     "persona_bytes": 5331,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 13648
+    },
+    "user-stories": {
+     "directives": 2,
+     "directive_bytes": 20082,
+     "rules_bytes": 10310,
+     "persona_bytes": 5331,
+     "notes_bytes": 1442,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 10909
+    },
+    "refined-mockups": {
+     "directives": 2,
+     "directive_bytes": 19306,
+     "rules_bytes": 10310,
+     "persona_bytes": 4641,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 8240
+    },
+    "domain-design": {
+     "directives": 2,
+     "directive_bytes": 20532,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 12158
+    },
+    "units-generation": {
+     "directives": 2,
+     "directive_bytes": 20928,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 16177
+    },
+    "contract-design": {
+     "directives": 2,
+     "directive_bytes": 20359,
+     "rules_bytes": 10310,
+     "persona_bytes": 6227,
+     "notes_bytes": 1155,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 6596
+    },
+    "delivery-planning": {
+     "directives": 2,
+     "directive_bytes": 20083,
+     "rules_bytes": 10310,
+     "persona_bytes": 5346,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 18471
+    },
+    "functional-design": {
+     "directives": 4,
+     "directive_bytes": 45189,
+     "rules_bytes": 20942,
+     "persona_bytes": 12454,
+     "notes_bytes": 3759,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 59255
+    },
+    "nfr-requirements": {
+     "directives": 2,
+     "directive_bytes": 21608,
+     "rules_bytes": 10471,
+     "persona_bytes": 6227,
+     "notes_bytes": 1669,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 8214
+    },
+    "nfr-design": {
+     "directives": 2,
+     "directive_bytes": 21528,
+     "rules_bytes": 10471,
+     "persona_bytes": 6227,
+     "notes_bytes": 1669,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 9484
+    },
+    "infrastructure-design": {
+     "directives": 2,
+     "directive_bytes": 20726,
+     "rules_bytes": 10471,
+     "persona_bytes": 5474,
+     "notes_bytes": 1669,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 36264
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 81099,
+     "rules_bytes": 52355,
+     "persona_bytes": 0,
+     "notes_bytes": 10292,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 250793,
+     "new_file_bytes": 74942
+    },
+    "build-and-test": {
+     "directives": 4,
+     "directive_bytes": 40400,
+     "rules_bytes": 20942,
+     "persona_bytes": 8996,
+     "notes_bytes": 3263,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 42067
+    },
+    "ci-pipeline": {
+     "directives": 2,
+     "directive_bytes": 21542,
+     "rules_bytes": 10471,
+     "persona_bytes": 7175,
+     "notes_bytes": 1214,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 48905
+    },
+    "deployment-pipeline": {
+     "directives": 2,
+     "directive_bytes": 21839,
+     "rules_bytes": 10461,
+     "persona_bytes": 7175,
+     "notes_bytes": 1428,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3701
+    },
+    "environment-provisioning": {
+     "directives": 2,
+     "directive_bytes": 19605,
+     "rules_bytes": 10461,
+     "persona_bytes": 5474,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3223
+    },
+    "deployment-execution": {
+     "directives": 2,
+     "directive_bytes": 21828,
+     "rules_bytes": 10461,
+     "persona_bytes": 7175,
+     "notes_bytes": 1428,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 2,
+     "directive_bytes": 21344,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1428,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 24417
+    },
+    "incident-response": {
+     "directives": 2,
+     "directive_bytes": 20652,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3101
+    },
+    "performance-validation": {
+     "directives": 2,
+     "directive_bytes": 18992,
+     "rules_bytes": 10461,
+     "persona_bytes": 4498,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3366
+    },
+    "feedback-optimization": {
+     "directives": 2,
+     "directive_bytes": 20811,
+     "rules_bytes": 10461,
+     "persona_bytes": 6220,
+     "notes_bytes": 1097,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 3518
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 286958
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 307325
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 364397
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 384900
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 423095
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 470015
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 492044
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 549441
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 575736
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 609280
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 640271
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 667817
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 700507
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 737612
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 764567
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 803121
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 907565
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 937387
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 968399
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 1025389
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1181430
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1263897
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1334344
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1359884
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1382712
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1410383
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1456144
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1479897
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1502255
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1526584
+    }
+   ]
+  },
+  {
+   "run": "kiro-enterprise",
+   "host": "kiro",
+   "scope": "enterprise",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 337,
+   "engine_stdout": 527545,
+   "bookkeeping_calls": 280,
+   "bookkeeping_stdout": 107012,
+   "hook_processes": 2608,
+   "hook_stdout": 14278,
+   "rules_bytes": 48586,
+   "rules_full_deliveries": 5,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 181116,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 56361,
+   "distinct_files_named": 105,
+   "distinct_file_bytes": 954841,
+   "named_file_bytes_with_repeats": 9363542,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 79859,
+     "stdout": 42532
+    },
+    "orchestrate next": {
+     "calls": 38,
+     "ms": 57776,
+     "stdout": 389674
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 25360,
+     "stdout": 38765
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 25341,
+     "stdout": 7205
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 15966,
+     "stdout": 9595
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 5007,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3109,
+     "stdout": 6056
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1850,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1600,
+     "stdout": 271
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 950,
+     "stdout": 271
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 599,
+     "stdout": 173
+    },
+    "aidlc-log.ts link": {
+     "calls": 2,
+     "ms": 584,
+     "stdout": 198
+    },
+    "aidlc-orchestrate.ts continue UkC74hC2": {
+     "calls": 1,
+     "ms": 416,
+     "stdout": 22848
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 378,
+     "stdout": 293
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 274,
+     "stdout": 392
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 261,
+     "stdout": 5103
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 250,
+     "stdout": 134
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 226,
+     "stdout": 52
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 180,
+     "stdout": 34
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 125,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 98,
+     "stdout": 2843
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 31828,
+     "rules_bytes": 8673,
+     "persona_bytes": 17357,
+     "notes_bytes": 2546,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 315193
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 9421,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1213,
+     "stage_file": 2974,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 2974
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 11036,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1270,
+     "stage_file": 3586,
+     "knowledge": 98605,
+     "protocols": 151871,
+     "new_file_bytes": 49293
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9860,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1270,
+     "stage_file": 3020,
+     "knowledge": 85578,
+     "protocols": 151871,
+     "new_file_bytes": 26503
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 9290,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1213,
+     "stage_file": 3179,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 3179
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 9514,
+     "rules_bytes": 0,
+     "persona_bytes": 5149,
+     "notes_bytes": 1391,
+     "stage_file": 3601,
+     "knowledge": 94375,
+     "protocols": 198308,
+     "new_file_bytes": 35881
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 10430,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1270,
+     "stage_file": 4291,
+     "knowledge": 85559,
+     "protocols": 151871,
+     "new_file_bytes": 4291
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 12146,
+     "rules_bytes": 8674,
+     "persona_bytes": 0,
+     "notes_bytes": 1260,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 150001,
+     "new_file_bytes": 34415
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3431,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1428,
+     "stage_file": 14545,
+     "knowledge": 0,
+     "protocols": 156188,
+     "new_file_bytes": 14545
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 20170,
+     "rules_bytes": 10309,
+     "persona_bytes": 5838,
+     "notes_bytes": 1214,
+     "stage_file": 13623,
+     "knowledge": 62095,
+     "protocols": 182725,
+     "new_file_bytes": 13623
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 10498,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1713,
+     "stage_file": 10897,
+     "knowledge": 62095,
+     "protocols": 202625,
+     "new_file_bytes": 10897
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 10148,
+     "rules_bytes": 0,
+     "persona_bytes": 5149,
+     "notes_bytes": 1391,
+     "stage_file": 8235,
+     "knowledge": 94375,
+     "protocols": 198308,
+     "new_file_bytes": 8235
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 11536,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1391,
+     "stage_file": 12146,
+     "knowledge": 115915,
+     "protocols": 198308,
+     "new_file_bytes": 17167
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 11458,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1391,
+     "stage_file": 16169,
+     "knowledge": 76381,
+     "protocols": 198308,
+     "new_file_bytes": 16169
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 10992,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1391,
+     "stage_file": 6592,
+     "knowledge": 84318,
+     "protocols": 198308,
+     "new_file_bytes": 6592
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 10707,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1270,
+     "stage_file": 18447,
+     "knowledge": 77241,
+     "protocols": 151871,
+     "new_file_bytes": 18447
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 36319,
+     "rules_bytes": 10470,
+     "persona_bytes": 13468,
+     "notes_bytes": 3958,
+     "stage_file": 13724,
+     "knowledge": 96776,
+     "protocols": 235169,
+     "new_file_bytes": 100394
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 12367,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1831,
+     "stage_file": 8206,
+     "knowledge": 124238,
+     "protocols": 241100,
+     "new_file_bytes": 65259
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 11877,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1831,
+     "stage_file": 9476,
+     "knowledge": 84318,
+     "protocols": 241100,
+     "new_file_bytes": 9476
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 11177,
+     "rules_bytes": 0,
+     "persona_bytes": 5982,
+     "notes_bytes": 1831,
+     "stage_file": 10684,
+     "knowledge": 88886,
+     "protocols": 241100,
+     "new_file_bytes": 10684
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 28644,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 9739,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 250616,
+     "new_file_bytes": 74822
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 21114,
+     "rules_bytes": 0,
+     "persona_bytes": 10012,
+     "notes_bytes": 3599,
+     "stage_file": 20808,
+     "knowledge": 70278,
+     "protocols": 198248,
+     "new_file_bytes": 20808
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 11481,
+     "rules_bytes": 0,
+     "persona_bytes": 7676,
+     "notes_bytes": 1328,
+     "stage_file": 4248,
+     "knowledge": 62707,
+     "protocols": 173149,
+     "new_file_bytes": 48853
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 22033,
+     "rules_bytes": 10460,
+     "persona_bytes": 7676,
+     "notes_bytes": 1424,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 3697
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 10136,
+     "rules_bytes": 0,
+     "persona_bytes": 5982,
+     "notes_bytes": 1270,
+     "stage_file": 3219,
+     "knowledge": 88886,
+     "protocols": 151871,
+     "new_file_bytes": 3219
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 12396,
+     "rules_bytes": 0,
+     "persona_bytes": 7676,
+     "notes_bytes": 1688,
+     "stage_file": 5839,
+     "knowledge": 106585,
+     "protocols": 151871,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 11293,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1544,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 24413
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 10603,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1213,
+     "stage_file": 3097,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3097
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 8938,
+     "rules_bytes": 0,
+     "persona_bytes": 5006,
+     "notes_bytes": 1213,
+     "stage_file": 3362,
+     "knowledge": 39353,
+     "protocols": 136288,
+     "new_file_bytes": 3362
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 11209,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1270,
+     "stage_file": 3514,
+     "knowledge": 70119,
+     "protocols": 151871,
+     "new_file_bytes": 3514
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 347021
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 359416
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 419745
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 456108
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 468577
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 513972
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 528693
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 575254
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 593230
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 627023
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 648418
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 666801
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 695504
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 723131
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 740715
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 769869
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 906582
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 984208
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 1005561
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 1027422
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1130888
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1172810
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1233144
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1258874
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1272229
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1290464
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1326170
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1339870
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1352170
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1366893
+    }
+   ]
+  },
+  {
    "run": "kiro-express",
    "host": "kiro",
    "scope": "express",
@@ -3023,6 +5943,1174 @@
    ]
   },
   {
+   "run": "kiro-feature",
+   "host": "kiro",
+   "scope": "feature",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 336,
+   "engine_stdout": 514817,
+   "bookkeeping_calls": 279,
+   "bookkeeping_stdout": 106876,
+   "hook_processes": 2564,
+   "hook_stdout": 14275,
+   "rules_bytes": 48586,
+   "rules_full_deliveries": 5,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 181116,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 54381,
+   "distinct_files_named": 84,
+   "distinct_file_bytes": 827678,
+   "named_file_bytes_with_repeats": 8180636,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 89451,
+     "stdout": 42457
+    },
+    "orchestrate next": {
+     "calls": 38,
+     "ms": 68371,
+     "stdout": 377677
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 30172,
+     "stdout": 38765
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 27602,
+     "stdout": 7205
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 18345,
+     "stdout": 9595
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 6033,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3715,
+     "stdout": 6059
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1942,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1694,
+     "stdout": 263
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1035,
+     "stdout": 271
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 552,
+     "stdout": 173
+    },
+    "aidlc-orchestrate.ts continue iUxTAQLc": {
+     "calls": 1,
+     "ms": 454,
+     "stdout": 22258
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 412,
+     "stdout": 293
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 378,
+     "stdout": 392
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 355,
+     "stdout": 99
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 339,
+     "stdout": 5122
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 312,
+     "stdout": 52
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 273,
+     "stdout": 134
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 212,
+     "stdout": 34
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 164,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 159,
+     "stdout": 2862
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 31238,
+     "rules_bytes": 8673,
+     "persona_bytes": 17357,
+     "notes_bytes": 2425,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 255575
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 9412,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1213,
+     "stage_file": 2974,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 2974
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 10418,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1213,
+     "stage_file": 3586,
+     "knowledge": 52898,
+     "protocols": 136288,
+     "new_file_bytes": 38382
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9502,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1213,
+     "stage_file": 3020,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 3020
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 9281,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1213,
+     "stage_file": 3179,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 20939
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 8765,
+     "rules_bytes": 0,
+     "persona_bytes": 5149,
+     "notes_bytes": 1270,
+     "stage_file": 3601,
+     "knowledge": 44678,
+     "protocols": 180069,
+     "new_file_bytes": 30177
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 9763,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1213,
+     "stage_file": 4291,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 4291
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 11809,
+     "rules_bytes": 8674,
+     "persona_bytes": 0,
+     "notes_bytes": 1184,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 145684,
+     "new_file_bytes": 45681
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3261,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1352,
+     "stage_file": 14545,
+     "knowledge": 0,
+     "protocols": 151871,
+     "new_file_bytes": 14545
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 20079,
+     "rules_bytes": 10309,
+     "persona_bytes": 5838,
+     "notes_bytes": 1150,
+     "stage_file": 13623,
+     "knowledge": 62095,
+     "protocols": 180069,
+     "new_file_bytes": 13623
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 10173,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 1556,
+     "stage_file": 10897,
+     "knowledge": 62095,
+     "protocols": 195652,
+     "new_file_bytes": 10897
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 9399,
+     "rules_bytes": 0,
+     "persona_bytes": 5149,
+     "notes_bytes": 1270,
+     "stage_file": 8235,
+     "knowledge": 44678,
+     "protocols": 180069,
+     "new_file_bytes": 8235
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 10625,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1270,
+     "stage_file": 12146,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 12146
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 11018,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1270,
+     "stage_file": 16169,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 16169
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 10450,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1270,
+     "stage_file": 6592,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 6592
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 10177,
+     "rules_bytes": 0,
+     "persona_bytes": 5854,
+     "notes_bytes": 1213,
+     "stage_file": 18447,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 18447
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 35281,
+     "rules_bytes": 10470,
+     "persona_bytes": 13468,
+     "notes_bytes": 3844,
+     "stage_file": 13724,
+     "knowledge": 52898,
+     "protocols": 219586,
+     "new_file_bytes": 59172
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 11527,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1774,
+     "stage_file": 8206,
+     "knowledge": 52898,
+     "protocols": 225517,
+     "new_file_bytes": 8206
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 11453,
+     "rules_bytes": 0,
+     "persona_bytes": 6734,
+     "notes_bytes": 1774,
+     "stage_file": 9476,
+     "knowledge": 52898,
+     "protocols": 225517,
+     "new_file_bytes": 9476
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 10643,
+     "rules_bytes": 0,
+     "persona_bytes": 5982,
+     "notes_bytes": 1774,
+     "stage_file": 10684,
+     "knowledge": 43674,
+     "protocols": 225517,
+     "new_file_bytes": 36256
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 28603,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 9743,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 250616,
+     "new_file_bytes": 74822
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 20238,
+     "rules_bytes": 0,
+     "persona_bytes": 10012,
+     "notes_bytes": 3485,
+     "stage_file": 20808,
+     "knowledge": 39353,
+     "protocols": 182665,
+     "new_file_bytes": 42059
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 11472,
+     "rules_bytes": 0,
+     "persona_bytes": 7676,
+     "notes_bytes": 1328,
+     "stage_file": 4248,
+     "knowledge": 62707,
+     "protocols": 173149,
+     "new_file_bytes": 48853
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 22024,
+     "rules_bytes": 10460,
+     "persona_bytes": 7676,
+     "notes_bytes": 1424,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 3697
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 9540,
+     "rules_bytes": 0,
+     "persona_bytes": 5982,
+     "notes_bytes": 1213,
+     "stage_file": 3219,
+     "knowledge": 43674,
+     "protocols": 136288,
+     "new_file_bytes": 3219
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 11761,
+     "rules_bytes": 0,
+     "persona_bytes": 7676,
+     "notes_bytes": 1544,
+     "stage_file": 5839,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 11284,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1544,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 24413
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 10594,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1213,
+     "stage_file": 3097,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3097
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 8929,
+     "rules_bytes": 0,
+     "persona_bytes": 5006,
+     "notes_bytes": 1213,
+     "stage_file": 3362,
+     "knowledge": 39353,
+     "protocols": 136288,
+     "new_file_bytes": 3362
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 10749,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1213,
+     "stage_file": 3514,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3514
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 286813
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 299199
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 347999
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 360521
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 390741
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 429683
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 443737
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 501227
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 519033
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 552735
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 573805
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 591439
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 614210
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 641397
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 658439
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 687063
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 781516
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 801249
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 822178
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 869077
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 972502
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1034799
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1095124
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1120845
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1133604
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1151204
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1186901
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1200592
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1212883
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1227146
+    }
+   ]
+  },
+  {
+   "run": "kiro-ide-enterprise",
+   "host": "kiro-ide",
+   "scope": "enterprise",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 338,
+   "engine_stdout": 774299,
+   "bookkeeping_calls": 280,
+   "bookkeeping_stdout": 108998,
+   "hook_processes": 755,
+   "hook_stdout": 13593,
+   "rules_bytes": 298840,
+   "rules_full_deliveries": 29,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 179724,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 53481,
+   "distinct_files_named": 105,
+   "distinct_file_bytes": 954428,
+   "named_file_bytes_with_repeats": 9364162,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 79783,
+     "stdout": 42532
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 58910,
+     "stdout": 634455
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 25589,
+     "stdout": 7210
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 25184,
+     "stdout": 40746
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 16058,
+     "stdout": 9595
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 4840,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3356,
+     "stdout": 6068
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1974,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1556,
+     "stdout": 271
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 859,
+     "stdout": 271
+    },
+    "aidlc-log.ts link": {
+     "calls": 2,
+     "ms": 526,
+     "stdout": 198
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 478,
+     "stdout": 173
+    },
+    "aidlc-orchestrate.ts continue xKU069il": {
+     "calls": 1,
+     "ms": 389,
+     "stdout": 22815
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 317,
+     "stdout": 293
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 297,
+     "stdout": 400
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 258,
+     "stdout": 5103
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 241,
+     "stdout": 134
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 238,
+     "stdout": 52
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 175,
+     "stdout": 34
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 135,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 88,
+     "stdout": 2843
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 31795,
+     "rules_bytes": 8673,
+     "persona_bytes": 17309,
+     "notes_bytes": 2546,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 315220
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 9373,
+     "rules_bytes": 0,
+     "persona_bytes": 5790,
+     "notes_bytes": 1213,
+     "stage_file": 2974,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 2974
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 11018,
+     "rules_bytes": 0,
+     "persona_bytes": 6686,
+     "notes_bytes": 1270,
+     "stage_file": 3586,
+     "knowledge": 98495,
+     "protocols": 151953,
+     "new_file_bytes": 49183
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9827,
+     "rules_bytes": 0,
+     "persona_bytes": 5790,
+     "notes_bytes": 1270,
+     "stage_file": 3020,
+     "knowledge": 85523,
+     "protocols": 151953,
+     "new_file_bytes": 26448
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 9242,
+     "rules_bytes": 0,
+     "persona_bytes": 5806,
+     "notes_bytes": 1213,
+     "stage_file": 3179,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 3179
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 9481,
+     "rules_bytes": 0,
+     "persona_bytes": 5101,
+     "notes_bytes": 1391,
+     "stage_file": 3601,
+     "knowledge": 94320,
+     "protocols": 198390,
+     "new_file_bytes": 35826
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 10397,
+     "rules_bytes": 0,
+     "persona_bytes": 5806,
+     "notes_bytes": 1270,
+     "stage_file": 4291,
+     "knowledge": 85504,
+     "protocols": 151953,
+     "new_file_bytes": 4291
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 12146,
+     "rules_bytes": 8674,
+     "persona_bytes": 0,
+     "notes_bytes": 1260,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 150083,
+     "new_file_bytes": 34415
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3431,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1428,
+     "stage_file": 14545,
+     "knowledge": 0,
+     "protocols": 156270,
+     "new_file_bytes": 14545
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 20122,
+     "rules_bytes": 10309,
+     "persona_bytes": 5790,
+     "notes_bytes": 1214,
+     "stage_file": 13623,
+     "knowledge": 62095,
+     "protocols": 182725,
+     "new_file_bytes": 13623
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 20550,
+     "rules_bytes": 10309,
+     "persona_bytes": 5790,
+     "notes_bytes": 1593,
+     "stage_file": 10897,
+     "knowledge": 62095,
+     "protocols": 202707,
+     "new_file_bytes": 10897
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 20215,
+     "rules_bytes": 10309,
+     "persona_bytes": 5101,
+     "notes_bytes": 1271,
+     "stage_file": 8235,
+     "knowledge": 94320,
+     "protocols": 198390,
+     "new_file_bytes": 8235
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 21618,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1271,
+     "stage_file": 12146,
+     "knowledge": 115805,
+     "protocols": 198390,
+     "new_file_bytes": 17112
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 21525,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1271,
+     "stage_file": 16169,
+     "knowledge": 76326,
+     "protocols": 198390,
+     "new_file_bytes": 16169
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 21059,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1271,
+     "stage_file": 6592,
+     "knowledge": 84263,
+     "protocols": 198390,
+     "new_file_bytes": 6592
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 20774,
+     "rules_bytes": 10309,
+     "persona_bytes": 5806,
+     "notes_bytes": 1150,
+     "stage_file": 18447,
+     "knowledge": 77186,
+     "protocols": 151953,
+     "new_file_bytes": 18447
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 46514,
+     "rules_bytes": 20940,
+     "persona_bytes": 13372,
+     "notes_bytes": 3838,
+     "stage_file": 13724,
+     "knowledge": 96721,
+     "protocols": 235251,
+     "new_file_bytes": 100339
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 22625,
+     "rules_bytes": 10470,
+     "persona_bytes": 6686,
+     "notes_bytes": 1711,
+     "stage_file": 8206,
+     "knowledge": 124073,
+     "protocols": 241182,
+     "new_file_bytes": 65149
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 22105,
+     "rules_bytes": 10470,
+     "persona_bytes": 6686,
+     "notes_bytes": 1711,
+     "stage_file": 9476,
+     "knowledge": 84263,
+     "protocols": 241182,
+     "new_file_bytes": 9476
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 21420,
+     "rules_bytes": 10470,
+     "persona_bytes": 5934,
+     "notes_bytes": 1711,
+     "stage_file": 10684,
+     "knowledge": 88776,
+     "protocols": 241182,
+     "new_file_bytes": 10684
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 79961,
+     "rules_bytes": 52350,
+     "persona_bytes": 0,
+     "notes_bytes": 9139,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 250698,
+     "new_file_bytes": 74822
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 41570,
+     "rules_bytes": 20940,
+     "persona_bytes": 9916,
+     "notes_bytes": 3359,
+     "stage_file": 20808,
+     "knowledge": 70223,
+     "protocols": 198330,
+     "new_file_bytes": 20808
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21694,
+     "rules_bytes": 10470,
+     "persona_bytes": 7628,
+     "notes_bytes": 1208,
+     "stage_file": 4248,
+     "knowledge": 62707,
+     "protocols": 173149,
+     "new_file_bytes": 48853
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21985,
+     "rules_bytes": 10460,
+     "persona_bytes": 7628,
+     "notes_bytes": 1424,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 3697
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 20369,
+     "rules_bytes": 10460,
+     "persona_bytes": 5934,
+     "notes_bytes": 1150,
+     "stage_file": 3219,
+     "knowledge": 88776,
+     "protocols": 151953,
+     "new_file_bytes": 3219
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 22614,
+     "rules_bytes": 10460,
+     "persona_bytes": 7628,
+     "notes_bytes": 1568,
+     "stage_file": 5839,
+     "knowledge": 106530,
+     "protocols": 151953,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 21496,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1424,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 24413
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 20806,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1093,
+     "stage_file": 3097,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3097
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 19141,
+     "rules_bytes": 10460,
+     "persona_bytes": 4958,
+     "notes_bytes": 1093,
+     "stage_file": 3362,
+     "knowledge": 39353,
+     "protocols": 136288,
+     "new_file_bytes": 3362
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 21427,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1150,
+     "stage_file": 3514,
+     "knowledge": 70064,
+     "protocols": 151953,
+     "new_file_bytes": 3514
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 347015
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 359362
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 419563
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 455838
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 468259
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 513566
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 528254
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 574815
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 592791
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 626536
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 657983
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 686433
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 725163
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 762857
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 790508
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 829729
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 976582
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 1064356
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 1095937
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 1128041
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1282824
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1345202
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1415749
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1441431
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1465019
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1493472
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1539381
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1563284
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1585787
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1610728
+    }
+   ]
+  },
+  {
    "run": "kiro-ide-express",
    "host": "kiro-ide",
    "scope": "express",
@@ -3213,6 +7301,590 @@
     {
      "stage": "observability-setup",
      "cumulative_bytes": 491751
+    }
+   ]
+  },
+  {
+   "run": "kiro-ide-feature",
+   "host": "kiro-ide",
+   "scope": "feature",
+   "final": "done",
+   "person_turns": 111,
+   "engine_calls": 337,
+   "engine_stdout": 759350,
+   "bookkeeping_calls": 279,
+   "bookkeeping_stdout": 107037,
+   "hook_processes": 734,
+   "hook_stdout": 13593,
+   "rules_bytes": 298840,
+   "rules_full_deliveries": 29,
+   "lead_persona_deliveries": 29,
+   "lead_persona_bytes": 179724,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 51501,
+   "distinct_files_named": 84,
+   "distinct_file_bytes": 827760,
+   "named_file_bytes_with_repeats": 8181046,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 66,
+     "ms": 95842,
+     "stdout": 42457
+    },
+    "orchestrate next": {
+     "calls": 39,
+     "ms": 68646,
+     "stdout": 622080
+    },
+    "log review": {
+     "calls": 39,
+     "ms": 31128,
+     "stdout": 38921
+    },
+    "log decision": {
+     "calls": 82,
+     "ms": 28500,
+     "stdout": 7210
+    },
+    "log answer": {
+     "calls": 83,
+     "ms": 19093,
+     "stdout": 9595
+    },
+    "state unit start": {
+     "calls": 5,
+     "ms": 5346,
+     "stdout": 514
+    },
+    "bolt checkpoint": {
+     "calls": 3,
+     "ms": 3359,
+     "stdout": 6068
+    },
+    "state unit complete": {
+     "calls": 5,
+     "ms": 1909,
+     "stdout": 524
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1628,
+     "stdout": 263
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1216,
+     "stdout": 271
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 705,
+     "stdout": 173
+    },
+    "aidlc-orchestrate.ts continue HiL0d_Cf": {
+     "calls": 1,
+     "ms": 513,
+     "stdout": 22210
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 503,
+     "stdout": 293
+    },
+    "state practices-promote": {
+     "calls": 1,
+     "ms": 380,
+     "stdout": 400
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 345,
+     "stdout": 99
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 273,
+     "stdout": 5122
+    },
+    "state set-construction-verification-command": {
+     "calls": 1,
+     "ms": 256,
+     "stdout": 134
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 255,
+     "stdout": 34
+    },
+    "state practices-event": {
+     "calls": 1,
+     "ms": 240,
+     "stdout": 52
+    },
+    "bolt set-autonomy": {
+     "calls": 1,
+     "ms": 150,
+     "stdout": 68
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 90,
+     "stdout": 2862
+    }
+   },
+   "stages": {
+    "intent-capture": {
+     "directives": 2,
+     "directive_bytes": 31190,
+     "rules_bytes": 8673,
+     "persona_bytes": 17309,
+     "notes_bytes": 2425,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 255575
+    },
+    "market-research": {
+     "directives": 1,
+     "directive_bytes": 9364,
+     "rules_bytes": 0,
+     "persona_bytes": 5790,
+     "notes_bytes": 1213,
+     "stage_file": 2974,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 2974
+    },
+    "feasibility": {
+     "directives": 1,
+     "directive_bytes": 10370,
+     "rules_bytes": 0,
+     "persona_bytes": 6686,
+     "notes_bytes": 1213,
+     "stage_file": 3586,
+     "knowledge": 52898,
+     "protocols": 136288,
+     "new_file_bytes": 38382
+    },
+    "scope-definition": {
+     "directives": 1,
+     "directive_bytes": 9454,
+     "rules_bytes": 0,
+     "persona_bytes": 5790,
+     "notes_bytes": 1213,
+     "stage_file": 3020,
+     "knowledge": 62095,
+     "protocols": 136288,
+     "new_file_bytes": 3020
+    },
+    "team-formation": {
+     "directives": 1,
+     "directive_bytes": 9233,
+     "rules_bytes": 0,
+     "persona_bytes": 5806,
+     "notes_bytes": 1213,
+     "stage_file": 3179,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 20939
+    },
+    "rough-mockups": {
+     "directives": 1,
+     "directive_bytes": 8717,
+     "rules_bytes": 0,
+     "persona_bytes": 5101,
+     "notes_bytes": 1270,
+     "stage_file": 3601,
+     "knowledge": 44678,
+     "protocols": 180069,
+     "new_file_bytes": 30177
+    },
+    "approval-handoff": {
+     "directives": 1,
+     "directive_bytes": 9715,
+     "rules_bytes": 0,
+     "persona_bytes": 5806,
+     "notes_bytes": 1213,
+     "stage_file": 4291,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 4291
+    },
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 11809,
+     "rules_bytes": 8674,
+     "persona_bytes": 0,
+     "notes_bytes": 1184,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 145766,
+     "new_file_bytes": 45763
+    },
+    "practices-discovery": {
+     "directives": 1,
+     "directive_bytes": 3261,
+     "rules_bytes": 0,
+     "persona_bytes": 0,
+     "notes_bytes": 1352,
+     "stage_file": 14545,
+     "knowledge": 0,
+     "protocols": 151953,
+     "new_file_bytes": 14545
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 20031,
+     "rules_bytes": 10309,
+     "persona_bytes": 5790,
+     "notes_bytes": 1150,
+     "stage_file": 13623,
+     "knowledge": 62095,
+     "protocols": 180069,
+     "new_file_bytes": 13623
+    },
+    "user-stories": {
+     "directives": 1,
+     "directive_bytes": 20225,
+     "rules_bytes": 10309,
+     "persona_bytes": 5790,
+     "notes_bytes": 1436,
+     "stage_file": 10897,
+     "knowledge": 62095,
+     "protocols": 195734,
+     "new_file_bytes": 10897
+    },
+    "refined-mockups": {
+     "directives": 1,
+     "directive_bytes": 19451,
+     "rules_bytes": 10309,
+     "persona_bytes": 5101,
+     "notes_bytes": 1150,
+     "stage_file": 8235,
+     "knowledge": 44678,
+     "protocols": 180069,
+     "new_file_bytes": 8235
+    },
+    "domain-design": {
+     "directives": 1,
+     "directive_bytes": 20677,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1150,
+     "stage_file": 12146,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 12146
+    },
+    "units-generation": {
+     "directives": 1,
+     "directive_bytes": 21070,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1150,
+     "stage_file": 16169,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 16169
+    },
+    "contract-design": {
+     "directives": 1,
+     "directive_bytes": 20502,
+     "rules_bytes": 10309,
+     "persona_bytes": 6686,
+     "notes_bytes": 1150,
+     "stage_file": 6592,
+     "knowledge": 52898,
+     "protocols": 180069,
+     "new_file_bytes": 6592
+    },
+    "delivery-planning": {
+     "directives": 1,
+     "directive_bytes": 20229,
+     "rules_bytes": 10309,
+     "persona_bytes": 5806,
+     "notes_bytes": 1093,
+     "stage_file": 18447,
+     "knowledge": 35862,
+     "protocols": 136288,
+     "new_file_bytes": 18447
+    },
+    "functional-design": {
+     "directives": 2,
+     "directive_bytes": 45446,
+     "rules_bytes": 20940,
+     "persona_bytes": 13372,
+     "notes_bytes": 3724,
+     "stage_file": 13724,
+     "knowledge": 52898,
+     "protocols": 219586,
+     "new_file_bytes": 59172
+    },
+    "nfr-requirements": {
+     "directives": 1,
+     "directive_bytes": 21740,
+     "rules_bytes": 10470,
+     "persona_bytes": 6686,
+     "notes_bytes": 1654,
+     "stage_file": 8206,
+     "knowledge": 52898,
+     "protocols": 225517,
+     "new_file_bytes": 8206
+    },
+    "nfr-design": {
+     "directives": 1,
+     "directive_bytes": 21666,
+     "rules_bytes": 10470,
+     "persona_bytes": 6686,
+     "notes_bytes": 1654,
+     "stage_file": 9476,
+     "knowledge": 52898,
+     "protocols": 225517,
+     "new_file_bytes": 9476
+    },
+    "infrastructure-design": {
+     "directives": 1,
+     "directive_bytes": 20856,
+     "rules_bytes": 10470,
+     "persona_bytes": 5934,
+     "notes_bytes": 1654,
+     "stage_file": 10684,
+     "knowledge": 43674,
+     "protocols": 225517,
+     "new_file_bytes": 36256
+    },
+    "code-generation": {
+     "directives": 6,
+     "directive_bytes": 79920,
+     "rules_bytes": 52350,
+     "persona_bytes": 0,
+     "notes_bytes": 9143,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 250698,
+     "new_file_bytes": 74822
+    },
+    "build-and-test": {
+     "directives": 2,
+     "directive_bytes": 40664,
+     "rules_bytes": 20940,
+     "persona_bytes": 9916,
+     "notes_bytes": 3245,
+     "stage_file": 20808,
+     "knowledge": 39353,
+     "protocols": 182665,
+     "new_file_bytes": 42059
+    },
+    "ci-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21685,
+     "rules_bytes": 10470,
+     "persona_bytes": 7628,
+     "notes_bytes": 1208,
+     "stage_file": 4248,
+     "knowledge": 62707,
+     "protocols": 173149,
+     "new_file_bytes": 48853
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 21976,
+     "rules_bytes": 10460,
+     "persona_bytes": 7628,
+     "notes_bytes": 1424,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 3697
+    },
+    "environment-provisioning": {
+     "directives": 1,
+     "directive_bytes": 19743,
+     "rules_bytes": 10460,
+     "persona_bytes": 5934,
+     "notes_bytes": 1093,
+     "stage_file": 3219,
+     "knowledge": 43674,
+     "protocols": 136288,
+     "new_file_bytes": 3219
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 21964,
+     "rules_bytes": 10460,
+     "persona_bytes": 7628,
+     "notes_bytes": 1424,
+     "stage_file": 5839,
+     "knowledge": 62707,
+     "protocols": 136288,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 21487,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1424,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 24413
+    },
+    "incident-response": {
+     "directives": 1,
+     "directive_bytes": 20797,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1093,
+     "stage_file": 3097,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3097
+    },
+    "performance-validation": {
+     "directives": 1,
+     "directive_bytes": 19132,
+     "rules_bytes": 10460,
+     "persona_bytes": 4958,
+     "notes_bytes": 1093,
+     "stage_file": 3362,
+     "knowledge": 39353,
+     "protocols": 136288,
+     "new_file_bytes": 3362
+    },
+    "feedback-optimization": {
+     "directives": 1,
+     "directive_bytes": 20952,
+     "rules_bytes": 10460,
+     "persona_bytes": 6680,
+     "notes_bytes": 1093,
+     "stage_file": 3514,
+     "knowledge": 38699,
+     "protocols": 136288,
+     "new_file_bytes": 3514
+    }
+   },
+   "growth": [
+    {
+     "stage": "intent-capture",
+     "cumulative_bytes": 286765
+    },
+    {
+     "stage": "market-research",
+     "cumulative_bytes": 299103
+    },
+    {
+     "stage": "feasibility",
+     "cumulative_bytes": 347855
+    },
+    {
+     "stage": "scope-definition",
+     "cumulative_bytes": 360329
+    },
+    {
+     "stage": "team-formation",
+     "cumulative_bytes": 390501
+    },
+    {
+     "stage": "rough-mockups",
+     "cumulative_bytes": 429395
+    },
+    {
+     "stage": "approval-handoff",
+     "cumulative_bytes": 443401
+    },
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 500973
+    },
+    {
+     "stage": "practices-discovery",
+     "cumulative_bytes": 518779
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 552433
+    },
+    {
+     "stage": "user-stories",
+     "cumulative_bytes": 583555
+    },
+    {
+     "stage": "refined-mockups",
+     "cumulative_bytes": 611241
+    },
+    {
+     "stage": "domain-design",
+     "cumulative_bytes": 644064
+    },
+    {
+     "stage": "units-generation",
+     "cumulative_bytes": 681303
+    },
+    {
+     "stage": "contract-design",
+     "cumulative_bytes": 708397
+    },
+    {
+     "stage": "delivery-planning",
+     "cumulative_bytes": 747073
+    },
+    {
+     "stage": "functional-design",
+     "cumulative_bytes": 851691
+    },
+    {
+     "stage": "nfr-requirements",
+     "cumulative_bytes": 881637
+    },
+    {
+     "stage": "nfr-design",
+     "cumulative_bytes": 912779
+    },
+    {
+     "stage": "infrastructure-design",
+     "cumulative_bytes": 969891
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 1124633
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 1207356
+    },
+    {
+     "stage": "ci-pipeline",
+     "cumulative_bytes": 1277894
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 1303567
+    },
+    {
+     "stage": "environment-provisioning",
+     "cumulative_bytes": 1326529
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 1354332
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 1400232
+    },
+    {
+     "stage": "incident-response",
+     "cumulative_bytes": 1424126
+    },
+    {
+     "stage": "performance-validation",
+     "cumulative_bytes": 1446620
+    },
+    {
+     "stage": "feedback-optimization",
+     "cumulative_bytes": 1471086
     }
    ]
   }

@@ -1,0 +1,4051 @@
+{
+ "bun": "1.4.5",
+ "platform": "linux",
+ "rows": [
+  {
+   "host": "claude",
+   "scenario": "aidlc --version",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 27818,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "--version"
+     ],
+     "wall_ms": 26,
+     "count": {
+      "readFileSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "readFileSync": 0.05,
+      "writeSync": 0.13
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "aidlc --status",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 27852,
+     "ppid": 27835,
+     "argv": [
+      "<project>/.claude/tools/aidlc-utility.ts",
+      "status"
+     ],
+     "wall_ms": 234,
+     "count": {
+      "readdirSync": 17,
+      "existsSync": 116,
+      "lstatSync": 75,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 81,
+      "realpathSync": 8,
+      "openSync": 5,
+      "readSync": 4,
+      "closeSync": 5,
+      "statSync": 5
+     },
+     "ms": {
+      "readdirSync": 0.21,
+      "existsSync": 0.47,
+      "lstatSync": 0.14,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02,
+      "readFileSync": 0.7,
+      "realpathSync": 0.1,
+      "openSync": 0.02,
+      "readSync": 0.1,
+      "closeSync": 0.01,
+      "statSync": 0.01
+     },
+     "read_bytes": 196671,
+     "distinct_files_read": 23,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/19a2a89f-f49c-59ff-b81d-4281ebfd7e98.binding.json",
+       14
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "fd",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/org.md",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/team.md",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/project.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 27835,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "--status"
+     ],
+     "wall_ms": 281,
+     "count": {
+      "existsSync": 46,
+      "realpathSync": 14,
+      "readdirSync": 1,
+      "readFileSync": 1
+     },
+     "ms": {
+      "existsSync": 0.13,
+      "realpathSync": 0.06,
+      "readdirSync": 0.03,
+      "readFileSync": 0.08
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.claude/tools/aidlc-bunfig.toml --no-env-file <project>/.claude/tools/aidlc-utility.ts status",
+       "ms": 241.7
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "aidlc doctor",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 27947,
+     "ppid": 27928,
+     "argv": [
+      "<project>/.claude/tools/aidlc-doctor.ts",
+      "doctor"
+     ],
+     "wall_ms": 999,
+     "count": {
+      "existsSync": 762,
+      "realpathSync": 95,
+      "statSync": 119,
+      "accessSync": 4,
+      "readFileSync": 541,
+      "readdirSync": 172,
+      "lstatSync": 370,
+      "mkdirSync": 13,
+      "writeFileSync": 11,
+      "openSync": 36,
+      "closeSync": 36,
+      "readSync": 30,
+      "renameSync": 12,
+      "rmSync": 6,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 1.24,
+      "realpathSync": 0.64,
+      "statSync": 0.36,
+      "accessSync": 0.01,
+      "readFileSync": 6.28,
+      "readdirSync": 2.09,
+      "lstatSync": 0.79,
+      "mkdirSync": 0.23,
+      "writeFileSync": 0.26,
+      "openSync": 0.11,
+      "closeSync": 0.07,
+      "readSync": 0.08,
+      "renameSync": 0.13,
+      "rmSync": 2,
+      "writeSync": 0.1
+     },
+     "read_bytes": 2814413,
+     "distinct_files_read": 95,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/19a2a89f-f49c-59ff-b81d-4281ebfd7e98.binding.json",
+       38
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       36
+      ],
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       21
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       13
+      ],
+      [
+       "<project>/aidlc/active-space",
+       11
+      ],
+      [
+       "fd",
+       10
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       10
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/org.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/team.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/project.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/phases/ideation.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/phases/inception.md",
+       9
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git --version",
+       "ms": 3.96
+      },
+      {
+       "cmd": "git --version",
+       "ms": 2.8
+      },
+      {
+       "cmd": "git --version",
+       "ms": 2.66
+      },
+      {
+       "cmd": "getconf PATH",
+       "ms": 1.76
+      },
+      {
+       "cmd": "claude --version",
+       "ms": 9.07
+      },
+      {
+       "cmd": "git -C <project> branch --list bolt-*",
+       "ms": 52.94
+      },
+      {
+       "cmd": "git -C <project> ls-files -z -- aidlc/.aidlc-engine/request-text aidlc/.aidlc-request-text",
+       "ms": 71.08
+      },
+      {
+       "cmd": "git -C <project> ls-files -z --others --exclude-standard --",
+       "ms": 75.43
+      },
+      {
+       "cmd": "git -C <project> diff --cached --relative --no-renames --name-only",
+       "ms": 60.28
+      },
+      {
+       "cmd": "git -C <project> ls-files -z -- aidlc/.aidlc-forwarding-latch",
+       "ms": 44.77
+      },
+      {
+       "cmd": "git -C <project> ls-files -z --others --exclude-standard --",
+       "ms": 55.05
+      },
+      {
+       "cmd": "git -C <project> diff --cached --relative --no-renames --name-only",
+       "ms": 49.55
+      },
+      {
+       "cmd": "git ls-files -z -- .claude/tools/data/aidlc-manifest.json",
+       "ms": 41.5
+      },
+      {
+       "cmd": "git check-ignore -q -- .claude/tools/data/aidlc-manifest.json",
+       "ms": 43.84
+      },
+      {
+       "cmd": "git -C <project> -c status.showUntrackedFiles=all status --porcelain=v1 -z",
+       "ms": 113.39
+      },
+      {
+       "cmd": "git rev-parse --show-toplevel --show-prefix",
+       "ms": 5.24
+      },
+      {
+       "cmd": "git -C <project> check-ignore -v -z --stdin --no-index",
+       "ms": 45.03
+      },
+      {
+       "cmd": "git for-each-ref --format=%(refname) refs/aidlc/parked/",
+       "ms": 41.98
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 27928,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "doctor"
+     ],
+     "wall_ms": 1032,
+     "count": {
+      "existsSync": 15,
+      "realpathSync": 6
+     },
+     "ms": {
+      "existsSync": 0.06,
+      "realpathSync": 0.04
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.claude/tools/aidlc-bunfig.toml --no-env-file <project>/.claude/tools/aidlc-doctor.ts doctor",
+       "ms": 1003.89
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "engine orchestrate next",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 28681,
+     "ppid": 28661,
+     "argv": [
+      "<project>/.claude/tools/aidlc-orchestrate.ts",
+      "next"
+     ],
+     "wall_ms": 513,
+     "count": {
+      "readdirSync": 59,
+      "existsSync": 639,
+      "lstatSync": 267,
+      "mkdirSync": 9,
+      "writeFileSync": 8,
+      "readFileSync": 405,
+      "openSync": 21,
+      "realpathSync": 49,
+      "statSync": 19,
+      "closeSync": 20,
+      "readSync": 8,
+      "writeSync": 1,
+      "renameSync": 7,
+      "rmSync": 5
+     },
+     "ms": {
+      "readdirSync": 0.59,
+      "existsSync": 2.97,
+      "lstatSync": 0.47,
+      "mkdirSync": 0.17,
+      "writeFileSync": 0.2,
+      "readFileSync": 4.85,
+      "openSync": 0.39,
+      "realpathSync": 0.46,
+      "statSync": 0.06,
+      "closeSync": 0.07,
+      "readSync": 0.07,
+      "writeSync": 0.11,
+      "renameSync": 0.16,
+      "rmSync": 2.33
+     },
+     "read_bytes": 840399,
+     "distinct_files_read": 45,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/19a2a89f-f49c-59ff-b81d-4281ebfd7e98.binding.json",
+       81
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       25
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       23
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       11
+      ],
+      [
+       "fd",
+       10
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/org.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/team.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/project.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       6
+      ],
+      [
+       "<project>/.claude/aidlc-common/protocols/stage-protocol.md",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/phases/inception.md",
+       3
+      ],
+      [
+       "/tmp/.aidlc-audit-116faedf.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git rev-parse --show-toplevel --show-prefix",
+       "ms": 9.2
+      },
+      {
+       "cmd": "git remote",
+       "ms": 8.27
+      },
+      {
+       "cmd": "git -C <project> rev-list --left-right --count HEAD...@{upstream}",
+       "ms": 60.08
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 5.26
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 6.9
+      },
+      {
+       "cmd": "git -C <project> rev-list --left-right --count HEAD...@{upstream}",
+       "ms": 61.67
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 28661,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "orchestrate",
+      "next"
+     ],
+     "wall_ms": 555,
+     "count": {
+      "existsSync": 46,
+      "realpathSync": 14,
+      "readdirSync": 1,
+      "readFileSync": 1
+     },
+     "ms": {
+      "existsSync": 0.14,
+      "realpathSync": 0.06,
+      "readdirSync": 0.03,
+      "readFileSync": 0.08
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.claude/tools/aidlc-bunfig.toml --no-env-file <project>/.claude/tools/aidlc-orchestrate.ts next",
+       "ms": 520.64
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Bash: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 28965,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 107,
+     "count": {
+      "readdirSync": 19,
+      "existsSync": 177,
+      "readFileSync": 37,
+      "realpathSync": 25,
+      "lstatSync": 19,
+      "mkdirSync": 10,
+      "writeFileSync": 10,
+      "openSync": 9,
+      "readSync": 2,
+      "closeSync": 8,
+      "renameSync": 9,
+      "rmSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.33,
+      "existsSync": 0.4,
+      "readFileSync": 0.36,
+      "realpathSync": 0.16,
+      "lstatSync": 0.05,
+      "mkdirSync": 0.13,
+      "writeFileSync": 0.16,
+      "openSync": 0.09,
+      "readSync": 0.06,
+      "closeSync": 0.01,
+      "renameSync": 0.08,
+      "rmSync": 2
+     },
+     "read_bytes": 37107,
+     "distinct_files_read": 10,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-53cc2114.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Bash: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29047,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "guard-tool-call"
+     ],
+     "wall_ms": 134,
+     "count": {
+      "readdirSync": 36,
+      "existsSync": 456,
+      "readFileSync": 108,
+      "realpathSync": 20,
+      "lstatSync": 36,
+      "mkdirSync": 7,
+      "writeFileSync": 1,
+      "openSync": 6,
+      "writeSync": 3,
+      "closeSync": 5,
+      "readSync": 4
+     },
+     "ms": {
+      "readdirSync": 0.42,
+      "existsSync": 0.92,
+      "readFileSync": 0.7,
+      "realpathSync": 0.14,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.02,
+      "openSync": 0.06,
+      "writeSync": 0.13,
+      "closeSync": 0.07,
+      "readSync": 0.06
+     },
+     "read_bytes": 242373,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/harness.json",
+       31
+      ],
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       29
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       15
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Bash: rebuild-stage-graph",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29149,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "rebuild-stage-graph"
+     ],
+     "wall_ms": 79,
+     "count": {
+      "readdirSync": 11,
+      "existsSync": 142,
+      "readFileSync": 18,
+      "realpathSync": 17,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1
+     },
+     "ms": {
+      "readdirSync": 0.2,
+      "existsSync": 0.33,
+      "readFileSync": 0.22,
+      "realpathSync": 0.11,
+      "statSync": 0.02,
+      "lstatSync": 0.01,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02
+     },
+     "read_bytes": 31752,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       8
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Bash: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29171,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 84,
+     "count": {
+      "readdirSync": 19,
+      "existsSync": 177,
+      "readFileSync": 36,
+      "realpathSync": 25,
+      "lstatSync": 19,
+      "mkdirSync": 10,
+      "writeFileSync": 10,
+      "openSync": 9,
+      "readSync": 2,
+      "closeSync": 8,
+      "renameSync": 9,
+      "rmSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.33,
+      "existsSync": 0.34,
+      "readFileSync": 0.35,
+      "realpathSync": 0.14,
+      "lstatSync": 0.04,
+      "mkdirSync": 0.13,
+      "writeFileSync": 0.15,
+      "openSync": 0.18,
+      "readSync": 0.05,
+      "closeSync": 0.01,
+      "renameSync": 0.19,
+      "rmSync": 0.78
+     },
+     "read_bytes": 33525,
+     "distinct_files_read": 11,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-53cc2114.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Write: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29195,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 104,
+     "count": {
+      "readdirSync": 19,
+      "existsSync": 177,
+      "readFileSync": 37,
+      "realpathSync": 25,
+      "lstatSync": 19,
+      "mkdirSync": 10,
+      "writeFileSync": 10,
+      "openSync": 9,
+      "readSync": 2,
+      "closeSync": 8,
+      "renameSync": 9,
+      "rmSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.38,
+      "existsSync": 0.53,
+      "readFileSync": 0.33,
+      "realpathSync": 0.15,
+      "lstatSync": 0.06,
+      "mkdirSync": 0.13,
+      "writeFileSync": 0.17,
+      "openSync": 0.08,
+      "readSync": 0.11,
+      "closeSync": 0.02,
+      "renameSync": 0.74,
+      "rmSync": 0.81
+     },
+     "read_bytes": 37382,
+     "distinct_files_read": 11,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-53cc2114.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Write: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29247,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "guard-tool-call"
+     ],
+     "wall_ms": 153,
+     "count": {
+      "readdirSync": 44,
+      "existsSync": 490,
+      "readFileSync": 124,
+      "realpathSync": 66,
+      "lstatSync": 67,
+      "mkdirSync": 9,
+      "writeFileSync": 2,
+      "openSync": 9,
+      "writeSync": 3,
+      "closeSync": 7,
+      "statSync": 5,
+      "readSync": 4,
+      "renameSync": 1
+     },
+     "ms": {
+      "readdirSync": 0.46,
+      "existsSync": 0.65,
+      "readFileSync": 0.82,
+      "realpathSync": 0.45,
+      "lstatSync": 0.18,
+      "mkdirSync": 0.04,
+      "writeFileSync": 0.03,
+      "openSync": 0.6,
+      "writeSync": 0.12,
+      "closeSync": 0.16,
+      "statSync": 0.02,
+      "readSync": 0.07,
+      "renameSync": 0.02
+     },
+     "read_bytes": 260904,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/harness.json",
+       34
+      ],
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       30
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       19
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C <project>/src rev-parse --show-toplevel",
+       "ms": 7.86
+      },
+      {
+       "cmd": "git -C <project> rev-parse --verify -q HEAD",
+       "ms": 8.17
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: write-audit-log",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29313,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "write-audit-log"
+     ],
+     "wall_ms": 83,
+     "count": {
+      "readdirSync": 11,
+      "existsSync": 161,
+      "readFileSync": 29,
+      "realpathSync": 18,
+      "lstatSync": 12,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "readdirSync": 0.21,
+      "existsSync": 0.51,
+      "readFileSync": 0.26,
+      "realpathSync": 0.1,
+      "lstatSync": 0.04,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.02,
+      "statSync": 0.02,
+      "openSync": 0.02,
+      "writeSync": 0.08,
+      "closeSync": 0
+     },
+     "read_bytes": 32293,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       7
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       5
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: run-sensors",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29348,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "run-sensors"
+     ],
+     "wall_ms": 94,
+     "count": {
+      "readdirSync": 12,
+      "existsSync": 182,
+      "readFileSync": 56,
+      "realpathSync": 17,
+      "lstatSync": 9,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "statSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.23,
+      "existsSync": 0.62,
+      "readFileSync": 0.39,
+      "realpathSync": 0.1,
+      "lstatSync": 0.03,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02,
+      "statSync": 0.03
+     },
+     "read_bytes": 91302,
+     "distinct_files_read": 18,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/harness.json",
+       11
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       9
+      ],
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 29382,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 85,
+     "count": {
+      "readdirSync": 19,
+      "existsSync": 177,
+      "readFileSync": 36,
+      "realpathSync": 25,
+      "lstatSync": 19,
+      "mkdirSync": 10,
+      "writeFileSync": 10,
+      "openSync": 9,
+      "readSync": 2,
+      "closeSync": 8,
+      "renameSync": 9,
+      "rmSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.34,
+      "existsSync": 0.35,
+      "readFileSync": 0.26,
+      "realpathSync": 0.13,
+      "lstatSync": 0.05,
+      "mkdirSync": 0.17,
+      "writeFileSync": 0.14,
+      "openSync": 0.07,
+      "readSync": 0.05,
+      "closeSync": 0.01,
+      "renameSync": 0.81,
+      "rmSync": 0.93
+     },
+     "read_bytes": 33525,
+     "distinct_files_read": 11,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-53cc2114.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "UserPromptSubmit: record-human-turn",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 29433,
+     "ppid": 29409,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "<project>/.claude/hooks/aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 548,
+     "count": {
+      "readFileSync": 86,
+      "readdirSync": 17,
+      "openSync": 49,
+      "existsSync": 227,
+      "lstatSync": 175,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "unlinkSync": 1,
+      "renameSync": 20,
+      "closeSync": 24,
+      "realpathSync": 66,
+      "rmSync": 9,
+      "statSync": 10,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "readFileSync": 0.62,
+      "readdirSync": 0.25,
+      "openSync": 0.85,
+      "existsSync": 0.55,
+      "lstatSync": 0.35,
+      "mkdirSync": 0.45,
+      "writeFileSync": 0.34,
+      "unlinkSync": 0.01,
+      "renameSync": 0.21,
+      "closeSync": 0.04,
+      "realpathSync": 0.4,
+      "rmSync": 4.53,
+      "statSync": 0.02,
+      "readSync": 0.07,
+      "writeSync": 0.11
+     },
+     "read_bytes": 47300,
+     "distinct_files_read": 14,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       27
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "/tmp/.aidlc-audit-116faedf.lock.reap/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-c1f045f7.lock.reap/owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 29409,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "record-human-turn"
+     ],
+     "wall_ms": 590,
+     "count": {
+      "readdirSync": 8,
+      "existsSync": 124,
+      "readFileSync": 15,
+      "realpathSync": 14
+     },
+     "ms": {
+      "readdirSync": 0.19,
+      "existsSync": 0.44,
+      "readFileSync": 0.12,
+      "realpathSync": 0.1
+     },
+     "read_bytes": 27895,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       7
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.claude/tools/aidlc-bunfig.toml --no-env-file <project>/.claude/tools/aidlc.ts --internal-aidlc-record-human-turn <project>",
+       "ms": 0.48
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 29680,
+     "ppid": 29613,
+     "argv": [
+      "<project>/.claude/tools/aidlc-orchestrate.ts",
+      "next",
+      "--project-dir",
+      "<project>"
+     ],
+     "wall_ms": 331,
+     "count": {
+      "readdirSync": 43,
+      "existsSync": 405,
+      "lstatSync": 214,
+      "mkdirSync": 1,
+      "writeFileSync": 2,
+      "readFileSync": 230,
+      "openSync": 12,
+      "realpathSync": 26,
+      "statSync": 12,
+      "closeSync": 12,
+      "readSync": 6
+     },
+     "ms": {
+      "readdirSync": 0.45,
+      "existsSync": 0.8,
+      "lstatSync": 0.47,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.08,
+      "readFileSync": 1.78,
+      "openSync": 0.03,
+      "realpathSync": 0.27,
+      "statSync": 0.03,
+      "closeSync": 0.01,
+      "readSync": 0.07
+     },
+     "read_bytes": 617210,
+     "distinct_files_read": 33,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       62
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       20
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       15
+      ],
+      [
+       "fd",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/org.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/team.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/memory/project.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       4
+      ],
+      [
+       "<project>/.claude/tools/data/scope-grid.json",
+       2
+      ],
+      [
+       "<project>/.claude/aidlc-common/protocols/stage-protocol.md",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 9.1
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 8.86
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 29613,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.claude/tools/aidlc.ts",
+      "engine",
+      "hook",
+      "continue-workflow"
+     ],
+     "wall_ms": 469,
+     "count": {
+      "readdirSync": 30,
+      "existsSync": 289,
+      "readFileSync": 85,
+      "realpathSync": 72,
+      "lstatSync": 118,
+      "mkdirSync": 35,
+      "writeFileSync": 24,
+      "openSync": 28,
+      "writeSync": 2,
+      "closeSync": 27,
+      "renameSync": 27,
+      "readSync": 10,
+      "rmSync": 12,
+      "statSync": 1
+     },
+     "ms": {
+      "readdirSync": 0.4,
+      "existsSync": 0.52,
+      "readFileSync": 0.67,
+      "realpathSync": 0.41,
+      "lstatSync": 0.3,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.43,
+      "openSync": 0.31,
+      "writeSync": 0.11,
+      "closeSync": 0.04,
+      "renameSync": 0.85,
+      "readSync": 0.08,
+      "rmSync": 3.11,
+      "statSync": 0
+     },
+     "read_bytes": 56010,
+     "distinct_files_read": 15,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/scope-run-session-1.binding.json",
+       16
+      ],
+      [
+       "<project>/.claude/tools/data/aidlc-stamp.json",
+       8
+      ],
+      [
+       "<project>/.claude/tools/data/harness.json",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       4
+      ],
+      [
+       "/tmp/.aidlc-audit-53cc2114.lock.reap/owner.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-c1f045f7.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.claude/tools/aidlc-bunfig.toml --no-env-file <project>/.claude/tools/aidlc-orchestrate.ts next --project-dir <project>",
+       "ms": 336.51
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: state-transition-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32125,
+     "ppid": 32082,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 71,
+     "count": {},
+     "ms": {},
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32082,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "state-transition-guard"
+     ],
+     "wall_ms": 180,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.21,
+      "realpathSync": 0.07,
+      "readFileSync": 0.12,
+      "readdirSync": 0.04
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-state-transition-guard.ts",
+       "ms": 75.75
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 32148,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "guard-tool-call"
+     ],
+     "wall_ms": 98,
+     "count": {
+      "existsSync": 62,
+      "realpathSync": 14,
+      "readFileSync": 6,
+      "readdirSync": 2,
+      "lstatSync": 6,
+      "mkdirSync": 1,
+      "writeFileSync": 1
+     },
+     "ms": {
+      "existsSync": 0.18,
+      "realpathSync": 0.07,
+      "readFileSync": 0.21,
+      "readdirSync": 0.04,
+      "lstatSync": 0.01,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.03
+     },
+     "read_bytes": 11651,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: review-freeze",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32228,
+     "ppid": 32185,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 71,
+     "count": {
+      "existsSync": 15,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 8,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.06,
+      "lstatSync": 0.03,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.15,
+      "readdirSync": 0.02,
+      "realpathSync": 0.02,
+      "openSync": 0.02,
+      "writeSync": 0.08,
+      "closeSync": 0.06
+     },
+     "read_bytes": 314,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32185,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "review-freeze"
+     ],
+     "wall_ms": 163,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.15,
+      "realpathSync": 0.06,
+      "readFileSync": 0.13,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-review-freeze.ts",
+       "ms": 74.83
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: plan-approval-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32296,
+     "ppid": 32259,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 97,
+     "count": {
+      "existsSync": 55,
+      "lstatSync": 27,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 26,
+      "readdirSync": 5,
+      "realpathSync": 7,
+      "openSync": 5,
+      "statSync": 2,
+      "readSync": 6,
+      "closeSync": 4,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.24,
+      "lstatSync": 0.07,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.32,
+      "readdirSync": 0.06,
+      "realpathSync": 0.1,
+      "openSync": 0.03,
+      "statSync": 0.01,
+      "readSync": 0.07,
+      "closeSync": 0.05,
+      "writeSync": 0.08
+     },
+     "read_bytes": 114596,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32259,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "plan-approval-guard"
+     ],
+     "wall_ms": 202,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.19,
+      "realpathSync": 0.06,
+      "readFileSync": 0.13,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-plan-approval-guard.ts",
+       "ms": 101.66
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "postToolUse shell: rebuild-stage-graph",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32381,
+     "ppid": 32326,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 83,
+     "count": {
+      "existsSync": 16,
+      "realpathSync": 3,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 1,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.09,
+      "realpathSync": 0.06,
+      "statSync": 0.04,
+      "lstatSync": 0.01,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02,
+      "readFileSync": 0.01,
+      "readdirSync": 0.02
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32326,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "rebuild-stage-graph"
+     ],
+     "wall_ms": 200,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.18,
+      "realpathSync": 0.07,
+      "readFileSync": 0.11,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts",
+       "ms": 86.67
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse write: review-freeze",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32448,
+     "ppid": 32411,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 68,
+     "count": {
+      "existsSync": 33,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 18,
+      "readdirSync": 4,
+      "realpathSync": 3,
+      "openSync": 2,
+      "writeSync": 1,
+      "closeSync": 2,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 0.19,
+      "lstatSync": 0.07,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.23,
+      "readdirSync": 0.05,
+      "realpathSync": 0.04,
+      "openSync": 0.29,
+      "writeSync": 0.11,
+      "closeSync": 0.04,
+      "statSync": 0
+     },
+     "read_bytes": 101929,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       6
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32411,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "review-freeze"
+     ],
+     "wall_ms": 173,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.16,
+      "realpathSync": 0.06,
+      "readFileSync": 0.07,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-review-freeze.ts",
+       "ms": 73.64
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse write: plan-approval-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 32569,
+     "ppid": 32465,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 122,
+     "count": {
+      "existsSync": 72,
+      "lstatSync": 40,
+      "mkdirSync": 5,
+      "writeFileSync": 2,
+      "readFileSync": 30,
+      "readdirSync": 10,
+      "realpathSync": 51,
+      "openSync": 7,
+      "statSync": 8,
+      "readSync": 6,
+      "closeSync": 5,
+      "renameSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.2,
+      "lstatSync": 0.16,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.06,
+      "readFileSync": 0.31,
+      "readdirSync": 0.09,
+      "realpathSync": 0.31,
+      "openSync": 0.28,
+      "statSync": 0.03,
+      "readSync": 0.06,
+      "closeSync": 0.05,
+      "renameSync": 0.01,
+      "writeSync": 0.12
+     },
+     "read_bytes": 114335,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C <project>/src rev-parse --show-toplevel",
+       "ms": 7.73
+      },
+      {
+       "cmd": "git -C <project> rev-parse --verify -q HEAD",
+       "ms": 5.46
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32465,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "plan-approval-guard"
+     ],
+     "wall_ms": 225,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.16,
+      "realpathSync": 0.06,
+      "readFileSync": 0.11,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-plan-approval-guard.ts",
+       "ms": 126.31
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "postToolUse write: audit-and-sensors",
+   "exit": 0,
+   "processes": 3,
+   "detail": [
+    {
+     "pid": 32699,
+     "ppid": 32618,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-write-audit-log.ts"
+     ],
+     "wall_ms": 75,
+     "count": {
+      "existsSync": 36,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 15,
+      "readdirSync": 1,
+      "realpathSync": 4,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.17,
+      "lstatSync": 0.06,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.09,
+      "readFileSync": 0.17,
+      "readdirSync": 0.03,
+      "realpathSync": 0.07,
+      "statSync": 0.02,
+      "openSync": 0.03,
+      "writeSync": 0.09,
+      "closeSync": 0
+     },
+     "read_bytes": 4254,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       4
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32734,
+     "ppid": 32618,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-run-sensors.ts"
+     ],
+     "wall_ms": 78,
+     "count": {
+      "existsSync": 61,
+      "lstatSync": 8,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 43,
+      "readdirSync": 2,
+      "realpathSync": 3,
+      "statSync": 3
+     },
+     "ms": {
+      "existsSync": 0.22,
+      "lstatSync": 0.04,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.05,
+      "readFileSync": 0.41,
+      "readdirSync": 0.04,
+      "realpathSync": 0.05,
+      "statSync": 0.02
+     },
+     "read_bytes": 51642,
+     "distinct_files_read": 17,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 32618,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "audit-and-sensors"
+     ],
+     "wall_ms": 264,
+     "count": {
+      "existsSync": 56,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.22,
+      "realpathSync": 0.12,
+      "readFileSync": 0.16,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-write-audit-log.ts",
+       "ms": 79.24
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-run-sensors.ts",
+       "ms": 82.2
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "userPromptSubmit: verb-intercept",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 334,
+     "ppid": 32744,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "<project>/.kiro/hooks/aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 554,
+     "count": {
+      "readdirSync": 17,
+      "existsSync": 232,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "readFileSync": 89,
+      "unlinkSync": 1,
+      "openSync": 48,
+      "renameSync": 20,
+      "closeSync": 24,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.24,
+      "existsSync": 0.56,
+      "lstatSync": 0.31,
+      "mkdirSync": 0.5,
+      "writeFileSync": 0.33,
+      "readFileSync": 0.54,
+      "unlinkSync": 0.01,
+      "openSync": 0.78,
+      "renameSync": 0.22,
+      "closeSync": 0.04,
+      "realpathSync": 0.39,
+      "rmSync": 4.26,
+      "statSync": 0.03,
+      "readSync": 0.07,
+      "writeSync": 0.1
+     },
+     "read_bytes": 43281,
+     "distinct_files_read": 14,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "/tmp/.aidlc-audit-bcef6c5f.lock.reap/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-d466c12f.lock.reap/owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 32744,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "verb-intercept"
+     ],
+     "wall_ms": 663,
+     "count": {
+      "existsSync": 60,
+      "realpathSync": 14,
+      "readFileSync": 6,
+      "readdirSync": 3,
+      "mkdirSync": 2,
+      "lstatSync": 5,
+      "writeFileSync": 2
+     },
+     "ms": {
+      "existsSync": 0.17,
+      "realpathSync": 0.07,
+      "readFileSync": 0.15,
+      "readdirSync": 0.05,
+      "mkdirSync": 0.14,
+      "lstatSync": 0.03,
+      "writeFileSync": 0.05
+     },
+     "read_bytes": 11651,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/tools/aidlc.ts --internal-aidlc-record-human-turn /tmp/s",
+       "ms": 562.35
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 721,
+     "ppid": 673,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 99,
+     "count": {
+      "existsSync": 87,
+      "lstatSync": 83,
+      "mkdirSync": 27,
+      "writeFileSync": 16,
+      "readFileSync": 43,
+      "readdirSync": 9,
+      "realpathSync": 45,
+      "openSync": 16,
+      "writeSync": 2,
+      "closeSync": 16,
+      "renameSync": 18,
+      "rmSync": 9,
+      "readSync": 4
+     },
+     "ms": {
+      "existsSync": 0.26,
+      "lstatSync": 0.2,
+      "mkdirSync": 0.32,
+      "writeFileSync": 0.34,
+      "readFileSync": 0.43,
+      "readdirSync": 0.15,
+      "realpathSync": 0.22,
+      "openSync": 0.14,
+      "writeSync": 0.1,
+      "closeSync": 0.03,
+      "renameSync": 0.13,
+      "rmSync": 1.89,
+      "readSync": 0.07
+     },
+     "read_bytes": 18520,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/0c11a000-0001-4000-8000-000000000001.binding.json",
+       11
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-d466c12f.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 673,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "continue-workflow"
+     ],
+     "wall_ms": 206,
+     "count": {
+      "existsSync": 55,
+      "realpathSync": 14,
+      "readFileSync": 4,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.19,
+      "realpathSync": 0.08,
+      "readFileSync": 0.11,
+      "readdirSync": 0.03
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/.kiro/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-continue-workflow.ts",
+       "ms": 104.35
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "PreToolUse execute_bash: guard-tool-call",
+   "exit": 0,
+   "processes": 6,
+   "detail": [
+    {
+     "pid": 3121,
+     "ppid": 3070,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 92,
+     "count": {
+      "existsSync": 78,
+      "realpathSync": 12,
+      "statSync": 8,
+      "lstatSync": 53,
+      "mkdirSync": 5,
+      "writeFileSync": 1,
+      "readFileSync": 34,
+      "readdirSync": 5,
+      "openSync": 4,
+      "closeSync": 4,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 0.22,
+      "realpathSync": 0.11,
+      "statSync": 0.05,
+      "lstatSync": 0.12,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.02,
+      "readFileSync": 0.24,
+      "readdirSync": 0.05,
+      "openSync": 0.05,
+      "closeSync": 0.1,
+      "writeSync": 0.12
+     },
+     "read_bytes": 14684,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       9
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       2
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/clone-id",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3162,
+     "ppid": 3070,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-sync-workflow-state.ts"
+     ],
+     "wall_ms": 154,
+     "count": {
+      "existsSync": 38,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 17,
+      "readdirSync": 3,
+      "realpathSync": 5,
+      "statSync": 4,
+      "openSync": 2,
+      "closeSync": 2,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.14,
+      "lstatSync": 0.06,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.21,
+      "readdirSync": 0.04,
+      "realpathSync": 0.06,
+      "statSync": 0.02,
+      "openSync": 0.04,
+      "closeSync": 0.07,
+      "writeSync": 0.08
+     },
+     "read_bytes": 11324,
+     "distinct_files_read": 4,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3227,
+     "ppid": 3070,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 110,
+     "count": {
+      "existsSync": 55,
+      "lstatSync": 27,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 26,
+      "readdirSync": 5,
+      "realpathSync": 7,
+      "openSync": 5,
+      "statSync": 2,
+      "readSync": 6,
+      "closeSync": 4,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.2,
+      "lstatSync": 0.09,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.32,
+      "readdirSync": 0.07,
+      "realpathSync": 0.11,
+      "openSync": 0.03,
+      "statSync": 0.01,
+      "readSync": 0.09,
+      "closeSync": 0.05,
+      "writeSync": 0.08
+     },
+     "read_bytes": 114596,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       7
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3262,
+     "ppid": 3070,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 71,
+     "count": {
+      "existsSync": 15,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 8,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.06,
+      "lstatSync": 0.03,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.12,
+      "readdirSync": 0.02,
+      "realpathSync": 0.02,
+      "openSync": 0.02,
+      "writeSync": 0.08,
+      "closeSync": 0.07
+     },
+     "read_bytes": 314,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3314,
+     "ppid": 3070,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 79,
+     "count": {},
+     "ms": {},
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3070,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "guard-tool-call"
+     ],
+     "wall_ms": 647,
+     "count": {
+      "existsSync": 130,
+      "realpathSync": 27,
+      "readdirSync": 12,
+      "readFileSync": 10,
+      "statSync": 7,
+      "lstatSync": 29,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "renameSync": 1,
+      "unlinkSync": 1
+     },
+     "ms": {
+      "existsSync": 0.37,
+      "realpathSync": 0.25,
+      "readdirSync": 0.15,
+      "readFileSync": 0.21,
+      "statSync": 0.05,
+      "lstatSync": 0.09,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.05,
+      "renameSync": 0.02,
+      "unlinkSync": 0.03
+     },
+     "read_bytes": 441,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/active-space",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts",
+       "ms": 96.28
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-sync-workflow-state.ts",
+       "ms": 157.94
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-plan-approval-guard.ts",
+       "ms": 114.96
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-review-freeze.ts",
+       "ms": 76.27
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-state-transition-guard.ts",
+       "ms": 84.26
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "PreToolUse fs_write: guard-tool-call",
+   "exit": 0,
+   "processes": 6,
+   "detail": [
+    {
+     "pid": 3399,
+     "ppid": 3358,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 88,
+     "count": {
+      "existsSync": 78,
+      "realpathSync": 12,
+      "statSync": 8,
+      "lstatSync": 53,
+      "mkdirSync": 5,
+      "writeFileSync": 1,
+      "readFileSync": 34,
+      "readdirSync": 5,
+      "openSync": 4,
+      "closeSync": 4,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 0.52,
+      "realpathSync": 0.11,
+      "statSync": 0.05,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.02,
+      "readFileSync": 0.25,
+      "readdirSync": 0.05,
+      "openSync": 0.31,
+      "closeSync": 0.07,
+      "writeSync": 0.11
+     },
+     "read_bytes": 14684,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       9
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       2
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/clone-id",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3432,
+     "ppid": 3358,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-sync-workflow-state.ts"
+     ],
+     "wall_ms": 145,
+     "count": {
+      "existsSync": 38,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 17,
+      "readdirSync": 3,
+      "realpathSync": 5,
+      "statSync": 4,
+      "openSync": 2,
+      "closeSync": 2,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.2,
+      "lstatSync": 0.08,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.03,
+      "readFileSync": 0.17,
+      "readdirSync": 0.04,
+      "realpathSync": 0.06,
+      "statSync": 0.02,
+      "openSync": 1.24,
+      "closeSync": 0.07,
+      "writeSync": 0.13
+     },
+     "read_bytes": 11324,
+     "distinct_files_read": 4,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3508,
+     "ppid": 3358,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 118,
+     "count": {
+      "existsSync": 72,
+      "lstatSync": 40,
+      "mkdirSync": 5,
+      "writeFileSync": 2,
+      "readFileSync": 30,
+      "readdirSync": 10,
+      "realpathSync": 51,
+      "openSync": 7,
+      "statSync": 8,
+      "readSync": 6,
+      "closeSync": 5,
+      "renameSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.21,
+      "lstatSync": 0.15,
+      "mkdirSync": 0.03,
+      "writeFileSync": 0.05,
+      "readFileSync": 0.3,
+      "readdirSync": 0.12,
+      "realpathSync": 0.31,
+      "openSync": 0.2,
+      "statSync": 0.03,
+      "readSync": 0.1,
+      "closeSync": 0.04,
+      "renameSync": 0.01,
+      "writeSync": 0.09
+     },
+     "read_bytes": 117008,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C <project>/src rev-parse --show-toplevel",
+       "ms": 6.61
+      },
+      {
+       "cmd": "git -C <project> rev-parse --verify -q HEAD",
+       "ms": 5.23
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3546,
+     "ppid": 3358,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 73,
+     "count": {
+      "existsSync": 33,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 18,
+      "readdirSync": 4,
+      "realpathSync": 3,
+      "openSync": 2,
+      "writeSync": 1,
+      "closeSync": 2,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 0.16,
+      "lstatSync": 0.07,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.37,
+      "readdirSync": 0.05,
+      "realpathSync": 0.04,
+      "openSync": 0.2,
+      "writeSync": 0.1,
+      "closeSync": 0.04,
+      "statSync": 0
+     },
+     "read_bytes": 101929,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3577,
+     "ppid": 3358,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 68,
+     "count": {
+      "realpathSync": 42,
+      "lstatSync": 2,
+      "existsSync": 2
+     },
+     "ms": {
+      "realpathSync": 0.24,
+      "lstatSync": 0.01,
+      "existsSync": 0.06
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3358,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "guard-tool-call"
+     ],
+     "wall_ms": 629,
+     "count": {
+      "existsSync": 119,
+      "realpathSync": 26,
+      "readdirSync": 10,
+      "readFileSync": 6,
+      "statSync": 5,
+      "lstatSync": 30,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "renameSync": 1,
+      "unlinkSync": 1
+     },
+     "ms": {
+      "existsSync": 0.4,
+      "realpathSync": 0.28,
+      "readdirSync": 0.13,
+      "readFileSync": 0.13,
+      "statSync": 0.04,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.1,
+      "renameSync": 0.02,
+      "unlinkSync": 0.03
+     },
+     "read_bytes": 332,
+     "distinct_files_read": 4,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-rebuild-stage-graph.ts",
+       "ms": 91.91
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-sync-workflow-state.ts",
+       "ms": 149.5
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-plan-approval-guard.ts",
+       "ms": 122.04
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-review-freeze.ts",
+       "ms": 77.37
+      },
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-state-transition-guard.ts",
+       "ms": 72.71
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "UserPromptSubmit: person-message",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 3630,
+     "ppid": 3590,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "<project>/.kiro/hooks/aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 552,
+     "count": {
+      "readdirSync": 17,
+      "existsSync": 232,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "readFileSync": 89,
+      "unlinkSync": 1,
+      "openSync": 48,
+      "renameSync": 20,
+      "closeSync": 24,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "readdirSync": 0.3,
+      "existsSync": 0.8,
+      "lstatSync": 0.37,
+      "mkdirSync": 0.47,
+      "writeFileSync": 0.41,
+      "readFileSync": 0.77,
+      "unlinkSync": 0.01,
+      "openSync": 0.85,
+      "renameSync": 0.21,
+      "closeSync": 0.06,
+      "realpathSync": 0.45,
+      "rmSync": 6.41,
+      "statSync": 0.03,
+      "readSync": 0.08,
+      "writeSync": 0.11
+     },
+     "read_bytes": 43295,
+     "distinct_files_read": 14,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "/tmp/.aidlc-audit-11f622c0.lock.reap/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-806247de.lock.reap/owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 3590,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "person-message"
+     ],
+     "wall_ms": 665,
+     "count": {
+      "existsSync": 96,
+      "realpathSync": 18,
+      "readdirSync": 6,
+      "readFileSync": 13,
+      "statSync": 3,
+      "lstatSync": 6,
+      "mkdirSync": 3,
+      "writeFileSync": 6,
+      "renameSync": 2,
+      "unlinkSync": 1,
+      "openSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.72,
+      "realpathSync": 0.15,
+      "readdirSync": 0.13,
+      "readFileSync": 0.18,
+      "statSync": 0.03,
+      "lstatSync": 0.02,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.09,
+      "renameSync": 0.11,
+      "unlinkSync": 0.02,
+      "openSync": 0.02,
+      "closeSync": 0
+     },
+     "read_bytes": 542,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       2
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/kiro-terminal/9e1f4ac75668d31751bdc3d021ef2c321d4030cb93b39e7c7c436e97ac8b1fa9/turn",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/tools/aidlc.ts --internal-aidlc-record-human-tur",
+       "ms": 555.78
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 3844,
+     "ppid": 3810,
+     "argv": [
+      "<project>/.kiro/hooks/aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 106,
+     "count": {
+      "existsSync": 87,
+      "lstatSync": 83,
+      "mkdirSync": 27,
+      "writeFileSync": 16,
+      "readFileSync": 43,
+      "readdirSync": 9,
+      "realpathSync": 45,
+      "openSync": 16,
+      "writeSync": 2,
+      "closeSync": 16,
+      "renameSync": 18,
+      "rmSync": 9,
+      "readSync": 4
+     },
+     "ms": {
+      "existsSync": 0.56,
+      "lstatSync": 0.23,
+      "mkdirSync": 0.33,
+      "writeFileSync": 0.33,
+      "readFileSync": 0.48,
+      "readdirSync": 0.12,
+      "realpathSync": 0.25,
+      "openSync": 0.1,
+      "writeSync": 0.12,
+      "closeSync": 0.03,
+      "renameSync": 0.15,
+      "rmSync": 9.19,
+      "readSync": 0.06
+     },
+     "read_bytes": 18531,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       11
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-806247de.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3810,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.kiro/tools/aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "continue-workflow"
+     ],
+     "wall_ms": 218,
+     "count": {
+      "existsSync": 67,
+      "realpathSync": 16,
+      "readdirSync": 4,
+      "readFileSync": 3,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 0.2,
+      "realpathSync": 0.22,
+      "readdirSync": 0.1,
+      "readFileSync": 0.09,
+      "statSync": 0.03,
+      "lstatSync": 0.01,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02,
+      "rmSync": 0.4
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.kiro/tools/aidlc-bunfig.toml --no-env-file <project>/.kiro/hooks/aidlc-continue-workflow.ts",
+       "ms": 110.6
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PreToolUse Bash: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 6170,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "guard-tool-call"
+     ],
+     "wall_ms": 133,
+     "count": {
+      "existsSync": 95,
+      "lstatSync": 40,
+      "mkdirSync": 10,
+      "writeFileSync": 4,
+      "readFileSync": 55,
+      "readdirSync": 5,
+      "realpathSync": 12,
+      "rmSync": 3,
+      "openSync": 7,
+      "writeSync": 3,
+      "closeSync": 6,
+      "statSync": 2,
+      "readSync": 6
+     },
+     "ms": {
+      "existsSync": 0.32,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.13,
+      "writeFileSync": 0.12,
+      "readFileSync": 0.57,
+      "readdirSync": 0.06,
+      "realpathSync": 0.15,
+      "rmSync": 2.48,
+      "openSync": 0.69,
+      "writeSync": 0.12,
+      "closeSync": 0.09,
+      "statSync": 0.01,
+      "readSync": 0.08
+     },
+     "read_bytes": 123343,
+     "distinct_files_read": 10,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       15
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       5
+      ],
+      [
+       "/tmp/aidlc-copilot-subagents-5cb2b4dc1020c9c5.json.lock/owner.json",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PostToolUse Bash: post-tool",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 6259,
+     "ppid": 6235,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 87,
+     "count": {
+      "existsSync": 16,
+      "realpathSync": 3,
+      "statSync": 3,
+      "readFileSync": 4,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.14,
+      "realpathSync": 0.07,
+      "statSync": 0.04,
+      "readFileSync": 0.15,
+      "lstatSync": 0.01,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.02,
+      "readdirSync": 0.02
+     },
+     "read_bytes": 9636,
+     "distinct_files_read": 1,
+     "repeated_reads": [
+      [
+       "<project>/.aidlc/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6235,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "post-tool"
+     ],
+     "wall_ms": 166,
+     "count": {
+      "existsSync": 7,
+      "lstatSync": 5,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "readFileSync": 4,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 0.07,
+      "lstatSync": 0.02,
+      "mkdirSync": 0.06,
+      "writeFileSync": 0.08,
+      "readFileSync": 0.12,
+      "readdirSync": 0.03,
+      "realpathSync": 0.02,
+      "rmSync": 0.37
+     },
+     "read_bytes": 86,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.aidlc/tools/aidlc-bunfig.toml --no-env-file <project>/.aidlc/hooks/aidlc-rebuild-stage-graph.ts",
+       "ms": 91.81
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PreToolUse Write: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 6282,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "guard-tool-call"
+     ],
+     "wall_ms": 148,
+     "count": {
+      "existsSync": 150,
+      "lstatSync": 73,
+      "mkdirSync": 10,
+      "writeFileSync": 3,
+      "readFileSync": 77,
+      "readdirSync": 13,
+      "realpathSync": 34,
+      "rmSync": 1,
+      "openSync": 10,
+      "writeSync": 3,
+      "closeSync": 8,
+      "statSync": 7,
+      "readSync": 6,
+      "renameSync": 1
+     },
+     "ms": {
+      "existsSync": 0.62,
+      "lstatSync": 0.22,
+      "mkdirSync": 0.12,
+      "writeFileSync": 0.09,
+      "readFileSync": 0.73,
+      "readdirSync": 0.24,
+      "realpathSync": 0.35,
+      "rmSync": 0.32,
+      "openSync": 1.12,
+      "writeSync": 0.12,
+      "closeSync": 0.11,
+      "statSync": 0.02,
+      "readSync": 0.06,
+      "renameSync": 0.01
+     },
+     "read_bytes": 140698,
+     "distinct_files_read": 12,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       17
+      ],
+      [
+       "/proc/26170/stat",
+       9
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/pids/26170",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "<project>/.aidlc/tools/data/harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C <project>/src rev-parse --show-toplevel",
+       "ms": 6.35
+      },
+      {
+       "cmd": "git -C <project> rev-parse --verify -q HEAD",
+       "ms": 4.71
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PostToolUse Write: post-tool",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 6342,
+     "ppid": 6315,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-write-audit-log.ts"
+     ],
+     "wall_ms": 75,
+     "count": {
+      "existsSync": 48,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 27,
+      "readdirSync": 1,
+      "realpathSync": 4,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.23,
+      "lstatSync": 0.04,
+      "mkdirSync": 0.02,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.38,
+      "readdirSync": 0.02,
+      "realpathSync": 0.05,
+      "statSync": 0.02,
+      "openSync": 0.02,
+      "writeSync": 0.11,
+      "closeSync": 0
+     },
+     "read_bytes": 6990,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "/proc/6315/stat",
+       4
+      ],
+      [
+       "/proc/26170/stat",
+       4
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/pids/26170",
+       4
+      ],
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       4
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6315,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "post-tool"
+     ],
+     "wall_ms": 151,
+     "count": {
+      "existsSync": 7,
+      "lstatSync": 7,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "readFileSync": 3,
+      "readdirSync": 1,
+      "realpathSync": 2,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 0.07,
+      "lstatSync": 0.03,
+      "mkdirSync": 0.06,
+      "writeFileSync": 0.08,
+      "readFileSync": 0.1,
+      "readdirSync": 0.04,
+      "realpathSync": 0.03,
+      "rmSync": 0.23
+     },
+     "read_bytes": 86,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.aidlc/tools/aidlc-bunfig.toml --no-env-file <project>/.aidlc/hooks/aidlc-write-audit-log.ts",
+       "ms": 79.22
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "UserPromptSubmit: record-human-turn",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 6381,
+     "ppid": 6363,
+     "argv": [
+      "<project>/.aidlc/tools/aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "<project>/.aidlc/hooks/aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 538,
+     "count": {
+      "readFileSync": 90,
+      "readdirSync": 17,
+      "existsSync": 232,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "unlinkSync": 1,
+      "openSync": 48,
+      "renameSync": 20,
+      "closeSync": 24,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "readFileSync": 0.76,
+      "readdirSync": 0.28,
+      "existsSync": 0.51,
+      "lstatSync": 0.34,
+      "mkdirSync": 0.48,
+      "writeFileSync": 0.38,
+      "unlinkSync": 0.01,
+      "openSync": 1.01,
+      "renameSync": 0.17,
+      "closeSync": 0.04,
+      "realpathSync": 0.38,
+      "rmSync": 3.04,
+      "statSync": 0.02,
+      "readSync": 0.08,
+      "writeSync": 0.11
+     },
+     "read_bytes": 46502,
+     "distinct_files_read": 15,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       9
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       3
+      ],
+      [
+       "/tmp/.aidlc-audit-26789566.lock.reap/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-4ee92258.lock.reap/owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 6363,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "record-human-turn"
+     ],
+     "wall_ms": 627,
+     "count": {
+      "existsSync": 37,
+      "lstatSync": 24,
+      "mkdirSync": 11,
+      "writeFileSync": 9,
+      "readFileSync": 24,
+      "readdirSync": 7,
+      "realpathSync": 15,
+      "rmSync": 5,
+      "openSync": 6,
+      "renameSync": 7,
+      "closeSync": 6,
+      "readSync": 2
+     },
+     "ms": {
+      "existsSync": 0.25,
+      "lstatSync": 0.07,
+      "mkdirSync": 0.21,
+      "writeFileSync": 0.24,
+      "readFileSync": 0.21,
+      "readdirSync": 0.12,
+      "realpathSync": 0.12,
+      "rmSync": 2.26,
+      "openSync": 0.07,
+      "renameSync": 0.38,
+      "closeSync": 0.02,
+      "readSync": 0.06
+     },
+     "read_bytes": 9229,
+     "distinct_files_read": 8,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       4
+      ],
+      [
+       "/tmp/aidlc-copilot-subagents-5cb2b4dc1020c9c5.json.lock/owner.json",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       2
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.aidlc/tools/aidlc-bunfig.toml --no-env-file <project>/.aidlc/tools/aidlc.ts --internal-aidlc-record-human-tur",
+       "ms": 542.55
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 6628,
+     "ppid": 6602,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 113,
+     "count": {
+      "existsSync": 145,
+      "lstatSync": 113,
+      "mkdirSync": 27,
+      "writeFileSync": 17,
+      "readFileSync": 62,
+      "readdirSync": 18,
+      "realpathSync": 50,
+      "openSync": 20,
+      "writeSync": 2,
+      "closeSync": 20,
+      "renameSync": 19,
+      "rmSync": 9,
+      "readSync": 8,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 0.63,
+      "lstatSync": 0.3,
+      "mkdirSync": 0.42,
+      "writeFileSync": 0.44,
+      "readFileSync": 0.43,
+      "readdirSync": 0.2,
+      "realpathSync": 0.32,
+      "openSync": 0.12,
+      "writeSync": 0.11,
+      "closeSync": 0.03,
+      "renameSync": 0.43,
+      "rmSync": 2.33,
+      "readSync": 0.07,
+      "statSync": 0
+     },
+     "read_bytes": 19196,
+     "distinct_files_read": 11,
+     "repeated_reads": [
+      [
+       "<project>/aidlc/.aidlc-engine/sessions/c0b11070-0003-4000-8000-000000000001.binding.json",
+       17
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/active-intent",
+       6
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/intents.json",
+       5
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock.reap/owner.json",
+       4
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/aidlc-state.md",
+       3
+      ],
+      [
+       "<project>/aidlc/spaces/default/intents/261229-scope-run/.aidlc-engine/active-directive.lock/owner.json",
+       2
+      ],
+      [
+       "/tmp/.aidlc-audit-4ee92258.lock.reap/owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6602,
+     "ppid": 26170,
+     "argv": [
+      "<project>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "continue-workflow"
+     ],
+     "wall_ms": 192,
+     "count": {
+      "existsSync": 4,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 1,
+      "readdirSync": 1,
+      "realpathSync": 1
+     },
+     "ms": {
+      "existsSync": 0.05,
+      "lstatSync": 0.02,
+      "mkdirSync": 0.01,
+      "writeFileSync": 0.04,
+      "readFileSync": 0.01,
+      "readdirSync": 0.06,
+      "realpathSync": 0.02
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=<project>/.aidlc/tools/aidlc-bunfig.toml --no-env-file <project>/.aidlc/hooks/aidlc-continue-workflow.ts",
+       "ms": 117.4
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  }
+ ]
+}

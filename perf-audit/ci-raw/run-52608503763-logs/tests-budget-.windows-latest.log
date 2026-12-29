@@ -1,0 +1,363 @@
+﻿2026-12-29T20:35:44.5187678Z Current runner version: '2.338.2'
+2026-12-29T20:35:44.5224770Z ##[group]Runner Image Provisioner
+2026-12-29T20:35:44.5226127Z Hosted Compute Agent
+2026-12-29T20:35:44.5226669Z Version: 20261207.648
+2026-12-29T20:35:44.5227287Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T20:35:44.5227954Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T20:35:44.5228553Z Worker ID: {49618b27-8847-4cd9-a553-9f064ee5da73}
+2026-12-29T20:35:44.5229218Z Region: eastus
+2026-12-29T20:35:44.5229721Z Cloud: Azure
+2026-12-29T20:35:44.5230244Z ##[endgroup]
+2026-12-29T20:35:44.5231682Z ##[group]Operating System
+2026-12-29T20:35:44.5232295Z Microsoft Windows Server 2025
+2026-12-29T20:35:44.5232882Z 10.0.26100
+2026-12-29T20:35:44.5233428Z Datacenter
+2026-12-29T20:35:44.5233889Z ##[endgroup]
+2026-12-29T20:35:44.5234384Z ##[group]Runner Image
+2026-12-29T20:35:44.5234953Z Image: windows-2025-vs2026
+2026-12-29T20:35:44.5235502Z Version: 20261213.340.1
+2026-12-29T20:35:44.5237058Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261213.340/images/windows/Windows2025-VS2026-Readme.md
+2026-12-29T20:35:44.5238721Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261213.340
+2026-12-29T20:35:44.5239669Z ##[endgroup]
+2026-12-29T20:35:44.5240954Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T20:35:44.5243194Z Contents: read
+2026-12-29T20:35:44.5243773Z Metadata: read
+2026-12-29T20:35:44.5244675Z ##[endgroup]
+2026-12-29T20:35:44.5246849Z Secret source: Actions
+2026-12-29T20:35:44.5247750Z Cache mode: write
+2026-12-29T20:35:44.5248458Z Prepare workflow directory
+2026-12-29T20:35:44.5693742Z Prepare all required actions
+2026-12-29T20:35:44.5790712Z Getting action download info
+2026-12-29T20:35:44.8689675Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-12-29T20:35:45.0046067Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-12-29T20:35:45.1521176Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-29T20:35:45.3668520Z Complete job name: tests budget (windows-latest)
+2026-12-29T20:35:45.5173739Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-12-29T20:35:45.5175205Z with:
+2026-12-29T20:35:45.5175701Z   persist-credentials: false
+2026-12-29T20:35:45.5176350Z   repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:45.5180958Z   token: ***
+2026-12-29T20:35:45.5181353Z   ssh-strict: true
+2026-12-29T20:35:45.5181757Z   ssh-user: git
+2026-12-29T20:35:45.5182129Z   clean: true
+2026-12-29T20:35:45.5182525Z   sparse-checkout-cone-mode: true
+2026-12-29T20:35:45.5183004Z   fetch-depth: 1
+2026-12-29T20:35:45.5183392Z   fetch-tags: false
+2026-12-29T20:35:45.5183787Z   show-progress: true
+2026-12-29T20:35:45.5184177Z   lfs: false
+2026-12-29T20:35:45.5184565Z   submodules: false
+2026-12-29T20:35:45.5184971Z   set-safe-directory: true
+2026-12-29T20:35:45.5185608Z env:
+2026-12-29T20:35:45.5185966Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:45.5186395Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:45.5186884Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:45.5187389Z ##[endgroup]
+2026-12-29T20:35:45.6780737Z Syncing repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:45.6783265Z ##[group]Getting Git version info
+2026-12-29T20:35:45.6784273Z Working directory is 'D:\a\aidlc-workflows\aidlc-workflows'
+2026-12-29T20:35:45.7819430Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-29T20:35:46.1494849Z git version 2.56.1.windows.2
+2026-12-29T20:35:46.1547411Z ##[endgroup]
+2026-12-29T20:35:46.1569177Z Temporarily overriding HOME='D:\a\_temp\6ebab4c7-258c-4927-af46-56c8a978c60c' before making global git config changes
+2026-12-29T20:35:46.1571023Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:35:46.1580717Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:35:46.2271655Z Deleting the contents of 'D:\a\aidlc-workflows\aidlc-workflows'
+2026-12-29T20:35:46.2279742Z ##[group]Initializing the repository
+2026-12-29T20:35:46.2289681Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:35:46.3259767Z Initialized empty Git repository in D:/a/aidlc-workflows/aidlc-workflows/.git/
+2026-12-29T20:35:46.3302795Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:46.4020693Z ##[endgroup]
+2026-12-29T20:35:46.4022258Z ##[group]Disabling automatic garbage collection
+2026-12-29T20:35:46.4029837Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-29T20:35:46.4382853Z ##[endgroup]
+2026-12-29T20:35:46.4384681Z ##[group]Setting up auth
+2026-12-29T20:35:46.4385882Z Removing SSH command configuration
+2026-12-29T20:35:46.4395214Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:46.4760179Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:35:47.8810259Z Removing HTTP extra header
+2026-12-29T20:35:47.8821915Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:47.9199184Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:35:48.4936022Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:48.4946909Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:48.5303960Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:35:49.0835768Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-29T20:35:49.1236420Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:49.1625169Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:49.2082161Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:49.2452106Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:49.2857904Z ##[endgroup]
+2026-12-29T20:35:49.2858360Z ##[group]Fetching the repository
+2026-12-29T20:35:49.2872584Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8637ba707c3a3bfe7a25c7eff997465f70f268dc:refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:56.6877570Z From https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:56.6878849Z  * [new ref]         8637ba707c3a3bfe7a25c7eff997465f70f268dc -> origin/perf/phase0-duet-audit
+2026-12-29T20:35:56.6934252Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/perf/phase0-duet-audit
+2026-12-29T20:35:56.7395769Z   origin/perf/phase0-duet-audit
+2026-12-29T20:35:56.7437741Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:56.7812169Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:56.7844031Z ##[endgroup]
+2026-12-29T20:35:56.7844635Z ##[group]Determining the checkout info
+2026-12-29T20:35:56.7847100Z ##[endgroup]
+2026-12-29T20:35:56.7857038Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-29T20:35:56.8372748Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-29T20:35:56.8727919Z ##[group]Checking out the ref
+2026-12-29T20:35:56.8742048Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B perf/phase0-duet-audit refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.9310796Z Updating files:  94% (2476/2615)
+2026-12-29T20:35:57.9416915Z Updating files:  95% (2485/2615)
+2026-12-29T20:35:57.9523381Z Updating files:  96% (2511/2615)
+2026-12-29T20:35:57.9629338Z Updating files:  97% (2537/2615)
+2026-12-29T20:35:57.9720206Z Updating files:  98% (2563/2615)
+2026-12-29T20:35:57.9834456Z Updating files:  99% (2589/2615)
+2026-12-29T20:35:57.9835286Z Updating files: 100% (2615/2615)
+2026-12-29T20:35:57.9835694Z Updating files: 100% (2615/2615), done.
+2026-12-29T20:35:58.0471041Z Switched to a new branch 'perf/phase0-duet-audit'
+2026-12-29T20:35:58.0537155Z branch 'perf/phase0-duet-audit' set up to track 'origin/perf/phase0-duet-audit'.
+2026-12-29T20:35:58.0608045Z ##[endgroup]
+2026-12-29T20:35:58.1095581Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-29T20:35:58.1437113Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:58.1478842Z ##[group]Removing auth
+2026-12-29T20:35:58.1479245Z Removing SSH command configuration
+2026-12-29T20:35:58.1493224Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:58.1873622Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:35:58.7340470Z Removing HTTP extra header
+2026-12-29T20:35:58.7348900Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:58.7724710Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:35:59.3644140Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:59.3652519Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:59.3979106Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:59.3980031Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:59.3980795Z includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:59.3982076Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:59.4018585Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:59.4408434Z D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.4456658Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.4847830Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:59.5180931Z D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.5220969Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.5592135Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:59.5919577Z /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.5960922Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.6336617Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:59.6671838Z /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.6716788Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:35:59.7107089Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:36:00.2385336Z Removing credentials config 'D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config'
+2026-12-29T20:36:00.2398331Z ##[endgroup]
+2026-12-29T20:36:00.2870468Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-12-29T20:36:00.2870927Z with:
+2026-12-29T20:36:00.2871113Z   bun-version: 1.4.4
+2026-12-29T20:36:00.2871317Z   no-cache: false
+2026-12-29T20:36:00.2874052Z   token: ***
+2026-12-29T20:36:00.2874228Z env:
+2026-12-29T20:36:00.2874385Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:00.2874603Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:00.2874832Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:00.2875037Z ##[endgroup]
+2026-12-29T20:36:00.7360070Z Downloading a new version of Bun: https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-windows-x64.zip
+2026-12-29T20:36:01.4101604Z [command]"C:\Program Files\PowerShell\7\pwsh.exe" -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Unrestricted -Command "$ErrorActionPreference = 'Stop' ; try { Add-Type -AssemblyName System.IO.Compression.ZipFile } catch { } ; try { [System.IO.Compression.ZipFile]::ExtractToDirectory('D:\a\_temp\a5306bdf-ef49-44e6-a1c8-665cc73c29b4.zip', 'D:\a\_temp\403499a4-01f6-4a08-8a95-e1e4d734f97e', $true) } catch { if (($_.Exception.GetType().FullName -eq 'System.Management.Automation.MethodException') -or ($_.Exception.GetType().FullName -eq 'System.Management.Automation.RuntimeException') ){ Expand-Archive -LiteralPath 'D:\a\_temp\a5306bdf-ef49-44e6-a1c8-665cc73c29b4.zip' -DestinationPath 'D:\a\_temp\403499a4-01f6-4a08-8a95-e1e4d734f97e' -Force } else { throw $_ } } ;"
+2026-12-29T20:36:02.2956107Z [command]C:\Users\runneradmin\.bun\bin\bun.exe --revision
+2026-12-29T20:36:02.9417049Z 1.4.4+38afee6c8
+2026-12-29T20:36:02.9785470Z ##[group]Run bun install --frozen-lockfile
+2026-12-29T20:36:02.9785942Z [36;1mbun install --frozen-lockfile[0m
+2026-12-29T20:36:02.9812696Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:02.9813091Z env:
+2026-12-29T20:36:02.9813264Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:02.9813475Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:02.9813705Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:02.9813907Z ##[endgroup]
+2026-12-29T20:36:03.1657104Z bun install v1.4.4 (38afee6c8)
+2026-12-29T20:36:11.0201529Z 
+2026-12-29T20:36:11.0202104Z + @anthropic-ai/claude-agent-sdk@0.3.158
+2026-12-29T20:36:11.0204144Z + @biomejs/biome@2.4.16
+2026-12-29T20:36:11.0204485Z + @xterm/headless@6.0.0
+2026-12-29T20:36:11.0204802Z + bun-types@1.3.14
+2026-12-29T20:36:11.0205413Z + eslint@10.11.0
+2026-12-29T20:36:11.0205684Z + smol-toml@1.9.1
+2026-12-29T20:36:11.0205952Z + typescript@6.0.3
+2026-12-29T20:36:11.0206122Z 
+2026-12-29T20:36:11.0206338Z 177 packages installed [7.86s]
+2026-12-29T20:36:11.0504036Z ##[group]Run bun scripts/package.ts
+2026-12-29T20:36:11.0504401Z [36;1mbun scripts/package.ts[0m
+2026-12-29T20:36:11.0521067Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:11.0521454Z env:
+2026-12-29T20:36:11.0521640Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:11.0521849Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:11.0522078Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:11.0522282Z ##[endgroup]
+2026-12-29T20:36:12.5925022Z [claude] regenerated dist/claude/.claude
+2026-12-29T20:36:13.9785430Z [claude] regenerated dist-release/claude/.claude
+2026-12-29T20:36:14.7898268Z [codex] regenerated dist/codex/.codex
+2026-12-29T20:36:16.1803111Z [codex] regenerated dist-release/codex/.codex
+2026-12-29T20:36:16.9800570Z [copilot] regenerated dist/copilot/.aidlc
+2026-12-29T20:36:18.3316450Z [copilot] regenerated dist-release/copilot/.aidlc
+2026-12-29T20:36:19.2337194Z [cursor] regenerated dist/cursor/.cursor
+2026-12-29T20:36:20.6263475Z [cursor] regenerated dist-release/cursor/.cursor
+2026-12-29T20:36:21.5259648Z [kiro] regenerated dist/kiro/.kiro
+2026-12-29T20:36:22.9064396Z [kiro] regenerated dist-release/kiro/.kiro
+2026-12-29T20:36:23.7934664Z [kiro-ide] regenerated dist/kiro-ide/.kiro
+2026-12-29T20:36:26.2214819Z [kiro-ide] regenerated dist-release/kiro-ide/.kiro
+2026-12-29T20:36:27.1188046Z [opencode] regenerated dist/opencode/.aidlc
+2026-12-29T20:36:28.4836299Z [opencode] regenerated dist-release/opencode/.aidlc
+2026-12-29T20:36:28.5195001Z [plugin:test-pro] emitted dist/plugins/test-pro/claude/
+2026-12-29T20:36:28.5470246Z [plugin:test-pro] emitted dist/plugins/test-pro/codex/
+2026-12-29T20:36:28.5763675Z [plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+2026-12-29T20:36:28.6055415Z [plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+2026-12-29T20:36:28.6379789Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+2026-12-29T20:36:28.6665568Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+2026-12-29T20:36:28.6931768Z [plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+2026-12-29T20:36:28.6950127Z [plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+2026-12-29T20:36:28.6951140Z [plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+2026-12-29T20:36:28.6951948Z [plugins] emitted dist/plugins/.plugin/marketplace.json
+2026-12-29T20:36:28.6952664Z [plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+2026-12-29T20:36:28.7693040Z ##[group]Run mkdir -p "$RUNNER_TEMP/perf"
+2026-12-29T20:36:28.7693459Z [36;1mmkdir -p "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:36:28.7693749Z [36;1mset -o pipefail[0m
+2026-12-29T20:36:28.7694441Z [36;1mbash tests/run-tests.sh --verbose -P 2 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"[0m
+2026-12-29T20:36:28.7711388Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:28.7711778Z env:
+2026-12-29T20:36:28.7711956Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:28.7712171Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:28.7712407Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:28.7712640Z   AIDLC_TEST_PACKAGE_READY: 1
+2026-12-29T20:36:28.7712880Z   FILTER: t-copilot-directive-budget
+2026-12-29T20:36:28.7713145Z   LEVEL: unit
+2026-12-29T20:36:28.7713326Z ##[endgroup]
+2026-12-29T20:36:28.9888869Z Verbose mode: logging to D:\a\aidlc-workflows\aidlc-workflows\tests\logs\2026-12-29T20-36-28Z-p6936
+2026-12-29T20:36:29.2104473Z AI-DLC Testing Harness
+2026-12-29T20:36:29.2104917Z ======================
+2026-12-29T20:36:29.2105561Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:36:29.2106161Z 
+2026-12-29T20:36:29.2106378Z ## Unit Tests (unit, process, and workflow contracts)
+2026-12-29T20:36:29.2262268Z 
+2026-12-29T20:36:29.2262596Z === START t-copilot-directive-budget.test.ts ===
+2026-12-29T20:41:10.5453146Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2399999,"fileDeadlineMs":1798578989220,"cleanupReserveMs":300000,"runDeadlineMs":1798579288980}
+2026-12-29T20:41:10.5454584Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:41:10.5454946Z 
+2026-12-29T20:41:10.5456344Z ##[group]tests\unit\t-copilot-directive-budget.test.ts:
+2026-12-29T20:41:10.5459197Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > Copilot declares a directive budget under VS Code's cut; no other harness declares one [0.81ms]
+2026-12-29T20:41:10.5461819Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the state fixture places every shipped stage [0.84ms]
+2026-12-29T20:41:10.5466008Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > stock memory: every stage's results fit, and an oversized stage takes one extra continue [24454.57ms]
+2026-12-29T20:41:10.5468975Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > grown memory: every stage steers in parts that each fit, then reaches its run-stage [38401.51ms]
+2026-12-29T20:41:10.5471287Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a notice rides on every part and each part, cut as full as the budget allows, still fits [3161.16ms]
+2026-12-29T20:41:10.5474983Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > asking again after the rules part, as a new chat or /aidlc --resume does, gets the rules again [3360.57ms]
+2026-12-29T20:41:10.5477286Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the first stage with a long knowledge roster sends the conductor persona ahead of its run-stage [1772.68ms]
+2026-12-29T20:41:10.5479346Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a step that still cannot fit is an error the person can act on, not a failed command [1575.40ms]
+2026-12-29T20:41:10.5481222Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a project's harness.json cannot put its own words in the size error [1052.99ms]
+2026-12-29T20:41:10.5483187Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the size message names the host's limit only when a harness declares one [99.58ms]
+2026-12-29T20:41:10.5487124Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the size message gives advice that fits what made the step long [0.61ms]
+2026-12-29T20:41:10.5489651Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > when the persona goes ahead, rules that now fit ride with the run-stage [2213.34ms]
+2026-12-29T20:41:10.5491752Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the stage and scope runners follow the rules parts to the run-stage [2922.23ms]
+2026-12-29T20:41:10.5493841Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > with Claude installed beside Copilot, every engine keeps Copilot's smaller limit [3247.00ms]
+2026-12-29T20:41:10.5495922Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > functional-design steers on Copilot, and a step that steers on Copilot stays one message on Claude [1185.91ms]
+2026-12-29T20:41:10.5497989Z (pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > Reverse Engineering for 60 registered repos fits, with whole per-repo link chains in order [1649.43ms]
+2026-12-29T20:41:10.5500482Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > the updated native engine keeps every stage within the budget of the project's older harness.json [38524.17ms]
+2026-12-29T20:41:10.5504097Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a budget already in the project's harness.json wins over the release's [1863.69ms]
+2026-12-29T20:41:10.5505916Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a larger budget in the project's harness.json cannot raise the release's [2777.03ms]
+2026-12-29T20:41:10.5507319Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a limit that changes between two rules parts starts the rules over, so none are skipped or repeated [8759.58ms]
+2026-12-29T20:41:10.5508906Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > without a readable runtime copy of the project's harness, the engine keeps its old limit [3254.48ms]
+2026-12-29T20:41:10.5510550Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > with Claude installed beside Copilot, the native engine takes Copilot's limit from its release copy [3253.57ms]
+2026-12-29T20:41:10.5511922Z (pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a Bun engine reads its own tree, so the project's older harness.json needs nothing more [23945.81ms]
+2026-12-29T20:41:10.5513333Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > approved once, the plan is built after its rules parts and is not asked about again (light memory) [15311.36ms]
+2026-12-29T20:41:10.5514854Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > approved once, the plan is built after its rules parts and is not asked about again (grown memory) [24973.72ms]
+2026-12-29T20:41:10.5516326Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with the rules as shipped, the approved build arrives in one message that holds every rule once [5286.90ms]
+2026-12-29T20:41:10.5517799Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, the build is handed over after the rules part with its record, so it can start [5932.79ms]
+2026-12-29T20:41:10.5520141Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, a handover whose record could not be written is finished by the next `next` (light memory) [8296.74ms]
+2026-12-29T20:41:10.5521822Z (pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, a handover whose record could not be written is finished by the next `next` (grown memory) [12707.84ms]
+2026-12-29T20:41:10.5523328Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy off) [3064.91ms]
+2026-12-29T20:41:10.5524825Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy relaxed) [2998.92ms]
+2026-12-29T20:41:10.5526420Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy strict) [3043.52ms]
+2026-12-29T20:41:10.5527913Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > after Inception, a grown lead persona: the agent's step lists the persona and fits, and the Unit starts [2351.34ms]
+2026-12-29T20:41:10.5529872Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > after Inception, 130 knowledge files for the lead: the agent's step lists the persona and fits, and the Unit starts [2714.77ms]
+2026-12-29T20:41:10.5531437Z (pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > on Claude, a lead persona grown past the common limit still starts its Unit [2429.59ms]
+2026-12-29T20:41:10.5532738Z (pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > the workflow's opening stage lists both Units in its wave, and every part fits [1524.34ms]
+2026-12-29T20:41:10.5534072Z (pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > a wave step too long for even one Unit is the size error that says what to change [982.52ms]
+2026-12-29T20:41:10.5535401Z (pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > a Unit's questions picked up with the person's kept replies still go out before its wave [3999.73ms]
+2026-12-29T20:41:10.5536156Z 
+2026-12-29T20:41:10.5536499Z ##[endgroup]
+2026-12-29T20:41:10.5536619Z 
+2026-12-29T20:41:10.5536735Z  38 pass
+2026-12-29T20:41:10.5536965Z  0 fail
+2026-12-29T20:41:10.5537196Z  2091 expect() calls
+2026-12-29T20:41:10.5537472Z Ran 38 tests across 1 file. [281.11s]
+2026-12-29T20:41:10.5537833Z --- PASS: t-copilot-directive-budget.test.ts ---
+2026-12-29T20:41:10.5538261Z === DONE t-copilot-directive-budget.test.ts (PASS) ===
+2026-12-29T20:41:10.5538550Z 
+2026-12-29T20:41:10.5538641Z ==============================
+2026-12-29T20:41:10.5538906Z SUMMARY
+2026-12-29T20:41:10.5539161Z ==============================
+2026-12-29T20:41:10.5539585Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:41:10.5540033Z Test files: 1
+2026-12-29T20:41:10.5540267Z Failed files: 0
+2026-12-29T20:41:10.5540510Z Total assertions: 38
+2026-12-29T20:41:10.5540767Z Failed assertions: 0
+2026-12-29T20:41:10.5541012Z Coverage: COMPLETE
+2026-12-29T20:41:10.5541261Z Executed test cases: 38
+2026-12-29T20:41:10.5541525Z Skipped test cases: 0
+2026-12-29T20:41:10.5541773Z Skipped files: 0
+2026-12-29T20:41:10.5609012Z Log directory: logs/2026-12-29T20-36-28Z-p6936
+2026-12-29T20:41:10.5610630Z ==============================
+2026-12-29T20:41:10.5611176Z RESULT: PASS
+2026-12-29T20:41:10.5875837Z ##[group]Run bun scripts/ci-sanitize-logs.ts || true
+2026-12-29T20:41:10.5876375Z [36;1mbun scripts/ci-sanitize-logs.ts || true[0m
+2026-12-29T20:41:10.5876858Z [36;1mcp -R tests/logs "$RUNNER_TEMP/perf/logs" 2>/dev/null || true[0m
+2026-12-29T20:41:10.5893691Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:41:10.5894166Z env:
+2026-12-29T20:41:10.5894412Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:41:10.5894736Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:41:10.5895042Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:41:10.5895312Z ##[endgroup]
+2026-12-29T20:41:10.6588854Z Usage: bun scripts/ci-sanitize-logs.ts <directory>
+2026-12-29T20:41:10.7261676Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-29T20:41:10.7262248Z with:
+2026-12-29T20:41:10.7262533Z   name: perf-tests-windows-latest-budget
+2026-12-29T20:41:10.7262905Z   path: D:\a\_temp/perf
+2026-12-29T20:41:10.7263180Z   retention-days: 30
+2026-12-29T20:41:10.7263454Z   if-no-files-found: warn
+2026-12-29T20:41:10.7263705Z   compression-level: 6
+2026-12-29T20:41:10.7263967Z   overwrite: false
+2026-12-29T20:41:10.7264216Z   include-hidden-files: false
+2026-12-29T20:41:10.7264485Z   archive: true
+2026-12-29T20:41:10.7264664Z env:
+2026-12-29T20:41:10.7264874Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:41:10.7265136Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:41:10.7265429Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:41:10.7265710Z ##[endgroup]
+2026-12-29T20:41:10.9283217Z With the provided path, there will be 9 files uploaded
+2026-12-29T20:41:10.9289300Z Artifact name is valid!
+2026-12-29T20:41:10.9290882Z Root directory input is valid!
+2026-12-29T20:41:11.1207860Z Uploading artifact: perf-tests-windows-latest-budget.zip
+2026-12-29T20:41:11.1248063Z Beginning upload of artifact content to blob storage
+2026-12-29T20:41:11.2247112Z Uploaded bytes 9950
+2026-12-29T20:41:11.2423776Z Finished uploading artifact content to blob storage!
+2026-12-29T20:41:11.2425621Z SHA256 digest of uploaded artifact is 3bf6311b8cce63620749469fe3bd9ade0ae7b0c11908b2433060dda26242e750
+2026-12-29T20:41:11.2427026Z Finalizing artifact upload
+2026-12-29T20:41:11.6161441Z Artifact perf-tests-windows-latest-budget successfully finalized. Artifact ID 18181374882
+2026-12-29T20:41:11.6163258Z Artifact perf-tests-windows-latest-budget has been successfully uploaded! Final size is 9950 bytes. Artifact ID is 18181374882
+2026-12-29T20:41:11.6172654Z Artifact download URL: https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52608503763/artifacts/18181374882
+2026-12-29T20:41:11.6517408Z Post job cleanup.
+2026-12-29T20:41:11.9915711Z [command]"C:\Program Files\Git\usr\bin\tar.exe" --posix -cf cache.tzst --exclude cache.tzst -P -C D:/a/aidlc-workflows/aidlc-workflows --files-from manifest.txt --force-local --use-compress-program "zstd -T0"
+2026-12-29T20:41:12.7458414Z Failed to save: Unable to reserve cache with key bun-VBkI/L2U9fmAfJpW9o/+NuykrVo=, another job may be creating this cache.
+2026-12-29T20:41:12.7821278Z Post job cleanup.
+2026-12-29T20:41:12.9829364Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-29T20:41:13.0158042Z git version 2.56.1.windows.2
+2026-12-29T20:41:13.0231423Z Temporarily overriding HOME='D:\a\_temp\06c402c1-140e-4d48-bc2d-83417654846e' before making global git config changes
+2026-12-29T20:41:13.0232624Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:41:13.0242891Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:41:13.0603879Z Removing SSH command configuration
+2026-12-29T20:41:13.0616045Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:41:13.0991099Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:41:13.6942145Z Removing HTTP extra header
+2026-12-29T20:41:13.6952939Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:41:13.7328693Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:41:14.3037973Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:41:14.3049967Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:41:14.3370418Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:41:14.3371688Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:41:14.3415071Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:41:14.3733954Z D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:41:14.3777016Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:41:14.4143589Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:41:14.4463222Z D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:41:14.4506878Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config
+2026-12-29T20:41:14.4875175Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:41:15.0368801Z Removing credentials config 'D:\a\_temp\git-credentials-f19f447d-432b-4911-bf43-812655ad4462.config'
+2026-12-29T20:41:15.0568707Z Cleaning up orphan processes

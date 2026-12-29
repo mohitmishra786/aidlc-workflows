@@ -76,6 +76,9 @@ jobs:
           bun perf-audit/bench/bench-binary-variants.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
           bun perf-audit/bench/prototype-native-embedded.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
           bun perf-audit/bench/prototype-kiro-inprocess.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
+          bun perf-audit/bench/prototype-prompt-sleep.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
+          bun perf-audit/bench/probe-silent-guard-failure.ts --out "$RUNNER_TEMP/perf" >/dev/null || status=1
+          bun perf-audit/bench/audit-io.ts --out "$RUNNER_TEMP/perf" >/dev/null || status=1
           bun perf-audit/bench/probe-transpiler-cache.ts --n 15 --native "$native" --out "$RUNNER_TEMP/perf" || status=1
           exit $status
       - name: Release gates on the variant binaries
@@ -83,6 +86,14 @@ jobs:
         run: |
           bun perf-audit/bench/verify-binary-variant.ts --variant splitting --out "$RUNNER_TEMP/perf"
           bun perf-audit/bench/verify-binary-variant.ts --variant bytecode --out "$RUNNER_TEMP/perf"
+      - name: Print the raw results
+        if: always()
+        # The job log then carries every result file, for a reader who cannot reach the artifact store.
+        run: |
+          cd "$RUNNER_TEMP/perf"
+          find . -type f \( -name '*.json' -o -name '*.md' -o -name '*.txt' -o -name '*.tsv' \) -size -400k | sort | while read -r f; do
+            echo "@@FILE $f"; cat "$f"; echo; echo "@@END $f"
+          done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
@@ -102,7 +113,8 @@ jobs:
         suite:
           - { name: hosts, level: integration, filter: "t-scope-host-(kiro|kiro-ide|copilot)\\.test" }
           - { name: budget, level: unit, filter: "t-copilot-directive-budget" }
-          - { name: guards, level: integration, filter: "t-guard-matrix-(classic|composed|no-change|hand-edit|plugin|pull|revert|unclaimed-edit)\\.test" }
+          - { name: guards-a, level: integration, filter: "t-guard-matrix-(classic|composed|no-change|hand-edit)\\.test" }
+          - { name: guards-b, level: integration, filter: "t-guard-matrix-(plugin|pull|revert|unclaimed-edit)\\.test" }
           - { name: scopes, level: integration, filter: "t-scope-run-(express|bugfix|poc)\\.test" }
     defaults:
       run:
@@ -124,12 +136,20 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/perf"
           set -o pipefail
-          bash tests/run-tests.sh --verbose -P 2 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"
+          bash tests/run-tests.sh --verbose -P 3 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"
       - name: Keep the per-test logs
         if: always()
         run: |
           bun scripts/ci-sanitize-logs.ts || true
           cp -R tests/logs "$RUNNER_TEMP/perf/logs" 2>/dev/null || true
+      - name: Print the raw results
+        if: always()
+        # The job log then carries every result file, for a reader who cannot reach the artifact store.
+        run: |
+          cd "$RUNNER_TEMP/perf"
+          find . -type f \( -name '*.json' -o -name '*.md' -o -name '*.txt' -o -name '*.tsv' \) -size -400k | sort | while read -r f; do
+            echo "@@FILE $f"; cat "$f"; echo; echo "@@END $f"
+          done
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:

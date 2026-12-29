@@ -1,0 +1,62 @@
+{
+ "bun": "1.4.5",
+ "platform": "linux",
+ "arch": "x64",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "bun_options": null,
+ "date": "2026-12-29T20:44:39.992Z",
+ "rows": [
+  {
+   "host": "claude",
+   "hook": "hook record-human-turn",
+   "n": 15,
+   "shipped_p50": 574.3,
+   "shipped_p95": 585.2,
+   "prototype_p50": 165.4,
+   "prototype_p95": 196.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro",
+   "hook": "adapter kiro verb-intercept",
+   "n": 15,
+   "shipped_p50": 641.5,
+   "shipped_p95": 651.9,
+   "prototype_p50": 227.5,
+   "prototype_p95": 251.6,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro-ide",
+   "hook": "adapter kiro-ide person-message",
+   "n": 15,
+   "shipped_p50": 661.1,
+   "shipped_p95": 686.1,
+   "prototype_p50": 251.1,
+   "prototype_p95": 285.1,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "copilot",
+   "hook": "adapter copilot record-human-turn",
+   "n": 15,
+   "shipped_p50": 660.4,
+   "shipped_p95": 701.9,
+   "prototype_p50": 257.8,
+   "prototype_p95": 284.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  }
+ ]
+}

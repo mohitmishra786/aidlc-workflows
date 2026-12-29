@@ -1,0 +1,499 @@
+﻿2026-12-29T20:36:00.7419444Z Current runner version: '2.338.2'
+2026-12-29T20:36:00.7435783Z ##[group]Runner Image Provisioner
+2026-12-29T20:36:00.7436459Z Hosted Compute Agent
+2026-12-29T20:36:00.7436892Z Version: 20261207.648
+2026-12-29T20:36:00.7437369Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T20:36:00.7437876Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T20:36:00.7438343Z Worker ID: {c53c1cbb-c14a-46be-afcf-63b126255543}
+2026-12-29T20:36:00.7438870Z Region: us-west-2
+2026-12-29T20:36:00.7439251Z Cloud: AWS
+2026-12-29T20:36:00.7439621Z ##[endgroup]
+2026-12-29T20:36:00.7440506Z ##[group]Operating System
+2026-12-29T20:36:00.7440926Z Ubuntu
+2026-12-29T20:36:00.7441506Z 26.04.1
+2026-12-29T20:36:00.7441884Z LTS
+2026-12-29T20:36:00.7442629Z ##[endgroup]
+2026-12-29T20:36:00.7443039Z ##[group]Runner Image
+2026-12-29T20:36:00.7443457Z Image: ubuntu-26.04
+2026-12-29T20:36:00.7443867Z Version: 20261214.36.1
+2026-12-29T20:36:00.7444826Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-29T20:36:00.7445945Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-29T20:36:00.7446617Z ##[endgroup]
+2026-12-29T20:36:00.7447408Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T20:36:00.7448982Z Contents: read
+2026-12-29T20:36:00.7449413Z Metadata: read
+2026-12-29T20:36:00.7449800Z ##[endgroup]
+2026-12-29T20:36:00.7451423Z Secret source: Actions
+2026-12-29T20:36:00.7452096Z Cache mode: write
+2026-12-29T20:36:00.7452864Z Prepare workflow directory
+2026-12-29T20:36:00.7725772Z Prepare all required actions
+2026-12-29T20:36:00.7775948Z Getting action download info
+2026-12-29T20:36:01.1971268Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-12-29T20:36:02.6343591Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-12-29T20:36:02.9355142Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-29T20:36:03.2673842Z Complete job name: tests guards (ubuntu-latest)
+2026-12-29T20:36:03.3244558Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-12-29T20:36:03.3245139Z with:
+2026-12-29T20:36:03.3245408Z   persist-credentials: false
+2026-12-29T20:36:03.3245739Z   repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:36:03.3247736Z   token: ***
+2026-12-29T20:36:03.3247984Z   ssh-strict: true
+2026-12-29T20:36:03.3248262Z   ssh-user: git
+2026-12-29T20:36:03.3248501Z   clean: true
+2026-12-29T20:36:03.3248781Z   sparse-checkout-cone-mode: true
+2026-12-29T20:36:03.3249073Z   fetch-depth: 1
+2026-12-29T20:36:03.3249313Z   fetch-tags: false
+2026-12-29T20:36:03.3249613Z   show-progress: true
+2026-12-29T20:36:03.3249873Z   lfs: false
+2026-12-29T20:36:03.3250114Z   submodules: false
+2026-12-29T20:36:03.3250414Z   set-safe-directory: true
+2026-12-29T20:36:03.3250779Z env:
+2026-12-29T20:36:03.3251053Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:03.3251317Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:03.3251605Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:03.3251951Z ##[endgroup]
+2026-12-29T20:36:03.3977265Z Syncing repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:36:03.3978515Z ##[group]Getting Git version info
+2026-12-29T20:36:03.3978936Z Working directory is '/home/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:36:03.3979593Z [command]/usr/bin/git version
+2026-12-29T20:36:03.3979877Z git version 2.56.1
+2026-12-29T20:36:03.3980832Z ##[endgroup]
+2026-12-29T20:36:03.3984304Z Temporarily overriding HOME='/home/runner/work/_temp/93b2bab8-fcfc-4b12-b27e-82a29c90abbd' before making global git config changes
+2026-12-29T20:36:03.3985005Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:36:03.3986261Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:36:03.4051020Z Deleting the contents of '/home/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:36:03.4053889Z ##[group]Initializing the repository
+2026-12-29T20:36:03.4056771Z [command]/usr/bin/git init /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:36:03.4983399Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-29T20:36:03.4984309Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-29T20:36:03.4984775Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-29T20:36:03.4985175Z hint: call:
+2026-12-29T20:36:03.4985430Z hint:
+2026-12-29T20:36:03.4985772Z hint: 	git config --global init.defaultBranch <name>
+2026-12-29T20:36:03.4986125Z hint:
+2026-12-29T20:36:03.4986440Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-29T20:36:03.4986905Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-29T20:36:03.4987311Z hint:
+2026-12-29T20:36:03.4987583Z hint: 	git branch -m <name>
+2026-12-29T20:36:03.4987875Z hint:
+2026-12-29T20:36:03.4988223Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-29T20:36:03.5001255Z Initialized empty Git repository in /home/runner/work/aidlc-workflows/aidlc-workflows/.git/
+2026-12-29T20:36:03.5009935Z [command]/usr/bin/git remote add origin https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:36:03.5064220Z ##[endgroup]
+2026-12-29T20:36:03.5064853Z ##[group]Disabling automatic garbage collection
+2026-12-29T20:36:03.5067128Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-29T20:36:03.5087166Z ##[endgroup]
+2026-12-29T20:36:03.5087828Z ##[group]Setting up auth
+2026-12-29T20:36:03.5088265Z Removing SSH command configuration
+2026-12-29T20:36:03.5092380Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:36:03.5113406Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:36:03.8858999Z Removing HTTP extra header
+2026-12-29T20:36:03.8860057Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:36:03.8883538Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:36:03.9055842Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:36:03.9059982Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:36:03.9080711Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:36:03.9257026Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-29T20:36:03.9281211Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:03.9300326Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:03.9323479Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:03.9344389Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:03.9361036Z ##[endgroup]
+2026-12-29T20:36:03.9361831Z ##[group]Fetching the repository
+2026-12-29T20:36:03.9366826Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8637ba707c3a3bfe7a25c7eff997465f70f268dc:refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.2045812Z From https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:36:08.2046660Z  * [new ref]         8637ba707c3a3bfe7a25c7eff997465f70f268dc -> origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.2059414Z [command]/usr/bin/git branch --list --remote origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.2073934Z   origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.2079049Z [command]/usr/bin/git rev-parse refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.2095379Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:36:08.2097943Z ##[endgroup]
+2026-12-29T20:36:08.2098582Z ##[group]Determining the checkout info
+2026-12-29T20:36:08.2099237Z ##[endgroup]
+2026-12-29T20:36:08.2101796Z [command]/usr/bin/git sparse-checkout disable
+2026-12-29T20:36:08.2144558Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-29T20:36:08.2163892Z ##[group]Checking out the ref
+2026-12-29T20:36:08.2166893Z [command]/usr/bin/git checkout --progress --force -B perf/phase0-duet-audit refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:36:08.4986751Z Switched to a new branch 'perf/phase0-duet-audit'
+2026-12-29T20:36:08.4993597Z branch 'perf/phase0-duet-audit' set up to track 'origin/perf/phase0-duet-audit'.
+2026-12-29T20:36:08.5006361Z ##[endgroup]
+2026-12-29T20:36:08.5073182Z [command]/usr/bin/git log -1 --format=%H
+2026-12-29T20:36:08.5073663Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:36:08.5083869Z ##[group]Removing auth
+2026-12-29T20:36:08.5084806Z Removing SSH command configuration
+2026-12-29T20:36:08.5085552Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:36:08.5100402Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:36:08.5284565Z Removing HTTP extra header
+2026-12-29T20:36:08.5285281Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:36:08.5306329Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:36:08.5482710Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:36:08.5483372Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:36:08.5499591Z includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:36:08.5503641Z includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:36:08.5504732Z includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:36:08.5505281Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:36:08.5506812Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:36:08.5520045Z /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5527731Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git.path /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5552545Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:36:08.5562450Z /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5567567Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5589336Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:36:08.5608788Z /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5614892Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5635124Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:36:08.5648716Z /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5654687Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config
+2026-12-29T20:36:08.5675569Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:36:08.5843418Z Removing credentials config '/home/runner/work/_temp/git-credentials-1722d5d1-022a-499e-b716-049623838fe5.config'
+2026-12-29T20:36:08.5848558Z ##[endgroup]
+2026-12-29T20:36:08.6015951Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-12-29T20:36:08.6016282Z with:
+2026-12-29T20:36:08.6016495Z   bun-version: 1.4.4
+2026-12-29T20:36:08.6016706Z   no-cache: false
+2026-12-29T20:36:08.6018600Z   token: ***
+2026-12-29T20:36:08.6018820Z env:
+2026-12-29T20:36:08.6019016Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:08.6019254Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:08.6019502Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:08.6019716Z ##[endgroup]
+2026-12-29T20:36:09.0001259Z Cache hit for: bun-vyrKTwhw5PEh6pGRz1Zgyle11uQ=
+2026-12-29T20:36:11.0033504Z Received 0 of 50544724 (0.0%), 0.0 MBs/sec
+2026-12-29T20:36:11.9248140Z Received 50544724 of 50544724 (100.0%), 25.1 MBs/sec
+2026-12-29T20:36:11.9249414Z Cache Size: ~48 MB (50544724 B)
+2026-12-29T20:36:11.9360280Z [command]/usr/bin/tar -xf /home/runner/work/_temp/6c704eef-20bf-4ba1-891a-5b4edf2343e8/cache.tzst -P -C /home/runner/work/aidlc-workflows/aidlc-workflows --use-compress-program unzstd
+2026-12-29T20:36:12.0509289Z Cache restored successfully
+2026-12-29T20:36:12.0531385Z [command]/home/runner/.bun/bin/bun --revision
+2026-12-29T20:36:12.0558651Z 1.4.4+38afee6c8
+2026-12-29T20:36:12.0562896Z Using a cached version of Bun: 1.4.4+38afee6c8
+2026-12-29T20:36:12.0649007Z ##[group]Run bun install --frozen-lockfile
+2026-12-29T20:36:12.0649375Z [36;1mbun install --frozen-lockfile[0m
+2026-12-29T20:36:12.6036694Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:12.6037282Z env:
+2026-12-29T20:36:12.6037524Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:12.6037768Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:12.6038162Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:12.6038476Z ##[endgroup]
+2026-12-29T20:36:12.6127310Z bun install v1.4.4 (38afee6c8)
+2026-12-29T20:36:13.5803099Z 
+2026-12-29T20:36:13.5804006Z + @anthropic-ai/claude-agent-sdk@0.3.158
+2026-12-29T20:36:13.5804507Z + @biomejs/biome@2.4.16
+2026-12-29T20:36:13.5804793Z + @xterm/headless@6.0.0
+2026-12-29T20:36:13.5805015Z + bun-types@1.3.14
+2026-12-29T20:36:13.5805266Z + eslint@10.11.0
+2026-12-29T20:36:13.5805503Z + smol-toml@1.9.1
+2026-12-29T20:36:13.5805754Z + typescript@6.0.3
+2026-12-29T20:36:13.5805868Z 
+2026-12-29T20:36:13.5806127Z 179 packages installed [965.00ms]
+2026-12-29T20:36:13.5840466Z ##[group]Run bun scripts/package.ts
+2026-12-29T20:36:13.5840806Z [36;1mbun scripts/package.ts[0m
+2026-12-29T20:36:13.5872877Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:13.5873188Z env:
+2026-12-29T20:36:13.5873488Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:13.5873727Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:13.5874047Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:13.5874407Z ##[endgroup]
+2026-12-29T20:36:14.2637816Z [claude] regenerated dist/claude/.claude
+2026-12-29T20:36:15.0096457Z [claude] regenerated dist-release/claude/.claude
+2026-12-29T20:36:15.3753691Z [codex] regenerated dist/codex/.codex
+2026-12-29T20:36:16.0518937Z [codex] regenerated dist-release/codex/.codex
+2026-12-29T20:36:16.4033901Z [copilot] regenerated dist/copilot/.aidlc
+2026-12-29T20:36:17.0822437Z [copilot] regenerated dist-release/copilot/.aidlc
+2026-12-29T20:36:17.4960022Z [cursor] regenerated dist/cursor/.cursor
+2026-12-29T20:36:18.2512514Z [cursor] regenerated dist-release/cursor/.cursor
+2026-12-29T20:36:18.6682543Z [kiro] regenerated dist/kiro/.kiro
+2026-12-29T20:36:19.4209099Z [kiro] regenerated dist-release/kiro/.kiro
+2026-12-29T20:36:19.8466230Z [kiro-ide] regenerated dist/kiro-ide/.kiro
+2026-12-29T20:36:20.6991795Z [kiro-ide] regenerated dist-release/kiro-ide/.kiro
+2026-12-29T20:36:21.1223779Z [opencode] regenerated dist/opencode/.aidlc
+2026-12-29T20:36:21.8614169Z [opencode] regenerated dist-release/opencode/.aidlc
+2026-12-29T20:36:21.8667657Z [plugin:test-pro] emitted dist/plugins/test-pro/claude/
+2026-12-29T20:36:21.8683623Z [plugin:test-pro] emitted dist/plugins/test-pro/codex/
+2026-12-29T20:36:21.8699993Z [plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+2026-12-29T20:36:21.8717831Z [plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+2026-12-29T20:36:21.8734642Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+2026-12-29T20:36:21.8753266Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+2026-12-29T20:36:21.8768242Z [plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+2026-12-29T20:36:21.8772137Z [plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+2026-12-29T20:36:21.8772881Z [plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+2026-12-29T20:36:21.8773407Z [plugins] emitted dist/plugins/.plugin/marketplace.json
+2026-12-29T20:36:21.8773893Z [plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+2026-12-29T20:36:21.9067509Z ##[group]Run mkdir -p "$RUNNER_TEMP/perf"
+2026-12-29T20:36:21.9067909Z [36;1mmkdir -p "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:36:21.9068191Z [36;1mset -o pipefail[0m
+2026-12-29T20:36:21.9068790Z [36;1mbash tests/run-tests.sh --verbose -P 2 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"[0m
+2026-12-29T20:36:21.9096348Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:21.9096662Z env:
+2026-12-29T20:36:21.9096862Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:21.9097186Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:21.9097467Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:21.9097733Z   AIDLC_TEST_PACKAGE_READY: 1
+2026-12-29T20:36:21.9098135Z   FILTER: t-guard-matrix-(classic|composed|no-change|hand-edit|plugin|pull|revert|unclaimed-edit)\.test
+2026-12-29T20:36:21.9098533Z   LEVEL: integration
+2026-12-29T20:36:21.9098796Z ##[endgroup]
+2026-12-29T20:36:21.9394366Z Verbose mode: logging to /home/runner/work/aidlc-workflows/aidlc-workflows/tests/logs/2026-12-29T20-36-21Z-p3035
+2026-12-29T20:36:21.9395612Z --no-llm: forcing all live-model gates closed; deterministic tests still run
+2026-12-29T20:36:22.0541848Z AI-DLC Testing Harness
+2026-12-29T20:36:22.0542439Z ======================
+2026-12-29T20:36:22.0542995Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:36:22.0543421Z 
+2026-12-29T20:36:22.0543663Z ## Integration Tests (Claude CLI end-to-end) (parallel=2)
+2026-12-29T20:36:22.0570726Z 
+2026-12-29T20:36:22.0571501Z === START t-guard-matrix-classic.test.ts ===
+2026-12-29T20:36:22.0586772Z 
+2026-12-29T20:36:22.0587223Z === START t-guard-matrix-hand-edit.test.ts ===
+2026-12-29T20:41:11.3629028Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798578982058,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:41:11.3630166Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:41:11.3630622Z 
+2026-12-29T20:41:11.3631723Z ##[group]tests/integration/t-guard-matrix-hand-edit.test.ts:
+2026-12-29T20:41:11.3633406Z guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on: 57317 ms
+2026-12-29T20:41:11.3634899Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [57724.47ms]
+2026-12-29T20:41:11.3636654Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [1.18ms]
+2026-12-29T20:41:11.3643313Z guard matrix: the person hand-edits Unit 1's approved source, Guard Policy relaxed, review advisory, plan approval on: 57693 ms
+2026-12-29T20:41:11.3644761Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy relaxed, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [57992.97ms]
+2026-12-29T20:41:11.3651729Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy relaxed, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.87ms]
+2026-12-29T20:41:11.3653611Z guard matrix: the person hand-edits Unit 1's approved source, Guard Policy strict, review advisory, plan approval on: 60406 ms
+2026-12-29T20:41:11.3655417Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [60672.43ms]
+2026-12-29T20:41:11.3657582Z (pass) the person hand-edits an approved file > the person hand-edits Unit 1's approved source, Guard Policy strict, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [1.82ms]
+2026-12-29T20:41:11.3659103Z guard matrix: the person hand-edits the approved requirements, Guard Policy off, review advisory, plan approval on: 56034 ms
+2026-12-29T20:41:11.3660622Z (pass) the person hand-edits an approved file > the person hand-edits the approved requirements, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [56324.02ms]
+2026-12-29T20:41:11.3662665Z (pass) the person hand-edits an approved file > the person hand-edits the approved requirements, Guard Policy off, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.58ms]
+2026-12-29T20:41:11.3663977Z guard matrix: the person hand-edits the approved requirements, Guard Policy strict, review advisory, plan approval on: 56090 ms
+2026-12-29T20:41:11.3665657Z (pass) the person hand-edits an approved file > the person hand-edits the approved requirements, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [56375.34ms]
+2026-12-29T20:41:11.3667586Z (pass) the person hand-edits an approved file > the person hand-edits the approved requirements, Guard Policy strict, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [1.30ms]
+2026-12-29T20:41:11.3669107Z 
+2026-12-29T20:41:11.3669631Z ##[endgroup]
+2026-12-29T20:41:11.3669945Z 
+2026-12-29T20:41:11.3670171Z  10 pass
+2026-12-29T20:41:11.3670519Z  0 fail
+2026-12-29T20:41:11.3670881Z  10 expect() calls
+2026-12-29T20:41:11.3671298Z Ran 10 tests across 1 file. [289.23s]
+2026-12-29T20:41:11.3671851Z --- PASS: t-guard-matrix-hand-edit.test.ts ---
+2026-12-29T20:41:11.3672676Z === DONE t-guard-matrix-hand-edit.test.ts (PASS) ===
+2026-12-29T20:41:11.3673065Z 
+2026-12-29T20:41:11.3673281Z === START t-guard-matrix-plugin.test.ts ===
+2026-12-29T20:41:27.4445738Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798578982057,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:41:27.4454074Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:41:27.4454299Z 
+2026-12-29T20:41:27.4455077Z ##[group]tests/integration/t-guard-matrix-classic.test.ts:
+2026-12-29T20:41:27.4455843Z guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, classic as it ships: 151454 ms
+2026-12-29T20:41:27.4457003Z (pass) classic as it ships, two Units > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, classic as it ships: nothing refuses or asks the person again, and the run reaches done [151880.28ms]
+2026-12-29T20:41:27.4458580Z (pass) classic as it ships, two Units > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, classic as it ships: the record keeps at most one row and one line per changed Unit, naming what changed [3.92ms]
+2026-12-29T20:41:27.4460940Z guard matrix: Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, classic as it ships: 153022 ms
+2026-12-29T20:41:27.4462120Z (pass) classic as it ships, two Units > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, classic as it ships: nothing refuses or asks the person again, and the run reaches done [153343.45ms]
+2026-12-29T20:41:27.4463895Z (pass) classic as it ships, two Units > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, classic as it ships: the record keeps at most one row and one line per changed Unit, naming what changed [1.27ms]
+2026-12-29T20:41:27.4464857Z 
+2026-12-29T20:41:27.4465232Z ##[endgroup]
+2026-12-29T20:41:27.4465405Z 
+2026-12-29T20:41:27.4465502Z  4 pass
+2026-12-29T20:41:27.4465803Z  0 fail
+2026-12-29T20:41:27.4466309Z  4 expect() calls
+2026-12-29T20:41:27.4466664Z Ran 4 tests across 1 file. [305.32s]
+2026-12-29T20:41:27.4467061Z --- PASS: t-guard-matrix-classic.test.ts ---
+2026-12-29T20:41:27.4467458Z === DONE t-guard-matrix-classic.test.ts (PASS) ===
+2026-12-29T20:41:27.4467761Z 
+2026-12-29T20:41:27.4467913Z === START t-guard-matrix-revert.test.ts ===
+2026-12-29T20:44:21.8407867Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2394493,"fileDeadlineMs":1798579281937,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:44:21.8409149Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:44:21.8409588Z 
+2026-12-29T20:44:21.8410348Z ##[group]tests/integration/t-guard-matrix-revert.test.ts:
+2026-12-29T20:44:21.8411106Z guard matrix: the person reverts Unit 1's approved commit, Guard Policy off, review advisory, plan approval on: 56809 ms
+2026-12-29T20:44:21.8412702Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [57189.46ms]
+2026-12-29T20:44:21.8414464Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy off, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [1.03ms]
+2026-12-29T20:44:21.8415884Z guard matrix: the person reverts Unit 1's approved commit, Guard Policy relaxed, review advisory, plan approval on: 56583 ms
+2026-12-29T20:44:21.8417345Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy relaxed, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [56872.90ms]
+2026-12-29T20:44:21.8419330Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy relaxed, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.96ms]
+2026-12-29T20:44:21.8423602Z guard matrix: the person reverts Unit 1's approved commit, Guard Policy strict, review advisory, plan approval on: 59839 ms
+2026-12-29T20:44:21.8425316Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [60143.26ms]
+2026-12-29T20:44:21.8427269Z (pass) the person reverts an approved Unit's commit > the person reverts Unit 1's approved commit, Guard Policy strict, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.78ms]
+2026-12-29T20:44:21.8428300Z 
+2026-12-29T20:44:21.8428887Z ##[endgroup]
+2026-12-29T20:44:21.8429169Z 
+2026-12-29T20:44:21.8429361Z  6 pass
+2026-12-29T20:44:21.8429739Z  0 fail
+2026-12-29T20:44:21.8430109Z  6 expect() calls
+2026-12-29T20:44:21.8430534Z Ran 6 tests across 1 file. [174.32s]
+2026-12-29T20:44:21.8431069Z --- PASS: t-guard-matrix-revert.test.ts ---
+2026-12-29T20:44:21.8431643Z === DONE t-guard-matrix-revert.test.ts (PASS) ===
+2026-12-29T20:44:21.8432080Z 
+2026-12-29T20:44:21.8432583Z === START t-guard-matrix-pull.test.ts ===
+2026-12-29T20:45:14.4404287Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798579271363,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:45:14.4405570Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:45:14.4406807Z 
+2026-12-29T20:45:14.4408201Z ##[group]tests/integration/t-guard-matrix-plugin.test.ts:
+2026-12-29T20:45:14.4409215Z guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: 59653 ms
+2026-12-29T20:45:14.4411014Z (pass) a plugin's scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: nothing refuses or asks the person again, and the run reaches done [60547.78ms]
+2026-12-29T20:45:14.4413099Z (pass) a plugin's scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: the record keeps at most one row and one line per changed Unit, naming what changed [1.04ms]
+2026-12-29T20:45:14.4414538Z guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a plugin's scope: 59464 ms
+2026-12-29T20:45:14.4416023Z (pass) a plugin's scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a plugin's scope: nothing refuses or asks the person again, and the run reaches done [60212.23ms]
+2026-12-29T20:45:14.4417919Z (pass) a plugin's scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a plugin's scope: the record keeps at most one row and one line per changed Unit, naming what changed [0.68ms]
+2026-12-29T20:45:14.4419400Z guard matrix: Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: 60095 ms
+2026-12-29T20:45:14.4420793Z (pass) a plugin's scope with the guards off > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: nothing refuses or asks the person again, and the run reaches done [60845.67ms]
+2026-12-29T20:45:14.4422706Z (pass) a plugin's scope with the guards off > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on, on a plugin's scope: the record keeps at most one row and one line per changed Unit, naming what changed [0.61ms]
+2026-12-29T20:45:14.4424147Z guard matrix: the person asks for a second review after one cycle, Guard Policy off, review advisory, plan approval on, on a plugin's scope: 60506 ms
+2026-12-29T20:45:14.4425553Z (pass) a plugin's scope with the guards off > the person asks for a second review after one cycle, Guard Policy off, review advisory, plan approval on, on a plugin's scope: nothing refuses or asks the person again, and the run reaches done [61250.44ms]
+2026-12-29T20:45:14.4427576Z (pass) a plugin's scope with the guards off > the person asks for a second review after one cycle, Guard Policy off, review advisory, plan approval on, on a plugin's scope: the record keeps at most one row and one line per changed Unit, naming what changed [0.71ms]
+2026-12-29T20:45:14.4428570Z 
+2026-12-29T20:45:14.4428993Z ##[endgroup]
+2026-12-29T20:45:14.4429194Z 
+2026-12-29T20:45:14.4429352Z  8 pass
+2026-12-29T20:45:14.4429654Z  0 fail
+2026-12-29T20:45:14.4429933Z  8 expect() calls
+2026-12-29T20:45:14.4430272Z Ran 8 tests across 1 file. [243.00s]
+2026-12-29T20:45:14.4430686Z --- PASS: t-guard-matrix-plugin.test.ts ---
+2026-12-29T20:45:14.4431215Z === DONE t-guard-matrix-plugin.test.ts (PASS) ===
+2026-12-29T20:45:14.4431501Z 
+2026-12-29T20:45:14.4431723Z === START t-guard-matrix-unclaimed-edit.test.ts ===
+2026-12-29T20:47:12.1043731Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2220097,"fileDeadlineMs":1798579281937,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:47:12.1044577Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:47:12.1044918Z 
+2026-12-29T20:47:12.1045556Z ##[group]tests/integration/t-guard-matrix-pull.test.ts:
+2026-12-29T20:47:12.1046570Z guard matrix: a pulled commit changes the requirements mid-stage, Guard Policy off, review advisory, plan approval on: 55791 ms
+2026-12-29T20:47:12.1047858Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [56155.92ms]
+2026-12-29T20:47:12.1049816Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy off, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.97ms]
+2026-12-29T20:47:12.1050974Z guard matrix: a pulled commit changes the requirements mid-stage, Guard Policy relaxed, review advisory, plan approval on: 56537 ms
+2026-12-29T20:47:12.1052416Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy relaxed, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [56843.03ms]
+2026-12-29T20:47:12.1059453Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy relaxed, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.87ms]
+2026-12-29T20:47:12.1063318Z guard matrix: a pulled commit changes the requirements mid-stage, Guard Policy strict, review advisory, plan approval on: 56840 ms
+2026-12-29T20:47:12.1064344Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [57094.81ms]
+2026-12-29T20:47:12.1065749Z (pass) a pull changes inputs mid-stage > a pulled commit changes the requirements mid-stage, Guard Policy strict, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.90ms]
+2026-12-29T20:47:12.1066505Z 
+2026-12-29T20:47:12.1066942Z ##[endgroup]
+2026-12-29T20:47:12.1067189Z 
+2026-12-29T20:47:12.1067385Z  6 pass
+2026-12-29T20:47:12.1067750Z  0 fail
+2026-12-29T20:47:12.1068066Z  6 expect() calls
+2026-12-29T20:47:12.1068353Z Ran 6 tests across 1 file. [170.20s]
+2026-12-29T20:47:12.1068752Z --- PASS: t-guard-matrix-pull.test.ts ---
+2026-12-29T20:47:12.1069128Z === DONE t-guard-matrix-pull.test.ts (PASS) ===
+2026-12-29T20:47:12.1069334Z 
+2026-12-29T20:47:12.1069447Z === START t-guard-matrix-composed.test.ts ===
+2026-12-29T20:47:15.1314800Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2167497,"fileDeadlineMs":1798579281937,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:47:15.1325538Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:47:15.1328180Z 
+2026-12-29T20:47:15.1328933Z ##[group]tests/integration/t-guard-matrix-unclaimed-edit.test.ts:
+2026-12-29T20:47:15.1329999Z guard matrix: Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on: 58300 ms
+2026-12-29T20:47:15.1331113Z (pass) a later Unit edits an approved Unit's file without claiming it > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [58701.61ms]
+2026-12-29T20:47:15.1332845Z (pass) a later Unit edits an approved Unit's file without claiming it > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy off, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [1.24ms]
+2026-12-29T20:47:15.1333938Z guard matrix: Unit 2 edits Unit 1's approved file without claiming it, Guard Policy strict, review advisory, plan approval on: 61522 ms
+2026-12-29T20:47:15.1335120Z (pass) a later Unit edits an approved Unit's file without claiming it > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [61832.41ms]
+2026-12-29T20:47:15.1337116Z (pass) a later Unit edits an approved Unit's file without claiming it > Unit 2 edits Unit 1's approved file without claiming it, Guard Policy strict, review advisory, plan approval on: the record keeps at most one row and one line per changed Unit, naming what changed [0.64ms]
+2026-12-29T20:47:15.1338267Z 
+2026-12-29T20:47:15.1338805Z ##[endgroup]
+2026-12-29T20:47:15.1339153Z 
+2026-12-29T20:47:15.1339348Z  4 pass
+2026-12-29T20:47:15.1339755Z  0 fail
+2026-12-29T20:47:15.1340389Z  4 expect() calls
+2026-12-29T20:47:15.1340845Z Ran 4 tests across 1 file. [120.62s]
+2026-12-29T20:47:15.1341369Z --- PASS: t-guard-matrix-unclaimed-edit.test.ts ---
+2026-12-29T20:47:15.1342037Z === DONE t-guard-matrix-unclaimed-edit.test.ts (PASS) ===
+2026-12-29T20:47:15.1342630Z 
+2026-12-29T20:47:15.1342926Z === START t-guard-matrix-no-change.test.ts ===
+2026-12-29T20:49:09.8438283Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2046806,"fileDeadlineMs":1798579281937,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:49:09.8439063Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:49:09.8439465Z 
+2026-12-29T20:49:09.8440037Z ##[group]tests/integration/t-guard-matrix-no-change.test.ts:
+2026-12-29T20:49:09.8440758Z guard matrix: nothing changes, Guard Policy off, review advisory, plan approval on: 57167 ms
+2026-12-29T20:49:09.8441798Z (pass) nothing changes > nothing changes, Guard Policy off, review advisory, plan approval on: nothing refuses or asks the person again, and the run reaches done [57563.92ms]
+2026-12-29T20:49:09.8443119Z (pass) nothing changes > nothing changes, Guard Policy off, review advisory, plan approval on: the record shows no change [0.98ms]
+2026-12-29T20:49:09.8444047Z guard matrix: nothing changes, Guard Policy strict, review advisory, plan approval on: 56695 ms
+2026-12-29T20:49:09.8445007Z (pass) nothing changes > nothing changes, Guard Policy strict, review advisory, plan approval on: the person is asked at most once about it, and the run reaches done [56974.53ms]
+2026-12-29T20:49:09.8446137Z (pass) nothing changes > nothing changes, Guard Policy strict, review advisory, plan approval on: the record shows no change [1.01ms]
+2026-12-29T20:49:09.8446701Z 
+2026-12-29T20:49:09.8447128Z ##[endgroup]
+2026-12-29T20:49:09.8447297Z 
+2026-12-29T20:49:09.8447522Z  4 pass
+2026-12-29T20:49:09.8447797Z  0 fail
+2026-12-29T20:49:09.8448045Z  4 expect() calls
+2026-12-29T20:49:09.8448904Z Ran 4 tests across 1 file. [114.64s]
+2026-12-29T20:49:09.8449303Z --- PASS: t-guard-matrix-no-change.test.ts ---
+2026-12-29T20:49:09.8449814Z === DONE t-guard-matrix-no-change.test.ts (PASS) ===
+2026-12-29T20:49:14.0295857Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2049833,"fileDeadlineMs":1798579281937,"cleanupReserveMs":300000,"runDeadlineMs":1798579281937}
+2026-12-29T20:49:14.0296504Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:49:14.0296658Z 
+2026-12-29T20:49:14.0297177Z ##[group]tests/integration/t-guard-matrix-composed.test.ts:
+2026-12-29T20:49:14.0297758Z guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: 60664 ms
+2026-12-29T20:49:14.0298743Z (pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [61120.48ms]
+2026-12-29T20:49:14.0300024Z (pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [1.00ms]
+2026-12-29T20:49:14.0300973Z guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: 60271 ms
+2026-12-29T20:49:14.0301958Z (pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [60633.31ms]
+2026-12-29T20:49:14.0303276Z (pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [0.65ms]
+2026-12-29T20:49:14.0303920Z 
+2026-12-29T20:49:14.0304192Z ##[endgroup]
+2026-12-29T20:49:14.0304349Z 
+2026-12-29T20:49:14.0305780Z  4 pass
+2026-12-29T20:49:14.0306079Z  0 fail
+2026-12-29T20:49:14.0306365Z  4 expect() calls
+2026-12-29T20:49:14.0306625Z Ran 4 tests across 1 file. [121.85s]
+2026-12-29T20:49:14.0307033Z --- PASS: t-guard-matrix-composed.test.ts ---
+2026-12-29T20:49:14.0307404Z === DONE t-guard-matrix-composed.test.ts (PASS) ===
+2026-12-29T20:49:14.0309235Z 
+2026-12-29T20:49:14.0309550Z ==============================
+2026-12-29T20:49:14.0309854Z SUMMARY
+2026-12-29T20:49:14.0310113Z ==============================
+2026-12-29T20:49:14.0310536Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:49:14.0310973Z Test files: 8
+2026-12-29T20:49:14.0311387Z Failed files: 0
+2026-12-29T20:49:14.0311625Z Total assertions: 46
+2026-12-29T20:49:14.0311853Z Failed assertions: 0
+2026-12-29T20:49:14.0312110Z Coverage: COMPLETE
+2026-12-29T20:49:14.0312757Z Executed test cases: 46
+2026-12-29T20:49:14.0313171Z Skipped test cases: 0
+2026-12-29T20:49:14.0313469Z Skipped files: 0
+2026-12-29T20:49:14.0313727Z Log directory: logs/2026-12-29T20-36-21Z-p3035
+2026-12-29T20:49:14.0314217Z ==============================
+2026-12-29T20:49:14.0314497Z RESULT: PASS
+2026-12-29T20:49:14.0365321Z ##[group]Run bun scripts/ci-sanitize-logs.ts || true
+2026-12-29T20:49:14.0365686Z [36;1mbun scripts/ci-sanitize-logs.ts || true[0m
+2026-12-29T20:49:14.0366065Z [36;1mcp -R tests/logs "$RUNNER_TEMP/perf/logs" 2>/dev/null || true[0m
+2026-12-29T20:49:14.0393395Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:49:14.0393725Z env:
+2026-12-29T20:49:14.0394044Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:49:14.0394290Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:49:14.0394585Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:49:14.0394822Z ##[endgroup]
+2026-12-29T20:49:14.0489670Z Usage: bun scripts/ci-sanitize-logs.ts <directory>
+2026-12-29T20:49:14.0575799Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-29T20:49:14.0576181Z with:
+2026-12-29T20:49:14.0576413Z   name: perf-tests-ubuntu-latest-guards
+2026-12-29T20:49:14.0576900Z   path: /home/runner/work/_temp/perf
+2026-12-29T20:49:14.0577161Z   retention-days: 30
+2026-12-29T20:49:14.0577395Z   if-no-files-found: warn
+2026-12-29T20:49:14.0577656Z   compression-level: 6
+2026-12-29T20:49:14.0577898Z   overwrite: false
+2026-12-29T20:49:14.0578139Z   include-hidden-files: false
+2026-12-29T20:49:14.0578375Z   archive: true
+2026-12-29T20:49:14.0578596Z env:
+2026-12-29T20:49:14.0578820Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:49:14.0579033Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:49:14.0579302Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:49:14.0579529Z ##[endgroup]
+2026-12-29T20:49:14.1700921Z With the provided path, there will be 44 files uploaded
+2026-12-29T20:49:14.1704392Z Artifact name is valid!
+2026-12-29T20:49:14.1720992Z Root directory input is valid!
+2026-12-29T20:49:14.5405714Z Uploading artifact: perf-tests-ubuntu-latest-guards.zip
+2026-12-29T20:49:14.5432054Z Beginning upload of artifact content to blob storage
+2026-12-29T20:49:14.9935729Z Uploaded bytes 28699
+2026-12-29T20:49:15.0842916Z Finished uploading artifact content to blob storage!
+2026-12-29T20:49:15.0843762Z SHA256 digest of uploaded artifact is b0cd574757ac967caabbe686d276611e86f29e4dca3eba413b6dab706e092ea3
+2026-12-29T20:49:15.0844483Z Finalizing artifact upload
+2026-12-29T20:49:15.5914041Z Artifact perf-tests-ubuntu-latest-guards successfully finalized. Artifact ID 18183600265
+2026-12-29T20:49:15.5915465Z Artifact perf-tests-ubuntu-latest-guards has been successfully uploaded! Final size is 28699 bytes. Artifact ID is 18183600265
+2026-12-29T20:49:15.5916500Z Artifact download URL: https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52608503763/artifacts/18183600265
+2026-12-29T20:49:15.6060309Z Post job cleanup.
+2026-12-29T20:49:15.7305831Z Post job cleanup.
+2026-12-29T20:49:15.7910383Z [command]/usr/bin/git version
+2026-12-29T20:49:15.7938775Z git version 2.56.1
+2026-12-29T20:49:15.7963024Z Temporarily overriding HOME='/home/runner/work/_temp/7dfad697-c1bd-4592-a7a6-5edb3e9e629b' before making global git config changes
+2026-12-29T20:49:15.7963849Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:49:15.7966533Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:49:15.7989668Z Removing SSH command configuration
+2026-12-29T20:49:15.7994155Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:49:15.8017577Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:49:15.8197791Z Removing HTTP extra header
+2026-12-29T20:49:15.8201160Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:49:15.8224908Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:49:15.8396244Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:49:15.8400040Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:49:15.8422563Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:49:15.8698346Z Cleaning up orphan processes

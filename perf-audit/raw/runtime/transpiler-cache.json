@@ -1,0 +1,89 @@
+{
+ "bun": "1.4.5",
+ "platform": "linux",
+ "arch": "x64",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "bun_options": null,
+ "date": "2026-12-29T20:48:53.724Z",
+ "command": "engine adapter kiro guard-tool-call",
+ "rows": [
+  {
+   "channel": "bun",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 45,
+     "kept": 0,
+     "written": 45
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 3274321,
+   "n": 15,
+   "p50_cache_on": 100.8,
+   "p50_cache_off": 130.5,
+   "exit": 0,
+   "stderr": ""
+  },
+  {
+   "channel": "native",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 45,
+     "kept": 0,
+     "written": 45
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 3274104,
+   "n": 15,
+   "p50_cache_on": 265.7,
+   "p50_cache_off": 367.1,
+   "exit": 0,
+   "stderr": ""
+  }
+ ]
+}

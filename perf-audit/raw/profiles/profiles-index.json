@@ -1,0 +1,216 @@
+{
+ "bun": "1.4.5",
+ "platform": "linux",
+ "index": [
+  {
+   "job": "claude-doctor",
+   "kind": "cpu",
+   "file": "claude-doctor.cpu.1.md",
+   "bytes": 14270,
+   "exit": 0
+  },
+  {
+   "job": "claude-doctor",
+   "kind": "cpu",
+   "file": "claude-doctor.cpu.2.md",
+   "bytes": 176887,
+   "exit": 0
+  },
+  {
+   "job": "claude-doctor",
+   "kind": "heap",
+   "file": "claude-doctor.heap.1.md",
+   "bytes": 1982624,
+   "exit": 0
+  },
+  {
+   "job": "claude-doctor",
+   "kind": "heap",
+   "file": "claude-doctor.heap.2.md",
+   "bytes": 6723020,
+   "exit": 0
+  },
+  {
+   "job": "claude-orchestrate-next",
+   "kind": "cpu",
+   "file": "claude-orchestrate-next.cpu.1.md",
+   "bytes": 20688,
+   "exit": 0
+  },
+  {
+   "job": "claude-orchestrate-next",
+   "kind": "cpu",
+   "file": "claude-orchestrate-next.cpu.2.md",
+   "bytes": 191956,
+   "exit": 0
+  },
+  {
+   "job": "claude-orchestrate-next",
+   "kind": "heap",
+   "file": "claude-orchestrate-next.heap.1.md",
+   "bytes": 2015839,
+   "exit": 0
+  },
+  {
+   "job": "claude-orchestrate-next",
+   "kind": "heap",
+   "file": "claude-orchestrate-next.heap.2.md",
+   "bytes": 7070976,
+   "exit": 0
+  },
+  {
+   "job": "claude-stop-continue-workflow",
+   "kind": "cpu",
+   "file": "claude-stop-continue-workflow.cpu.1.md",
+   "bytes": 70891,
+   "exit": 0
+  },
+  {
+   "job": "claude-stop-continue-workflow",
+   "kind": "cpu",
+   "file": "claude-stop-continue-workflow.cpu.2.md",
+   "bytes": 143604,
+   "exit": 0
+  },
+  {
+   "job": "claude-stop-continue-workflow",
+   "kind": "heap",
+   "file": "claude-stop-continue-workflow.heap.1.md",
+   "bytes": 4177198,
+   "exit": 0
+  },
+  {
+   "job": "claude-stop-continue-workflow",
+   "kind": "heap",
+   "file": "claude-stop-continue-workflow.heap.2.md",
+   "bytes": 6698286,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.1.md",
+   "bytes": 43765,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.2.md",
+   "bytes": 28750,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.3.md",
+   "bytes": 24462,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.4.md",
+   "bytes": 39146,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.5.md",
+   "bytes": 18724,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "cpu",
+   "file": "kiro-ide-pretooluse-shell.cpu.6.md",
+   "bytes": 23987,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "heap",
+   "file": "kiro-ide-pretooluse-shell.heap.1.md",
+   "bytes": 4045914,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "heap",
+   "file": "kiro-ide-pretooluse-shell.heap.2.md",
+   "bytes": 4010704,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "heap",
+   "file": "kiro-ide-pretooluse-shell.heap.3.md",
+   "bytes": 2987662,
+   "exit": 0
+  },
+  {
+   "job": "kiro-ide-pretooluse-shell",
+   "kind": "heap",
+   "file": "kiro-ide-pretooluse-shell.heap.4.md",
+   "bytes": 3046283,
+   "exit": 0
+  },
+  {
+   "job": "kiro-userpromptsubmit-verb-intercept",
+   "kind": "cpu",
+   "file": "kiro-userpromptsubmit-verb-intercept.cpu.1.md",
+   "bytes": 34874,
+   "exit": 0
+  },
+  {
+   "job": "kiro-userpromptsubmit-verb-intercept",
+   "kind": "cpu",
+   "file": "kiro-userpromptsubmit-verb-intercept.cpu.2.md",
+   "bytes": 65763,
+   "exit": 0
+  },
+  {
+   "job": "kiro-userpromptsubmit-verb-intercept",
+   "kind": "heap",
+   "file": "kiro-userpromptsubmit-verb-intercept.heap.1.md",
+   "bytes": 3819146,
+   "exit": 0
+  },
+  {
+   "job": "kiro-userpromptsubmit-verb-intercept",
+   "kind": "heap",
+   "file": "kiro-userpromptsubmit-verb-intercept.heap.2.md",
+   "bytes": 3955035,
+   "exit": 0
+  },
+  {
+   "job": "kiro-pretooluse-plan-approval-guard",
+   "kind": "cpu",
+   "file": "kiro-pretooluse-plan-approval-guard.cpu.1.md",
+   "bytes": 30639,
+   "exit": 0
+  },
+  {
+   "job": "kiro-pretooluse-plan-approval-guard",
+   "kind": "cpu",
+   "file": "kiro-pretooluse-plan-approval-guard.cpu.2.md",
+   "bytes": 42847,
+   "exit": 0
+  },
+  {
+   "job": "kiro-pretooluse-plan-approval-guard",
+   "kind": "heap",
+   "file": "kiro-pretooluse-plan-approval-guard.heap.1.md",
+   "bytes": 3739548,
+   "exit": 0
+  },
+  {
+   "job": "kiro-pretooluse-plan-approval-guard",
+   "kind": "heap",
+   "file": "kiro-pretooluse-plan-approval-guard.heap.2.md",
+   "bytes": 3988895,
+   "exit": 0
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+﻿2026-12-29T20:35:50.2081270Z Current runner version: '2.338.2'
+2026-12-29T20:35:50.2107010Z ##[group]Runner Image Provisioner
+2026-12-29T20:35:50.2107560Z Hosted Compute Agent
+2026-12-29T20:35:50.2107940Z Version: 20261207.648
+2026-12-29T20:35:50.2108380Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T20:35:50.2108880Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T20:35:50.2109330Z Worker ID: {da6ecb96-2be2-4e52-b737-061af3d534aa}
+2026-12-29T20:35:50.2109870Z Region: westus
+2026-12-29T20:35:50.2110270Z Cloud: MacCloud
+2026-12-29T20:35:50.2110650Z ##[endgroup]
+2026-12-29T20:35:50.2111690Z ##[group]Operating System
+2026-12-29T20:35:50.2112080Z macOS
+2026-12-29T20:35:50.2112420Z 26.7.3
+2026-12-29T20:35:50.2112740Z 25G342
+2026-12-29T20:35:50.2113080Z ##[endgroup]
+2026-12-29T20:35:50.2113450Z ##[group]Runner Image
+2026-12-29T20:35:50.2113830Z Image: macos-26-arm64
+2026-12-29T20:35:50.2114190Z Version: 20261215.0569.1
+2026-12-29T20:35:50.2115150Z Included Software: https://github.com/actions/runner-images/blob/macos-26-arm64/20261215.0569/images/macos/macos-26-arm64-Readme.md
+2026-12-29T20:35:50.2116310Z Image Release: https://github.com/actions/runner-images/releases/tag/macos-26-arm64%2F20261215.0569
+2026-12-29T20:35:50.2117100Z ##[endgroup]
+2026-12-29T20:35:50.2118020Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T20:35:50.2119460Z Contents: read
+2026-12-29T20:35:50.2119950Z Metadata: read
+2026-12-29T20:35:50.2120420Z ##[endgroup]
+2026-12-29T20:35:50.2122150Z Secret source: Actions
+2026-12-29T20:35:50.2122950Z Cache mode: write
+2026-12-29T20:35:50.2123530Z Prepare workflow directory
+2026-12-29T20:35:50.2413160Z Prepare all required actions
+2026-12-29T20:35:50.2465870Z Getting action download info
+2026-12-29T20:35:50.6425910Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-12-29T20:35:51.3424870Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-12-29T20:35:51.7700370Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-29T20:35:51.9463160Z Complete job name: tests hosts (macos-latest)
+2026-12-29T20:35:52.0188360Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-12-29T20:35:52.0189230Z with:
+2026-12-29T20:35:52.0189610Z   persist-credentials: false
+2026-12-29T20:35:52.0190060Z   repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:52.0197240Z   token: ***
+2026-12-29T20:35:52.0198550Z   ssh-strict: true
+2026-12-29T20:35:52.0199730Z   ssh-user: git
+2026-12-29T20:35:52.0200810Z   clean: true
+2026-12-29T20:35:52.0202160Z   sparse-checkout-cone-mode: true
+2026-12-29T20:35:52.0203450Z   fetch-depth: 1
+2026-12-29T20:35:52.0204590Z   fetch-tags: false
+2026-12-29T20:35:52.0205670Z   show-progress: true
+2026-12-29T20:35:52.0206960Z   lfs: false
+2026-12-29T20:35:52.0208270Z   submodules: false
+2026-12-29T20:35:52.0209410Z   set-safe-directory: true
+2026-12-29T20:35:52.0212170Z env:
+2026-12-29T20:35:52.0213300Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:52.0214530Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:52.0215790Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:52.0217060Z ##[endgroup]
+2026-12-29T20:35:52.4366880Z Syncing repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:52.4368690Z ##[group]Getting Git version info
+2026-12-29T20:35:52.4369780Z Working directory is '/Users/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:35:52.4371410Z [command]/opt/homebrew/bin/git version
+2026-12-29T20:35:52.4618000Z git version 2.56.1
+2026-12-29T20:35:52.4631370Z ##[endgroup]
+2026-12-29T20:35:52.4642110Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/b52be508-9449-4353-887b-06b09116dc4e/.gitconfig'
+2026-12-29T20:35:52.4649810Z Temporarily overriding HOME='/Users/runner/work/_temp/b52be508-9449-4353-887b-06b09116dc4e' before making global git config changes
+2026-12-29T20:35:52.4650970Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:35:52.4653370Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:35:52.4756020Z Deleting the contents of '/Users/runner/work/aidlc-workflows/aidlc-workflows'
+2026-12-29T20:35:52.4758850Z ##[group]Initializing the repository
+2026-12-29T20:35:52.4762500Z [command]/opt/homebrew/bin/git init /Users/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:35:52.4953610Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-29T20:35:52.4954800Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-29T20:35:52.4955780Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-29T20:35:52.4956490Z hint: call:
+2026-12-29T20:35:52.4956950Z hint:
+2026-12-29T20:35:52.4957520Z hint: 	git config --global init.defaultBranch <name>
+2026-12-29T20:35:52.4958090Z hint:
+2026-12-29T20:35:52.4958620Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-29T20:35:52.4959970Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-29T20:35:52.4960820Z hint:
+2026-12-29T20:35:52.4961250Z hint: 	git branch -m <name>
+2026-12-29T20:35:52.4961670Z hint:
+2026-12-29T20:35:52.4962210Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-29T20:35:52.4965260Z Initialized empty Git repository in /Users/runner/work/aidlc-workflows/aidlc-workflows/.git/
+2026-12-29T20:35:52.4973000Z [command]/opt/homebrew/bin/git remote add origin https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:52.5047840Z ##[endgroup]
+2026-12-29T20:35:52.5050550Z ##[group]Disabling automatic garbage collection
+2026-12-29T20:35:52.5051180Z [command]/opt/homebrew/bin/git config --local gc.auto 0
+2026-12-29T20:35:52.5109670Z ##[endgroup]
+2026-12-29T20:35:52.5110310Z ##[group]Setting up auth
+2026-12-29T20:35:52.5110890Z Removing SSH command configuration
+2026-12-29T20:35:52.5113780Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:52.5171400Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:35:52.6208850Z Removing HTTP extra header
+2026-12-29T20:35:52.6212700Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:52.6269520Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:35:52.6997480Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:52.6998680Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:52.7099650Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:35:52.7850200Z [command]/opt/homebrew/bin/git config --file /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-29T20:35:52.7916390Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git.path /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:52.7972890Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:52.8030260Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:52.8095100Z [command]/opt/homebrew/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:52.8151730Z ##[endgroup]
+2026-12-29T20:35:52.8152510Z ##[group]Fetching the repository
+2026-12-29T20:35:52.8157060Z [command]/opt/homebrew/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8637ba707c3a3bfe7a25c7eff997465f70f268dc:refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.1409600Z From https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:57.1411650Z  * [new ref]         8637ba707c3a3bfe7a25c7eff997465f70f268dc -> origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.1417880Z [command]/opt/homebrew/bin/git branch --list --remote origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.1495940Z   origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.1503240Z [command]/opt/homebrew/bin/git rev-parse refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.1558720Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:57.1561880Z ##[endgroup]
+2026-12-29T20:35:57.1562910Z ##[group]Determining the checkout info
+2026-12-29T20:35:57.1564100Z ##[endgroup]
+2026-12-29T20:35:57.1566250Z [command]/opt/homebrew/bin/git sparse-checkout disable
+2026-12-29T20:35:57.1653780Z [command]/opt/homebrew/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-29T20:35:57.1719180Z ##[group]Checking out the ref
+2026-12-29T20:35:57.1721800Z [command]/opt/homebrew/bin/git checkout --progress --force -B perf/phase0-duet-audit refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:57.6815410Z Switched to a new branch 'perf/phase0-duet-audit'
+2026-12-29T20:35:57.6819070Z branch 'perf/phase0-duet-audit' set up to track 'origin/perf/phase0-duet-audit'.
+2026-12-29T20:35:57.6825690Z ##[endgroup]
+2026-12-29T20:35:57.6919640Z [command]/opt/homebrew/bin/git log -1 --format=%H
+2026-12-29T20:35:57.6989080Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:57.6996910Z ##[group]Removing auth
+2026-12-29T20:35:57.6997320Z Removing SSH command configuration
+2026-12-29T20:35:57.7002710Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:57.7065770Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:35:57.7897920Z Removing HTTP extra header
+2026-12-29T20:35:57.7900220Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:57.7962130Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:35:57.8792100Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:57.8792860Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:57.8830790Z includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:57.8839510Z includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:57.8875290Z includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:57.8875830Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:57.8877300Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:57.8894120Z /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.8902030Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git.path /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9034090Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:57.9038950Z /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9047430Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/Users/runner/work/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path /Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9120940Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:57.9159460Z /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9185010Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9262420Z [command]/opt/homebrew/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:57.9284840Z /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9295330Z [command]/opt/homebrew/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config
+2026-12-29T20:35:57.9425130Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:35:58.0274830Z Removing credentials config '/Users/runner/work/_temp/git-credentials-b67fbccd-3927-4bee-b920-0396d3b76995.config'
+2026-12-29T20:35:58.0301020Z ##[endgroup]
+2026-12-29T20:35:58.0519420Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-12-29T20:35:58.0519850Z with:
+2026-12-29T20:35:58.0520070Z   bun-version: 1.4.4
+2026-12-29T20:35:58.0520270Z   no-cache: false
+2026-12-29T20:35:58.0522560Z   token: ***
+2026-12-29T20:35:58.0522720Z env:
+2026-12-29T20:35:58.0522880Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:58.0523060Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:58.0523330Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:58.0523540Z ##[endgroup]
+2026-12-29T20:35:58.3918410Z Downloading a new version of Bun: https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-darwin-aarch64.zip
+2026-12-29T20:35:58.9187570Z [command]/usr/bin/unzip -o -q /Users/runner/work/_temp/05de7b26-0a7e-4cac-b1d6-214b638d5d22.zip
+2026-12-29T20:35:59.7340250Z [command]/Users/runner/.bun/bin/bun --revision
+2026-12-29T20:35:59.7466910Z 1.4.4+38afee6c8
+2026-12-29T20:35:59.7626230Z ##[group]Run bun install --frozen-lockfile
+2026-12-29T20:35:59.7626560Z [36;1mbun install --frozen-lockfile[0m
+2026-12-29T20:35:59.7672910Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:35:59.7673180Z env:
+2026-12-29T20:35:59.7673400Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:59.7673600Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:59.7673800Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:59.7673990Z ##[endgroup]
+2026-12-29T20:35:59.8133120Z bun install v1.4.4 (38afee6c8)
+2026-12-29T20:36:01.3076100Z 
+2026-12-29T20:36:01.3076850Z + @anthropic-ai/claude-agent-sdk@0.3.158
+2026-12-29T20:36:01.3077690Z + @biomejs/biome@2.4.16
+2026-12-29T20:36:01.3112740Z + @xterm/headless@6.0.0
+2026-12-29T20:36:01.3113350Z + bun-types@1.3.14
+2026-12-29T20:36:01.3113880Z + eslint@10.11.0
+2026-12-29T20:36:01.3114460Z + smol-toml@1.9.1
+2026-12-29T20:36:01.3114980Z + typescript@6.0.3
+2026-12-29T20:36:01.3115320Z 
+2026-12-29T20:36:01.3115650Z 177 packages installed [1495.00ms]
+2026-12-29T20:36:01.3236180Z ##[group]Run bun scripts/package.ts
+2026-12-29T20:36:01.3236410Z [36;1mbun scripts/package.ts[0m
+2026-12-29T20:36:01.3278270Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:01.3278570Z env:
+2026-12-29T20:36:01.3279500Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:01.3283710Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:01.3283970Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:01.3284200Z ##[endgroup]
+2026-12-29T20:36:02.1962690Z [claude] regenerated dist/claude/.claude
+2026-12-29T20:36:03.1709870Z [claude] regenerated dist-release/claude/.claude
+2026-12-29T20:36:03.5967070Z [codex] regenerated dist/codex/.codex
+2026-12-29T20:36:04.4498780Z [codex] regenerated dist-release/codex/.codex
+2026-12-29T20:36:05.0418710Z [copilot] regenerated dist/copilot/.aidlc
+2026-12-29T20:36:06.1825290Z [copilot] regenerated dist-release/copilot/.aidlc
+2026-12-29T20:36:06.8283210Z [cursor] regenerated dist/cursor/.cursor
+2026-12-29T20:36:07.8757200Z [cursor] regenerated dist-release/cursor/.cursor
+2026-12-29T20:36:08.4319890Z [kiro] regenerated dist/kiro/.kiro
+2026-12-29T20:36:09.3336030Z [kiro] regenerated dist-release/kiro/.kiro
+2026-12-29T20:36:09.8880100Z [kiro-ide] regenerated dist/kiro-ide/.kiro
+2026-12-29T20:36:10.9644230Z [kiro-ide] regenerated dist-release/kiro-ide/.kiro
+2026-12-29T20:36:11.3908650Z [opencode] regenerated dist/opencode/.aidlc
+2026-12-29T20:36:12.1549130Z [opencode] regenerated dist-release/opencode/.aidlc
+2026-12-29T20:36:12.1654820Z [plugin:test-pro] emitted dist/plugins/test-pro/claude/
+2026-12-29T20:36:12.1727900Z [plugin:test-pro] emitted dist/plugins/test-pro/codex/
+2026-12-29T20:36:12.1790180Z [plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+2026-12-29T20:36:12.1853240Z [plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+2026-12-29T20:36:12.1919490Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+2026-12-29T20:36:12.1988720Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+2026-12-29T20:36:12.2051820Z [plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+2026-12-29T20:36:12.2059850Z [plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+2026-12-29T20:36:12.2060660Z [plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+2026-12-29T20:36:12.2061120Z [plugins] emitted dist/plugins/.plugin/marketplace.json
+2026-12-29T20:36:12.2061600Z [plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+2026-12-29T20:36:12.2387030Z ##[group]Run mkdir -p "$RUNNER_TEMP/perf"
+2026-12-29T20:36:12.2387670Z [36;1mmkdir -p "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:36:12.2388060Z [36;1mset -o pipefail[0m
+2026-12-29T20:36:12.2388790Z [36;1mbash tests/run-tests.sh --verbose -P 2 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"[0m
+2026-12-29T20:36:12.2430480Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:12.2430790Z env:
+2026-12-29T20:36:12.2431040Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:12.2431260Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:12.2431560Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:12.2431790Z   AIDLC_TEST_PACKAGE_READY: 1
+2026-12-29T20:36:12.2432190Z   FILTER: t-scope-host-(kiro|kiro-ide|copilot)\.test
+2026-12-29T20:36:12.2432560Z   LEVEL: integration
+2026-12-29T20:36:12.2432770Z ##[endgroup]
+2026-12-29T20:36:12.3578210Z Verbose mode: logging to /Users/runner/work/aidlc-workflows/aidlc-workflows/tests/logs/2026-12-29T20-36-12Z-p1461
+2026-12-29T20:36:12.3579080Z --no-llm: forcing all live-model gates closed; deterministic tests still run
+2026-12-29T20:36:12.5757530Z WARNING: timeout (GNU coreutils) not found -- live compatibility tests may fail
+2026-12-29T20:36:12.5759140Z   Linux:  sudo yum install coreutils   # or apt-get install coreutils
+2026-12-29T20:36:12.5760560Z   macOS:  brew install coreutils && add gnubin to PATH (see docs/reference/11-contributing.md)
+2026-12-29T20:36:12.6346120Z AI-DLC Testing Harness
+2026-12-29T20:36:12.6346760Z ======================
+2026-12-29T20:36:12.6347230Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:36:12.6347730Z 
+2026-12-29T20:36:12.6347990Z ## Integration Tests (Claude CLI end-to-end) (parallel=2)
+2026-12-29T20:36:12.6378520Z 
+2026-12-29T20:36:12.6378910Z === START t-scope-host-kiro.test.ts ===
+2026-12-29T20:36:12.6392670Z 
+2026-12-29T20:36:12.6392850Z === START t-scope-host-copilot.test.ts ===
+2026-12-29T20:39:43.1817960Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798578972639,"cleanupReserveMs":300000,"runDeadlineMs":1798579272356}
+2026-12-29T20:39:43.1823110Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:39:43.1830270Z 
+2026-12-29T20:39:43.1833940Z ##[group]tests/integration/t-scope-host-copilot.test.ts:
+2026-12-29T20:39:43.1834610Z scope host copilot: 209310 ms, 541 calls, 25 person turns
+2026-12-29T20:39:43.1835500Z (pass) the classic scope on the copilot tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [210179.25ms]
+2026-12-29T20:39:43.1836160Z 
+2026-12-29T20:39:43.1836590Z ##[endgroup]
+2026-12-29T20:39:43.1836690Z 
+2026-12-29T20:39:43.1836840Z  1 pass
+2026-12-29T20:39:43.1837140Z  0 fail
+2026-12-29T20:39:43.1837390Z  1 expect() calls
+2026-12-29T20:39:43.1837760Z Ran 1 test across 1 file. [210.43s]
+2026-12-29T20:39:43.1838350Z --- PASS: t-scope-host-copilot.test.ts ---
+2026-12-29T20:39:43.1838750Z === DONE t-scope-host-copilot.test.ts (PASS) ===
+2026-12-29T20:39:43.1838990Z 
+2026-12-29T20:39:43.1839170Z === START t-scope-host-kiro-ide.test.ts ===
+2026-12-29T20:40:43.9084160Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798578972638,"cleanupReserveMs":300000,"runDeadlineMs":1798579272356}
+2026-12-29T20:40:43.9085450Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:40:43.9086240Z 
+2026-12-29T20:40:43.9091530Z ##[group]tests/integration/t-scope-host-kiro.test.ts:
+2026-12-29T20:40:43.9092180Z scope host kiro: 270129 ms, 884 calls, 25 person turns
+2026-12-29T20:40:43.9092990Z (pass) the classic scope on the kiro tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [270934.45ms]
+2026-12-29T20:40:43.9093660Z 
+2026-12-29T20:40:43.9094060Z ##[endgroup]
+2026-12-29T20:40:43.9094520Z 
+2026-12-29T20:40:43.9094650Z  1 pass
+2026-12-29T20:40:43.9094910Z  0 fail
+2026-12-29T20:40:43.9102420Z  1 expect() calls
+2026-12-29T20:40:43.9103640Z Ran 1 test across 1 file. [271.15s]
+2026-12-29T20:40:43.9104580Z --- PASS: t-scope-host-kiro.test.ts ---
+2026-12-29T20:40:43.9105580Z === DONE t-scope-host-kiro.test.ts (PASS) ===
+2026-12-29T20:44:22.1420010Z Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":2400000,"fileDeadlineMs":1798579183181,"cleanupReserveMs":300000,"runDeadlineMs":1798579272356}
+2026-12-29T20:44:22.1420950Z bun test v1.4.4 (38afee6c8)
+2026-12-29T20:44:22.1421070Z 
+2026-12-29T20:44:22.1423640Z ##[group]tests/integration/t-scope-host-kiro-ide.test.ts:
+2026-12-29T20:44:22.1424180Z scope host kiro-ide: 277514 ms, 335 calls, 25 person turns
+2026-12-29T20:44:22.1425080Z (pass) the classic scope on the kiro-ide tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [278554.91ms]
+2026-12-29T20:44:22.1426020Z 
+2026-12-29T20:44:22.1432700Z ##[endgroup]
+2026-12-29T20:44:22.1433590Z 
+2026-12-29T20:44:22.1434020Z  1 pass
+2026-12-29T20:44:22.1434690Z  0 fail
+2026-12-29T20:44:22.1435880Z  1 expect() calls
+2026-12-29T20:44:22.1436700Z Ran 1 test across 1 file. [278.82s]
+2026-12-29T20:44:22.1437770Z --- PASS: t-scope-host-kiro-ide.test.ts ---
+2026-12-29T20:44:22.1438840Z === DONE t-scope-host-kiro-ide.test.ts (PASS) ===
+2026-12-29T20:44:22.1537010Z 
+2026-12-29T20:44:22.1539070Z ==============================
+2026-12-29T20:44:22.1539980Z SUMMARY
+2026-12-29T20:44:22.1540710Z ==============================
+2026-12-29T20:44:22.1541790Z Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+2026-12-29T20:44:22.1547790Z Test files: 3
+2026-12-29T20:44:22.1548110Z Failed files: 0
+2026-12-29T20:44:22.1548350Z Total assertions: 3
+2026-12-29T20:44:22.1548690Z Failed assertions: 0
+2026-12-29T20:44:22.1548940Z Coverage: COMPLETE
+2026-12-29T20:44:22.1549640Z Executed test cases: 3
+2026-12-29T20:44:22.1560940Z Skipped test cases: 0
+2026-12-29T20:44:22.1565780Z Skipped files: 0
+2026-12-29T20:44:22.1566120Z Log directory: logs/2026-12-29T20-36-12Z-p1461
+2026-12-29T20:44:22.1566500Z ==============================
+2026-12-29T20:44:22.1566730Z RESULT: PASS
+2026-12-29T20:44:22.1985770Z ##[group]Run bun scripts/ci-sanitize-logs.ts || true
+2026-12-29T20:44:22.1987300Z [36;1mbun scripts/ci-sanitize-logs.ts || true[0m
+2026-12-29T20:44:22.1988810Z [36;1mcp -R tests/logs "$RUNNER_TEMP/perf/logs" 2>/dev/null || true[0m
+2026-12-29T20:44:22.2954060Z shell: /bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:44:22.2954730Z env:
+2026-12-29T20:44:22.2955070Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:44:22.2955460Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:44:22.2955690Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:44:22.2956220Z ##[endgroup]
+2026-12-29T20:44:22.4134630Z Usage: bun scripts/ci-sanitize-logs.ts <directory>
+2026-12-29T20:44:22.5906550Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-29T20:44:22.5907750Z with:
+2026-12-29T20:44:22.5909170Z   name: perf-tests-macos-latest-hosts
+2026-12-29T20:44:22.5910080Z   path: /Users/runner/work/_temp/perf
+2026-12-29T20:44:22.5911160Z   retention-days: 30
+2026-12-29T20:44:22.5911410Z   if-no-files-found: warn
+2026-12-29T20:44:22.5912200Z   compression-level: 6
+2026-12-29T20:44:22.5913630Z   overwrite: false
+2026-12-29T20:44:22.5914720Z   include-hidden-files: false
+2026-12-29T20:44:22.5915320Z   archive: true
+2026-12-29T20:44:22.5916730Z env:
+2026-12-29T20:44:22.5917330Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:44:22.5918170Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:44:22.5918880Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:44:22.5919590Z ##[endgroup]
+2026-12-29T20:44:23.1421460Z With the provided path, there will be 19 files uploaded
+2026-12-29T20:44:23.1423280Z Artifact name is valid!
+2026-12-29T20:44:23.1424170Z Root directory input is valid!
+2026-12-29T20:44:23.4535890Z Uploading artifact: perf-tests-macos-latest-hosts.zip
+2026-12-29T20:44:23.4571060Z Beginning upload of artifact content to blob storage
+2026-12-29T20:44:23.6741990Z Uploaded bytes 10778
+2026-12-29T20:44:23.7167250Z Finished uploading artifact content to blob storage!
+2026-12-29T20:44:23.7168120Z SHA256 digest of uploaded artifact is 53b028d0bc10d7061b479010ac809546c3325385b1e08bd079c6a5fbf70d0da5
+2026-12-29T20:44:23.7168650Z Finalizing artifact upload
+2026-12-29T20:44:24.1507500Z Artifact perf-tests-macos-latest-hosts successfully finalized. Artifact ID 18183110367
+2026-12-29T20:44:24.1511630Z Artifact perf-tests-macos-latest-hosts has been successfully uploaded! Final size is 10778 bytes. Artifact ID is 18183110367
+2026-12-29T20:44:24.1533600Z Artifact download URL: https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52608503763/artifacts/18183110367
+2026-12-29T20:44:24.1793080Z Post job cleanup.
+2026-12-29T20:44:24.4396250Z [command]/opt/homebrew/bin/gtar --posix -cf cache.tzst --exclude cache.tzst -P -C /Users/runner/work/aidlc-workflows/aidlc-workflows --files-from manifest.txt --delay-directory-restore --use-compress-program zstdmt
+2026-12-29T20:44:24.9340040Z Failed to save: Unable to reserve cache with key bun-5yCU7osVKnB2twDWQtWzEtdhAQU=, another job may be creating this cache.
+2026-12-29T20:44:24.9468770Z Post job cleanup.
+2026-12-29T20:44:25.0723080Z [command]/opt/homebrew/bin/git version
+2026-12-29T20:44:25.0836620Z git version 2.56.1
+2026-12-29T20:44:25.0860030Z Copying '/Users/runner/.gitconfig' to '/Users/runner/work/_temp/630ad13b-acf3-408e-b19c-9d373f2ee541/.gitconfig'
+2026-12-29T20:44:25.0874510Z Temporarily overriding HOME='/Users/runner/work/_temp/630ad13b-acf3-408e-b19c-9d373f2ee541' before making global git config changes
+2026-12-29T20:44:25.0877050Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:44:25.0880410Z [command]/opt/homebrew/bin/git config --global --add safe.directory /Users/runner/work/aidlc-workflows/aidlc-workflows
+2026-12-29T20:44:25.0972700Z Removing SSH command configuration
+2026-12-29T20:44:25.0980420Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:44:25.1063050Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-29T20:44:25.2257750Z Removing HTTP extra header
+2026-12-29T20:44:25.2268600Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:44:25.2367060Z [command]/opt/homebrew/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-29T20:44:25.3491380Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:44:25.3495700Z [command]/opt/homebrew/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:44:25.3573100Z [command]/opt/homebrew/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-29T20:44:25.4693990Z Cleaning up orphan processes

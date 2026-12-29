@@ -1,0 +1,340 @@
+﻿2026-12-29T20:35:44.7055407Z Current runner version: '2.338.2'
+2026-12-29T20:35:44.7085183Z ##[group]Runner Image Provisioner
+2026-12-29T20:35:44.7086752Z Hosted Compute Agent
+2026-12-29T20:35:44.7087302Z Version: 20261207.648
+2026-12-29T20:35:44.7087891Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-29T20:35:44.7088558Z Build Date: 2026-12-07T12:11:09Z
+2026-12-29T20:35:44.7089163Z Worker ID: {e5a6cb17-80e8-4863-8323-f3b1a036973a}
+2026-12-29T20:35:44.7089854Z Region: eastus2
+2026-12-29T20:35:44.7090323Z Cloud: Azure
+2026-12-29T20:35:44.7090789Z ##[endgroup]
+2026-12-29T20:35:44.7092323Z ##[group]Operating System
+2026-12-29T20:35:44.7092896Z Microsoft Windows Server 2025
+2026-12-29T20:35:44.7093461Z 10.0.26100
+2026-12-29T20:35:44.7093917Z Datacenter
+2026-12-29T20:35:44.7094359Z ##[endgroup]
+2026-12-29T20:35:44.7094844Z ##[group]Runner Image
+2026-12-29T20:35:44.7095366Z Image: windows-2025-vs2026
+2026-12-29T20:35:44.7095931Z Version: 20261213.340.1
+2026-12-29T20:35:44.7097403Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261213.340/images/windows/Windows2025-VS2026-Readme.md
+2026-12-29T20:35:44.7098973Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261213.340
+2026-12-29T20:35:44.7099909Z ##[endgroup]
+2026-12-29T20:35:44.7101003Z ##[group]GITHUB_TOKEN Permissions
+2026-12-29T20:35:44.7103087Z Contents: read
+2026-12-29T20:35:44.7103642Z Metadata: read
+2026-12-29T20:35:44.7104153Z ##[endgroup]
+2026-12-29T20:35:44.7106924Z Secret source: Actions
+2026-12-29T20:35:44.7107821Z Cache mode: write
+2026-12-29T20:35:44.7108440Z Prepare workflow directory
+2026-12-29T20:35:44.7496578Z Prepare all required actions
+2026-12-29T20:35:44.7570726Z Getting action download info
+2026-12-29T20:35:45.0147515Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+2026-12-29T20:35:45.1536611Z Download action repository 'oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6' (SHA:0c5077e51419868618aeaa5fe8019c62421857d6)
+2026-12-29T20:35:45.3729677Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-29T20:35:45.6112267Z Complete job name: bench copilot (windows-latest)
+2026-12-29T20:35:45.7963183Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+2026-12-29T20:35:45.7966104Z with:
+2026-12-29T20:35:45.7966602Z   persist-credentials: false
+2026-12-29T20:35:45.7967174Z   repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:45.7971992Z   token: ***
+2026-12-29T20:35:45.7972468Z   ssh-strict: true
+2026-12-29T20:35:45.7972917Z   ssh-user: git
+2026-12-29T20:35:45.7973322Z   clean: true
+2026-12-29T20:35:45.7973745Z   sparse-checkout-cone-mode: true
+2026-12-29T20:35:45.7974339Z   fetch-depth: 1
+2026-12-29T20:35:45.7974822Z   fetch-tags: false
+2026-12-29T20:35:45.7975281Z   show-progress: true
+2026-12-29T20:35:45.7975710Z   lfs: false
+2026-12-29T20:35:45.7976204Z   submodules: false
+2026-12-29T20:35:45.7976810Z   set-safe-directory: true
+2026-12-29T20:35:45.7977675Z env:
+2026-12-29T20:35:45.7978099Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:45.7978568Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:45.7979193Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:45.7979646Z ##[endgroup]
+2026-12-29T20:35:45.9604017Z Syncing repository: mohitmishra786/aidlc-workflows
+2026-12-29T20:35:45.9607580Z ##[group]Getting Git version info
+2026-12-29T20:35:45.9608794Z Working directory is 'D:\a\aidlc-workflows\aidlc-workflows'
+2026-12-29T20:35:46.0358871Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-29T20:35:46.5031204Z git version 2.56.1.windows.2
+2026-12-29T20:35:46.5095325Z ##[endgroup]
+2026-12-29T20:35:46.5116590Z Temporarily overriding HOME='D:\a\_temp\1fa0af6e-92ee-43df-85b7-53696e495226' before making global git config changes
+2026-12-29T20:35:46.5118193Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:35:46.5128437Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:35:46.5828178Z Deleting the contents of 'D:\a\aidlc-workflows\aidlc-workflows'
+2026-12-29T20:35:46.5834059Z ##[group]Initializing the repository
+2026-12-29T20:35:46.5843335Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:35:46.6665323Z Initialized empty Git repository in D:/a/aidlc-workflows/aidlc-workflows/.git/
+2026-12-29T20:35:46.6720293Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:46.7495084Z ##[endgroup]
+2026-12-29T20:35:46.7496318Z ##[group]Disabling automatic garbage collection
+2026-12-29T20:35:46.7506109Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+2026-12-29T20:35:46.7881089Z ##[endgroup]
+2026-12-29T20:35:46.7882763Z ##[group]Setting up auth
+2026-12-29T20:35:46.7883567Z Removing SSH command configuration
+2026-12-29T20:35:46.7894180Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:46.8287358Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:35:48.4781864Z Removing HTTP extra header
+2026-12-29T20:35:48.4797153Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:48.5195260Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:35:49.0841540Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:49.0853382Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:49.1240661Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:35:49.7142643Z [command]"C:\Program Files\Git\bin\git.exe" config --file D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+2026-12-29T20:35:49.7537782Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:49.7955562Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:49.8404056Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:49.8810180Z [command]"C:\Program Files\Git\bin\git.exe" config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:49.9221258Z ##[endgroup]
+2026-12-29T20:35:49.9222236Z ##[group]Fetching the repository
+2026-12-29T20:35:49.9236911Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +8637ba707c3a3bfe7a25c7eff997465f70f268dc:refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4659466Z From https://github.com/mohitmishra786/aidlc-workflows
+2026-12-29T20:35:53.4661278Z  * [new ref]         8637ba707c3a3bfe7a25c7eff997465f70f268dc -> origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.4776549Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.6239226Z   origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.6307704Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:53.6935113Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:53.6981973Z ##[endgroup]
+2026-12-29T20:35:53.6984347Z ##[group]Determining the checkout info
+2026-12-29T20:35:53.6985456Z ##[endgroup]
+2026-12-29T20:35:53.6993837Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+2026-12-29T20:35:53.7652347Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+2026-12-29T20:35:53.8064257Z ##[group]Checking out the ref
+2026-12-29T20:35:53.8074116Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B perf/phase0-duet-audit refs/remotes/origin/perf/phase0-duet-audit
+2026-12-29T20:35:55.0198698Z Updating files:  91% (2403/2615)
+2026-12-29T20:35:55.0396867Z Updating files:  92% (2406/2615)
+2026-12-29T20:35:55.0534269Z Updating files:  93% (2432/2615)
+2026-12-29T20:35:55.0713244Z Updating files:  94% (2459/2615)
+2026-12-29T20:35:55.0828810Z Updating files:  95% (2485/2615)
+2026-12-29T20:35:55.0947529Z Updating files:  96% (2511/2615)
+2026-12-29T20:35:55.1071786Z Updating files:  97% (2537/2615)
+2026-12-29T20:35:55.1206254Z Updating files:  98% (2563/2615)
+2026-12-29T20:35:55.1299151Z Updating files:  99% (2589/2615)
+2026-12-29T20:35:55.1300470Z Updating files: 100% (2615/2615)
+2026-12-29T20:35:55.1312917Z Updating files: 100% (2615/2615), done.
+2026-12-29T20:35:55.3512283Z Switched to a new branch 'perf/phase0-duet-audit'
+2026-12-29T20:35:55.8954123Z branch 'perf/phase0-duet-audit' set up to track 'origin/perf/phase0-duet-audit'.
+2026-12-29T20:35:55.9102447Z ##[endgroup]
+2026-12-29T20:35:56.1242024Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+2026-12-29T20:35:56.1642245Z 8637ba707c3a3bfe7a25c7eff997465f70f268dc
+2026-12-29T20:35:56.1696103Z ##[group]Removing auth
+2026-12-29T20:35:56.1696954Z Removing SSH command configuration
+2026-12-29T20:35:56.1711278Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:35:56.2150882Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:35:56.8920965Z Removing HTTP extra header
+2026-12-29T20:35:56.8930546Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:35:56.9378092Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:35:57.4798951Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:35:57.4807324Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:35:57.5153999Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:57.5154965Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:57.5155637Z includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:57.5156214Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:57.5213305Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:35:57.5577993Z D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.5633470Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.6029835Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:35:57.6371659Z D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.6425618Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.6820376Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-29T20:35:57.7160151Z /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.7212153Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.7612811Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-29T20:35:57.7949339Z /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.8001279Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:35:57.8399241Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:35:58.4167082Z Removing credentials config 'D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config'
+2026-12-29T20:35:58.4185336Z ##[endgroup]
+2026-12-29T20:35:58.4629231Z ##[group]Run oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+2026-12-29T20:35:58.4629875Z with:
+2026-12-29T20:35:58.4630177Z   bun-version: 1.4.4
+2026-12-29T20:35:58.4630499Z   no-cache: false
+2026-12-29T20:35:58.4633293Z   token: ***
+2026-12-29T20:35:58.4633580Z env:
+2026-12-29T20:35:58.4633863Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:35:58.4634184Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:35:58.4634561Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:35:58.4634892Z ##[endgroup]
+2026-12-29T20:35:58.9135088Z Downloading a new version of Bun: https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-windows-x64.zip
+2026-12-29T20:35:59.6596720Z [command]"C:\Program Files\PowerShell\7\pwsh.exe" -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Unrestricted -Command "$ErrorActionPreference = 'Stop' ; try { Add-Type -AssemblyName System.IO.Compression.ZipFile } catch { } ; try { [System.IO.Compression.ZipFile]::ExtractToDirectory('D:\a\_temp\b4a359ad-3476-481c-bf3e-d071c6fad2b6.zip', 'D:\a\_temp\e91f5078-64f3-4557-a900-34e48e6e659b', $true) } catch { if (($_.Exception.GetType().FullName -eq 'System.Management.Automation.MethodException') -or ($_.Exception.GetType().FullName -eq 'System.Management.Automation.RuntimeException') ){ Expand-Archive -LiteralPath 'D:\a\_temp\b4a359ad-3476-481c-bf3e-d071c6fad2b6.zip' -DestinationPath 'D:\a\_temp\e91f5078-64f3-4557-a900-34e48e6e659b' -Force } else { throw $_ } } ;"
+2026-12-29T20:36:00.5501557Z [command]C:\Users\runneradmin\.bun\bin\bun.exe --revision
+2026-12-29T20:36:01.6051736Z 1.4.4+38afee6c8
+2026-12-29T20:36:01.7963231Z ##[group]Run bun install --frozen-lockfile
+2026-12-29T20:36:01.7963966Z [36;1mbun install --frozen-lockfile[0m
+2026-12-29T20:36:01.7989380Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:01.7989915Z env:
+2026-12-29T20:36:01.7990221Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:01.7990552Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:01.7990915Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:01.7991295Z ##[endgroup]
+2026-12-29T20:36:01.9834878Z bun install v1.4.4 (38afee6c8)
+2026-12-29T20:36:10.1847006Z 
+2026-12-29T20:36:10.1849707Z + @anthropic-ai/claude-agent-sdk@0.3.158
+2026-12-29T20:36:10.1850859Z + @biomejs/biome@2.4.16
+2026-12-29T20:36:10.1851265Z + @xterm/headless@6.0.0
+2026-12-29T20:36:10.1851586Z + bun-types@1.3.14
+2026-12-29T20:36:10.1851868Z + eslint@10.11.0
+2026-12-29T20:36:10.1852191Z + smol-toml@1.9.1
+2026-12-29T20:36:10.1852883Z + typescript@6.0.3
+2026-12-29T20:36:10.1853023Z 
+2026-12-29T20:36:10.1853393Z 177 packages installed [8.20s]
+2026-12-29T20:36:10.2163331Z ##[group]Run bun scripts/package.ts
+2026-12-29T20:36:10.2163978Z [36;1mbun scripts/package.ts[0m
+2026-12-29T20:36:10.2177333Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:10.2177832Z env:
+2026-12-29T20:36:10.2178155Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:10.2178489Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:10.2178837Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:10.2179439Z ##[endgroup]
+2026-12-29T20:36:11.9482898Z [claude] regenerated dist/claude/.claude
+2026-12-29T20:36:13.5661130Z [claude] regenerated dist-release/claude/.claude
+2026-12-29T20:36:14.8378276Z [codex] regenerated dist/codex/.codex
+2026-12-29T20:36:16.1617497Z [codex] regenerated dist-release/codex/.codex
+2026-12-29T20:36:16.8696645Z [copilot] regenerated dist/copilot/.aidlc
+2026-12-29T20:36:18.0952167Z [copilot] regenerated dist-release/copilot/.aidlc
+2026-12-29T20:36:18.9607307Z [cursor] regenerated dist/cursor/.cursor
+2026-12-29T20:36:20.4435348Z [cursor] regenerated dist-release/cursor/.cursor
+2026-12-29T20:36:21.3197392Z [kiro] regenerated dist/kiro/.kiro
+2026-12-29T20:36:22.7031816Z [kiro] regenerated dist-release/kiro/.kiro
+2026-12-29T20:36:23.5911058Z [kiro-ide] regenerated dist/kiro-ide/.kiro
+2026-12-29T20:36:25.2504199Z [kiro-ide] regenerated dist-release/kiro-ide/.kiro
+2026-12-29T20:36:26.1250047Z [opencode] regenerated dist/opencode/.aidlc
+2026-12-29T20:36:27.5685352Z [opencode] regenerated dist-release/opencode/.aidlc
+2026-12-29T20:36:27.6220060Z [plugin:test-pro] emitted dist/plugins/test-pro/claude/
+2026-12-29T20:36:27.6473457Z [plugin:test-pro] emitted dist/plugins/test-pro/codex/
+2026-12-29T20:36:27.6736372Z [plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+2026-12-29T20:36:27.7003146Z [plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+2026-12-29T20:36:27.7244843Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+2026-12-29T20:36:27.7469287Z [plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+2026-12-29T20:36:27.7687422Z [plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+2026-12-29T20:36:27.7702416Z [plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+2026-12-29T20:36:27.7703828Z [plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+2026-12-29T20:36:27.7704620Z [plugins] emitted dist/plugins/.plugin/marketplace.json
+2026-12-29T20:36:27.7705357Z [plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+2026-12-29T20:36:27.8484963Z ##[group]Run bun scripts/build-binaries.ts --target native
+2026-12-29T20:36:27.8485557Z [36;1mbun scripts/build-binaries.ts --target native[0m
+2026-12-29T20:36:27.8497496Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:36:27.8497984Z env:
+2026-12-29T20:36:27.8498276Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:36:27.8498607Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:36:27.8498985Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:36:27.8499293Z ##[endgroup]
+2026-12-29T20:38:43.6124541Z native	ok	1.339s	123086336 bytes	D:\a\aidlc-workflows\aidlc-workflows\build\binaries\native\aidlc.exe
+2026-12-29T20:38:43.6141750Z wrote D:\a\aidlc-workflows\aidlc-workflows\build\binaries\build-results-native.json
+2026-12-29T20:38:43.6547243Z ##[group]Run mkdir -p "$RUNNER_TEMP/perf"
+2026-12-29T20:38:43.6547834Z [36;1mmkdir -p "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:38:43.6549224Z [36;1mbun -e 'const o=require("os");console.log(JSON.stringify({platform:process.platform,arch:process.arch,release:o.release(),cpu:o.cpus()[0]?.model,cores:o.cpus().length,memory_gb:Math.round(o.totalmem()/2**30),bun:Bun.version,image:process.env.ImageOS,image_version:process.env.ImageVersion},null,1))' | tee "$RUNNER_TEMP/perf/machine.json"[0m
+2026-12-29T20:38:43.6551916Z [36;1mgit --version | tee "$RUNNER_TEMP/perf/git-version.txt"[0m
+2026-12-29T20:38:43.6564919Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:38:43.6565407Z env:
+2026-12-29T20:38:43.6565711Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:38:43.6566050Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:38:43.6566397Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:38:43.6566735Z ##[endgroup]
+2026-12-29T20:38:43.7753078Z {
+2026-12-29T20:38:43.7754042Z  "platform": "win32",
+2026-12-29T20:38:43.7754523Z  "arch": "x64",
+2026-12-29T20:38:43.7754933Z  "release": "10.0.26100",
+2026-12-29T20:38:43.7755437Z  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+2026-12-29T20:38:43.7755975Z  "cores": 4,
+2026-12-29T20:38:43.7756367Z  "memory_gb": 16,
+2026-12-29T20:38:43.7756750Z  "bun": "1.4.4",
+2026-12-29T20:38:43.7757196Z  "image": "win25-vs2026",
+2026-12-29T20:38:43.7757653Z  "image_version": "20261213.340.1"
+2026-12-29T20:38:43.7758101Z }
+2026-12-29T20:38:43.8346138Z git version 2.56.1.windows.2
+2026-12-29T20:38:43.8728965Z ##[group]Run native=build/binaries/native/aidlc
+2026-12-29T20:38:43.8729698Z [36;1mnative=build/binaries/native/aidlc[0m
+2026-12-29T20:38:43.8730181Z [36;1m[ "$RUNNER_OS" = Windows ] && native=$native.exe[0m
+2026-12-29T20:38:43.8730604Z [36;1monly=$GROUP[0m
+2026-12-29T20:38:43.8730956Z [36;1m[ "$GROUP" = cli-claude ] && only=cli,claude[0m
+2026-12-29T20:38:43.8731593Z [36;1mbun perf-audit/bench/bench-runtime.ts --n 15 --only "$only" --native "$native" --out "$RUNNER_TEMP/perf"[0m
+2026-12-29T20:38:43.8744548Z shell: C:\Program Files\Git\bin\bash.EXE --noprofile --norc -e -o pipefail {0}
+2026-12-29T20:38:43.8745060Z env:
+2026-12-29T20:38:43.8745350Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:38:43.8745864Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:38:43.8746250Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:38:43.8746570Z   GROUP: copilot
+2026-12-29T20:38:43.8746883Z ##[endgroup]
+2026-12-29T20:38:58.0122802Z copilot   bun      active   shell before: guard-tool-call                  p50   171.7  p95   183.3  max   183.3  rss   54.1 MB  exit 0
+2026-12-29T20:39:01.5215963Z copilot   bun      active   shell after: post-tool                         p50   217.5  p95   225.1  max   225.1  rss   48.1 MB  exit 0
+2026-12-29T20:39:04.3189195Z copilot   bun      active   write before: guard-tool-call                  p50   170.8  p95   176.4  max   176.4  rss   55.4 MB  exit 0
+2026-12-29T20:39:07.5939593Z copilot   bun      active   write after: post-tool                         p50   203.1  p95   208.5  max   208.5  rss   48.1 MB  exit 0
+2026-12-29T20:39:09.4307019Z copilot   bun      active   read before: guard-tool-call                   p50   114.2  p95   117.6  max   117.6  rss   49.2 MB  exit 0
+2026-12-29T20:39:11.0639784Z copilot   bun      active   read after: post-tool                          p50   101.6  p95   103.8  max   103.8  rss   47.7 MB  exit 0
+2026-12-29T20:39:23.4621797Z copilot   bun      active   prompt: record-human-turn                      p50   775.2  p95   799.7  max   799.7  rss   48.2 MB  exit 0
+2026-12-29T20:39:28.1630693Z copilot   bun      active   stop: continue-workflow                        p50   291.5  p95   317.2  max   317.2  rss     48 MB  exit 0
+2026-12-29T20:39:33.6594748Z copilot   bun      active   session start: session-start                   p50   343.2  p95   351.5  max   351.5  rss   48.5 MB  exit 0
+2026-12-29T20:39:41.0713304Z copilot   bun      idle     shell before: guard-tool-call                  p50   159.2  p95   167.5  max   167.5  rss   55.8 MB  exit 0
+2026-12-29T20:39:44.2519448Z copilot   bun      idle     shell after: post-tool                         p50   197.6  p95   208.2  max   208.2  rss   50.3 MB  exit 0
+2026-12-29T20:39:46.7285875Z copilot   bun      idle     write before: guard-tool-call                  p50   154.6  p95   169.5  max   169.5  rss   55.2 MB  exit 0
+2026-12-29T20:39:49.9877760Z copilot   bun      idle     write after: post-tool                         p50   202.4  p95   210.8  max   210.8  rss   50.5 MB  exit 0
+2026-12-29T20:39:51.8258580Z copilot   bun      idle     read before: guard-tool-call                   p50   114.5  p95   118.8  max   118.8  rss   51.3 MB  exit 0
+2026-12-29T20:39:53.4754620Z copilot   bun      idle     read after: post-tool                          p50   102.5  p95   109.2  max   109.2  rss   49.9 MB  exit 0
+2026-12-29T20:39:57.3665300Z copilot   bun      idle     prompt: record-human-turn                      p50   241.2  p95   250.8  max   250.8  rss   50.6 MB  exit 0
+2026-12-29T20:40:00.9522080Z copilot   bun      idle     stop: continue-workflow                        p50     224  p95   228.1  max   228.1  rss   50.2 MB  exit 0
+2026-12-29T20:40:06.3619408Z copilot   bun      idle     session start: session-start                   p50   336.6  p95   344.4  max   344.4  rss   49.9 MB  exit 0
+2026-12-29T20:40:23.5544919Z copilot   native   active   shell before: guard-tool-call                  p50   363.9  p95   868.1  max   868.1  rss   81.8 MB  exit 0
+2026-12-29T20:40:32.6212714Z copilot   native   active   shell after: post-tool                         p50   602.9  p95   619.8  max   619.8  rss   67.3 MB  exit 0
+2026-12-29T20:40:38.1604387Z copilot   native   active   write before: guard-tool-call                  p50   367.1  p95   420.3  max   420.3  rss   72.7 MB  exit 0
+2026-12-29T20:40:46.9148935Z copilot   native   active   write after: post-tool                         p50   583.7  p95   587.9  max   587.9  rss   67.3 MB  exit 0
+2026-12-29T20:40:51.5456218Z copilot   native   active   read before: guard-tool-call                   p50   308.9  p95   312.9  max   312.9  rss   67.5 MB  exit 0
+2026-12-29T20:40:56.0339928Z copilot   native   active   read after: post-tool                          p50   297.9  p95   307.2  max   307.2  rss   66.7 MB  exit 0
+2026-12-29T20:41:12.9650535Z copilot   native   active   prompt: record-human-turn                      p50  1128.8  p95  1148.8  max  1148.8  rss   67.1 MB  exit 0
+2026-12-29T20:41:23.0882312Z copilot   native   active   stop: continue-workflow                        p50   670.6  p95   725.5  max   725.5  rss     67 MB  exit 0
+2026-12-29T20:41:35.0521388Z copilot   native   active   session start: session-start                   p50   736.7  p95  1080.6  max  1080.6  rss   67.4 MB  exit 0
+2026-12-29T20:41:36.3572250Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-29T20:41:36.3572840Z with:
+2026-12-29T20:41:36.3573187Z   name: perf-windows-latest-copilot
+2026-12-29T20:41:36.3573556Z   path: D:\a\_temp/perf
+2026-12-29T20:41:36.3573856Z   retention-days: 30
+2026-12-29T20:41:36.3574741Z   if-no-files-found: warn
+2026-12-29T20:41:36.3575074Z   compression-level: 6
+2026-12-29T20:41:36.3575438Z   overwrite: false
+2026-12-29T20:41:36.3575740Z   include-hidden-files: false
+2026-12-29T20:41:36.3576072Z   archive: true
+2026-12-29T20:41:36.3576382Z env:
+2026-12-29T20:41:36.3576665Z   GIT_CONFIG_COUNT: 1
+2026-12-29T20:41:36.3576970Z   GIT_CONFIG_KEY_0: core.autocrlf
+2026-12-29T20:41:36.3577328Z   GIT_CONFIG_VALUE_0: false
+2026-12-29T20:41:36.3577637Z ##[endgroup]
+2026-12-29T20:41:36.5679700Z With the provided path, there will be 4 files uploaded
+2026-12-29T20:41:36.5688238Z Artifact name is valid!
+2026-12-29T20:41:36.5689871Z Root directory input is valid!
+2026-12-29T20:41:36.7793698Z Uploading artifact: perf-windows-latest-copilot.zip
+2026-12-29T20:41:36.7834886Z Beginning upload of artifact content to blob storage
+2026-12-29T20:41:36.8606856Z Uploaded bytes 4333
+2026-12-29T20:41:36.8740558Z Finished uploading artifact content to blob storage!
+2026-12-29T20:41:36.8741932Z SHA256 digest of uploaded artifact is b7095409540365cd9dfa5538ccb5bc99bfd89f71fd628ace27fcc7d46f398f7c
+2026-12-29T20:41:36.8742845Z Finalizing artifact upload
+2026-12-29T20:41:37.2568966Z Artifact perf-windows-latest-copilot successfully finalized. Artifact ID 18181958663
+2026-12-29T20:41:37.2570514Z Artifact perf-windows-latest-copilot has been successfully uploaded! Final size is 4333 bytes. Artifact ID is 18181958663
+2026-12-29T20:41:37.2576318Z Artifact download URL: https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52608503763/artifacts/18181958663
+2026-12-29T20:41:37.2945979Z Post job cleanup.
+2026-12-29T20:41:37.6355037Z [command]"C:\Program Files\Git\usr\bin\tar.exe" --posix -cf cache.tzst --exclude cache.tzst -P -C D:/a/aidlc-workflows/aidlc-workflows --files-from manifest.txt --force-local --use-compress-program "zstd -T0"
+2026-12-29T20:41:40.7652890Z Failed to save: Unable to reserve cache with key bun-VBkI/L2U9fmAfJpW9o/+NuykrVo=, another job may be creating this cache.
+2026-12-29T20:41:40.8121141Z Post job cleanup.
+2026-12-29T20:41:40.9945674Z [command]"C:\Program Files\Git\bin\git.exe" version
+2026-12-29T20:41:41.0296831Z git version 2.56.1.windows.2
+2026-12-29T20:41:41.0370194Z Temporarily overriding HOME='D:\a\_temp\d6e19436-383b-4a45-89f0-6024085efc19' before making global git config changes
+2026-12-29T20:41:41.0371333Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-29T20:41:41.0381728Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\aidlc-workflows\aidlc-workflows
+2026-12-29T20:41:41.0770497Z Removing SSH command configuration
+2026-12-29T20:41:41.0785803Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+2026-12-29T20:41:41.1180999Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+2026-12-29T20:41:41.6426037Z Removing HTTP extra header
+2026-12-29T20:41:41.6437034Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-29T20:41:41.6826697Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+2026-12-29T20:41:42.2072599Z Removing includeIf entries pointing to credentials config files
+2026-12-29T20:41:42.2085486Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-29T20:41:42.2426794Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:41:42.2427725Z includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:41:42.2475974Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path
+2026-12-29T20:41:42.2810852Z D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:41:42.2863522Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:41:42.3252059Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path
+2026-12-29T20:41:42.3589818Z D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:41:42.3643097Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/aidlc-workflows/aidlc-workflows/.git/worktrees/*.path D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config
+2026-12-29T20:41:42.4038842Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+2026-12-29T20:41:42.9080817Z Removing credentials config 'D:\a\_temp\git-credentials-e68e36c7-691b-4f16-85b5-7c09f8bf3c77.config'
+2026-12-29T20:41:42.9305894Z Cleaning up orphan processes

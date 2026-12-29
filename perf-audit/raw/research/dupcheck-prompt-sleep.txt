@@ -1,0 +1,14 @@
+## sleepSync is:issue
+399 closed 2026-06-18 Hard dependency on Bun for AIDLC v2
+## record-human-turn slow is:issue
+1180 closed 2026-09-15 [Feature]: Cheap pre-filter (or lazy-load) for high-frequency Kiro IDE hooks so no-ops skip full aidlc-lib import
+## human-turn hook milliseconds is:issue
+1635 open 2026-10-02 [RFC]: A run-state contract: engine-written typed events, stage questions with option ids, and a resumable timeline
+1180 closed 2026-09-15 [Feature]: Cheap pre-filter (or lazy-load) for high-frequency Kiro IDE hooks so no-ops skip full aidlc-lib import
+## readAtomicReplacedFileNoFollow is:pr
+## ENOENT retry plan approval challenge is:issue
+## UserPromptSubmit slow is:issue
+1180 closed 2026-09-15 [Feature]: Cheap pre-filter (or lazy-load) for high-frequency Kiro IDE hooks so no-ops skip full aidlc-lib import
+861 closed 2026-08-21 [Bug]: doctor reports hook heartbeats as "not yet fired" when the health dir is present and empty, so a dead hook seam passes
+## retry sleep missing file prompt is:pr
+1280 closed 2026-09-21 feat(ci): add AI review for issue intent and direction
