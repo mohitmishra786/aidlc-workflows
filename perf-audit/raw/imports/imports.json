@@ -1,0 +1,5535 @@
+{
+  "bun": "1.4.5",
+  "platform": "linux",
+  "arch": "x64",
+  "core_tools": {
+    "files": 138,
+    "bytes": 12597241
+  },
+  "import_cycles": [
+    {
+      "modules": 4,
+      "bytes": 255594,
+      "members": [
+        "aidlc-config-diagnostics.ts",
+        "aidlc-kiro-ide-terminal.ts",
+        "aidlc-kiro-ide-workflows.ts",
+        "aidlc-kiro-session.ts"
+      ]
+    },
+    {
+      "modules": 2,
+      "bytes": 2034779,
+      "members": [
+        "aidlc-orchestrate.ts",
+        "aidlc-state.ts"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "entry": "core/tools/aidlc.ts",
+      "own_bytes": 188312,
+      "eager_modules": 6,
+      "eager_bytes": 323630,
+      "eager_with_dispatcher_modules": 6,
+      "eager_with_dispatcher_bytes": 323630,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-claude-turn-pending.ts",
+          "bytes": 2734
+        },
+        {
+          "file": "aidlc-color.ts",
+          "bytes": 1986
+        },
+        {
+          "file": "aidlc-version.ts",
+          "bytes": 258
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-command.ts",
+          "saves_bytes": 35519,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-claude-turn-pending.ts",
+          "saves_bytes": 2734,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-continue-workflow.ts",
+      "own_bytes": 110700,
+      "eager_modules": 56,
+      "eager_bytes": 4236057,
+      "eager_with_dispatcher_modules": 57,
+      "eager_with_dispatcher_bytes": 4424369,
+      "reachable_modules": 147,
+      "reachable_bytes": 13098288,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-continue-workflow.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-plan-approval-guard.ts",
+          "bytes": 176451
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-continue-workflow.ts",
+          "bytes": 110700
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-plan-approval-guard.ts",
+          "saves_bytes": 444901,
+          "saves_modules": 6
+        },
+        {
+          "import": "aidlc-state-upgrade.ts",
+          "saves_bytes": 124725,
+          "saves_modules": 4
+        },
+        {
+          "import": "aidlc-usage.ts",
+          "saves_bytes": 75909,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-deliver-stage-rules.ts",
+      "own_bytes": 26562,
+      "eager_modules": 55,
+      "eager_bytes": 3946452,
+      "eager_with_dispatcher_modules": 56,
+      "eager_with_dispatcher_bytes": 4134764,
+      "reachable_modules": 143,
+      "reachable_bytes": 12645778,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-deliver-stage-rules.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-message-store.ts",
+          "bytes": 78512
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-testing-posture.ts",
+          "saves_bytes": 551592,
+          "saves_modules": 6
+        },
+        {
+          "import": "aidlc-rules-held.ts",
+          "saves_bytes": 34109,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-steering.ts",
+          "saves_bytes": 19940,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-log-subagent.ts",
+          "saves_bytes": 10238,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-fold-usage.ts",
+      "own_bytes": 7068,
+      "eager_modules": 1,
+      "eager_bytes": 7068,
+      "eager_with_dispatcher_modules": 7,
+      "eager_with_dispatcher_bytes": 330698,
+      "reachable_modules": 145,
+      "reachable_bytes": 12835651,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "aidlc-fold-usage.ts",
+          "bytes": 7068
+        }
+      ],
+      "single_import_cuts": []
+    },
+    {
+      "entry": "core/hooks/aidlc-log-subagent.ts",
+      "own_bytes": 10238,
+      "eager_modules": 36,
+      "eager_bytes": 2752248,
+      "eager_with_dispatcher_modules": 37,
+      "eager_with_dispatcher_bytes": 2940560,
+      "reachable_modules": 142,
+      "reachable_bytes": 12619216,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-log-subagent.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-plan-approval-guard.ts",
+      "own_bytes": 176451,
+      "eager_modules": 50,
+      "eager_bytes": 3924723,
+      "eager_with_dispatcher_modules": 51,
+      "eager_with_dispatcher_bytes": 4113035,
+      "reachable_modules": 146,
+      "reachable_bytes": 12987588,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-plan-approval-guard.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-plan-approval-guard.ts",
+          "bytes": 176451
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-before-pick.ts",
+          "saves_bytes": 84488,
+          "saves_modules": 2
+        },
+        {
+          "import": "runtime-integrity.ts",
+          "saves_bytes": 77998,
+          "saves_modules": 1
+        },
+        {
+          "import": "system-install.ts",
+          "saves_bytes": 12563,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-rebuild-stage-graph.ts",
+      "own_bytes": 20662,
+      "eager_modules": 34,
+      "eager_bytes": 2636111,
+      "eager_with_dispatcher_modules": 36,
+      "eager_with_dispatcher_bytes": 2827157,
+      "reachable_modules": 142,
+      "reachable_bytes": 12629640,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-rebuild-stage-graph.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        },
+        {
+          "file": "aidlc-install-paths.ts",
+          "bytes": 29317
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 1999576,
+          "saves_modules": 20
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-record-human-turn.ts",
+      "own_bytes": 61497,
+      "eager_modules": 50,
+      "eager_bytes": 3906228,
+      "eager_with_dispatcher_modules": 51,
+      "eager_with_dispatcher_bytes": 4094540,
+      "reachable_modules": 142,
+      "reachable_bytes": 12670475,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-record-human-turn.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-plan-approval-ask.ts",
+          "bytes": 160765
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-guard-switch.ts",
+          "bytes": 86264
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-plan-approval-ask.ts",
+          "saves_bytes": 226743,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-claude-turn-origin.ts",
+          "saves_bytes": 13068,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-review-freeze.ts",
+      "own_bytes": 18197,
+      "eager_modules": 35,
+      "eager_bytes": 2727047,
+      "eager_with_dispatcher_modules": 37,
+      "eager_with_dispatcher_bytes": 2918093,
+      "reachable_modules": 143,
+      "reachable_bytes": 12720576,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-review-freeze.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 2615449,
+          "saves_modules": 33
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-reviewer-scope.ts",
+      "own_bytes": 54290,
+      "eager_modules": 35,
+      "eager_bytes": 2763140,
+      "eager_with_dispatcher_modules": 37,
+      "eager_with_dispatcher_bytes": 2954186,
+      "reachable_modules": 143,
+      "reachable_bytes": 12756669,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-reviewer-scope.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-reviewer-scope.ts",
+          "bytes": 54290
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 2513624,
+          "saves_modules": 30
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-run-sensors.ts",
+      "own_bytes": 13466,
+      "eager_modules": 43,
+      "eager_bytes": 3072461,
+      "eager_with_dispatcher_modules": 44,
+      "eager_with_dispatcher_bytes": 3260773,
+      "reachable_modules": 142,
+      "reachable_bytes": 12622444,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-run-sensors.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-question-store.ts",
+          "bytes": 39345
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-graph.ts",
+          "saves_bytes": 310866,
+          "saves_modules": 6
+        },
+        {
+          "import": "aidlc-sensor-record.ts",
+          "saves_bytes": 132680,
+          "saves_modules": 3
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-session-end.ts",
+      "own_bytes": 4959,
+      "eager_modules": 36,
+      "eager_bytes": 2746969,
+      "eager_with_dispatcher_modules": 37,
+      "eager_with_dispatcher_bytes": 2935281,
+      "reachable_modules": 142,
+      "reachable_bytes": 12613937,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-session-end.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-session-start.ts",
+      "own_bytes": 53639,
+      "eager_modules": 86,
+      "eager_bytes": 7175197,
+      "eager_with_dispatcher_modules": 86,
+      "eager_with_dispatcher_bytes": 7175197,
+      "reachable_modules": 142,
+      "reachable_bytes": 12662617,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-session-start.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-session-start.ts",
+          "aidlc-kiro-ide-workflows.ts",
+          "aidlc-kiro-session.ts",
+          "aidlc-config-diagnostics.ts",
+          "aidlc-plugin.ts",
+          "aidlc-plugin-validate.ts",
+          "aidlc-learnings.ts",
+          "aidlc-unit.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        },
+        {
+          "file": "aidlc-plugin.ts",
+          "bytes": 169839
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-usage.ts",
+          "saves_bytes": 75909,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-attest.ts",
+          "saves_bytes": 74119,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-recorded-switches.ts",
+          "saves_bytes": 38834,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-rules-held.ts",
+          "saves_bytes": 34109,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-state-transition-guard.ts",
+      "own_bytes": 48206,
+      "eager_modules": 36,
+      "eager_bytes": 2835054,
+      "eager_with_dispatcher_modules": 38,
+      "eager_with_dispatcher_bytes": 3026100,
+      "reachable_modules": 144,
+      "reachable_bytes": 12828583,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-state-transition-guard.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "runtime-integrity.ts",
+          "bytes": 77998
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-state-transition-guard.ts",
+          "bytes": 48206
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 2324415,
+          "saves_modules": 25
+        },
+        {
+          "import": "runtime-integrity.ts",
+          "saves_bytes": 77998,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-statusline.ts",
+      "own_bytes": 28615,
+      "eager_modules": 5,
+      "eager_bytes": 141124,
+      "eager_with_dispatcher_modules": 9,
+      "eager_with_dispatcher_bytes": 369675,
+      "reachable_modules": 142,
+      "reachable_bytes": 12637593,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-statusline.ts",
+          "bytes": 28615
+        },
+        {
+          "file": "aidlc-unit-dag.ts",
+          "bytes": 13098
+        },
+        {
+          "file": "aidlc-unit-walk-view.ts",
+          "bytes": 4332
+        },
+        {
+          "file": "aidlc-version.ts",
+          "bytes": 258
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-runtime-paths.ts",
+          "saves_bytes": 95079,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-unit-walk-view.ts",
+          "saves_bytes": 4332,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-sync-workflow-state.ts",
+      "own_bytes": 8769,
+      "eager_modules": 96,
+      "eager_bytes": 8148697,
+      "eager_with_dispatcher_modules": 96,
+      "eager_with_dispatcher_bytes": 8148697,
+      "reachable_modules": 142,
+      "reachable_bytes": 12617747,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-sync-workflow-state.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-sync-workflow-state.ts",
+          "aidlc-utility.ts",
+          "aidlc-unit.ts"
+        ],
+        "aidlc-utility.ts": [
+          "aidlc-sync-workflow-state.ts",
+          "aidlc-utility.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-utility.ts",
+          "saves_bytes": 5524479,
+          "saves_modules": 62
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-validate-state.ts",
+      "own_bytes": 3450,
+      "eager_modules": 41,
+      "eager_bytes": 3030704,
+      "eager_with_dispatcher_modules": 42,
+      "eager_with_dispatcher_bytes": 3219016,
+      "reachable_modules": 142,
+      "reachable_bytes": 12612428,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-validate-state.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-brought-files.ts",
+          "bytes": 65978
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-includes.ts",
+          "bytes": 38282
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-rules-held.ts",
+          "saves_bytes": 285244,
+          "saves_modules": 5
+        },
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-write-audit-log.ts",
+      "own_bytes": 9778,
+      "eager_modules": 36,
+      "eager_bytes": 2751788,
+      "eager_with_dispatcher_modules": 37,
+      "eager_with_dispatcher_bytes": 2940100,
+      "reachable_modules": 142,
+      "reachable_bytes": 12618756,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-write-audit-log.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/review-freeze-command.ts",
+      "own_bytes": 93401,
+      "eager_modules": 1,
+      "eager_bytes": 93401,
+      "eager_with_dispatcher_modules": 7,
+      "eager_with_dispatcher_bytes": 417031,
+      "reachable_modules": 1,
+      "reachable_bytes": 93401,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        }
+      ],
+      "single_import_cuts": []
+    },
+    {
+      "entry": "core/hooks/runtime-integrity.ts",
+      "own_bytes": 77998,
+      "eager_modules": 8,
+      "eager_bytes": 424928,
+      "eager_with_dispatcher_modules": 12,
+      "eager_with_dispatcher_bytes": 653479,
+      "reachable_modules": 8,
+      "reachable_bytes": 424928,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "runtime-integrity.ts",
+          "bytes": 77998
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        },
+        {
+          "file": "aidlc-install-paths.ts",
+          "bytes": 29317
+        },
+        {
+          "file": "aidlc-channel.ts",
+          "bytes": 8123
+        },
+        {
+          "file": "aidlc-version.ts",
+          "bytes": 258
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-settings.ts",
+          "saves_bytes": 158450,
+          "saves_modules": 4
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/system-install.ts",
+      "own_bytes": 12563,
+      "eager_modules": 46,
+      "eager_bytes": 3585786,
+      "eager_with_dispatcher_modules": 47,
+      "eager_with_dispatcher_bytes": 3774098,
+      "reachable_modules": 143,
+      "reachable_bytes": 12714942,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "system-install.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-message-store.ts",
+          "bytes": 78512
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-testing-posture.ts",
+          "saves_bytes": 500682,
+          "saves_modules": 4
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-hook-front-gate.ts",
+      "own_bytes": 9036,
+      "eager_modules": 1,
+      "eager_bytes": 9036,
+      "eager_with_dispatcher_modules": 7,
+      "eager_with_dispatcher_bytes": 332666,
+      "reachable_modules": 1,
+      "reachable_bytes": 9036,
+      "monoliths_eager": [],
+      "monolith_chains": {},
+      "largest_eager": [
+        {
+          "file": "aidlc-hook-front-gate.ts",
+          "bytes": 9036
+        }
+      ],
+      "single_import_cuts": []
+    },
+    {
+      "entry": "core/tools/aidlc-orchestrate.ts",
+      "own_bytes": 1552399,
+      "eager_modules": 108,
+      "eager_bytes": 10700041,
+      "eager_with_dispatcher_modules": 108,
+      "eager_with_dispatcher_bytes": 10700041,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-orchestrate.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts",
+        "aidlc-state.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-orchestrate.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-orchestrate.ts",
+          "aidlc-unit.ts"
+        ],
+        "aidlc-utility.ts": [
+          "aidlc-orchestrate.ts",
+          "aidlc-utility.ts"
+        ],
+        "aidlc-state.ts": [
+          "aidlc-orchestrate.ts",
+          "aidlc-state.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-orchestrate.ts",
+          "bytes": 1552399
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-state.ts",
+          "bytes": 482380
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-knowledge.ts",
+          "bytes": 258111
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-state.ts",
+          "saves_bytes": 564408,
+          "saves_modules": 3
+        },
+        {
+          "import": "aidlc-knowledge.ts",
+          "saves_bytes": 354941,
+          "saves_modules": 4
+        },
+        {
+          "import": "aidlc-swarm-checkpoints.ts",
+          "saves_bytes": 40554,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-rules-held.ts",
+          "saves_bytes": 34109,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-folder-depth.ts",
+          "saves_bytes": 6673,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-state.ts",
+      "own_bytes": 482380,
+      "eager_modules": 108,
+      "eager_bytes": 10700041,
+      "eager_with_dispatcher_modules": 108,
+      "eager_with_dispatcher_bytes": 10700041,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-orchestrate.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts",
+        "aidlc-state.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-state.ts",
+          "aidlc-audit.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-orchestrate.ts": [
+          "aidlc-state.ts",
+          "aidlc-orchestrate.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-state.ts",
+          "aidlc-unit.ts"
+        ],
+        "aidlc-utility.ts": [
+          "aidlc-state.ts",
+          "aidlc-orchestrate.ts",
+          "aidlc-utility.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-orchestrate.ts",
+          "bytes": 1552399
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-state.ts",
+          "bytes": 482380
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-knowledge.ts",
+          "bytes": 258111
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-orchestrate.ts",
+          "saves_bytes": 3908737,
+          "saves_modules": 38
+        },
+        {
+          "import": "aidlc-usage.ts",
+          "saves_bytes": 75909,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-sensor-record.ts",
+          "saves_bytes": 6119,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-utility.ts",
+      "own_bytes": 788118,
+      "eager_modules": 95,
+      "eager_bytes": 8139928,
+      "eager_with_dispatcher_modules": 95,
+      "eager_with_dispatcher_bytes": 8139928,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-utility.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-utility.ts",
+          "aidlc-unit.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-plan-approval-ask.ts",
+          "saves_bytes": 160765,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-uninstall-plan.ts",
+          "saves_bytes": 36906,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-workspace-doctor.ts",
+          "saves_bytes": 29507,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-plugin-test.ts",
+          "saves_bytes": 29142,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-before-pick.ts",
+          "saves_bytes": 18510,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-init.ts",
+      "own_bytes": 659956,
+      "eager_modules": 101,
+      "eager_bytes": 9067274,
+      "eager_with_dispatcher_modules": 101,
+      "eager_with_dispatcher_bytes": 9067274,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts",
+        "aidlc-init.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-init.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-init.ts",
+          "aidlc-utility.ts",
+          "aidlc-unit.ts"
+        ],
+        "aidlc-utility.ts": [
+          "aidlc-init.ts",
+          "aidlc-utility.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-init.ts",
+          "bytes": 659956
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-utility.ts",
+          "saves_bytes": 1119534,
+          "saves_modules": 9
+        },
+        {
+          "import": "aidlc-lifecycle.ts",
+          "saves_bytes": 215646,
+          "saves_modules": 3
+        },
+        {
+          "import": "aidlc-runner-gen.ts",
+          "saves_bytes": 45071,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-folder-depth.ts",
+          "saves_bytes": 6673,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-unit.ts",
+      "own_bytes": 1137573,
+      "eager_modules": 66,
+      "eager_bytes": 6208386,
+      "eager_with_dispatcher_modules": 66,
+      "eager_with_dispatcher_bytes": 6208386,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-unit.ts",
+          "aidlc-audit.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-review-brief.ts",
+          "bytes": 123947
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-log.ts",
+          "saves_bytes": 464295,
+          "saves_modules": 4
+        },
+        {
+          "import": "aidlc-workspace-sync.ts",
+          "saves_bytes": 251243,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-state-upgrade.ts",
+          "saves_bytes": 124725,
+          "saves_modules": 4
+        },
+        {
+          "import": "aidlc-review-brief.ts",
+          "saves_bytes": 123947,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-doctor.ts",
+      "own_bytes": 38600,
+      "eager_modules": 100,
+      "eager_bytes": 8264562,
+      "eager_with_dispatcher_modules": 100,
+      "eager_with_dispatcher_bytes": 8264562,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts",
+        "aidlc-utility.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-doctor.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-doctor.ts",
+          "aidlc-utility.ts",
+          "aidlc-unit.ts"
+        ],
+        "aidlc-utility.ts": [
+          "aidlc-doctor.ts",
+          "aidlc-utility.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-utility.ts",
+          "saves_bytes": 1128770,
+          "saves_modules": 10
+        },
+        {
+          "import": "aidlc-windows-uninstall.ts",
+          "saves_bytes": 60577,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-update.ts",
+          "saves_bytes": 13819,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-folder-depth.ts",
+          "saves_bytes": 6673,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-separate-project.ts",
+          "saves_bytes": 4965,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-sensor.ts",
+      "own_bytes": 45709,
+      "eager_modules": 49,
+      "eager_bytes": 3128534,
+      "eager_with_dispatcher_modules": 50,
+      "eager_with_dispatcher_bytes": 3316846,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-sensor.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-sensor.ts",
+          "bytes": 45709
+        },
+        {
+          "file": "aidlc-question-store.ts",
+          "bytes": 39345
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-graph.ts",
+          "saves_bytes": 299547,
+          "saves_modules": 5
+        },
+        {
+          "import": "aidlc-claim-sources.md",
+          "saves_bytes": 8349,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-traceability.md",
+          "saves_bytes": 7304,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-sensor-record.ts",
+          "saves_bytes": 6119,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-required-sections.md",
+          "saves_bytes": 3589,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-plugin.ts",
+      "own_bytes": 169839,
+      "eager_modules": 74,
+      "eager_bytes": 6580784,
+      "eager_with_dispatcher_modules": 74,
+      "eager_with_dispatcher_bytes": 6580784,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts",
+        "aidlc-unit.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-plugin.ts",
+          "aidlc-lib.ts"
+        ],
+        "aidlc-unit.ts": [
+          "aidlc-plugin.ts",
+          "aidlc-plugin-validate.ts",
+          "aidlc-learnings.ts",
+          "aidlc-unit.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-plugin.ts",
+          "bytes": 169839
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-plugin-validate.ts",
+          "saves_bytes": 3404690,
+          "saves_modules": 30
+        },
+        {
+          "import": "aidlc-model-policy.ts",
+          "saves_bytes": 54713,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-plugin-produces-kinds.ts",
+          "saves_bytes": 4227,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-knowledge.ts",
+      "own_bytes": 258111,
+      "eager_modules": 39,
+      "eager_bytes": 3096951,
+      "eager_with_dispatcher_modules": 40,
+      "eager_with_dispatcher_bytes": 3285263,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-knowledge.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-knowledge.ts",
+          "bytes": 258111
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-pdf.ts",
+          "bytes": 40219
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-pdf.ts",
+          "saves_bytes": 40219,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-documentkb-schema.ts",
+          "saves_bytes": 36241,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-ooxml.ts",
+          "saves_bytes": 20370,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-log.ts",
+      "own_bytes": 311791,
+      "eager_modules": 58,
+      "eager_bytes": 4570898,
+      "eager_with_dispatcher_modules": 59,
+      "eager_with_dispatcher_bytes": 4759210,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-log.ts",
+          "aidlc-swarm-source.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-directive.ts",
+          "saves_bytes": 521012,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-construction-checkpoints.ts",
+          "saves_bytes": 116636,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-steering.ts",
+          "saves_bytes": 58222,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-validity.ts",
+          "saves_bytes": 44927,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-kiro-review-copy.ts",
+          "saves_bytes": 15928,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-usage.ts",
+      "own_bytes": 75909,
+      "eager_modules": 34,
+      "eager_bytes": 2691358,
+      "eager_with_dispatcher_modules": 36,
+      "eager_with_dispatcher_bytes": 2882404,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-usage.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-usage.ts",
+          "bytes": 75909
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 2614369,
+          "saves_modules": 32
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-runtime.ts",
+      "own_bytes": 57128,
+      "eager_modules": 37,
+      "eager_bytes": 2801392,
+      "eager_with_dispatcher_modules": 38,
+      "eager_with_dispatcher_bytes": 2989704,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-runtime.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-runtime.ts",
+          "bytes": 57128
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 126561,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc-stage-diary.ts",
+          "saves_bytes": 2254,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-audit.ts",
+      "own_bytes": 123827,
+      "eager_modules": 35,
+      "eager_bytes": 2742010,
+      "eager_with_dispatcher_modules": 36,
+      "eager_with_dispatcher_bytes": 2930322,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-audit.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "file": "aidlc-settings.ts",
+          "bytes": 30195
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-lib.ts",
+          "saves_bytes": 1999576,
+          "saves_modules": 20
+        },
+        {
+          "import": "aidlc-claude-turn-pending.ts",
+          "saves_bytes": 2734,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "core/tools/aidlc-graph.ts",
+      "own_bytes": 216756,
+      "eager_modules": 39,
+      "eager_bytes": 2926315,
+      "eager_with_dispatcher_modules": 41,
+      "eager_with_dispatcher_bytes": 3117361,
+      "reachable_modules": 141,
+      "reachable_bytes": 12608978,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-graph.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        },
+        {
+          "file": "aidlc-question-store.ts",
+          "bytes": 39345
+        },
+        {
+          "file": "aidlc-workspace-manifest.ts",
+          "bytes": 37808
+        },
+        {
+          "file": "aidlc-stage-schema.ts",
+          "bytes": 36370
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-question-store.ts",
+          "saves_bytes": 39345,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-stage-schema.ts",
+          "saves_bytes": 36370,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-sensor-schema.ts",
+          "saves_bytes": 11319,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-rule-schema.ts",
+          "saves_bytes": 4900,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-plugin-rules.ts",
+          "saves_bytes": 2176,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "dist/kiro/.kiro/hooks/aidlc-kiro-adapter.ts",
+      "own_bytes": 65142,
+      "eager_modules": 55,
+      "eager_bytes": 4319185,
+      "eager_with_dispatcher_modules": 55,
+      "eager_with_dispatcher_bytes": 4319185,
+      "reachable_modules": 142,
+      "reachable_bytes": 12674723,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-kiro-adapter.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "file": "aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94888
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-directive.ts",
+          "saves_bytes": 865406,
+          "saves_modules": 8
+        },
+        {
+          "import": "aidlc-steering.ts",
+          "saves_bytes": 291461,
+          "saves_modules": 6
+        },
+        {
+          "import": "aidlc.ts",
+          "saves_bytes": 188312,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "dist/kiro-ide/.kiro/hooks/aidlc-kiro-adapter.ts",
+      "own_bytes": 189916,
+      "eager_modules": 53,
+      "eager_bytes": 4226883,
+      "eager_with_dispatcher_modules": 53,
+      "eager_with_dispatcher_bytes": 4226883,
+      "reachable_modules": 144,
+      "reachable_bytes": 12904662,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-kiro-adapter.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "file": "aidlc-kiro-adapter.ts",
+          "bytes": 189916
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94888
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc-testing-posture.ts",
+          "saves_bytes": 353807,
+          "saves_modules": 2
+        },
+        {
+          "import": "aidlc.ts",
+          "saves_bytes": 188312,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-rules-held.ts",
+          "saves_bytes": 138369,
+          "saves_modules": 3
+        },
+        {
+          "import": "aidlc-guard-switch.ts",
+          "saves_bytes": 125098,
+          "saves_modules": 2
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        }
+      ]
+    },
+    {
+      "entry": "dist/copilot/.aidlc/hooks/aidlc-copilot-adapter.ts",
+      "own_bytes": 144038,
+      "eager_modules": 40,
+      "eager_bytes": 3211184,
+      "eager_with_dispatcher_modules": 40,
+      "eager_with_dispatcher_bytes": 3211184,
+      "reachable_modules": 143,
+      "reachable_bytes": 12847062,
+      "monoliths_eager": [
+        "aidlc-lib.ts"
+      ],
+      "monolith_chains": {
+        "aidlc-lib.ts": [
+          "aidlc-copilot-adapter.ts",
+          "aidlc-lib.ts"
+        ]
+      },
+      "largest_eager": [
+        {
+          "file": "aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "file": "aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "file": "aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "file": "aidlc-copilot-adapter.ts",
+          "bytes": 144038
+        },
+        {
+          "file": "aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "file": "aidlc-locks.ts",
+          "bytes": 106789
+        },
+        {
+          "file": "aidlc-runtime-paths.ts",
+          "bytes": 94894
+        },
+        {
+          "file": "review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "file": "aidlc-distribution.ts",
+          "bytes": 90815
+        },
+        {
+          "file": "aidlc-markdown.ts",
+          "bytes": 57647
+        }
+      ],
+      "single_import_cuts": [
+        {
+          "import": "aidlc.ts",
+          "saves_bytes": 188312,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-audit.ts",
+          "saves_bytes": 123827,
+          "saves_modules": 1
+        },
+        {
+          "import": "review-freeze-command.ts",
+          "saves_bytes": 93401,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-question-store.ts",
+          "saves_bytes": 39345,
+          "saves_modules": 1
+        },
+        {
+          "import": "aidlc-launcher-voucher.ts",
+          "saves_bytes": 3859,
+          "saves_modules": 1
+        }
+      ]
+    }
+  ],
+  "aidlc_lib_named_imports": {
+    "hooks/aidlc-plan-approval-guard.ts": [
+      "ActiveDirectiveLockFolderHeldError",
+      "CEREMONY_ENV",
+      "ENGINE_TEXT_DIRS",
+      "GUARD_RECOVERY_ASK_TYPE",
+      "PLAN_APPROVAL_ASK_TYPE",
+      "REQUEST_TEXT_DIRS",
+      "acquireAuditLock",
+      "activeDirectiveLockHeldAfterStepLine",
+      "activeDirectiveLockHeldNote",
+      "activeDirectiveOutOfDateReason",
+      "assertNoSymlinkInChainOrThrow",
+      "auditBlockField",
+      "auditFilePath",
+      "beforeDelimiter",
+      "composerProposalPath",
+      "docsRoot",
+      "enterHookWorkflow",
+      "errorMessage",
+      "fenceSwitchSentence",
+      "getField",
+      "guardStandAsideSpeaks",
+      "guardStoodAsideLine",
+      "harnessDir",
+      "hookOutsideGate",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "jumpClaimSha256",
+      "loadScopeMapping",
+      "loadStageGraph",
+      "mainCheckoutChangeAllowed",
+      "mainCheckoutChangeRefusal",
+      "mainCheckoutPathKey",
+      "markPersonLineHeardThisTurn",
+      "memoryStrictHoldsGuardPolicy",
+      "nextLineFlags",
+      "nextStageClaimSha256",
+      "nextStageInvocation",
+      "normalizeDriveLetter",
+      "normalizeStageName",
+      "owedJumpBack",
+      "parseCheckboxes",
+      "parseLiteralShellInvocation",
+      "parseStateStageSuffixes",
+      "personAskedSinceGate",
+      "personLineHeardThisTurn",
+      "plansNamePath",
+      "readActiveDirectiveMarker",
+      "readApplicableTeamUnitScopeStamp",
+      "readAuditShardEvents",
+      "readIssuedDirectiveMarker",
+      "recordGuardBlockedRow",
+      "recordGuardStoodAside",
+      "recordHookDrop",
+      "releaseAuditLock",
+      "resolveBoltDag",
+      "resolveProjectDirFromHook",
+      "resolveProjectFlag",
+      "runStateContent",
+      "selectedRecordIsFinished",
+      "spacesRoot",
+      "stateDigest",
+      "stateFilePath",
+      "stateFilePathForSelection",
+      "takeActiveDirectiveReleaseHeld",
+      "unitCompletedReceipts",
+      "unitMajorConstructionStageSlugs",
+      "validSessionId",
+      "validateLiveUnitScope",
+      "worktreesDir",
+      "writeGuardAgentContext",
+      "writeGuardStoodAside",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-continue-workflow.ts": [
+      "ActiveDirectiveLockContendedError",
+      "SESSION_INTENT_HANDOFF_TTL_MS",
+      "STOP_HOOK_PROBE_ENV",
+      "boundDirectiveMessage",
+      "claudeQueuedMessageOrigin",
+      "clearSessionIntentHandoff",
+      "composeGateOpen",
+      "consumeCopilotConversation",
+      "copilotStopEvidence",
+      "decisionWaitsOnPerson",
+      "docsRoot",
+      "effectiveUnitGateRhythm",
+      "enterHookWorkflow",
+      "errorMessage",
+      "findIntentByUuid",
+      "findStageBySlug",
+      "getField",
+      "harnessDir",
+      "hasCurrentSharedGuardRecoveryWait",
+      "hasCurrentSharedResumeWait",
+      "hookChildEnv",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "humanRepliedSinceGate",
+      "humanTurnMintAllowed",
+      "intentUuidForSelection",
+      "isEngineToolCall",
+      "isShellToolName",
+      "isStageWorkLogCall",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "listIntents",
+      "matchSubagentInflight",
+      "openPendingDecision",
+      "parseCheckboxes",
+      "parseRecordIntentKey",
+      "personRepliedSincePresentation",
+      "readActiveDirectiveMarker",
+      "readAuditShardEvents",
+      "readSessionIntentHandoff",
+      "readSessionIntentUuid",
+      "recordHookDrop",
+      "recordHookTrace",
+      "resolveProjectDirFromHook",
+      "resolveWorkflowSelection",
+      "shellCommandText",
+      "stageDir",
+      "stageWorkLogged",
+      "stateDigest",
+      "stateFilePathForSelection",
+      "stopHookDir",
+      "turnEndIsOpen",
+      "turnMarkersShowConversational",
+      "unitGateStatus",
+      "unitLifecycleSnapshot",
+      "updateCopilotStopCount",
+      "validSessionId",
+      "validateUnitName",
+      "withAuditLock",
+      "writeEngineFileNoFollow",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-review-freeze.ts": [
+      "checkSummaryConfirmationEvidence",
+      "decideFence",
+      "delegatedAgentOf",
+      "enterHookWorkflow",
+      "errorMessage",
+      "evaluateGuardRefusal",
+      "freshReviewReceipts",
+      "getField",
+      "guardAttemptState",
+      "guardRefusalHookNote",
+      "guardStandAsideSpeaks",
+      "guardStoodAsideLine",
+      "hookOutsideGate",
+      "hooksHealthDir",
+      "humanAuthorityState",
+      "intentRepos",
+      "isClaudeCodeHookInput",
+      "isoTimestamp",
+      "loadStageGraph",
+      "memoryStrictHoldsGuardPolicy",
+      "parseCheckboxes",
+      "readAllAuditShards",
+      "recordGuardBlockedRow",
+      "recordGuardStoodAside",
+      "recordHookDrop",
+      "recoveryGuidance",
+      "resolveProjectDirFromHook",
+      "resolveProjectFlag",
+      "resolveReviewClass",
+      "reviewedArtifactUnit",
+      "stateFilePath",
+      "teamUnitGateStatus",
+      "validSessionId",
+      "writeGuardStoodAside",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-rebuild-stage-graph.ts": [
+      "auditFilePath",
+      "auditShardBlocks",
+      "auditShards",
+      "classifyRuntimeCompileCommand",
+      "clearSessionIntentUuid",
+      "consumeCreationReceipt",
+      "engineErrorRelayMessage",
+      "errorMessage",
+      "harnessDir",
+      "hookChildEnv",
+      "hookDebug",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isTrustedBindingSource",
+      "isoTimestamp",
+      "knownAuditShardName",
+      "listIntents",
+      "readAllAuditShards",
+      "readAppendOnlyFileNoFollowOrThrow",
+      "readSessionBinding",
+      "readSessionIntentUuid",
+      "recordHookDrop",
+      "resolveProjectDirFromHook",
+      "resolveWorkflowSelection",
+      "runtimeGraphPath",
+      "sayOnceNoteLine",
+      "validSessionId",
+      "workflowParticipation",
+      "writeEngineErrorRelay",
+      "writeHookStatusFile",
+      "writeSessionBinding",
+      "writeSessionIntentHandoff",
+      "writeSessionIntentUuid"
+    ],
+    "hooks/aidlc-state-transition-guard.ts": [
+      "ENGINE_OWNED_STATE_TRANSITIONS",
+      "TESTING_POSTURE_SUBCOMMANDS",
+      "decideFence",
+      "delegatedAgentOf",
+      "enterHookWorkflow",
+      "guardStandAsideSpeaks",
+      "guardStoodAsideLine",
+      "hookStandsOutside",
+      "isClaudeCodeHookInput",
+      "parseArgs",
+      "parseWorkspaceCommand",
+      "recordGuardBlockedRow",
+      "recordGuardStoodAside",
+      "resolveProjectDirFromHook",
+      "validSessionId",
+      "writeGuardStoodAside"
+    ],
+    "hooks/aidlc-session-start.ts": [
+      "SELECTION_NOTICE_FOLLOW",
+      "UNIT_NAME_REGEX",
+      "activeIntent",
+      "activeIntentUuid",
+      "activeSpace",
+      "addPendingPersonLines",
+      "classifyFirstContact",
+      "clearEngineAskMark",
+      "clearSessionIntentUuid",
+      "clearSessionPlanApprovalBypass",
+      "clearSessionRebindOffer",
+      "completeSubagentInflight",
+      "dropSessionSelectionNotice",
+      "ensureActiveSpaceCursor",
+      "errorMessage",
+      "findIntentByUuid",
+      "findStageBySlug",
+      "getField",
+      "hookContextLine",
+      "hooksHealthDir",
+      "humanPresenceGuardDisabled",
+      "intentDisplayLabel",
+      "intentUuidForSelection",
+      "isBindableIntentRecordName",
+      "isClaudeCodeHookInput",
+      "isPerUnitStage",
+      "isSafeIntentRecordName",
+      "isoTimestamp",
+      "listIntents",
+      "noteEngineAskMark",
+      "readSessionBinding",
+      "readSessionIntentUuid",
+      "readSessionRebindOffer",
+      "recordHookDrop",
+      "recordSessionPlanApprovalBypass",
+      "recordSessionPresenceBypass",
+      "resolveProjectDirFromHook",
+      "resolveWorkflowSelection",
+      "selectedRecordIsFinished",
+      "stateFilePathForSelection",
+      "validSessionId",
+      "writeCurrentSessionId",
+      "writeHookStatusFile",
+      "writeSessionBinding",
+      "writeSessionIntentUuid",
+      "writeSessionPidAncestry",
+      "writeSessionRebindOffer",
+      "writeSessionSelectionNotice"
+    ],
+    "hooks/aidlc-record-human-turn.ts": [
+      "CLAUDE_HOST_TEMPLATES",
+      "COMMAND_TURN_REPLY",
+      "OPEN_QUESTION_FIELD",
+      "auditBlockField",
+      "carryPendingPersonLines",
+      "classifyTerminalCommand",
+      "claudeTranscriptOrigin",
+      "clearEngineAskMark",
+      "clearSessionIntentHandoff",
+      "consumeSharedDirectiveAsk",
+      "emptyPickerResult",
+      "enterHookWorkflow",
+      "findStageBySlug",
+      "freshReviewReceipts",
+      "getField",
+      "hookContextLine",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "hostEnvelopeTurnText",
+      "hostTemplateOrigin",
+      "humanTurnMintAllowed",
+      "isoTimestamp",
+      "isolatedRunWithoutWork",
+      "markHumanTurn",
+      "planApprovalChallengeRelativePath",
+      "readAuditShardEvents",
+      "recordGateWords",
+      "recordPreWorkflowHeartbeat",
+      "resolveProjectDirFromHook",
+      "resolveReviewClass",
+      "selectedRecordIsFinished",
+      "sortAttemptEvents",
+      "splitKiroCommandArgs",
+      "stateFilePath",
+      "suppliedTurnOrigin",
+      "swarmWorkerWorktreeMeta",
+      "terminalCommandRelay",
+      "validSessionId",
+      "withAuditLock",
+      "withTypedSpacing",
+      "writeProjectHookStatusFile"
+    ],
+    "hooks/aidlc-log-subagent.ts": [
+      "REVIEW_FILE_DIGEST_FIELD",
+      "completeSubagentInflight",
+      "errorMessage",
+      "getField",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isScopedReviewCopy",
+      "isoTimestamp",
+      "isolatedRunIsOpen",
+      "isolatedRunWithoutWork",
+      "openReviewRequests",
+      "readAuditShardEvents",
+      "recordDir",
+      "recordHookDrop",
+      "renderReviewFileDigests",
+      "resolveProjectDirFromHook",
+      "resolveWorkflowSelection",
+      "reviewCopyRequest",
+      "reviewFileDigestOnDisk",
+      "runRecordDir",
+      "stateFilePathForSelection",
+      "swarmUnitOpenReviews",
+      "validSessionId",
+      "workflowParticipation",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-session-end.ts": [
+      "activeIntentUuid",
+      "enterHookWorkflow",
+      "errorMessage",
+      "findIntentByUuid",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isoTimestamp",
+      "readSessionBinding",
+      "readSessionIntentUuid",
+      "recordHookDrop",
+      "resolveProjectDirFromHook",
+      "resolveWorkflowSelection",
+      "selectedRecordIsFinished",
+      "stateFilePath",
+      "validSessionId",
+      "workflowParticipation",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-sync-workflow-state.ts": [
+      "auditBlockField",
+      "enterHookWorkflow",
+      "gateStagesFromBlock",
+      "getField",
+      "hookDebug",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isoTimestamp",
+      "latestStartedStageSlug",
+      "maximalAttemptEvents",
+      "parseCheckboxes",
+      "readActiveDirectiveMarker",
+      "readAllAuditShards",
+      "readAuditShardEvents",
+      "readStateFile",
+      "resolveProjectDirFromHook",
+      "stateFilePath",
+      "writeHookStatusFile"
+    ],
+    "hooks/system-install.ts": [
+      "acquireAuditLock",
+      "auditBlockField",
+      "errorMessage",
+      "readAuditShardEvents",
+      "recordGuardBlockedRow",
+      "recordHookDrop",
+      "releaseAuditLock"
+    ],
+    "hooks/aidlc-validate-state.ts": [
+      "auditFilePath",
+      "enterHookWorkflow",
+      "errorMessage",
+      "getField",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "invalidateActiveDirectiveContext",
+      "isoTimestamp",
+      "recordHookDrop",
+      "resolveProjectDirFromHook",
+      "stateFilePath",
+      "validSessionId",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-reviewer-scope.ts": [
+      "REVIEWER_DISPATCH_TTL_MS",
+      "decideFence",
+      "enterHookWorkflow",
+      "errorMessage",
+      "guardStandAsideSpeaks",
+      "guardStoodAsideLine",
+      "hookOutsideGate",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "readActiveDirectiveMarker",
+      "readRecordedSourceCheckouts",
+      "readStateFile",
+      "readUnitScopeStamp",
+      "recordGuardBlockedRow",
+      "recordGuardStoodAside",
+      "recordHookDrop",
+      "recordedCheckoutAt",
+      "resolveProjectDirFromHook",
+      "resolveProjectFlag",
+      "reviewerDispatchPath",
+      "toPosix",
+      "validSessionId",
+      "writeGuardStoodAside",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-deliver-stage-rules.ts": [
+      "agentsDir",
+      "authorityFor",
+      "enterHookWorkflow",
+      "frontmatterBlock",
+      "getField",
+      "hookStandsOutside",
+      "isAidlcAgentFile",
+      "markSubagentInflight",
+      "readIssuedDirectiveMarker",
+      "recordGuardBlockedRow",
+      "resolveWorkflowSelection",
+      "stateFilePath",
+      "stateFilePathForSelection",
+      "validSessionId"
+    ],
+    "hooks/aidlc-run-sensors.ts": [
+      "LEGACY_SENSORS_DIR",
+      "auditFilePath",
+      "enterHookWorkflow",
+      "getField",
+      "harnessDir",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isoTimestamp",
+      "normalizeDriveLetter",
+      "readActiveDirectiveMarker",
+      "readStateFile",
+      "recordHookDrop",
+      "resolveCeremony",
+      "resolveProjectDirFromHook",
+      "resolveProjectFlag",
+      "sensorsDir",
+      "sensorsReadDir",
+      "stateFilePath",
+      "writeHookStatusFile"
+    ],
+    "hooks/aidlc-write-audit-log.ts": [
+      "SUMMARY_AUTHORIZATION_FIELD",
+      "activeSummaryAuthorizationForRecordPath",
+      "auditFilePath",
+      "codekbDir",
+      "docsRoot",
+      "enterHookWorkflow",
+      "errorMessage",
+      "hookDebug",
+      "hookStandsOutside",
+      "hooksHealthDir",
+      "isClaudeCodeHookInput",
+      "isoTimestamp",
+      "loadStageGraphAll",
+      "normalizeDriveLetter",
+      "recordHookDrop",
+      "resolveProjectDirFromHook",
+      "withAuditLock",
+      "writeHookStatusFile"
+    ],
+    "tools/aidlc-claude-turn-origin.ts": [
+      "auditBlockField",
+      "auditFilePath",
+      "claudeTranscriptOrigin",
+      "enterHookWorkflow",
+      "guardRecoveryTextSha256",
+      "personsWordsText",
+      "readRegularFileNoFollowOrThrow",
+      "removeRecordFileNoFollow",
+      "sessionsDir",
+      "transactActiveDirective",
+      "withAuditLock",
+      "withdrawProtectedReplyWords",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-plan-approval-ask.ts": [
+      "GUARD_RECOVERY_ASK_TYPE",
+      "MESSAGE_SLOT",
+      "PLAN_APPROVAL_ASK_TYPE",
+      "UNBINDABLE_FINGERPRINT",
+      "activeIntentUuid",
+      "assertNoSymlinkInChainOrThrow",
+      "auditBlockField",
+      "auditMark",
+      "changeControlSourceLabel",
+      "claimAttemptFields",
+      "codexRolloutPath",
+      "collectStalePlanApprovalReceipts",
+      "composeGateOpen",
+      "conversationHasNotJoined",
+      "engineAskMark",
+      "enterHookWorkflow",
+      "errorMessage",
+      "fenceSwitchSentence",
+      "firstLine",
+      "getField",
+      "harnessDir",
+      "hookStandsOutside",
+      "intentRepos",
+      "isReadOnlyEngineProbe",
+      "isReplyTurn",
+      "isoTimestamp",
+      "latestMainWorkflowStageRunFloorForProject",
+      "memoryStrictHoldsGuardPolicy",
+      "messageFill",
+      "parseCheckboxes",
+      "pendingPersonLines",
+      "personAtOwnTerminal",
+      "personRepliedAfter",
+      "personsGateReply",
+      "planApprovalRuntimeFile",
+      "readActiveDirectiveMarker",
+      "readAuditShardEvents",
+      "readBaselineSourceSnapshot",
+      "readPlanApprovalReceipt",
+      "readPlanApprovalRuntimeRecord",
+      "readProtectedQuestion",
+      "readWorkspaceSourceSnapshot",
+      "recordedSourceListingUnderCurrentBoundary",
+      "rejectionAtRunFloor",
+      "rejectionIsFreshAttempt",
+      "removePlanApprovalRuntimeRecord",
+      "renderChangedPaths",
+      "resolveGuardPolicy",
+      "runStateContent",
+      "sessionsDir",
+      "sourceChangedOutsideAidlc",
+      "sourceListingChangedKeys",
+      "stalePlanApprovalReceiptsForTarget",
+      "stateFilePath",
+      "steeringPayloadAuthenticAt",
+      "steeringTokenKeyPathFor",
+      "toPosix",
+      "validSessionId",
+      "visibleMarkdownLines",
+      "withActiveDirectiveLock",
+      "withAuditLock",
+      "withRepoBaselineAdditions",
+      "workspaceSourceFailureSuffix",
+      "workspaceSourceState",
+      "writeFileAtomic",
+      "writePlanApprovalReceipt",
+      "writePlanApprovalRuntimeRecord",
+      "writeWorkspaceSourceSnapshot"
+    ],
+    "tools/aidlc-before-pick.ts": [
+      "addPendingPersonLines",
+      "aidlcOwnedSourceKey",
+      "engineDir",
+      "findStageBySlug",
+      "getField",
+      "inertPath",
+      "normalizeStageName",
+      "readIssuedDirectiveMarker",
+      "readRegularFileNoFollowOrThrow",
+      "recordFileTargetOrThrow",
+      "removeRecordFileNoFollow",
+      "sessionRecordPath",
+      "sourcePathKey",
+      "splitSourcePathKey",
+      "stableFileSha256",
+      "stageIndex",
+      "stateFilePathForSelection",
+      "writeEngineFileNoFollow",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-workspace-sync.ts": [
+      "asksForHelp",
+      "discoverSiblingRepos",
+      "installWithoutReplacing",
+      "printUsageAndExit",
+      "repoDir",
+      "repoIsWorkspace",
+      "resolveProjectDir",
+      "withAuditLock"
+    ],
+    "tools/aidlc-graph.ts": [
+      "CEREMONY_ENV",
+      "CEREMONY_KEYS",
+      "GUARD_POLICY_VALUES",
+      "PHASES",
+      "REVIEW_CLASSES",
+      "SCOPE_NAME_RULE",
+      "_resetAgentsForTests",
+      "_resetHarnessDataForTests",
+      "_resetScopeMappingForTests",
+      "_resetStageGraphForTests",
+      "agentFileText",
+      "anyIntentRecordExists",
+      "auditLockOwnedByProcess",
+      "composerProposalPath",
+      "effectivePlanAction",
+      "errorMessage",
+      "escapeRegex",
+      "frontmatterBlock",
+      "getField",
+      "gridCostSummary",
+      "guardPolicyAtLeast",
+      "guardPolicyMemoryStrictRefusal",
+      "harnessDir",
+      "isPerUnitStage",
+      "isScopeName",
+      "loadAgents",
+      "loadScopeMapping",
+      "loadScopeMetadata",
+      "loadScopeMetadataAll",
+      "loadStageGraph",
+      "loadStageGraphAll",
+      "memoryGuardPolicyDeclarations",
+      "mustGet",
+      "mustPop",
+      "mustShift",
+      "noteGuardPolicyRename",
+      "parseCheckboxes",
+      "parseGuardPolicy",
+      "parseStageFrontmatter",
+      "planChangesBetween",
+      "planFilePath",
+      "planWithChanges",
+      "pluginsEnabled",
+      "recordFileTargetOrThrow",
+      "refuseEngineObserverWrite",
+      "removeRecordFileNoFollow",
+      "resolveProjectDir",
+      "resolveProjectFlag",
+      "resolveWorkflowSelection",
+      "scalarField",
+      "scopeGuardPolicyDefault",
+      "scopeSettingsOffList",
+      "stageEnabledBySelection",
+      "toPosix",
+      "validScopes",
+      "withAuditLock",
+      "writeFileAtomic",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-swarm-checkpoints.ts": [
+      "activeIntentUuid",
+      "addPendingPersonLines",
+      "approvedConstructionUnits",
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "authorizedVerificationCommand",
+      "changeRequestWords",
+      "claimAttemptFields",
+      "committedTextBytes",
+      "consumeProtectedQuestion",
+      "currentFingerprintForm",
+      "currentSwarmSourceMergeChain",
+      "eventMatchesClaimAttempt",
+      "findStageBySlug",
+      "getField",
+      "guardPolicyAcceptsChanges",
+      "hasUnsafeSingleLineCharacter",
+      "intentRepos",
+      "isNonAnswer",
+      "latestMainWorkflowStageRunFloorForProject",
+      "maximalAttemptEvents",
+      "mintProtectedQuestion",
+      "ownShardRows",
+      "parseUnitSourceListing",
+      "protectedReplyFloor",
+      "protectedResponseFields",
+      "protectedTargetDigest",
+      "rawFingerprintForm",
+      "readAuditShardEvents",
+      "readBaselineSourceSnapshot",
+      "readCommittedUnitSourceManifest",
+      "readProtectedResponse",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordFileTargetOrThrow",
+      "renderChangedPaths",
+      "repoDir",
+      "requireProtectedResponse",
+      "resolveBoltDag",
+      "resolveWorkflowSelection",
+      "reviewArtifactFingerprint",
+      "reviewedSourceEvidencePath",
+      "sortAttemptEvents",
+      "sourceClaimCovers",
+      "sourceListingChangedPaths",
+      "unitPlainName",
+      "unitSourceFingerprint",
+      "validateUnitName",
+      "withAuditLock",
+      "withdrawProtectedQuestions",
+      "workspaceSourceListing"
+    ],
+    "tools/aidlc-runtime.ts": [
+      "docsRoot",
+      "errorMessage",
+      "findAllEvents",
+      "getField",
+      "isPerUnitStage",
+      "loadStageGraph",
+      "memoryFilePath",
+      "parseBoltDag",
+      "parseCheckboxes",
+      "parseMemoryHeadings",
+      "parseStateStageSuffixes",
+      "readAllAuditShards",
+      "readStateFile",
+      "relativeMemoryPath",
+      "relativeRecordDir",
+      "requireLiveClaimForTeamUnit",
+      "resolveAuditWorktreePath",
+      "resolveBoltIdentity",
+      "resolveProjectDir",
+      "resolveWorkflowSelection",
+      "runtimeGraphPath",
+      "stateFilePath",
+      "unitDependencyPath",
+      "validateBoltSlug",
+      "validateLiveUnitScope",
+      "withAuditLock",
+      "worktreeClaimBoundaryMatches",
+      "worktreeRuntimeGraphPath",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-rule-schema.ts": [
+      "scalarField"
+    ],
+    "tools/aidlc-runner-gen.ts": [
+      "SCOPE_NAME_RULE",
+      "errorMessage",
+      "frontmatterBlock",
+      "hasRunnerGenMarker",
+      "isPluginEnabled",
+      "isScopeName",
+      "loadScopeMetadataAll",
+      "loadStageGraphAll",
+      "pluginsEnabled",
+      "runnerFrontmatterAdditions",
+      "scopeGridPath"
+    ],
+    "tools/aidlc-inline-context.ts": [
+      "errorMessage",
+      "isPluginEnabled",
+      "toPosix"
+    ],
+    "tools/aidlc-learnings.ts": [
+      "CHANGE_CONTROL_HEADING",
+      "GUARD_POLICY_HEADING",
+      "LEARNINGS_NOTE_QUESTION_KIND",
+      "LEARNINGS_SELECTIONS_DIR",
+      "activeIntent",
+      "agentFileText",
+      "appendUnderHeading",
+      "approvesTogetherStages",
+      "auditBlockField",
+      "constructionCheckpointsApply",
+      "docsRoot",
+      "ensureHeading",
+      "errorMessage",
+      "findAllEvents",
+      "findStageBySlug",
+      "getField",
+      "harnessDir",
+      "intentsDir",
+      "isPerUnitStage",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "learningsCorrectionQuestion",
+      "learningsCorrectionText",
+      "listField",
+      "listIntentDirs",
+      "normalizeDriveLetter",
+      "parseMemoryEntries",
+      "readAllAuditShards",
+      "readAnswerTextFile",
+      "readApplicableTeamUnitScopeStamp",
+      "readAuditShardEvents",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "recordFileTargetOrThrow",
+      "relativeMemoryPath",
+      "relativeRecordDir",
+      "resolveBoltDag",
+      "resolveProjectDir",
+      "resolveWorkflowSelection",
+      "runtimeGraphPath",
+      "sortAttemptEvents",
+      "spacesRoot",
+      "structuredField",
+      "validSpaceFlag",
+      "withAuditLock",
+      "writeFileAtomic",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-plugin-produces-kinds.ts": [
+      "UNIT_KINDS",
+      "isPlainObject",
+      "parseStageFrontmatter"
+    ],
+    "tools/aidlc-plugin-validate.ts": [
+      "CHANGE_CONTROL_HEADING",
+      "GUARD_POLICY_HEADING",
+      "frontmatterBlock",
+      "listField",
+      "parseStageFrontmatter",
+      "scalarField",
+      "structuredField",
+      "visibleMarkdownLines"
+    ],
+    "tools/aidlc-validate.ts": [
+      "PHASES",
+      "loadStageGraph",
+      "parseStageFrontmatter"
+    ],
+    "tools/aidlc-swarm.ts": [
+      "BoltIdentityError",
+      "ENGINE_DIR",
+      "UNBINDABLE_FINGERPRINT",
+      "activeIntentUuid",
+      "assertNoSymlinkInChainOrThrow",
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "auditShardDir",
+      "authorizedVerificationCommand",
+      "boltSlugForUnit",
+      "boltWorktreeBaseCommit",
+      "committedTextSha256",
+      "currentFingerprintForm",
+      "filterProducesByKind",
+      "filteredRawIndexEntries",
+      "findAllEvents",
+      "getField",
+      "guardPolicyAcceptsChanges",
+      "isRegularFile",
+      "latestMainWorkflowStageRunFloor",
+      "latestMainWorkflowStageRunFloorForProject",
+      "legacyBoltIdentity",
+      "mainCheckoutChangeRefusal",
+      "mainCheckoutChangeRunFloor",
+      "mainCheckoutHeldByTeam",
+      "mainCheckoutPathKey",
+      "maximalAttemptEvents",
+      "parseArgs",
+      "parseRefsList",
+      "parseSourceListing",
+      "personsWordsText",
+      "readActiveDirectiveMarker",
+      "readAuditShardEvents",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "readUnitSourceManifest",
+      "readUnitSourceSnapshot",
+      "readWorkspaceSourceSnapshot",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordedSourceListingUnderCurrentBoundary",
+      "relativeRecordDir",
+      "removeSlug",
+      "renderChangedPaths",
+      "resolveAuditWorktreePath",
+      "resolveBoltDag",
+      "resolveBoltIdentity",
+      "resolveConstructionRepo",
+      "resolveProjectDir",
+      "resolveStage",
+      "resolveWorkflowSelection",
+      "reviewArtifactBytesSnapshot",
+      "reviewArtifactFingerprint",
+      "reviewedSourceEvidencePath",
+      "reviewedSourceRef",
+      "sameWorkspaceSource",
+      "setFieldStrict",
+      "shapeSourceSnapshotIndex",
+      "sourceClaimCovers",
+      "sourceListingEntriesEqual",
+      "sourceListingSha256",
+      "sourceRawDiffNameExcludedPaths",
+      "stateFilePath",
+      "toPosix",
+      "unclaimableIgnoredSourceKeys",
+      "unitPlainName",
+      "validateUnitName",
+      "verificationCommandDetails",
+      "verificationCommandRecovery",
+      "withAuditLock",
+      "withdrawProtectedQuestions",
+      "workspaceSourceEmbeddedGitPaths",
+      "workspaceSourceFingerprint",
+      "workspaceSourceListing",
+      "workspaceSourceSnapshotPaths",
+      "workspaceSourceState",
+      "worktreeAuditFilePath",
+      "worktreeReviewAttemptProjection",
+      "worktreeRuntimeGraphPath",
+      "worktreeStateFilePath",
+      "writeBufferAtomic",
+      "writeStateFile"
+    ],
+    "tools/aidlc-unit-teams.ts": [
+      "ENGINE_DIR",
+      "GUARD_POLICY_VALUES",
+      "LEARNINGS_CORRECTION_CHOICES",
+      "REQUEST_TEXT_DIR",
+      "REVIEW_CLASSES",
+      "SPACE_NAME_REGEX",
+      "UNIT_GATE_RHYTHM_FIELD",
+      "auditBlockField",
+      "committedTextBytes",
+      "constructionHasStarted",
+      "docsRoot",
+      "engineDir",
+      "filterProducesByKind",
+      "getField",
+      "hasAnyUnitClaimRefs",
+      "intentDisplayLabel",
+      "intentRepos",
+      "intentsDir",
+      "isGitRepoDir",
+      "isPerUnitStage",
+      "isTeamUnitOwnership",
+      "isValidRepoName",
+      "listIntentDirs",
+      "loadScopeMapping",
+      "loadStageGraphAll",
+      "markdownBlocks",
+      "parseBoltDag",
+      "readAtomicReplacedFileNoFollowOrThrow",
+      "readAuditShardEvents",
+      "readRecordedSourceCheckouts",
+      "readStateFile",
+      "readUnitGateRhythm",
+      "recordDir",
+      "recordedCheckoutOfListingPath",
+      "removeField",
+      "removeRecordFileNoFollow",
+      "repoDir",
+      "shellArg",
+      "sourceCheckoutListingRel",
+      "sourceWalkReach",
+      "stateDigest",
+      "teamsAcrossReposLine",
+      "unitDependencyPath",
+      "unitMajorConstructionStageSlugs",
+      "validSessionId",
+      "workspaceSourceState",
+      "writeEngineFileNoFollow",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-knowledge.ts": [
+      "agentFileText",
+      "assertNoSymlinkInChainOrThrow",
+      "auditBlockField",
+      "auditShardName",
+      "documentExtractors",
+      "emitError",
+      "engineDir",
+      "ensureDirSync",
+      "entrySkillInvocation",
+      "errorMessage",
+      "fileIdentity",
+      "intentsDir",
+      "isPidAlive",
+      "knowledgeDir",
+      "listIntents",
+      "listSpaces",
+      "readAtomicReplacedFileNoFollowOrThrow",
+      "readAuditShardEvents",
+      "readRegularFileNoFollowOrThrow",
+      "redactProjectDirPrefix",
+      "removeTreeSync",
+      "renameIntoPlace",
+      "resolveProjectDir",
+      "resolveWorkflowSelection",
+      "sameFileIdentity",
+      "toPosix",
+      "uuidv7",
+      "validSpaceFlag",
+      "withAuditLock",
+      "writeBufferAtomic",
+      "writeEngineFileNoFollow",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-testing-posture.ts": [
+      "CEREMONY_ENV",
+      "CONSTRUCTION_POLICY_CHECKPOINT",
+      "DECISION_PAIRING_EVENTS",
+      "GIT_PLATFORM_ARGS",
+      "LEGACY_PLAN_APPROVAL_RECOVERY_CHOICE",
+      "PLAN_APPROVAL_ASKED_BY_ENGINE",
+      "PLAN_APPROVAL_ASK_TYPE",
+      "PROTECTED_RESPONSE_REPLIES_MAX",
+      "PROTECTED_RESPONSE_WORDS_MAX_CHARS",
+      "TESTING_POSTURE_SUBCOMMANDS",
+      "UNBINDABLE_FINGERPRINT",
+      "VERIFICATION_COMMAND_CHECKPOINT",
+      "activeIntentUuid",
+      "agentFileText",
+      "aidlcOwnedSourceKey",
+      "assertNoSymlinkInChainOrThrow",
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "authorityFor",
+      "authorizedVerificationCommand",
+      "boltSlugForUnit",
+      "clearEngineAskMark",
+      "clearPlanApprovalChallenge",
+      "clearPlanApprovalLegacyOffer",
+      "clearPlanApprovalReceipt",
+      "codeGenerationIsTheStep",
+      "collectStalePlanApprovalReceipts",
+      "commitPlanApprovalBatch",
+      "contentBeforeTerminalReviewAppendix",
+      "currentSwarmSourceMergeChain",
+      "decideFence",
+      "decisionAnsweredBy",
+      "delegatedWorktreeIntent",
+      "docsRoot",
+      "engineAskMark",
+      "errorMessage",
+      "fenceCheckName",
+      "freshReviewReceipts",
+      "getField",
+      "gitCommitSourceListing",
+      "gitTreeLeafEntries",
+      "governedChangeControl",
+      "guardPolicyAcceptsChanges",
+      "guardStandAsideSpeaks",
+      "guardStoodAsideLine",
+      "hooksNeverRanHere",
+      "humanTurnState",
+      "intentRepos",
+      "isGitRepoDir",
+      "isLinkTargetListingKey",
+      "isScopeName",
+      "isoTimestamp",
+      "isolatedCodeGenerationTestStrategy",
+      "lastWorkspaceSourceFailure",
+      "latestLedgerSession",
+      "latestMainWorkflowStageRunFloorForProject",
+      "latestReplyAfter",
+      "latestReviewRecordRefs",
+      "legacyBoltName",
+      "legacyWorktreePath",
+      "loadStageGraph",
+      "mainCheckoutChangeAllowed",
+      "mainCheckoutChangeAskedKey",
+      "mainCheckoutChangesAsked",
+      "markProtectedQuestionReplied",
+      "maximalAttemptEvents",
+      "moveProtectedQuestion",
+      "normalizeStageName",
+      "noteEngineAskMark",
+      "parseCheckboxes",
+      "parseSourceListing",
+      "personRepliedAfter",
+      "planApprovalAskIsOpen",
+      "planApprovalBatchCommitted",
+      "planApprovalChallengeRelativePath",
+      "protectedQuestionsElsewhere",
+      "readActiveDirectiveMarker",
+      "readApplicableTeamUnitScopeStamp",
+      "readApprovedPlanCopy",
+      "readAuditShardEvents",
+      "readBaselineSourceSnapshot",
+      "readIssuedDirectiveMarker",
+      "readPlanApprovalChallenge",
+      "readPlanApprovalLegacyOffer",
+      "readPlanApprovalLegacyRecoveryChallenge",
+      "readPlanApprovalLegacyWindow",
+      "readPlanApprovalReceipt",
+      "readPlanApprovalResponse",
+      "readPlanApprovalViolation",
+      "readProtectedQuestion",
+      "readProtectedResponse",
+      "readRegularFileNoFollowOrThrow",
+      "readWorkspaceSourceSnapshot",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordFileTargetOrThrow",
+      "recordGuardStoodAside",
+      "recordHookDrop",
+      "recordRelativeFileName",
+      "recordedSourceListingUnderCurrentBoundary",
+      "rejectionAtRunFloor",
+      "rejectionIsFreshAttempt",
+      "relativeRecordDir",
+      "removeField",
+      "renderChangedPaths",
+      "renderSourcePathKeys",
+      "repoDir",
+      "resolveAuditWorktreePath",
+      "resolveBoltDag",
+      "resolveBoltIdentity",
+      "resolveChangeControl",
+      "resolveConstructionRepo",
+      "resolveInvokingSessionId",
+      "resolveProjectDir",
+      "resolveProjectFlag",
+      "resolveReviewClass",
+      "resolveWorkflowSelection",
+      "reviewAttemptWindow",
+      "runStateContent",
+      "runtimeSessionHint",
+      "sameWorkspaceSource",
+      "scopeArg",
+      "serializeSourceListing",
+      "setField",
+      "singleStageAttemptIsOpen",
+      "singleStageAttemptScope",
+      "sortAttemptEvents",
+      "sourceChangedOutsideAidlc",
+      "sourceListingSha256",
+      "stageReplyFloorTime",
+      "stalePlanApprovalReceiptsForTarget",
+      "stateDigest",
+      "stateFilePath",
+      "stripRecommendedDecorator",
+      "structuredField",
+      "structuredFieldSpan",
+      "swarmConvergedUnits",
+      "toPosix",
+      "unattendedHumanPresenceHint",
+      "validateUnitName",
+      "visibleMarkdownLines",
+      "withActiveDirectiveLock",
+      "withAuditLock",
+      "withRepoBaselineAdditions",
+      "workspaceSourceChangedPaths",
+      "workspaceSourceFailureSuffix",
+      "workspaceSourceFingerprint",
+      "workspaceSourceState",
+      "writeActiveDirectiveMarker",
+      "writeApprovedPlanCopy",
+      "writeBaselineSourceSnapshot",
+      "writeBufferAtomic",
+      "writePlanApprovalChallenge",
+      "writePlanApprovalLegacyRecoveryChallenge",
+      "writePlanApprovalLegacyRecoveryResponse",
+      "writePlanApprovalReceipt",
+      "writePlanApprovalResponse",
+      "writeProtectedResponse",
+      "writeRecordFileNoFollow",
+      "writeWorkspaceSourceSnapshot"
+    ],
+    "tools/aidlc-recorded-switches.ts": [
+      "CEREMONY_ENV",
+      "CEREMONY_FIELDS",
+      "CEREMONY_KEYS",
+      "GUARD_FENCE_ENV",
+      "SWITCHABLE_GUARD_FENCES",
+      "assertNoSymlinkInChainOrThrow",
+      "changeControlSourceLabel",
+      "commandAtPersonsTerminal",
+      "delegatedWorktreeIntent",
+      "getField",
+      "isoTimestamp",
+      "memoryGuardPolicyDeclarations",
+      "normalizeDriveLetter",
+      "parseCeremonyStateLine",
+      "personsWordsText",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "resolveCeremony",
+      "resolveFences",
+      "resolveGuardPolicy",
+      "sessionsDir",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-includes.ts": [
+      "activeSpace",
+      "isAidlcAgentFile",
+      "sessionsDir",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-construction-checkpoints.ts": [
+      "PROTECTED_RESPONSE_REPLIES_MAX",
+      "PROTECTED_RESPONSE_WORDS_MAX_CHARS",
+      "activeIntentUuid",
+      "addPendingPersonLines",
+      "approvedConstructionUnits",
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "authorizedVerificationCommand",
+      "changeRequestWords",
+      "claimAttemptFields",
+      "committedTextSha256",
+      "completionCarriesVerifiedReview",
+      "constructionCheckpointsApply",
+      "constructionSkeletonOn",
+      "consumeProtectedQuestion",
+      "currentFingerprintForm",
+      "currentUnitLifecycleMode",
+      "effectivePlanAction",
+      "eventMatchesClaimAttempt",
+      "filterProducesByKind",
+      "findStageBySlug",
+      "freshReviewReceipts",
+      "gateWordsSinceUnitReview",
+      "getField",
+      "governedGuardPolicy",
+      "guardPolicyAcceptsChanges",
+      "hasUnsafeSingleLineCharacter",
+      "isAutonomousMode",
+      "isNonAnswer",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "latestMainWorkflowStageRunFloorForProject",
+      "leftOutLine",
+      "loadStageGraph",
+      "markPersonLinesHeard",
+      "markProtectedQuestionReplied",
+      "maximalAttemptEvents",
+      "mintProtectedQuestion",
+      "parseCheckboxes",
+      "personMayApproveOverUnfinishedReview",
+      "personsWordsText",
+      "protectedReplyFloor",
+      "protectedResponseFields",
+      "protectedTargetDigest",
+      "rawFingerprintForm",
+      "readAtomicReplacedFileNoFollowOrThrow",
+      "readAuditShardEvents",
+      "readProtectedResponse",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "readUnitSourceManifest",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordFileTargetOrThrow",
+      "renderChangedPaths",
+      "renderReviewRequestCommand",
+      "requireProtectedResponse",
+      "resolveBoltDag",
+      "resolveGuardPolicy",
+      "resolveReviewClass",
+      "resolveWorkflowSelection",
+      "restrictSourceListing",
+      "reviewArtifactFingerprint",
+      "reviewAttemptAccounting",
+      "reviewAttemptEventMatchesCurrentClaim",
+      "reviewAttemptWindow",
+      "reviewCheckOffer",
+      "reviewCompletionDictated",
+      "reviewCompletionDidNotFinish",
+      "reviewCompletionEdited",
+      "reviewCompletionWithoutReviewer",
+      "reviewRecordNotHere",
+      "reviewRequestBindingFromBlock",
+      "setField",
+      "sortAttemptEvents",
+      "sourceClaimCovers",
+      "sourceListingChangedPaths",
+      "stageJumpReaches",
+      "stateFilePath",
+      "toPosix",
+      "unitLifecycleSnapshot",
+      "unitMajorConstructionStageSlugs",
+      "unitSkippedUnits",
+      "unitSourceFingerprint",
+      "usesStageLevelPerUnitArtifacts",
+      "validateUnitName",
+      "verificationCommandRecovery",
+      "waveEligible",
+      "withAuditLock",
+      "withdrawProtectedQuestions",
+      "workspaceSourceState",
+      "writeProtectedResponse",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-sensor-schema.ts": [
+      "scalarField"
+    ],
+    "tools/aidlc-transaction.ts": [
+      "processGeneration",
+      "processStartedAtMs",
+      "runWithOwnerStampedLock",
+      "unstampedPastGrace",
+      "withAuditLock"
+    ],
+    "tools/aidlc-kiro-review-copy.ts": [
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "decideFence",
+      "gateEventMatchesUnit",
+      "installedKiroLayout",
+      "isScopedReviewCopy",
+      "maximalAttemptEvents",
+      "readAuditShardEvents",
+      "recordDir",
+      "recordHookDrop",
+      "relativeRecordDir",
+      "resolveProjectFlag",
+      "reviewRequestBindingFromBlock",
+      "reviewRequestReplaces",
+      "scopedReviewCopyName",
+      "sortAttemptEvents",
+      "swarmWorkerWorktreeMeta",
+      "unitGateStatus",
+      "withAuditLock",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-rules-held.ts": [
+      "isStopHookProbe",
+      "isoTimestamp",
+      "sessionsDir",
+      "toPosix",
+      "validSessionId",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-statusline-choice.ts": [
+      "harnessDataPath",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-swarm-source.ts": [
+      "aidlcOwnedSourceKey",
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "baselineSourceSnapshotMissing",
+      "committedTextBytes",
+      "currentSwarmSourceMergeChain",
+      "currentSwarmSourceOpeningFingerprint",
+      "entrySkillInvocation",
+      "findStageBySlug",
+      "gitCommitSourceListing",
+      "intentRepos",
+      "isLinkTargetListingKey",
+      "namesSourceCheckout",
+      "readAuditShardEvents",
+      "readBaselineSourceSnapshot",
+      "recordedSourceListingForCompare",
+      "recordedSourceListingUnderCurrentBoundary",
+      "repoDir",
+      "resolveGuardPolicy",
+      "sortAttemptEvents",
+      "sourceChangedOutsideAidlc",
+      "sourceKeysChangedOutsideAidlcSince",
+      "sourceListingChangedKeys",
+      "sourcePathIsRegistered",
+      "splitSourcePathKey",
+      "unitPlainName",
+      "withRepoBaselineAdditions",
+      "writeBaselineSourceSnapshot"
+    ],
+    "tools/aidlc-brought-files.ts": [
+      "auditBlockField",
+      "codeGenerationIsTheStep",
+      "committedTextSha256",
+      "constructionCheckpointsApply",
+      "currentFingerprintForm",
+      "currentStageSourceBaseline",
+      "declaredProjectType",
+      "engineDir",
+      "getField",
+      "isSourceFileName",
+      "parseCheckboxes",
+      "parseSourceListing",
+      "personLineHeard",
+      "readAuditShardEvents",
+      "readIssuedDirectiveMarker",
+      "readRecordedSourceCheckouts",
+      "readUnitSourceManifest",
+      "recordDir",
+      "recordedCheckoutOfListingPath",
+      "recordedSourceListingForCompare",
+      "repoDir",
+      "serializeSourceListing",
+      "sourceClaimCovers",
+      "sourceListingChangedKeys",
+      "sourceListingEntriesEqual",
+      "sourceListingSha256",
+      "sourcePathKey",
+      "splitSourcePathKey",
+      "workStartSourceBaseline",
+      "workspaceSourceState",
+      "writeEngineFileNoFollow"
+    ],
+    "tools/aidlc-sensor-required-sections.ts": [
+      "asksForHelp",
+      "errorMessage",
+      "parseBoltDag",
+      "printUsageAndExit",
+      "unitsBlockRepair"
+    ],
+    "tools/aidlc-claude-own-command.ts": [
+      "harnessDir",
+      "parseLiteralShellInvocation",
+      "pathContainedBy",
+      "sameDirectory"
+    ],
+    "tools/aidlc-question-store.ts": [
+      "SPACE_NAME_REGEX",
+      "assertNoSymlinkInChainOrThrow",
+      "listSpaces",
+      "readIntentRegistry",
+      "readRegularFileNoFollowOrThrow",
+      "recordFileTargetOrThrow",
+      "removeRecordFileNoFollow",
+      "resolveWorkflowSelection",
+      "sessionRecordPath",
+      "sessionsDir",
+      "toPosix",
+      "validSessionId",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-new-chat.ts": [
+      "fillHookActivationText",
+      "harnessDataPath",
+      "hostLine"
+    ],
+    "tools/aidlc-workspace-repos.ts": [
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "intentRepos",
+      "isoTimestamp",
+      "parseCheckboxes",
+      "parseRefsList",
+      "readAuditShardEvents",
+      "repoDir",
+      "repoIsWorkspace",
+      "sessionsDir",
+      "sortAttemptEvents",
+      "unitsRepoChangeAcceptance",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-kiro-ide-workflows.ts": [
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-guard-switch.ts": [
+      "CEREMONY_ENV",
+      "CEREMONY_FIELDS",
+      "CEREMONY_FLAGS",
+      "CEREMONY_KEYS",
+      "CHANGE_CONTROL_FIELD",
+      "CONDUCTOR_SUMMARY_FIELD",
+      "CONFIG_KEYS",
+      "GUARDS_OFF_FIELD",
+      "GUARDS_ON_FIELD",
+      "GUARD_FENCE_ENV",
+      "GUARD_POLICY_FIELD",
+      "GUARD_POLICY_VALUES",
+      "SWITCHABLE_GUARD_FENCES",
+      "assertChangeControlLedgerWritable",
+      "auditBlockField",
+      "commandAtPersonsTerminal",
+      "errorMessage",
+      "fenceKeyBypassed",
+      "fencesLoweredByPolicy",
+      "formatCeremony",
+      "formatGuardPolicy",
+      "getField",
+      "guardFenceConfigKey",
+      "guardPolicyAtLeast",
+      "guardPolicyMemoryStrictRefusal",
+      "guardSwitchRefusal",
+      "guardsLineSource",
+      "isKillSwitchSource",
+      "isoTimestamp",
+      "keepActiveDirectiveOverSettingWrite",
+      "loadScopeMetadata",
+      "maximalAttemptEvents",
+      "memoryGuardPolicyDeclarations",
+      "parseCeremonySetting",
+      "parseCeremonyStateLine",
+      "parseGuardPolicy",
+      "parseGuardPolicyStateLine",
+      "parseGuardsOffLine",
+      "parseGuardsOnLine",
+      "planApprovalMachineSwitchTrusted",
+      "planApprovalRuntimeFile",
+      "readAuditShardEvents",
+      "readPlanApprovalRuntimeRecord",
+      "readStateFile",
+      "removePlanApprovalRuntimeRecord",
+      "resolveCeremony",
+      "resolveFences",
+      "resolveGuardPolicy",
+      "resolveInvokingSessionId",
+      "resolveProjectFlag",
+      "resolveWorkflowSelection",
+      "scopeGuardPolicyDefault",
+      "setField",
+      "setGuardPolicyLine",
+      "setGuardsOffLine",
+      "setGuardsOnLine",
+      "stateFilePath",
+      "withAuditLock",
+      "writePlanApprovalRuntimeRecord",
+      "writeStateFile"
+    ],
+    "tools/aidlc-orchestrate.ts": [
+      "ActiveDirectiveLockContendedError",
+      "ActiveDirectiveLockFolderHeldError",
+      "BLOCKING_SENSOR_OVERRIDE_CHOICE",
+      "BLOCKING_SENSOR_OVERRIDE_DECISION",
+      "CEREMONY_FLAGS",
+      "CEREMONY_KEYS",
+      "CHANGE_CONTROL_FIELD",
+      "COMPOSE_ASK_TYPE",
+      "CONFIG_KEYS",
+      "CONSTRUCTION_POLICY_CHECKPOINT",
+      "DECISION_PAIRING_EVENTS",
+      "DEFAULT_SPACE",
+      "DOCUMENT_INPUT_REQUEST_FILE",
+      "EngineModeViolationError",
+      "GUARD_POLICY_GLOSS",
+      "GUARD_RECOVERY_ASK_TYPE",
+      "HOOKS_OFF_RERUN",
+      "KNOWN_CODEKB_STAGES",
+      "LEARNINGS_CORRECTION_ASK",
+      "LEARNINGS_CORRECTION_CHOICES",
+      "LEARNINGS_KEEP_NONE",
+      "LEARNINGS_KEEP_QUESTION",
+      "LEARNINGS_NOTE_CHOICES",
+      "LEARNINGS_NOTE_QUESTION",
+      "LEGACY_PLAN_APPROVAL_RECOVERY_CHOICE",
+      "MANY_REPOS",
+      "MESSAGE_FILL",
+      "MESSAGE_SLOT",
+      "MESSAGE_SPENDING_EVENTS",
+      "OPEN_QUESTION_FIELD",
+      "OWN_TERMINAL_PRESENCE_STEP",
+      "PERSON_ASKED_SKIP_REASON",
+      "PHASES",
+      "PHASE_NUMBERS",
+      "PLAN_APPROVAL_ASK_TYPE",
+      "PLAN_FIELD",
+      "PLAN_NAME_PATTERN",
+      "QUESTION_TURN_REPLY",
+      "REDO_REUSE_SOURCE",
+      "REPOSITORY_ANALYSIS_MINUTES",
+      "REQUEST_TEXT_DIR",
+      "SCOPE_GLOSS",
+      "SINGLE_RUN_REQUEST_FIELD",
+      "SKELETON_STANCES",
+      "SPACE_NAME_REGEX",
+      "STEERING_TOKEN_KEY_BYTES",
+      "SUMMARY_CONFIRMATION_CHECKPOINT",
+      "SWITCHABLE_GUARD_FENCES",
+      "UNIT_NAME_PLACEHOLDER",
+      "UNIT_OWNERSHIP_FIELD",
+      "VERIFICATION_COMMAND_CHECKPOINT",
+      "addPendingPersonLines",
+      "addReachesPassedOver",
+      "advanceContinuationCursor",
+      "ambiguousWorkspaceRecordDirs",
+      "approvedConstructionUnits",
+      "approvedTogetherFollowers",
+      "approvesTogetherStages",
+      "artifactFilename",
+      "asksForHelp",
+      "assertNoSymlinkInChainOrThrow",
+      "attemptEventDefinitelyBefore",
+      "attemptEventIsCrossShardTied",
+      "auditBlockField",
+      "auditShardName",
+      "authoritativeProjectDescription",
+      "authorizedVerificationCommand",
+      "beforeDelimiter",
+      "blockingSensorOverrideReport",
+      "boltSlugForUnit",
+      "boxPicksAddANote",
+      "cachedClaimFanoutActive",
+      "ceremonyPolicyValues",
+      "changeAlreadyAccepted",
+      "checkSummaryConfirmationEvidence",
+      "classifyTerminalCommand",
+      "clearActiveDirectiveMarker",
+      "clearEarlierAttemptSummaryAnswer",
+      "clearEngineAskMark",
+      "clearSessionIntentSwitch",
+      "clearUnitsReposAsked",
+      "codekbDir",
+      "codekbRepoName",
+      "codekbSourceSize",
+      "codekbStageRepos",
+      "codekbStoreIsCurrent",
+      "commandArgSpans",
+      "commandAtPersonsTerminal",
+      "completedPipelineLinks",
+      "composeGateOpen",
+      "constructionCheckpointGaps",
+      "constructionHasStarted",
+      "constructionSkeletonOn",
+      "constructionStaffingPassedOver",
+      "consumeSharedDirectiveAsk",
+      "currentGuardRecoveryAskMarker",
+      "currentSwarmAttemptObligations",
+      "currentUnitLifecycleMode",
+      "cursorPastStage",
+      "decisionWaitsOnPerson",
+      "decodeSteeringTokenKey",
+      "defaultScope",
+      "defaultScopeResolution",
+      "delegatedWorktreeIntent",
+      "developerHandoffPaths",
+      "dictatedReviewNotice",
+      "discoverSiblingRepos",
+      "docsRoot",
+      "editedReviewNotice",
+      "effectivePlanAction",
+      "effectiveSupportAgents",
+      "effectiveSupportAgentsForProject",
+      "effectiveUnitGateRhythm",
+      "engineAskMark",
+      "engineDir",
+      "enterHookWorkflow",
+      "errorMessage",
+      "evaluateGuardRefusal",
+      "extractMarkdownSection",
+      "filterProducesByKind",
+      "findStageBySlug",
+      "finishedWork",
+      "firstInScopeStageOfPhase",
+      "firstPlannedStageOfPhase",
+      "formatReceivedReply",
+      "freshReviewReceipts",
+      "gateStagesReopened",
+      "getField",
+      "governedGuardPolicy",
+      "gridCostSummary",
+      "guardAttemptState",
+      "guardFenceConfigKey",
+      "guardFenceFromConfigKey",
+      "guardPolicyAcceptsChanges",
+      "guardPolicyMemoryStrictRefusal",
+      "guardPolicyStateField",
+      "guardRecoveryAnswerAdmits",
+      "guardRecoveryAskFromRefusalText",
+      "guardRecoveryAskSelected",
+      "guardRecoveryReplyWaits",
+      "guardRefusalStreakView",
+      "harnessDir",
+      "harnessDirectiveLimit",
+      "hasAnyUnitClaimRefs",
+      "hasBlockingSensorOverrideAuthorization",
+      "hasPendingDecision",
+      "holdsAnyFile",
+      "hookActivation",
+      "hookChildEnv",
+      "hookLiveness",
+      "hookStatusPathLinked",
+      "hooksHealthReadDir",
+      "hooksOffAgentStep",
+      "humanAuthorityState",
+      "humanPresenceGuardDisabled",
+      "humanRepliedSinceGate",
+      "humanTurnMintAllowed",
+      "inspectContinuationCursor",
+      "installedHarnessName",
+      "installedKiroLayout",
+      "intentDisplayLabel",
+      "intentRepos",
+      "intentReposNamed",
+      "intentStartedByQuestion",
+      "intentUuidForSelection",
+      "intentsDir",
+      "intentsRegistryPath",
+      "isArchivedIntent",
+      "isAutonomousConstructionGate",
+      "isBindableIntentRecordName",
+      "isCompletedIntent",
+      "isConstructionSwarmEnabled",
+      "isGitRepoDir",
+      "isLearningsNoteDecision",
+      "isNonAnswer",
+      "isPerUnitStage",
+      "isPersonAskedSkipReason",
+      "isPlainObject",
+      "isReadOnlyEngineProbe",
+      "isReadOnlyNextArgv",
+      "isRefusedModifierNextArgv",
+      "isRegularFile",
+      "isReplyTurn",
+      "isRetiredOnlyNextArgv",
+      "isRouteCheckProbe",
+      "isSafeIntentRecordName",
+      "isScopeName",
+      "isStopHookProbe",
+      "isTeamUnitOwnership",
+      "isWorkspaceNoun",
+      "isoTimestamp",
+      "isolatedRunWithoutWork",
+      "issuedStepIsIsolatedRun",
+      "keepSingleRunRequest",
+      "keptRepliesSinceStageStart",
+      "kiroContextPressure",
+      "kiroIdeLegacyPlanApprovalSessionId",
+      "latestMainWorkflowStageRunFloorForProject",
+      "latestReviewerRowAfter",
+      "leadingOrchestratorVerb",
+      "learningsRitualRuns",
+      "listIntents",
+      "listSpaces",
+      "loadScopeMapping",
+      "loadScopeMetadata",
+      "markEngineTouch",
+      "markPersonLineHeardThisTurn",
+      "markPersonLinesHeard",
+      "markTurnEnd",
+      "maximalAttemptEvents",
+      "memoryGuardPolicyDeclarations",
+      "messageFill",
+      "nextInScopeStage",
+      "nextOpenDecision",
+      "nextReviewStepFor",
+      "noReviewerNotice",
+      "noteConstructionStaffingAsked",
+      "noteEngineAskMark",
+      "noteGuardPolicyRename",
+      "noteNamedJump",
+      "noteProjectTypeAsked",
+      "noteRepoScopeAsked",
+      "noteUnitsReposAsked",
+      "offeredChoiceLabel",
+      "openDecisionMenu",
+      "openGateApprovesTogether",
+      "openPendingDecision",
+      "openReviewRequests",
+      "optionsList",
+      "otherOpenWorkClaims",
+      "owedJumpBack",
+      "owedPipelineLinks",
+      "ownShardRows",
+      "parseBoltDag",
+      "parseCeremonySetting",
+      "parseCheckboxes",
+      "parseGuardPolicy",
+      "parseKnowledgeCommand",
+      "parsePluginCommand",
+      "parseTeamBoardArgs",
+      "parseWorkspaceCommand",
+      "pendingGuardRecoveryAsk",
+      "pendingPersonLines",
+      "personAtOwnTerminal",
+      "personLineHeard",
+      "personLineHeardThisTurn",
+      "personMayApproveOverUnfinishedReview",
+      "personSpokeSinceReviewRequest",
+      "personsGateReply",
+      "personsWordsKept",
+      "personsWordsText",
+      "pipelineLinkEvidence",
+      "pipelineLinkRecord",
+      "pipelineLinkWayOn",
+      "planApprovalAskIsOpen",
+      "planApprovalRuntimeFile",
+      "planWithChanges",
+      "plannedStages",
+      "printUsageAndExit",
+      "protectedQuestionsElsewhere",
+      "readActiveDirectiveMarker",
+      "readAllAuditShards",
+      "readApplicableTeamUnitScopeStamp",
+      "readAuditShardEvents",
+      "readIntentRegistry",
+      "readKiroIdeLegacyPlanApprovalHost",
+      "readNextLine",
+      "readNextTokens",
+      "readOrchestratorLauncherOptions",
+      "readPlanApprovalRuntimeRecord",
+      "readProjectDescriptionAuthority",
+      "readProtectedQuestion",
+      "readStateFile",
+      "readUnitScopeStamp",
+      "readUnitSourceManifest",
+      "recentWorkspaceRecordNames",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordFileTargetOrThrow",
+      "recordGuardRefusal",
+      "recordHookDrop",
+      "recoveryGuidance",
+      "relativeCodekbDir",
+      "relativeRecordDirForSelection",
+      "relativeSpaceRecordPrefix",
+      "renderReviewRequestCommand",
+      "repoDir",
+      "repoNameProblem",
+      "repoScopeAsked",
+      "repoScopePassedOver",
+      "requestChangesResetIsExecutable",
+      "resolveBoltDag",
+      "resolveGuardPolicy",
+      "resolveInvokingSessionId",
+      "resolveProjectDir",
+      "resolveProjectFlag",
+      "resolveReviewClass",
+      "resolveStageAnswerMode",
+      "resolveWorkflowSelection",
+      "reviewArtifactEntries",
+      "reviewCheckOffer",
+      "reviewerGateGuardDisabled",
+      "runStateContent",
+      "savedScopeNameRefusal",
+      "scopeArg",
+      "scopeCostSummary",
+      "scopeGridOnProject",
+      "scopeGuardPolicyDefault",
+      "selectedRecordIsFinished",
+      "sessionsDir",
+      "setStageSuffix",
+      "settingsBesideDecision",
+      "settleConflictedState",
+      "shellArg",
+      "singleRunRequestDigest",
+      "singleStageAttemptField",
+      "singleStageAttemptIsOpen",
+      "singleStageAttemptScope",
+      "sortAttemptEvents",
+      "splitKiroCommandArgs",
+      "splitSlugList",
+      "stageDir",
+      "stageJumpReaches",
+      "stageQuestionsFile",
+      "stageReopenedByScopeChange",
+      "stageSkippedWhereItStood",
+      "stateDigest",
+      "stateFilePath",
+      "stateFilePathForSelection",
+      "steeringPayloadAuthenticAt",
+      "steeringReceiptFor",
+      "steeringReceiptMatches",
+      "steeringTokenKeyPathFor",
+      "summaryAuthorizationThisAttempt",
+      "summaryConfirmationCommands",
+      "summaryConfirmationOwed",
+      "summaryOutputDescendsFrom",
+      "summaryQuestionFileRelative",
+      "supportAgentsAtOpenGate",
+      "swarmConvergedUnits",
+      "swarmNeedsStageMajor",
+      "swarmWorkerWorktreeMeta",
+      "takeSessionSelectionNotice",
+      "teamSkeletonOn",
+      "teamUnitGateStatus",
+      "toPosix",
+      "turnsPersonCheckOff",
+      "unattendedHumanPresenceHint",
+      "unitCompletedReceipts",
+      "unitDependencyPath",
+      "unitGateStatus",
+      "unitLifecycleReceiptsInUse",
+      "unitLifecycleRunFloorForProject",
+      "unitLifecycleSnapshot",
+      "unitMajorConstructionStageSlugs",
+      "unitMergeTransactions",
+      "unitMergeTransactionsForIdentity",
+      "unitMergedReceipts",
+      "unitOpenCheckpoints",
+      "unitParkedPath",
+      "unitParticipantPath",
+      "unitPlainName",
+      "unitScopedLifecycleFloors",
+      "unitSkippedItsCode",
+      "unitSkippedUnits",
+      "unitsBlockRepair",
+      "unitsHeldHere",
+      "unitsRepoChangeAcceptance",
+      "unitsRepoChangeQuestion",
+      "unitsReposAskPassedOver",
+      "usesStageLevelPerUnitArtifacts",
+      "validConstructionPolicyChange",
+      "validScopes",
+      "validateLiveUnitScope",
+      "validateUnitName",
+      "waveEligible",
+      "withPersonsWordsFirst",
+      "withTypedSpacing",
+      "withWorkspaceSourceStateCache",
+      "withdrawProtectedReplyWords",
+      "withoutEntryWord",
+      "workStanding",
+      "workToPickUp",
+      "workflowParticipation",
+      "workspaceCommandUtilityArgv",
+      "workspaceRecordExists",
+      "writeActiveDirectiveMarker",
+      "writeEngineFileNoFollow",
+      "writeFileAtomic",
+      "writePlanApprovalRuntimeRecord",
+      "writeRecordFileNoFollow",
+      "writtenSincePersonSpoke"
+    ],
+    "tools/aidlc-directive.ts": [
+      "CEREMONY_FIELDS",
+      "CEREMONY_KEYS",
+      "CEREMONY_SETTINGS",
+      "GUARD_REMEDY_OPS",
+      "isPlainObject",
+      "shellArg",
+      "verificationCommandRecovery"
+    ],
+    "tools/aidlc-lifecycle.ts": [
+      "normalizeDriveLetter"
+    ],
+    "tools/aidlc-doctor.ts": [
+      "errorMessage",
+      "harnessDir",
+      "isoTimestamp",
+      "parseArgs",
+      "resolveProjectDir"
+    ],
+    "tools/aidlc-usage.ts": [
+      "auditLockIdentity",
+      "intentUuidForSelection",
+      "modelRatesPath",
+      "readSessionIntentUuid",
+      "resolveProjectFlag",
+      "resolveWorkflowSelection",
+      "sessionsDir",
+      "withAuditLock",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-steering.ts": [
+      "DEFAULT_SPACE",
+      "engineDir",
+      "readStateFile",
+      "removeRecordFileNoFollow",
+      "resolveWorkflowSelection",
+      "toPosix",
+      "writeEngineFileNoFollow"
+    ],
+    "tools/aidlc-config-diagnostics.ts": [
+      "sameDirectory"
+    ],
+    "tools/aidlc-stage-diary.ts": [
+      "isPerUnitStage",
+      "relativeSpaceRecordPrefix"
+    ],
+    "tools/aidlc-attest.ts": [
+      "HARNESS_SHELL_MANIFEST_REL",
+      "UNBINDABLE_FINGERPRINT",
+      "agentFileText",
+      "auditBlockField",
+      "committedTextBytes",
+      "copiedAuditBlocks",
+      "engineDirFor",
+      "errorMessage",
+      "gitCommitSourceListing",
+      "isGitRepoDir",
+      "isHarnessDirName",
+      "isHarnessShellManifest",
+      "listIntents",
+      "listSpaces",
+      "normalizeManifestSourcePath",
+      "parseAuditShardEvents",
+      "parseUnitSourceListing",
+      "readAuditShardEvents",
+      "recordDir",
+      "recordDirMatches",
+      "repoDir",
+      "resolveProjectDir",
+      "reviewedSourceEvidenceRelPath",
+      "sourceClaimCovers",
+      "sourceListingEntriesEqual",
+      "sourcePathIsExcluded",
+      "sourcePathKey",
+      "spacesRoot",
+      "unitStageRecordRelPath"
+    ],
+    "tools/aidlc-sensor-record.ts": [
+      "auditBlockField",
+      "readAuditShardEvents"
+    ],
+    "tools/aidlc-doctor-bundle.ts": [
+      "activeSpace",
+      "auditBlockField",
+      "auditShardDir",
+      "findStageBySlug",
+      "harnessDir",
+      "hooksHealthReadDir",
+      "isPerUnitStage",
+      "isStageOrGateEvent",
+      "isTeamUnitOwnership",
+      "isoTimestamp",
+      "listIntentDirs",
+      "listSpaces",
+      "parseCheckboxes",
+      "planFilePath",
+      "readAllAuditShards",
+      "readRegularFileNoFollowOrThrow",
+      "recordDir",
+      "relativeRecordDir",
+      "runtimeGraphPath",
+      "stateFilePath",
+      "stopHookDir"
+    ],
+    "tools/aidlc-questions.ts": [
+      "attemptEventDefinitelyBefore",
+      "auditBlockField",
+      "auditFilePath",
+      "auditRowWritesFile",
+      "isAutonomousConstructionDecision",
+      "isPerUnitStage",
+      "ownShardRows",
+      "planApprovalRuntimeFile",
+      "readActiveDirectiveMarker",
+      "readAuditShardEvents",
+      "readPlanApprovalRuntimeRecord",
+      "resolveInvokingSessionId",
+      "sortAttemptEvents",
+      "stateFilePath",
+      "writePlanApprovalRuntimeRecord"
+    ],
+    "tools/aidlc-state-upgrade.ts": [
+      "findStageBySlug",
+      "nextInScopeStage",
+      "readApplicableTeamUnitScopeStamp",
+      "runningWorkflows",
+      "setOrInsertField",
+      "workflowDisplayName"
+    ],
+    "tools/aidlc-plugin.ts": [
+      "PHASES",
+      "acquireAuditLock",
+      "addPendingPersonLines",
+      "committedTextBytes",
+      "errorMessage",
+      "escapeRegex",
+      "isPlainObject",
+      "loadStageGraphAll",
+      "parseArgs",
+      "parseStageFrontmatter",
+      "pausedBySelection",
+      "pluginsEnabled",
+      "releaseAuditLock",
+      "resolveProjectDir",
+      "validScopes"
+    ],
+    "tools/aidlc-kiro-ide-terminal.ts": [
+      "atATerminal",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-stage-schema.ts": [
+      "UNIT_KINDS",
+      "artifactFilename",
+      "isPlainObject"
+    ],
+    "tools/aidlc-message-store.ts": [
+      "APPROVED_TOGETHER_WITH_FIELD",
+      "HOOK_HEARTBEAT_STALE_SLACK_MS",
+      "MESSAGE_SPENDING_EVENTS",
+      "PERSON_ASKED_SKIP_REASON",
+      "PLAN_APPROVAL_ASK_TYPE",
+      "acquireAuditLock",
+      "agentTerminalHost",
+      "allowMainCheckoutChangeCommand",
+      "auditBlockField",
+      "commandAtPersonsTerminal",
+      "errorMessage",
+      "guardSwitchRefusal",
+      "hookLiveness",
+      "humanPresenceGuardDisabled",
+      "humanTurnMintAllowed",
+      "isReplyTurn",
+      "isRequestTurn",
+      "listIntentDirs",
+      "listSpaces",
+      "mainCheckoutHeldByTeam",
+      "ownShardRows",
+      "parseArgs",
+      "personsWordsText",
+      "promptHookRanRecently",
+      "readAuditShardEvents",
+      "readRegularFileNoFollowOrThrow",
+      "recordFileTargetOrThrow",
+      "recordHookDrop",
+      "rejectionIsFreshAttempt",
+      "releaseAuditLock",
+      "removeRecordFileNoFollow",
+      "resolveInvokingSessionId",
+      "resolveWorkflowSelection",
+      "rowsAfterMark",
+      "selectedRecordIsFinished",
+      "sessionsDir",
+      "splitKiroCommandArgs",
+      "stateFilePathForSelection",
+      "toPosix",
+      "writeRecordFileNoFollow"
+    ],
+    "tools/aidlc-sensor-upstream-coverage.ts": [
+      "asksForHelp",
+      "errorMessage",
+      "printUsageAndExit"
+    ],
+    "tools/aidlc-sensor.ts": [
+      "KNOWN_CODEKB_STAGES",
+      "artifactFilename",
+      "asksForHelp",
+      "auditLockDir",
+      "codekbDir",
+      "errorMessage",
+      "getField",
+      "holdsAuditLock",
+      "isPlainObject",
+      "isoTimestamp",
+      "printUsageAndExit",
+      "readRegularFileNoFollowOrThrow",
+      "readStateFile",
+      "recordDir",
+      "resolveProjectDir",
+      "sensorsDir",
+      "usesStageLevelPerUnitArtifacts",
+      "validateUnitName",
+      "withAuditLock"
+    ],
+    "tools/aidlc-sensor-traceability.ts": [
+      "asksForHelp",
+      "errorMessage",
+      "filterProducesByKind",
+      "getField",
+      "loadStageGraph",
+      "parseCheckboxes",
+      "parseStateStageSuffixes",
+      "pathContainedBy",
+      "printUsageAndExit",
+      "readRecordedSourceCheckouts",
+      "readStateFile",
+      "recordDir",
+      "recordedCheckoutAt",
+      "recordedCheckoutOfListingPath",
+      "resolveBoltDag",
+      "resolveProjectDir",
+      "usesStageLevelPerUnitArtifacts",
+      "visibleMarkdownLines"
+    ],
+    "tools/aidlc-metrics.ts": [
+      "getField",
+      "harnessDir",
+      "resolveWorkflowSelection",
+      "stateFilePath"
+    ],
+    "tools/aidlc-plugin-emit.ts": [
+      "committedTextBytes",
+      "isRegularFile",
+      "runWithOwnerStampedLock"
+    ],
+    "tools/aidlc-sensor-claim-sources.ts": [
+      "ASSUMPTION_CONFIRMATION_CHOICES",
+      "asksForHelp",
+      "auditBlockField",
+      "authoritativeProjectDescription",
+      "errorMessage",
+      "isAssumptionConfirmationDecision",
+      "markdownBlocks",
+      "normalizeMarkdownLabel",
+      "offeredChoiceLabel",
+      "parseAuditShardEvents",
+      "printUsageAndExit",
+      "readProjectDescriptionAuthority",
+      "sortAttemptEvents",
+      "visibleMarkdownLines"
+    ],
+    "tools/aidlc-sensor-type-check.ts": [
+      "resolveProjectDir",
+      "sensorsDir"
+    ],
+    "tools/aidlc-audit.ts": [
+      "BoltIdentityError",
+      "ENGINE_DIR",
+      "GIT_PLATFORM_ARGS",
+      "UNTRUSTED_AUDIT_NOTICE",
+      "acquireAuditLock",
+      "addPendingPersonLines",
+      "assertNoSymlinkInChainOrThrow",
+      "attemptEventIsCrossShardTied",
+      "auditBlockField",
+      "auditFilePath",
+      "auditShardBlocks",
+      "auditShardHostSegment",
+      "claimAttemptFields",
+      "cloneIdFileContent",
+      "cloneIdPath",
+      "ensureWorkspaceEngineFolder",
+      "entrySkillInvocation",
+      "errorMessage",
+      "hasUnsafeSingleLineCharacter",
+      "holdsAuditLock",
+      "isReadOnlyEngineProbe",
+      "isoTimestamp",
+      "markPersonLineHeardThisTurn",
+      "mergeReviewRecordsFromDelta",
+      "parseFieldArgs",
+      "pendingPersonLines",
+      "personLineHeardThisTurn",
+      "readActiveAuditShardEvents",
+      "readAppendOnlyFileNoFollowOrThrow",
+      "readApplicableTeamUnitScopeStamp",
+      "readRegularFileNoFollowOrThrow",
+      "redactProjectDirPrefix",
+      "refuseEngineObserverWrite",
+      "relativeRecordDir",
+      "releaseAuditLock",
+      "requireLiveClaimForTeamUnit",
+      "resolveBoltIdentity",
+      "resolveInvokingSessionId",
+      "resolveProjectDir",
+      "resolveWorkflowSelection",
+      "sortAttemptEvents",
+      "stateFilePathForSelection",
+      "validSessionId",
+      "validateBoltSlug",
+      "validateLiveUnitScope",
+      "withAuditLock",
+      "worktreeAuditFilePath",
+      "worktreeClaimBoundaryMatches",
+      "worktreeDocsDir",
+      "writeBufferAtomic"
+    ],
+    "tools/aidlc-init.ts": [
+      "CEREMONY_ENV",
+      "DEFAULT_SPACE",
+      "RECORDABLE_PROJECT_BYPASSES",
+      "_resetHarnessDataForTests",
+      "_resetScopeMappingForTests",
+      "_resetStageGraphForTests",
+      "activeSpace",
+      "activeWorkflowDescriptions",
+      "commandAtPersonsTerminal",
+      "composedPluginBase",
+      "escapeRegex",
+      "fenceKeyBypassed",
+      "fileIdentity",
+      "guardSwitchRefusal",
+      "markdownBlocks",
+      "normalizeDriveLetter",
+      "normalizeProjectFlagsRecord",
+      "pausedBySelection",
+      "pausedLine",
+      "personAskedForThisLowering",
+      "resolveInvokingSessionId",
+      "resolveProjectDir",
+      "resumedLine",
+      "runningWorkflows",
+      "sameFileIdentity",
+      "withAuditLock",
+      "workflowDisplayName",
+      "writeFileAtomic"
+    ],
+    "tools/aidlc-workspace-doctor.ts": [
+      "REQUEST_TEXT_DIRS",
+      "discoverSiblingRepos",
+      "errorMessage",
+      "isGitRepoDir",
+      "repoDir"
+    ],
+    "tools/aidlc-utility.ts": [
+      "ACCEPT_AS_IS_REVISION_CYCLES",
+      "ARCHIVED_INTENT_STATUS",
+      "CEREMONY_FIELDS",
+      "CEREMONY_FLAGS",
+      "CEREMONY_KEYS",
+      "CHECKBOX_MAP",
+      "CONDUCTOR_SUMMARY_FIELD",
+      "DEFAULT_SPACE",
+      "DOCUMENT_INPUT_REQUEST_FILE",
+      "GATE_RESOLUTION_EVENTS",
+      "GIT_PLATFORM_ARGS",
+      "GUARDS_OFF_FIELD",
+      "GUARDS_ON_FIELD",
+      "GUARD_FENCES",
+      "GUARD_POLICY_FIELD",
+      "GUARD_POLICY_VALUES",
+      "INTENT_SELECTOR_REGEX",
+      "KIRO_CONDUCTOR_AGENT_FILE",
+      "LONE_INTENT_PREFIX",
+      "MANY_REPOS",
+      "MERGE_SUCCEEDED_TAG_REGEX",
+      "OWN_TERMINAL_PRESENCE_STEP",
+      "PERSON_ASKED_SKIP_REASON",
+      "PHASES",
+      "PLAN_FIELD",
+      "PLAN_NAME_PATTERN",
+      "PROJECT_DESCRIPTION_FILE",
+      "RESERVED_RECORD_NAMES",
+      "SELECTION_NOTICE_FOLLOW",
+      "SLUG_TAG_REGEX",
+      "SPACE_NAME_REGEX",
+      "SWITCHABLE_GUARD_FENCES",
+      "UNIT_NAME_REGEX",
+      "UTILITY_COMMANDS",
+      "_resetHarnessDataForTests",
+      "_resetScopeMappingForTests",
+      "_resetStageGraphForTests",
+      "acquireAuditLock",
+      "activeDirectiveOutOfDateReason",
+      "activeIntent",
+      "activeSpace",
+      "activeWorkflowDescriptions",
+      "addPendingPersonLines",
+      "addReachesPassedOver",
+      "addedStagesPassedOver",
+      "agentsDir",
+      "aidlcRootIntegrations",
+      "answerModeStageStartedFields",
+      "asReviewClass",
+      "asksForHelp",
+      "assertChangeControlLedgerWritable",
+      "assertNoSymlinkInChainOrThrow",
+      "auditBlockField",
+      "auditFilePath",
+      "auditShardHost",
+      "auditShards",
+      "authoritativeProjectDescription",
+      "boltName",
+      "carryPendingPersonLines",
+      "changeControlSourceLabel",
+      "clearActiveIntentCursor",
+      "clearProjectTypeAsked",
+      "clearSessionIntentHandoff",
+      "clearSessionIntentUuid",
+      "clearSessionRebindOffer",
+      "clearUnitsReposAsked",
+      "codekbDir",
+      "codekbFingerprintExcludes",
+      "codekbRepoName",
+      "codekbScopeFingerprint",
+      "codekbSourceFingerprint",
+      "codekbSourceRoot",
+      "codekbStoreGeneration",
+      "commandAtPersonsTerminal",
+      "composeGateOpen",
+      "composedPlanLabel",
+      "composedPluginBase",
+      "composerProposalPath",
+      "constructionHasStarted",
+      "cursorPastStage",
+      "declaredProjectType",
+      "defaultScope",
+      "defaultScopeResolution",
+      "detectLeakedLocks",
+      "displaySlugFromDirName",
+      "docsDir",
+      "documentInputRequestFilePath",
+      "effectivePlanAction",
+      "emitError",
+      "emitRefsList",
+      "engineDir",
+      "entrySkillInvocation",
+      "errorMessage",
+      "escapeRegex",
+      "fenceCheckName",
+      "fenceKeyBypassed",
+      "fenceSourceLabel",
+      "fillHookActivationText",
+      "findAllEvents",
+      "findStageBySlug",
+      "finishedWork",
+      "foreignAgentFiles",
+      "formatCeremony",
+      "formatFence",
+      "formatGuardPolicy",
+      "frontmatterBlock",
+      "getField",
+      "governedGuardPolicy",
+      "gridCostSummary",
+      "guardFenceConfigKey",
+      "guardFenceFromConfigKey",
+      "guardPolicyAcceptsChanges",
+      "guardPolicyAtLeast",
+      "guardPolicyMemoryStrictRefusal",
+      "guardPolicyStateField",
+      "guardSwitchRefusal",
+      "harnessDataPath",
+      "harnessDir",
+      "hasRealGitEntry",
+      "hasUnsafeSingleLineCharacter",
+      "holdsAuditLock",
+      "hookActivation",
+      "hookExecutionRecoveryText",
+      "hookLiveness",
+      "hooksHealthReadDir",
+      "humanPresenceGuardDisabled",
+      "idSuffix",
+      "inspectSubagentInflight",
+      "installWithoutReplacing",
+      "intentDisplayLabel",
+      "intentRepos",
+      "intentStartedByQuestion",
+      "intentUuidForSelection",
+      "intentsDir",
+      "isAidlcAgentFile",
+      "isArchivedIntent",
+      "isAutonomousMode",
+      "isBindableIntentRecordName",
+      "isCompletedIntent",
+      "isGitRepoDir",
+      "isHarnessDirName",
+      "isKiroConductorAgentFile",
+      "isPackageJson",
+      "isPerUnitStage",
+      "isPersonAskedSkipReason",
+      "isPlainObject",
+      "isPluginEnabled",
+      "isSafeIntentRecordName",
+      "isScopeName",
+      "isScopedReviewCopy",
+      "isTeamUnitOwnership",
+      "isValidRepoName",
+      "isoTimestamp",
+      "issuedStepIsIsolatedRun",
+      "keepActiveDirectiveOverSettingWrite",
+      "keepPlanApprovalAskOverStateWrite",
+      "kiroHookFileSwitchedOff",
+      "knowledgeDir",
+      "knownAuditShardName",
+      "lastWorkspaceSourceFailure",
+      "leaveCreationReceipt",
+      "leaveSayOnceNote",
+      "legacyBoltName",
+      "legacyParkedRefPrefix",
+      "legacyWorktreePath",
+      "listIntentDirs",
+      "listIntents",
+      "listSpaces",
+      "listUnlistedIntentRecord",
+      "loadAgents",
+      "loadScopeMapping",
+      "loadScopeMetadata",
+      "loadScopeMetadataAll",
+      "loadStageGraph",
+      "loadStageGraphAll",
+      "markEngineTouch",
+      "markPersonLinesHeard",
+      "markSelectedWork",
+      "maximalAttemptEvents",
+      "memoryGuardPolicyDeclarations",
+      "migrateFlatLayout",
+      "mintIntentRecord",
+      "needsFlatMigration",
+      "nextInScopeStage",
+      "normalizeDriveLetter",
+      "noteGuardPolicyRename",
+      "openPlanApprovalAsk",
+      "parkedRefPrefix",
+      "parseArgs",
+      "parseAuditShardEvents",
+      "parseBoltName",
+      "parseCeremonySetting",
+      "parseCeremonyStateLine",
+      "parseCheckboxes",
+      "parseGuardPolicy",
+      "parseGuardPolicyStateLine",
+      "parseGuardsOffLine",
+      "parseGuardsOnLine",
+      "parseParkedStampInstant",
+      "parseReScope",
+      "parseRefsList",
+      "parseStageFrontmatter",
+      "parseStateStageSuffixes",
+      "pathContainedBy",
+      "pausedBySelection",
+      "pausedLine",
+      "pausedPlugins",
+      "personAskedForThisLowering",
+      "personAskedSinceGate",
+      "personAtOwnTerminal",
+      "personSaidProjectType",
+      "personsWordsText",
+      "pipelineAttemptStartedAt",
+      "pipelineLinkEvidence",
+      "planWithChanges",
+      "plannedStages",
+      "pluginsEnabled",
+      "pluginsSelected",
+      "projectDescriptionFilePath",
+      "projectSettingsRepair",
+      "readActiveDirectiveMarker",
+      "readActiveIntentCursor",
+      "readAllAuditShards",
+      "readAnswerTextFile",
+      "readAuditShardEvents",
+      "readCurrentSessionId",
+      "readIntentRegistry",
+      "readProjectDescriptionAuthority",
+      "readRecordedSourceCheckouts",
+      "readSessionIntentUuid",
+      "readStateFile",
+      "readUnitClaimRegistryCache",
+      "readUnitScopeStamp",
+      "recordAcceptedChanges",
+      "recordDir",
+      "recordDirMatches",
+      "recordHookDrop",
+      "recordIntentKey",
+      "recordSessionIntentSwitch",
+      "recordedCheckoutAt",
+      "recoveryRepoCandidates",
+      "refreshActiveDirectiveMarker",
+      "registerIntentRecord",
+      "registrationFault",
+      "relativeCodekbDir",
+      "relativeRecordDir",
+      "releaseAuditLock",
+      "removeField",
+      "removeRecordFileNoFollow",
+      "replaceWithStaged",
+      "repoBaselineAdditionField",
+      "repoDir",
+      "repoIsWorkspace",
+      "repoNameProblem",
+      "repoNameRefusal",
+      "resolveAuditWorktreePath",
+      "resolveBoltDag",
+      "resolveBoltIdentity",
+      "resolveCeremony",
+      "resolveChat",
+      "resolveFences",
+      "resolveGuardPolicy",
+      "resolveIntentRepoSet",
+      "resolveProjectDir",
+      "resolveWorkflowSelection",
+      "resumedLine",
+      "reverseEngineeringOwedBehindCursor",
+      "rulesSubdir",
+      "runningWorkflows",
+      "sameDirectory",
+      "savedScopeNameRefusal",
+      "scalarField",
+      "scopeArg",
+      "scopeCeremonyDefault",
+      "scopeDefinitionGuardPolicy",
+      "scopeGridOnProject",
+      "scopeGridPath",
+      "scopePathCovered",
+      "scopeSettingsOffList",
+      "scopesDir",
+      "selectIntentForSession",
+      "selectedRecordIsFinished",
+      "setActiveIntentCursor",
+      "setActiveSpaceCursor",
+      "setCheckbox",
+      "setField",
+      "setFieldStrict",
+      "setOrInsertField",
+      "setPhaseProgress",
+      "setStageSuffix",
+      "singleRunRequest",
+      "singleStageAttemptIsOpen",
+      "slugify",
+      "sortAttemptEvents",
+      "sourceBaselineAuditFields",
+      "sourceCheckoutLabelFor",
+      "sourceCheckoutListingRel",
+      "spacesRoot",
+      "splitKiroCommandArgs",
+      "splitSlugList",
+      "stageAddedBack",
+      "stageEnabledBySelection",
+      "stageReopenedByScopeChange",
+      "stageRevisionCycles",
+      "stageSkippedWhereItStood",
+      "stagesInScope",
+      "staleStageLine",
+      "startedInsideProjectStep",
+      "stateFilePath",
+      "toPosix",
+      "turnsPersonsCheckOff",
+      "turnsPlanApprovalOff",
+      "unitDependencyPath",
+      "unitGateStatus",
+      "unitLifecycleSnapshot",
+      "unitPlainName",
+      "unitsRepoChangeAcceptance",
+      "unlistedRecordForQuestion",
+      "updateIntentScope",
+      "updateIntentStatus",
+      "validScopes",
+      "withAuditLock",
+      "workStanding",
+      "workToPickUp",
+      "workflowDisplayName",
+      "workspaceBaselineStageSlugs",
+      "workspaceSourceState",
+      "worktreeAuditFilePath",
+      "worktreePath",
+      "worktreeStateFilePath",
+      "writeFileAtomic",
+      "writeIntentRegistry",
+      "writeRecordedSourceCheckouts",
+      "writeSessionBinding",
+      "writeSessionIntentUuid",
+      "writeSessionSelectionNotice",
+      "writeStateFile"
+    ]
+  }
+}

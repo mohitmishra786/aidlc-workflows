@@ -1,0 +1,12 @@
+Linux 6.18.44-fc-v5796 x86_64
+4
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       372Mi        15Gi        16Mi       306Mi        15Gi
+1.4.5
+git version 2.43.0
+gh version 2.89.0 (2026-03-26)
+ripgrep 14.1.0
+hyperfine 2.0.0
+v22.24.0
+Python 3.13.18
+4a1e9e7092e19b3e3e39ee83441846257695c0e9
