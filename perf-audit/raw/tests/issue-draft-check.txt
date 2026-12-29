@@ -1,0 +1,17 @@
+issue-01-prompt-hook-waits-420-ms.md: bug_report.yml ok
+issue-02-native-binary-splitting.md: feature_request.yml ok
+issue-03-comment-4252-kiro-cli-process-fan-out.md: comment on #4252
+issue-04-kiro-ide-card-starts-five-engines.md: bug_report.yml ok
+issue-05-bundle-hook-adapters-into-the-binary.md: feature_request.yml ok
+issue-06-rfc-esm-bytecode.md: rfc.yml ok
+issue-07-rules-resent-after-memory-change.md: bug_report.yml ok
+issue-08-kiro-guard-crash-leaves-no-trace.md: bug_report.yml ok
+issue-09-copilot-usage-ledger.md: feature_request.yml ok
+issue-10-comment-4126-payload-and-round-trips.md: comment on #4126
+issue-11-front-gate-for-kiro-cli-and-copilot.md: feature_request.yml ok
+issue-12-comment-1911-claude-write-hooks.md: comment on #1911
+issue-13-windows-start-loads-uninstall-recovery.md: bug_report.yml ok
+issue-14-comment-2795-sensor-cost.md: comment on #2795
+issue-15-rfc-startup-budget-in-ci.md: rfc.yml ok
+issue-16-comment-3364-kiro-v2-numbers.md: comment on #3364
+issue-17-status-hook-loads-utility-tool.md: feature_request.yml ok

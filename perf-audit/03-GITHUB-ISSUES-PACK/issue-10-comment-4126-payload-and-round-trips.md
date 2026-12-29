@@ -25,7 +25,7 @@ The first two are 80 commands, 24% of the engine commands in that run. `log deci
 
 **Two repeats that could go without touching a rule**
 
-- `lead_persona` is sent again when the next stage has the same lead agent. In the feature run it goes out 29 times, 167,043 bytes in total.
+- `lead_persona` is sent again when the next stage has the same lead agent. In the feature run it goes out 29 times, 167,043 bytes in total. Ten of those repeat the persona of the step before (59,908 bytes), and there are only eight different ones (45,083 bytes for one copy of each).
 - On Claude Code and Kiro IDE the full rules go out at every step after Practices Discovery changes a memory file: 250,312 bytes more than on Kiro CLI in the same run. I have written that up as an issue of its own.
 
 **What the prompt cache does with this.** Everything above lands in tool results, after the cached prefix, so it does not break the prefix. It makes the conversation longer, and every later request reads it again. That is why fewer round trips count for more than shorter ones.

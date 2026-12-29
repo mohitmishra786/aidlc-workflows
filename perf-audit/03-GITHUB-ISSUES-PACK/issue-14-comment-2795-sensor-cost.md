@@ -10,6 +10,8 @@ Numbers for the hook and sensor part of the wall clock, from current main (2.12.
 | `linter` | 358 | 3 |
 | `type-check` | 688 | 3 |
 
+The test project had no linter installed, so the linter row is the cost of three starts and a `tool-unavailable` note, before any linting. The type check did run.
+
 `run-sensors` fires them one after another with `spawnSync` (`core/hooks/aidlc-run-sensors.ts:255`), so a stage with both waits about a second after each TypeScript write, on top of the hook itself. A team that adds its own sensors adds a line to that sum each time.
 
 **Two ideas that leave every verdict and audit row as they are**

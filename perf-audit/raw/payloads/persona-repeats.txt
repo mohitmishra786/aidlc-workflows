@@ -1,0 +1,5 @@
+lead_persona in raw/scope-runs/claude-feature.ndjson, counted per run-stage directive that carries the field.
+Two personas are taken as the same when the lengths of lead_agent and lead_persona both match (the recorder stores lengths, not names).
+sends 29, bytes 167043
+different personas 8, bytes of one copy each 45083
+sends whose persona is the same as in the send before 10, bytes 59908

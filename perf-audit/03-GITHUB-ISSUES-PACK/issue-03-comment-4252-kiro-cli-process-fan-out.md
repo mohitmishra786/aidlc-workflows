@@ -20,7 +20,7 @@ Over one scripted express run (49 engine commands, 16 messages from the person) 
 | After one shell call (1 command, 2 processes) | 167 / 193 / 182 | 439 / 467 / 362 |
 | Before one file write (2 commands, 4 processes) | 342 / 361 / 383 | 885 / 964 / 743 |
 
-The native column is about twice the copy column because each native start parses the whole 7.8 MB bundle. `aidlc --version` alone takes 119 / 173 / 157 ms on these runners. That matches the 250 ms and 2.5 s in this report: security software that inspects each start multiplies the same count.
+The native column is roughly two to two and a half times the copy column because each native start parses the whole 7.8 MB bundle. `aidlc --version` alone takes 119 / 173 / 157 ms on these runners. That matches the 250 ms and 2.5 s in this report: security software that inspects each start multiplies the same count.
 
 **A trial of the Codex fix on Kiro CLI.** In a copied install I routed the three guards through the existing `runHookHere` and added one target that runs the four guards in the registered order in one process, stopping at the first refusal:
 

@@ -1,0 +1,19 @@
+# timeout settings in the packaged hook registrations (dist/), 4a1e9e7
+## claude
+     14 "timeout": 1800
+      2 "timeout": 3600
+      1 "timeout": 60
+## kiro
+     89 "timeout_ms": 1800000
+     16 "timeout_ms": 3600000
+## kiro-ide
+      4 "timeout": 1800
+      1 "timeout": 3600
+## copilot
+      6 "timeoutSec": 1800
+      2 "timeoutSec": 3600
+## codex
+      9 "timeout": 1800
+      2 "timeout": 3600
+## cursor
+## opencode

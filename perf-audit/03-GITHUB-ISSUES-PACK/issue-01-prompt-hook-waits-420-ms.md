@@ -7,7 +7,7 @@ While a workflow is active, the hook that records the person's message (`record-
 
 The cause is a retry meant for a rare moment. `readAtomicReplacedFileNoFollowOrThrow` in `core/tools/aidlc-locks.ts` retries a missing file up to eight times and sleeps 5, 10, 15, 20, 25, 30 and 35 ms between tries, because a file can be absent for an instant while another process replaces it. The prompt hook uses that reader for three Plan Approval files (challenge, legacy recovery challenge, protected question) that normally do not exist at all. Three absent files times 140 ms is 420 ms. The sleep runs inside `withAuditLock`, so other hooks of the same record wait behind it.
 
-It happens on every harness that runs this hook, once per message, in both the native and the copy channel. On the macOS CI runner the same prompt took more than a second, because short sleeps there overshoot.
+It happens on every harness that runs this hook, once per message, in both the native and the copy channel. On the macOS CI runner the same prompt took between one and two seconds. Short sleeps that overshoot there would explain it, but I have not measured that separately.
 
 ### Steps to Reproduce
 
@@ -26,12 +26,12 @@ p50 of the prompt hook, 15 samples each, Linux / macOS / Windows GitHub runners,
 
 | Harness (copy channel) | No active workflow | Active workflow | Active, missing file retried once (trial patch) |
 |---|---:|---:|---:|
-| Claude Code | 87 / 105 / 237 | 523 / 1,319 / 711 | 149 / 288 / 395 |
-| Kiro CLI | 178 / 139 / 184 | 620 / 1,408 / 685 | 208 / 309 / 410 |
-| Kiro IDE | 190 / 144 / 319 | 630 / 1,422 / 846 | 214 / 291 / 433 |
-| GitHub Copilot | 112 / 155 / 232 | 553 / 1,340 / 781 | 202 / 284 / 439 |
+| Claude Code | 87 / 105 / 237 | 557 / 2,077 / 810 | 149 / 288 / 395 |
+| Kiro CLI | 178 / 139 / 184 | 616 / 2,152 / 825 | 208 / 309 / 410 |
+| Kiro IDE | 190 / 144 / 319 | 622 / 2,015 / 844 | 214 / 291 / 433 |
+| GitHub Copilot | 112 / 155 / 232 | 610 / 2,021 / 851 | 202 / 284 / 439 |
 
-All times in ms. A counter around `Bun.sleepSync` shows 21 calls asking for exactly 420 ms on each of the four harnesses. In the CPU profile of the Kiro CLI prompt hook `sleepSync` holds 79.6% of the samples (471 ms of 592 ms).
+All times in ms. The last two columns were taken in turn in one job. The first comes from another job on the same runner type, so read it as a guide. A counter around `Bun.sleepSync` shows 21 calls asking for exactly 420 ms on each of the four harnesses. In the CPU profile of the Kiro CLI prompt hook `sleepSync` holds 79.6% of the samples (471 ms of 592 ms).
 
 ### AI-DLC Version
 
@@ -68,7 +68,7 @@ const limit = code === "ENOENT" ? Math.min(attempts, 2) : attempts;
 if ((code !== FILE_CHANGED_DURING_READ && code !== "ENOENT") || attempt >= limit) throw e;
 ```
 
-A caller whose file must exist can pass its own count. `readPlanApprovalRuntimeJson` already turns any failure into "no record", so its answer does not change: it only comes sooner. With this patch in a copied install, stdout (message ids masked) and exit code were the same as before on all four harnesses.
+A caller whose file must exist can pass its own count. `readPlanApprovalRuntimeJson` already turns any failure into "no record", so its answer does not change: it only comes sooner. With this patch in a copied install, stdout (message ids masked) and exit code were the same as before on all four harnesses. `t-routed-words-leave-old-question`, `t-message-record` and `t-host-turns-not-the-persons` pass with it, 97 cases.
 
 A test can hold it: count `Bun.sleepSync` during one ordinary prompt in an active workflow and expect at most three short sleeps.
 

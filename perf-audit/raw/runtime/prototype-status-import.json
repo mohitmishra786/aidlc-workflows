@@ -1,0 +1,36 @@
+{
+ "bun": "1.4.5",
+ "platform": "linux",
+ "arch": "x64",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "bun_options": null,
+ "date": "2026-12-29T21:31:26.766Z",
+ "rows": [
+  {
+   "host": "claude",
+   "call": "a task marked completed",
+   "n": 15,
+   "shipped_p50": 151.6,
+   "shipped_p95": 158.8,
+   "prototype_p50": 78.9,
+   "prototype_p95": 82.6,
+   "exit": [
+    "0"
+   ],
+   "same_output": true
+  },
+  {
+   "host": "claude",
+   "call": "a task set in progress (needs the module)",
+   "n": 15,
+   "shipped_p50": 170.2,
+   "shipped_p95": 194.9,
+   "prototype_p50": 179.1,
+   "prototype_p95": 216.2,
+   "exit": [
+    "0"
+   ],
+   "same_output": true
+  }
+ ]
+}
