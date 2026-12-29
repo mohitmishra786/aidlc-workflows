@@ -1,0 +1,163 @@
+# Phase 0 performance baseline on Linux, macOS and Windows. Measurement only: it builds, times and tests, and publishes nothing.
+# It runs for perf/* branches and by hand. The benchmark and test jobs can only read the repository.
+name: perf-baseline
+
+on:
+  push:
+    branches: ["perf/*"]
+    paths-ignore: ["perf-audit/ci-raw/**"]
+  workflow_dispatch:
+    inputs:
+      commit_results:
+        description: "Fallback: commit the raw results to perf-audit/ci-raw/ on this branch"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: perf-baseline-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The repository compares generated files byte for byte, so a Windows checkout keeps LF.
+  GIT_CONFIG_COUNT: "1"
+  GIT_CONFIG_KEY_0: core.autocrlf
+  GIT_CONFIG_VALUE_0: "false"
+
+jobs:
+  bench:
+    # A push whose commit message holds [perf-skip] saves the runners for a commit that only changes the reports.
+    if: "!contains(github.event.head_commit.message, '[perf-skip]')"
+    name: bench ${{ matrix.group }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        group: [cli-claude, kiro, kiro-ide, copilot, binary]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: "1.4.4"
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/package.ts
+      - name: Build the native binary the way a release does
+        run: bun scripts/build-binaries.ts --target native
+      - name: Record the machine
+        run: |
+          mkdir -p "$RUNNER_TEMP/perf"
+          bun -e 'const o=require("os");console.log(JSON.stringify({platform:process.platform,arch:process.arch,release:o.release(),cpu:o.cpus()[0]?.model,cores:o.cpus().length,memory_gb:Math.round(o.totalmem()/2**30),bun:Bun.version,image:process.env.ImageOS,image_version:process.env.ImageVersion},null,1))' | tee "$RUNNER_TEMP/perf/machine.json"
+          git --version | tee "$RUNNER_TEMP/perf/git-version.txt"
+      - name: Start-up and hook latency
+        if: matrix.group != 'binary'
+        env:
+          GROUP: ${{ matrix.group }}
+        run: |
+          native=build/binaries/native/aidlc
+          [ "$RUNNER_OS" = Windows ] && native=$native.exe
+          only=$GROUP
+          [ "$GROUP" = cli-claude ] && only=cli,claude
+          bun perf-audit/bench/bench-runtime.ts --n 15 --only "$only" --native "$native" --out "$RUNNER_TEMP/perf"
+      - name: Binary build variants
+        if: matrix.group == 'binary'
+        run: |
+          native=build/binaries/native/aidlc
+          [ "$RUNNER_OS" = Windows ] && native=$native.exe
+          status=0
+          bun perf-audit/bench/bench-binary-variants.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
+          bun perf-audit/bench/prototype-native-embedded.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
+          bun perf-audit/bench/prototype-kiro-inprocess.ts --n 15 --out "$RUNNER_TEMP/perf" || status=1
+          bun perf-audit/bench/probe-transpiler-cache.ts --n 15 --native "$native" --out "$RUNNER_TEMP/perf" || status=1
+          exit $status
+      - name: Release gates on the variant binaries
+        if: always() && matrix.group == 'binary'
+        run: |
+          bun perf-audit/bench/verify-binary-variant.ts --variant splitting --out "$RUNNER_TEMP/perf"
+          bun perf-audit/bench/verify-binary-variant.ts --variant bytecode --out "$RUNNER_TEMP/perf"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: perf-${{ matrix.os }}-${{ matrix.group }}
+          path: ${{ runner.temp }}/perf
+          retention-days: 30
+
+  tests:
+    if: "!contains(github.event.head_commit.message, '[perf-skip]')"
+    name: tests ${{ matrix.suite.name }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        suite:
+          - { name: hosts, level: integration, filter: "t-scope-host-(kiro|kiro-ide|copilot)\\.test" }
+          - { name: budget, level: unit, filter: "t-copilot-directive-budget" }
+          - { name: guards, level: integration, filter: "t-guard-matrix-(classic|composed|no-change|hand-edit|plugin|pull|revert|unclaimed-edit)\\.test" }
+          - { name: scopes, level: integration, filter: "t-scope-run-(express|bugfix|poc)\\.test" }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: "1.4.4"
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/package.ts
+      - name: Run the suite
+        env:
+          AIDLC_TEST_PACKAGE_READY: "1"
+          FILTER: ${{ matrix.suite.filter }}
+          LEVEL: ${{ matrix.suite.level }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/perf"
+          set -o pipefail
+          bash tests/run-tests.sh --verbose -P 2 --no-llm "--$LEVEL" --filter "$FILTER" --file-timeout 2400 --run-timeout 2700 2>&1 | tee "$RUNNER_TEMP/perf/run-tests.log"
+      - name: Keep the per-test logs
+        if: always()
+        run: |
+          bun scripts/ci-sanitize-logs.ts || true
+          cp -R tests/logs "$RUNNER_TEMP/perf/logs" 2>/dev/null || true
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: perf-tests-${{ matrix.os }}-${{ matrix.suite.name }}
+          path: ${{ runner.temp }}/perf
+          retention-days: 30
+
+  # Fallback only: the artifacts above are the normal way out. This job is the only one that can write, it writes only under
+  # perf-audit/ci-raw/, and its commit can start no further run ([skip ci] and paths-ignore both hold it back).
+  commit-results:
+    if: "always() && github.event_name == 'workflow_dispatch' && inputs.commit_results && startsWith(github.ref, 'refs/heads/perf/')"
+    needs: [bench, tests]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: ${{ runner.temp }}/ci-raw
+      - name: Commit the raw results
+        run: |
+          mkdir -p perf-audit/ci-raw
+          cp -R "$RUNNER_TEMP/ci-raw/." perf-audit/ci-raw/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add perf-audit/ci-raw
+          git diff --cached --quiet && exit 0
+          git commit -m "perf-audit: raw CI results [skip ci]"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,249 @@
+{
+ "variant": "splitting",
+ "flags": [
+  "--splitting"
+ ],
+ "bun": "1.4.5",
+ "platform": "linux",
+ "arch": "x64",
+ "date": "2026-12-29T20:32:41.629Z",
+ "exit": 0,
+ "seconds": 57,
+ "gates_total": 57,
+ "gates_failed": 0,
+ "gates": [
+  {
+   "name": "runtime-assets",
+   "ok": true
+  },
+  {
+   "name": "version",
+   "ok": true
+  },
+  {
+   "name": "help",
+   "ok": true
+  },
+  {
+   "name": "sensor-list",
+   "ok": true
+  },
+  {
+   "name": "run-sensors",
+   "ok": true
+  },
+  {
+   "name": "graph-compile-check",
+   "ok": true
+  },
+  {
+   "name": "packaged-runtime-immutable",
+   "ok": true
+  },
+  {
+   "name": "validate-outputs",
+   "ok": true
+  },
+  {
+   "name": "runner-check",
+   "ok": true
+  },
+  {
+   "name": "stage-table-check",
+   "ok": true
+  },
+  {
+   "name": "scope-table-check",
+   "ok": true
+  },
+  {
+   "name": "runtime-codex",
+   "ok": true
+  },
+  {
+   "name": "runtime-cursor",
+   "ok": true
+  },
+  {
+   "name": "runtime-kiro",
+   "ok": true
+  },
+  {
+   "name": "runtime-kiro-ide",
+   "ok": true
+  },
+  {
+   "name": "runtime-copilot",
+   "ok": true
+  },
+  {
+   "name": "runtime-opencode",
+   "ok": true
+  },
+  {
+   "name": "harness-probe-kiro",
+   "ok": true
+  },
+  {
+   "name": "harness-probe-copilot",
+   "ok": true
+  },
+  {
+   "name": "harness-probe-opencode",
+   "ok": true
+  },
+  {
+   "name": "compiled-kiro-new-work-routing",
+   "ok": true
+  },
+  {
+   "name": "plugin-select",
+   "ok": true
+  },
+  {
+   "name": "delegate-plugin-sync",
+   "ok": true
+  },
+  {
+   "name": "real-plugin-sync",
+   "ok": true
+  },
+  {
+   "name": "plugin-authoring",
+   "ok": true
+  },
+  {
+   "name": "conductor-persona",
+   "ok": true
+  },
+  {
+   "name": "workspace-global-flags",
+   "ok": true
+  },
+  {
+   "name": "bolt-reentry",
+   "ok": true
+  },
+  {
+   "name": "swarm-reentry",
+   "ok": true
+  },
+  {
+   "name": "delegate-doctor-data",
+   "ok": true
+  },
+  {
+   "name": "dev-spawn-grep",
+   "ok": true
+  },
+  {
+   "name": "pathless-version",
+   "ok": true
+  },
+  {
+   "name": "pathless-next-env-scope",
+   "ok": true
+  },
+  {
+   "name": "native-directive-invocation",
+   "ok": true
+  },
+  {
+   "name": "pathless-park",
+   "ok": true
+  },
+  {
+   "name": "pathless-single-audit",
+   "ok": true
+  },
+  {
+   "name": "hook-validate-state",
+   "ok": true
+  },
+  {
+   "name": "hook-review-freeze",
+   "ok": true
+  },
+  {
+   "name": "hook-plan-approval-guard",
+   "ok": true
+  },
+  {
+   "name": "statusline",
+   "ok": true
+  },
+  {
+   "name": "adapter-codex-validate-state",
+   "ok": true
+  },
+  {
+   "name": "adapter-codex-plan-approval-guard",
+   "ok": true
+  },
+  {
+   "name": "adapter-kiro-plan-approval-guard",
+   "ok": true
+  },
+  {
+   "name": "adapter-cursor-validate-state",
+   "ok": true
+  },
+  {
+   "name": "adapter-copilot-validate-state",
+   "ok": true
+  },
+  {
+   "name": "adapter-copilot-2.8.0-project-validate-state",
+   "ok": true
+  },
+  {
+   "name": "native-hook-ignores-project-copy",
+   "ok": true
+  },
+  {
+   "name": "native-adapter-ignores-project-copy",
+   "ok": true
+  },
+  {
+   "name": "native-hook-rejects-escaped-distribution",
+   "ok": true
+  },
+  {
+   "name": "native-statusline-uses-project-copy",
+   "ok": true
+  },
+  {
+   "name": "routed-project-dir",
+   "ok": true
+  },
+  {
+   "name": "bun-compiled-parity",
+   "ok": true
+  },
+  {
+   "name": "final-layout-config-dry-run",
+   "ok": true
+  },
+  {
+   "name": "final-layout-doctor-json",
+   "ok": true
+  },
+  {
+   "name": "final-layout-versions-list",
+   "ok": true
+  },
+  {
+   "name": "final-layout-plugin-list",
+   "ok": true
+  },
+  {
+   "name": "final-layout-unix-completions",
+   "ok": true
+  }
+ ],
+ "tail": [
+  "native\tok\t0.395s\t117319856 bytes\t<clone>/build/binaries/native/aidlc",
+  "wrote <clone>/build/binaries/build-results-native.json",
+  ""
+ ]
+}

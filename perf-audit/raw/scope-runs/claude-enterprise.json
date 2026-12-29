@@ -1,0 +1,275 @@
+{
+ "host": "claude",
+ "scope": "enterprise",
+ "platform": "linux",
+ "arch": "x64",
+ "bun": "1.4.5",
+ "instrumented": false,
+ "chat": "later chat",
+ "final": "done",
+ "error": null,
+ "person_turns": 111,
+ "wall_ms": 365145,
+ "engine_calls": 338,
+ "engine_ms": 220175,
+ "engine_stdout_bytes": 761185,
+ "hook_processes": 652,
+ "hook_ms": 143323,
+ "hook_stdout_bytes": 37916,
+ "engine_by_verb": {
+  "orchestrate report": {
+   "calls": 66,
+   "ms": 77683,
+   "stdout": 42705
+  },
+  "orchestrate next": {
+   "calls": 39,
+   "ms": 60305,
+   "stdout": 623647
+  },
+  "log decision": {
+   "calls": 82,
+   "ms": 25315,
+   "stdout": 7188
+  },
+  "log review": {
+   "calls": 39,
+   "ms": 25274,
+   "stdout": 38635
+  },
+  "log answer": {
+   "calls": 83,
+   "ms": 15696,
+   "stdout": 9619
+  },
+  "state unit start": {
+   "calls": 5,
+   "ms": 5249,
+   "stdout": 514
+  },
+  "bolt checkpoint": {
+   "calls": 3,
+   "ms": 3239,
+   "stdout": 6026
+  },
+  "state unit complete": {
+   "calls": 5,
+   "ms": 1899,
+   "stdout": 524
+  },
+  "intent create": {
+   "calls": 1,
+   "ms": 1590,
+   "stdout": 271
+  },
+  "workspace codekb-scope-diff": {
+   "calls": 3,
+   "ms": 846,
+   "stdout": 284
+  },
+  "aidlc-log.ts link": {
+   "calls": 2,
+   "ms": 476,
+   "stdout": 198
+  },
+  "aidlc-utility.ts codekb-publish": {
+   "calls": 1,
+   "ms": 476,
+   "stdout": 199
+  },
+  "aidlc-orchestrate.ts continue CEz1G-3D": {
+   "calls": 1,
+   "ms": 365,
+   "stdout": 22437
+  },
+  "aidlc-utility.ts codekb-snapshot": {
+   "calls": 1,
+   "ms": 314,
+   "stdout": 319
+  },
+  "state practices-promote": {
+   "calls": 1,
+   "ms": 278,
+   "stdout": 372
+  },
+  "aidlc-testing-posture.ts brief": {
+   "calls": 1,
+   "ms": 276,
+   "stdout": 5103
+  },
+  "state set-construction-verification-command": {
+   "calls": 1,
+   "ms": 241,
+   "stdout": 134
+  },
+  "state practices-event": {
+   "calls": 1,
+   "ms": 210,
+   "stdout": 52
+  },
+  "workspace codekb": {
+   "calls": 1,
+   "ms": 179,
+   "stdout": 47
+  },
+  "bolt set-autonomy": {
+   "calls": 1,
+   "ms": 141,
+   "stdout": 68
+  },
+  "aidlc-testing-posture.ts render": {
+   "calls": 1,
+   "ms": 120,
+   "stdout": 2843
+  }
+ },
+ "hooks_by_name": {
+  "hook record-human-turn": {
+   "calls": 111,
+   "ms": 66293,
+   "stdout": 37730
+  },
+  "hook write-audit-log": {
+   "calls": 234,
+   "ms": 23455,
+   "stdout": 0
+  },
+  "hook plan-approval-guard": {
+   "calls": 131,
+   "ms": 18210,
+   "stdout": 0
+  },
+  "hook continue-workflow": {
+   "calls": 20,
+   "ms": 14387,
+   "stdout": 0
+  },
+  "hook rebuild-stage-graph": {
+   "calls": 86,
+   "ms": 13020,
+   "stdout": 0
+  },
+  "hook deliver-stage-rules": {
+   "calls": 46,
+   "ms": 5451,
+   "stdout": 0
+  },
+  "hook log-subagent": {
+   "calls": 23,
+   "ms": 2313,
+   "stdout": 0
+  },
+  "hook session-start": {
+   "calls": 1,
+   "ms": 194,
+   "stdout": 186
+  }
+ },
+ "named_file_bytes": {
+  ".claude/aidlc-common/stages/ideation/intent-capture.md": 13431,
+  ".claude/agents/aidlc-architect-agent.md": 6102,
+  ".claude/knowledge/aidlc-shared/adding-a-repo.md": 3804,
+  ".claude/knowledge/aidlc-shared/ai-dlc-principles.md": 2833,
+  ".claude/knowledge/aidlc-shared/brownfield.md": 1558,
+  ".claude/knowledge/aidlc-shared/rules-reading.md": 6524,
+  ".claude/knowledge/aidlc-shared/verification.md": 3387,
+  ".claude/knowledge/aidlc-product-agent/corner-checklist.md": 12005,
+  ".claude/knowledge/aidlc-product-agent/functional-design-guide.md": 5765,
+  ".claude/knowledge/aidlc-product-agent/market-research-methods.md": 5063,
+  ".claude/knowledge/aidlc-product-agent/prioritization-frameworks.md": 4485,
+  ".claude/knowledge/aidlc-product-agent/product-guide.md": 3874,
+  ".claude/knowledge/aidlc-product-agent/requirements-elicitation.md": 4063,
+  ".claude/knowledge/aidlc-product-agent/requirements-guide.md": 3759,
+  ".claude/knowledge/aidlc-product-agent/user-story-patterns.md": 4979,
+  ".claude/knowledge/aidlc-architect-agent/adr-template.md": 5312,
+  ".claude/knowledge/aidlc-architect-agent/architecture-guide.md": 3849,
+  ".claude/knowledge/aidlc-architect-agent/architecture-patterns.md": 7655,
+  ".claude/knowledge/aidlc-architect-agent/ddd-patterns.md": 6249,
+  ".claude/knowledge/aidlc-architect-agent/nfr-design-guide.md": 5081,
+  ".claude/knowledge/aidlc-architect-agent/nfr-design-patterns.md": 6650,
+  ".claude/aidlc-common/protocols/stage-protocol.md": 105491,
+  ".claude/aidlc-common/protocols/stage-protocol-reviewer.md": 44394,
+  ".claude/aidlc-common/protocols/stage-protocol-reviewer-repair.md": 2656,
+  ".claude/aidlc-common/protocols/stage-protocol-ensemble.md": 16653,
+  ".claude/aidlc-common/protocols/stage-protocol-learnings.md": 18840,
+  ".claude/aidlc-common/protocols/stage-protocol-summary.md": 6199,
+  ".claude/aidlc-common/protocols/stage-protocol-sensors.md": 5972,
+  ".claude/aidlc-common/stages/ideation/market-research.md": 2978,
+  ".claude/aidlc-common/stages/ideation/feasibility.md": 3590,
+  ".claude/agents/aidlc-aws-platform-agent.md": 5365,
+  ".claude/agents/aidlc-compliance-agent.md": 5699,
+  ".claude/knowledge/aidlc-aws-platform-agent/cdk-best-practices.md": 6858,
+  ".claude/knowledge/aidlc-aws-platform-agent/cost-optimization-patterns.md": 6592,
+  ".claude/knowledge/aidlc-aws-platform-agent/infrastructure-guide.md": 5109,
+  ".claude/knowledge/aidlc-aws-platform-agent/well-architected-framework.md": 7013,
+  ".claude/knowledge/aidlc-compliance-agent/regulatory-frameworks.md": 8105,
+  ".claude/aidlc-common/stages/ideation/scope-definition.md": 3024,
+  ".claude/agents/aidlc-delivery-agent.md": 5240,
+  ".claude/knowledge/aidlc-delivery-agent/mob-programming-guide.md": 5752,
+  ".claude/knowledge/aidlc-delivery-agent/team-topologies.md": 5521,
+  ".claude/knowledge/aidlc-delivery-agent/workflow-planning-guide.md": 6487,
+  ".claude/aidlc-common/stages/ideation/team-formation.md": 3183,
+  ".claude/aidlc-common/stages/ideation/rough-mockups.md": 3605,
+  ".claude/agents/aidlc-product-agent.md": 5223,
+  ".claude/knowledge/aidlc-design-agent/accessibility-wcag.md": 5714,
+  ".claude/knowledge/aidlc-design-agent/component-spec-template.md": 2881,
+  ".claude/knowledge/aidlc-design-agent/interaction-design-patterns.md": 6151,
+  ".claude/knowledge/aidlc-design-agent/ux-guide.md": 7003,
+  ".claude/knowledge/aidlc-design-agent/wireframing-guide.md": 4827,
+  ".claude/aidlc-common/stages/ideation/approval-handoff.md": 4295,
+  ".claude/aidlc-common/stages/inception/reverse-engineering.md": 30164,
+  ".claude/aidlc-common/protocols/stage-protocol-collaborators.md": 4317,
+  ".claude/aidlc-common/stages/inception/practices-discovery.md": 14561,
+  ".claude/aidlc-common/stages/inception/requirements-analysis.md": 13649,
+  ".claude/aidlc-common/stages/inception/user-stories.md": 10909,
+  ".claude/aidlc-common/stages/inception/refined-mockups.md": 8241,
+  ".claude/aidlc-common/stages/inception/domain-design.md": 12158,
+  ".claude/agents/aidlc-design-agent.md": 4538,
+  ".claude/aidlc-common/stages/inception/units-generation.md": 16177,
+  ".claude/aidlc-common/stages/inception/contract-design.md": 6596,
+  ".claude/aidlc-common/stages/inception/delivery-planning.md": 18471,
+  ".claude/aidlc-common/stages/construction/functional-design.md": 13734,
+  ".claude/agents/aidlc-developer-agent.md": 5517,
+  ".claude/knowledge/aidlc-developer-agent/api-design-guide.md": 3813,
+  ".claude/knowledge/aidlc-developer-agent/code-analysis-guide.md": 5529,
+  ".claude/knowledge/aidlc-developer-agent/code-generation-guide.md": 7636,
+  ".claude/knowledge/aidlc-developer-agent/code-generation-patterns.md": 7276,
+  ".claude/knowledge/aidlc-developer-agent/data-modelling-patterns.md": 4345,
+  ".claude/knowledge/aidlc-developer-agent/re-artifacts.md": 9293,
+  ".claude/aidlc-common/protocols/stage-protocol-construction.md": 21372,
+  ".claude/aidlc-common/protocols/stage-protocol-units.md": 15560,
+  ".claude/aidlc-common/protocols/stage-protocol-reviewer-unit.md": 5931,
+  ".claude/aidlc-common/stages/construction/nfr-requirements.md": 8214,
+  ".claude/agents/aidlc-devsecops-agent.md": 4991,
+  ".claude/agents/aidlc-quality-agent.md": 4394,
+  ".claude/knowledge/aidlc-devsecops-agent/devsecops-pipeline-patterns.md": 5646,
+  ".claude/knowledge/aidlc-devsecops-agent/nfr-requirements-guide.md": 9016,
+  ".claude/knowledge/aidlc-devsecops-agent/security-guide.md": 5772,
+  ".claude/knowledge/aidlc-devsecops-agent/threat-modelling-stride.md": 5017,
+  ".claude/knowledge/aidlc-quality-agent/nfr-reliability-guide.md": 4196,
+  ".claude/knowledge/aidlc-quality-agent/nfr-validation-methods.md": 4730,
+  ".claude/knowledge/aidlc-quality-agent/test-strategy-patterns.md": 4633,
+  ".claude/knowledge/aidlc-quality-agent/testing-guide.md": 7692,
+  ".claude/aidlc-common/stages/construction/nfr-design.md": 9484,
+  ".claude/aidlc-common/stages/construction/infrastructure-design.md": 10692,
+  ".claude/aidlc-common/stages/construction/code-generation.md": 41230,
+  ".claude/aidlc-common/protocols/stage-protocol-loopback.md": 15719,
+  ".claude/aidlc-common/protocols/stage-protocol-checkpoint.md": 17993,
+  ".claude/aidlc-common/stages/construction/build-and-test.md": 20816,
+  ".claude/aidlc-common/stages/construction/ci-pipeline.md": 4252,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": 34099,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md": 4987,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md": 5567,
+  ".claude/aidlc-common/stages/operation/deployment-pipeline.md": 3701,
+  ".claude/aidlc-common/stages/operation/environment-provisioning.md": 3223,
+  ".claude/aidlc-common/stages/operation/deployment-execution.md": 5843,
+  ".claude/aidlc-common/stages/operation/observability-setup.md": 3820,
+  ".claude/knowledge/aidlc-operations-agent/incident-response-guide.md": 5952,
+  ".claude/knowledge/aidlc-operations-agent/nfr-performance-guide.md": 3419,
+  ".claude/knowledge/aidlc-operations-agent/observability-patterns.md": 5280,
+  ".claude/knowledge/aidlc-operations-agent/slo-sli-patterns.md": 5946,
+  ".claude/aidlc-common/stages/operation/incident-response.md": 3101,
+  ".claude/aidlc-common/stages/operation/performance-validation.md": 3366,
+  ".claude/aidlc-common/stages/operation/feedback-optimization.md": 3518
+ }
+}

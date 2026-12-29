@@ -30,19 +30,32 @@ function once(argv: string[], cwd: string, env: NodeJS.ProcessEnv, stdin: string
   const p = Bun.spawnSync(argv, { cwd, env: env as Record<string, string>, stdin: Buffer.from(stdin), stdout: "pipe", stderr: "pipe" });
   const ms = (Bun.nanoseconds() - t) / 1e6;
   const usage = p.resourceUsage;
-  // Bun reports maxRSS in bytes on every platform it supports.
+  // Bun reports maxRSS in bytes. On Linux a child inherits the parent's high-water mark across exec, so there the value
+  // is replaced by a sampled VmHWM (peakRss below); macOS and Windows report the child's own peak.
   return { ms, rss: Number(usage?.maxRSS ?? 0), cpu: Number(usage?.cpuTime?.total ?? 0) / 1000, code: p.exitCode ?? -1 };
 }
-function measure(meta: Pick<Result, "group" | "channel" | "state" | "scenario">, argv: string[], cwd: string, env: NodeJS.ProcessEnv, stdin = "", before?: () => void): Result {
+// Linux only: the process's own peak resident memory, read from /proc every 2 ms until it exits (its children not included).
+async function peakRss(argv: string[], cwd: string, env: NodeJS.ProcessEnv, stdin: string): Promise<number> {
+  const p = Bun.spawn(argv, { cwd, env: env as Record<string, string>, stdin: Buffer.from(stdin), stdout: "ignore", stderr: "ignore" });
+  let peak = 0, done = false;
+  p.exited.then(() => { done = true; });
+  while (!done) {
+    try { peak = Math.max(peak, Number(/VmHWM:\s+(\d+)/.exec(readFileSync(`/proc/${p.pid}/status`, "utf8"))?.[1] ?? 0) * 1024); } catch { /* gone */ }
+    await Bun.sleep(2);
+  }
+  return peak;
+}
+async function measure(meta: Pick<Result, "group" | "channel" | "state" | "scenario">, argv: string[], cwd: string, env: NodeJS.ProcessEnv, stdin = "", before?: () => void): Promise<Result> {
   const samples: Sample[] = [];
   for (let i = 0; i < N; i++) { before?.(); samples.push(once(argv, cwd, env, stdin)); }
   const ms = samples.map((s) => s.ms).sort((a, b) => a - b);
+  const peak = process.platform === "linux" ? await peakRss(argv, cwd, env, stdin) : Math.max(...samples.map((s) => s.rss));
   const mean = ms.reduce((a, b) => a + b, 0) / ms.length;
   const r: Result = {
     ...meta, n: N, first: round(samples[0]!.ms), min: round(ms[0]!), p50: round(rank(ms, 0.5)), p95: round(rank(ms, 0.95)), p99: round(rank(ms, 0.99)), max: round(ms.at(-1)!),
     mean: round(mean), stdev: round(Math.sqrt(ms.reduce((a, b) => a + (b - mean) ** 2, 0) / ms.length)),
     cpu_p50: round(rank(samples.map((s) => s.cpu).sort((a, b) => a - b), 0.5)),
-    peak_rss_mb: round(Math.max(...samples.map((s) => s.rss)) / 1024 / 1024),
+    peak_rss_mb: round(peak / 1024 / 1024),
     exit: [...new Set(samples.map((s) => s.code))],
     command: argv.map((w) => (w === process.execPath ? "bun" : w === native ? "aidlc" : w)).join(" ").replaceAll(cwd, "<project>").slice(0, 220),
   };
@@ -138,7 +151,7 @@ function countProcesses(argv: string[], cwd: string, env: NodeJS.ProcessEnv, std
   return n;
 }
 
-function benchHost(name: HostKey, active: boolean, channel: Channel): void {
+async function benchHost(name: HostKey, active: boolean, channel: Channel): Promise<void> {
   const { proj, host } = fixture(name, active, channel);
   const state = active ? "active" : "idle";
   for (const m of moments(name, proj)) {
@@ -154,7 +167,7 @@ function benchHost(name: HostKey, active: boolean, channel: Channel): void {
       const stdin = JSON.stringify(payload);
       const procs = countProcesses(argv, proj, env, stdin);
       total = total === null || procs === null ? null : total + procs;
-      const r = measure({ group: name, channel, state, scenario: `${m.label}: ${target}` }, argv, proj, env, stdin);
+      const r = await measure({ group: name, channel, state, scenario: `${m.label}: ${target}` }, argv, proj, env, stdin);
       sum += r.p50; p95 += r.p95; slowest = Math.max(slowest, r.p50);
     }
     fans.push({ host: name, channel, state, moment: m.label, registered_processes: lines.length, total_processes: total, p50_sum_ms: round(sum), p50_max_ms: round(slowest), p95_sum_ms: round(p95) });
@@ -164,51 +177,53 @@ function benchHost(name: HostKey, active: boolean, channel: Channel): void {
     const gate = (target: string) => [process.execPath, ...host.bunWords().slice(1), ".kiro/tools/aidlc.ts", "engine", "adapter", "kiro-ide", target];
     const env = host.hookEnv();
     const input = JSON.stringify(host.payload("PostToolUse", { tool_name: "execute_bash", tool_input: {}, tool_response: "Output:\nx\n\nExit Code: 0" }));
-    measure({ group: name, channel, state, scenario: "front gate off (AIDLC_HOOK_DEBUG): after-shell" }, gate("after-shell"), proj, { ...env, AIDLC_HOOK_DEBUG: "1" }, input);
-    const glob = new Bun.Glob("aidlc/spaces/*/intents/**/{aidlc-state.md,runtime-graph.json,audit/*.md}");
-    const old = new Date(Date.now() - 60_000);
-    for (const f of glob.scanSync({ cwd: proj, dot: true })) utimesSync(join(proj, f), old, old);
+    await measure({ group: name, channel, state, scenario: "front gate off (AIDLC_HOOK_DEBUG): after-shell" }, gate("after-shell"), proj, { ...env, AIDLC_HOOK_DEBUG: "1" }, input);
+    const age = () => {
+      const old = new Date(Date.now() - 60_000);
+      for (const f of new Bun.Glob("aidlc/**/*").scanSync({ cwd: proj, dot: true })) if (/(aidlc-state\.md|runtime-graph\.json|audit\/[^/]*\.md)$/.test(f.replaceAll("\\", "/"))) utimesSync(join(proj, f), old, old);
+    };
+    age();
     for (const t of ["rebuild-stage-graph", "sync-workflow-state"]) once(gate(t), proj, env, input);
-    for (const f of glob.scanSync({ cwd: proj, dot: true })) utimesSync(join(proj, f), old, old);
-    measure({ group: name, channel, state, scenario: "front gate .noop skip: after-shell" }, gate("after-shell"), proj, env, input);
+    age();
+    await measure({ group: name, channel, state, scenario: "front gate .noop skip: after-shell" }, gate("after-shell"), proj, env, input);
   }
 }
 
 // ---- the CLI ----
-function benchCli(): void {
+async function benchCli(): Promise<void> {
   const { proj, host } = fixture("claude", true, "bun");
   const env = host.env as NodeJS.ProcessEnv;
   const empty = join(mkdtempSync(join(tmpdir(), "perf-empty-")), "empty.ts");
   writeFileSync(empty, "export {};\n");
   const base = { group: "cli", state: "active" };
-  measure({ ...base, channel: "baseline", scenario: "bun, empty script" }, [process.execPath, empty], proj, env);
-  measure({ ...base, channel: "baseline", scenario: "git --version" }, ["git", "--version"], proj, env);
+  await measure({ ...base, channel: "baseline", scenario: "bun, empty script" }, [process.execPath, empty], proj, env);
+  await measure({ ...base, channel: "baseline", scenario: "git --version" }, ["git", "--version"], proj, env);
   const tools = join(proj, ".claude", "tools");
   const importOnly = (file: string) => { const f = join(empty, "..", `load-${file}`); writeFileSync(f, `import ${JSON.stringify(join(tools, file).replaceAll("\\", "/"))};\n`); return f; };
-  measure({ ...base, channel: "baseline", scenario: "import aidlc-lib.ts only" }, [process.execPath, importOnly("aidlc-lib.ts")], proj, env);
-  measure({ ...base, channel: "baseline", scenario: "import aidlc-orchestrate.ts only" }, [process.execPath, importOnly("aidlc-orchestrate.ts")], proj, env);
+  await measure({ ...base, channel: "baseline", scenario: "import aidlc-lib.ts only" }, [process.execPath, importOnly("aidlc-lib.ts")], proj, env);
+  await measure({ ...base, channel: "baseline", scenario: "import aidlc-orchestrate.ts only" }, [process.execPath, importOnly("aidlc-orchestrate.ts")], proj, env);
   const uncached = { ...env, BUN_RUNTIME_TRANSPILER_CACHE_PATH: "0" };
-  measure({ ...base, channel: "baseline", scenario: "import aidlc-lib.ts, transpiler cache off" }, [process.execPath, importOnly("aidlc-lib.ts")], proj, uncached);
+  await measure({ ...base, channel: "baseline", scenario: "import aidlc-lib.ts, transpiler cache off" }, [process.execPath, importOnly("aidlc-lib.ts")], proj, uncached);
   const bun = [process.execPath, ...host.bunWords().slice(1), ".claude/tools/aidlc.ts"];
   const commands: [string, string[]][] = [
     ["aidlc --version", ["--version"]], ["aidlc --status", ["--status"]], ["aidlc doctor", ["doctor"]],
-    ["engine orchestrate next", ["engine", "orchestrate", "next"]], ["engine runtime summary", ["engine", "runtime", "summary", "--json"]],
+    ["engine orchestrate next", ["engine", "orchestrate", "next"]],
   ];
-  for (const [name, args] of commands) measure({ ...base, channel: "bun", scenario: name }, [...bun, ...args], proj, env);
-  measure({ ...base, channel: "bun", scenario: "engine orchestrate next, transpiler cache off" }, [...bun, "engine", "orchestrate", "next"], proj, uncached);
+  for (const [name, args] of commands) await measure({ ...base, channel: "bun", scenario: name }, [...bun, ...args], proj, env);
+  await measure({ ...base, channel: "bun", scenario: "engine orchestrate next, transpiler cache off" }, [...bun, "engine", "orchestrate", "next"], proj, uncached);
   if (native) {
     cpSync(join(repo, "dist-release", "claude"), proj, { recursive: true, force: true });
-    for (const [name, args] of commands) measure({ ...base, channel: "native", scenario: name }, [native, ...args], proj, env);
+    for (const [name, args] of commands) await measure({ ...base, channel: "native", scenario: name }, [native, ...args], proj, env);
   }
 }
 
 const started = Date.now();
-if (only.has("cli")) benchCli();
+if (only.has("cli")) await benchCli();
 for (const name of ["claude", "kiro", "kiro-ide", "copilot"] as const) {
   if (!only.has(name)) continue;
-  benchHost(name, true, "bun");
-  benchHost(name, false, "bun");
-  if (native) benchHost(name, true, "native");
+  await benchHost(name, true, "bun");
+  await benchHost(name, false, "bun");
+  if (native) await benchHost(name, true, "native");
 }
 cleanupScopeProjects();
 const cpus = require("node:os").cpus();
