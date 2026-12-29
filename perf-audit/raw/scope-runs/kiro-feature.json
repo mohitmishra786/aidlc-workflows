@@ -1,0 +1,289 @@
+{
+ "host": "kiro",
+ "scope": "feature",
+ "platform": "linux",
+ "arch": "x64",
+ "bun": "1.4.5",
+ "instrumented": false,
+ "chat": "later chat",
+ "final": "done",
+ "error": null,
+ "person_turns": 111,
+ "wall_ms": 907357,
+ "engine_calls": 336,
+ "engine_ms": 251971,
+ "engine_stdout_bytes": 514817,
+ "hook_processes": 2564,
+ "hook_ms": 652905,
+ "hook_stdout_bytes": 14275,
+ "engine_by_verb": {
+  "orchestrate report": {
+   "calls": 66,
+   "ms": 89451,
+   "stdout": 42457
+  },
+  "orchestrate next": {
+   "calls": 38,
+   "ms": 68371,
+   "stdout": 377677
+  },
+  "log review": {
+   "calls": 39,
+   "ms": 30172,
+   "stdout": 38765
+  },
+  "log decision": {
+   "calls": 82,
+   "ms": 27602,
+   "stdout": 7205
+  },
+  "log answer": {
+   "calls": 83,
+   "ms": 18345,
+   "stdout": 9595
+  },
+  "state unit start": {
+   "calls": 5,
+   "ms": 6033,
+   "stdout": 514
+  },
+  "bolt checkpoint": {
+   "calls": 3,
+   "ms": 3715,
+   "stdout": 6059
+  },
+  "state unit complete": {
+   "calls": 5,
+   "ms": 1942,
+   "stdout": 524
+  },
+  "intent create": {
+   "calls": 1,
+   "ms": 1694,
+   "stdout": 263
+  },
+  "workspace codekb-scope-diff": {
+   "calls": 3,
+   "ms": 1035,
+   "stdout": 271
+  },
+  "aidlc-utility.ts codekb-publish": {
+   "calls": 1,
+   "ms": 552,
+   "stdout": 173
+  },
+  "aidlc-orchestrate.ts continue iUxTAQLc": {
+   "calls": 1,
+   "ms": 454,
+   "stdout": 22258
+  },
+  "aidlc-utility.ts codekb-snapshot": {
+   "calls": 1,
+   "ms": 412,
+   "stdout": 293
+  },
+  "state practices-promote": {
+   "calls": 1,
+   "ms": 378,
+   "stdout": 392
+  },
+  "aidlc-log.ts link": {
+   "calls": 1,
+   "ms": 355,
+   "stdout": 99
+  },
+  "aidlc-testing-posture.ts brief": {
+   "calls": 1,
+   "ms": 339,
+   "stdout": 5122
+  },
+  "state practices-event": {
+   "calls": 1,
+   "ms": 312,
+   "stdout": 52
+  },
+  "state set-construction-verification-command": {
+   "calls": 1,
+   "ms": 273,
+   "stdout": 134
+  },
+  "workspace codekb": {
+   "calls": 1,
+   "ms": 212,
+   "stdout": 34
+  },
+  "bolt set-autonomy": {
+   "calls": 1,
+   "ms": 164,
+   "stdout": 68
+  },
+  "aidlc-testing-posture.ts render": {
+   "calls": 1,
+   "ms": 159,
+   "stdout": 2862
+  }
+ },
+ "hooks_by_name": {
+  "preToolUse shell -> plan-approval-guard": {
+   "calls": 336,
+   "ms": 87280,
+   "stdout": 0
+  },
+  "userPromptSubmit -> verb-intercept": {
+   "calls": 111,
+   "ms": 79310,
+   "stdout": 14216
+  },
+  "postToolUse shell -> rebuild-stage-graph": {
+   "calls": 332,
+   "ms": 76523,
+   "stdout": 0
+  },
+  "postToolUse write -> audit-and-sensors": {
+   "calls": 233,
+   "ms": 76327,
+   "stdout": 0
+  },
+  "preToolUse shell -> state-transition-guard": {
+   "calls": 336,
+   "ms": 73544,
+   "stdout": 0
+  },
+  "preToolUse shell -> review-freeze": {
+   "calls": 336,
+   "ms": 72263,
+   "stdout": 0
+  },
+  "preToolUse write -> plan-approval-guard": {
+   "calls": 233,
+   "ms": 60059,
+   "stdout": 0
+  },
+  "preToolUse write -> review-freeze": {
+   "calls": 233,
+   "ms": 51780,
+   "stdout": 0
+  },
+  "preToolUse shell -> guard-tool-call": {
+   "calls": 332,
+   "ms": 41769,
+   "stdout": 0
+  },
+  "stop -> continue-workflow": {
+   "calls": 20,
+   "ms": 19701,
+   "stdout": 0
+  },
+  "preToolUse subagent -> deliver-stage-rules": {
+   "calls": 16,
+   "ms": 4674,
+   "stdout": 0
+  },
+  "postToolUse subagent -> log-subagent": {
+   "calls": 16,
+   "ms": 3732,
+   "stdout": 0
+  },
+  "preToolUse write -> reviewer-scope": {
+   "calls": 13,
+   "ms": 2826,
+   "stdout": 0
+  },
+  "preToolUse subagent -> plan-approval-guard": {
+   "calls": 16,
+   "ms": 2761,
+   "stdout": 0
+  },
+  "agentSpawn -> session-start": {
+   "calls": 1,
+   "ms": 357,
+   "stdout": 59
+  }
+ },
+ "named_file_bytes": {
+  ".kiro/aidlc-common/stages/ideation/intent-capture.md": 13411,
+  ".kiro/knowledge/aidlc-shared/adding-a-repo.md": 3800,
+  ".kiro/knowledge/aidlc-shared/ai-dlc-principles.md": 2833,
+  ".kiro/knowledge/aidlc-shared/brownfield.md": 1558,
+  ".kiro/knowledge/aidlc-shared/rules-reading.md": 6524,
+  ".kiro/knowledge/aidlc-shared/verification.md": 3387,
+  ".kiro/knowledge/aidlc-product-agent/corner-checklist.md": 12005,
+  ".kiro/knowledge/aidlc-product-agent/functional-design-guide.md": 5765,
+  ".kiro/knowledge/aidlc-product-agent/market-research-methods.md": 5063,
+  ".kiro/knowledge/aidlc-product-agent/prioritization-frameworks.md": 4485,
+  ".kiro/knowledge/aidlc-product-agent/product-guide.md": 3874,
+  ".kiro/knowledge/aidlc-product-agent/requirements-elicitation.md": 4063,
+  ".kiro/knowledge/aidlc-product-agent/requirements-guide.md": 3759,
+  ".kiro/knowledge/aidlc-product-agent/user-story-patterns.md": 4979,
+  ".kiro/aidlc-common/protocols/stage-protocol.md": 105331,
+  ".kiro/aidlc-common/protocols/stage-protocol-reviewer.md": 43781,
+  ".kiro/aidlc-common/protocols/stage-protocol-learnings.md": 18814,
+  ".kiro/aidlc-common/protocols/stage-protocol-summary.md": 6187,
+  ".kiro/aidlc-common/protocols/stage-protocol-sensors.md": 5956,
+  ".kiro/aidlc-common/stages/ideation/market-research.md": 2974,
+  ".kiro/aidlc-common/stages/ideation/feasibility.md": 3586,
+  ".kiro/knowledge/aidlc-architect-agent/adr-template.md": 5312,
+  ".kiro/knowledge/aidlc-architect-agent/architecture-guide.md": 3849,
+  ".kiro/knowledge/aidlc-architect-agent/architecture-patterns.md": 7655,
+  ".kiro/knowledge/aidlc-architect-agent/ddd-patterns.md": 6249,
+  ".kiro/knowledge/aidlc-architect-agent/nfr-design-guide.md": 5081,
+  ".kiro/knowledge/aidlc-architect-agent/nfr-design-patterns.md": 6650,
+  ".kiro/aidlc-common/stages/ideation/scope-definition.md": 3020,
+  ".kiro/aidlc-common/stages/ideation/team-formation.md": 3179,
+  ".kiro/knowledge/aidlc-delivery-agent/mob-programming-guide.md": 5752,
+  ".kiro/knowledge/aidlc-delivery-agent/team-topologies.md": 5521,
+  ".kiro/knowledge/aidlc-delivery-agent/workflow-planning-guide.md": 6487,
+  ".kiro/aidlc-common/stages/ideation/rough-mockups.md": 3601,
+  ".kiro/knowledge/aidlc-design-agent/accessibility-wcag.md": 5714,
+  ".kiro/knowledge/aidlc-design-agent/component-spec-template.md": 2881,
+  ".kiro/knowledge/aidlc-design-agent/interaction-design-patterns.md": 6151,
+  ".kiro/knowledge/aidlc-design-agent/ux-guide.md": 7003,
+  ".kiro/knowledge/aidlc-design-agent/wireframing-guide.md": 4827,
+  ".kiro/aidlc-common/stages/ideation/approval-handoff.md": 4291,
+  ".kiro/aidlc-common/stages/inception/reverse-engineering.md": 30098,
+  ".kiro/aidlc-common/protocols/stage-protocol-ensemble.md": 15583,
+  ".kiro/aidlc-common/stages/inception/practices-discovery.md": 14545,
+  ".kiro/aidlc-common/stages/inception/requirements-analysis.md": 13623,
+  ".kiro/aidlc-common/stages/inception/user-stories.md": 10897,
+  ".kiro/aidlc-common/stages/inception/refined-mockups.md": 8235,
+  ".kiro/aidlc-common/stages/inception/domain-design.md": 12146,
+  ".kiro/aidlc-common/stages/inception/units-generation.md": 16169,
+  ".kiro/aidlc-common/stages/inception/contract-design.md": 6592,
+  ".kiro/aidlc-common/stages/inception/delivery-planning.md": 18447,
+  ".kiro/aidlc-common/stages/construction/functional-design.md": 13724,
+  ".kiro/aidlc-common/protocols/stage-protocol-reviewer-repair.md": 2656,
+  ".kiro/aidlc-common/protocols/stage-protocol-construction.md": 21329,
+  ".kiro/aidlc-common/protocols/stage-protocol-units.md": 15532,
+  ".kiro/aidlc-common/protocols/stage-protocol-reviewer-unit.md": 5931,
+  ".kiro/aidlc-common/stages/construction/nfr-requirements.md": 8206,
+  ".kiro/aidlc-common/stages/construction/nfr-design.md": 9476,
+  ".kiro/aidlc-common/stages/construction/infrastructure-design.md": 10684,
+  ".kiro/knowledge/aidlc-aws-platform-agent/cdk-best-practices.md": 6858,
+  ".kiro/knowledge/aidlc-aws-platform-agent/cost-optimization-patterns.md": 6592,
+  ".kiro/knowledge/aidlc-aws-platform-agent/infrastructure-guide.md": 5109,
+  ".kiro/knowledge/aidlc-aws-platform-agent/well-architected-framework.md": 7013,
+  ".kiro/aidlc-common/stages/construction/code-generation.md": 41166,
+  ".kiro/aidlc-common/protocols/stage-protocol-loopback.md": 15703,
+  ".kiro/aidlc-common/protocols/stage-protocol-checkpoint.md": 17953,
+  ".kiro/aidlc-common/stages/construction/build-and-test.md": 20808,
+  ".kiro/knowledge/aidlc-quality-agent/nfr-reliability-guide.md": 4196,
+  ".kiro/knowledge/aidlc-quality-agent/nfr-validation-methods.md": 4730,
+  ".kiro/knowledge/aidlc-quality-agent/test-strategy-patterns.md": 4633,
+  ".kiro/knowledge/aidlc-quality-agent/testing-guide.md": 7692,
+  ".kiro/aidlc-common/stages/construction/ci-pipeline.md": 4248,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": 34051,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md": 4987,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md": 5567,
+  ".kiro/aidlc-common/stages/operation/deployment-pipeline.md": 3697,
+  ".kiro/aidlc-common/stages/operation/environment-provisioning.md": 3219,
+  ".kiro/aidlc-common/stages/operation/deployment-execution.md": 5839,
+  ".kiro/aidlc-common/stages/operation/observability-setup.md": 3816,
+  ".kiro/knowledge/aidlc-operations-agent/incident-response-guide.md": 5952,
+  ".kiro/knowledge/aidlc-operations-agent/nfr-performance-guide.md": 3419,
+  ".kiro/knowledge/aidlc-operations-agent/observability-patterns.md": 5280,
+  ".kiro/knowledge/aidlc-operations-agent/slo-sli-patterns.md": 5946,
+  ".kiro/aidlc-common/stages/operation/incident-response.md": 3097,
+  ".kiro/aidlc-common/stages/operation/performance-validation.md": 3362,
+  ".kiro/aidlc-common/stages/operation/feedback-optimization.md": 3514
+ }
+}

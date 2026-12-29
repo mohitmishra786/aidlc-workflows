@@ -1,0 +1,31 @@
+## native binary slower startup is:issue
+722 closed 2026-08-06 RFC: Ship AI-DLC as a binary: one installer, one aidlc config, one release boundary
+## compiled binary parse startup is:pr
+4397 closed 2026-12-12 fix(codekb): resolve relative scope files from project root
+2164 closed 2026-10-08 fix(engine): a project .env no longer reaches the Bun-run engine or the tools it starts
+2689 closed 2026-10-15 fix(plugins): a team plugin composes on Cursor and Kiro IDE without Bun
+3423 closed 2026-11-03 feat(dashboard): add the Command Center behind /aidlc dashboard
+756 closed 2026-08-14 feat: add native distribution, config policy, and hardened release lifecycle
+1666 closed 2026-10-03 fix(windows): replace the old launcher helper under an 8.3 install path, and say why when it cannot
+1216 closed 2026-09-17 feat(tests): isolate parallel test runs and add native terminal validation
+## bytecode is:pr
+2729 closed 2026-10-16 chore(deps-dev): bump the bun-minor-and-patch group across 1 directory with 4 updates
+2675 closed 2026-10-15 chore(deps-dev): bump the bun-minor-and-patch group across 1 directory with 5 updates
+560 closed 2026-07-12 feat: aidlc single-command CLI - dark-launch dispatcher, grammar, and build (2.3.8-2.3.9)
+## bytecode is:issue
+## native slower bun is:issue
+722 closed 2026-08-06 RFC: Ship AI-DLC as a binary: one installer, one aidlc config, one release boundary
+## adapter runHookHere kiro is:pr
+## kiro adapter in-process is:issue
+933 open 2026-08-25 [Feature]: AIDLC Evaluator for 2.0
+708 closed 2026-08-04 # RFC: Gate Human-Presence Guard Blocks Legitimate Tool Calls
+4276 closed 2026-12-03 [Bug]: Copilot on Windows: writes to C:\... paths are never audited when the hook cwd is an extended-length \\?\C:\... path, so review fails with SUMMARY_ARTIFACT_UNAUTHORIZED
+1249 closed 2026-09-19 [Bug]: three core hooks spawn a bare `bun` child, so on a native install the Stop hook crashes and stops enforcing, and the graph rebuild and sensor dispatch never run
+2066 closed 2026-10-07 [Bug]: Codex harness starts five full aidlc engines concurrently on every shell call (~0.56–1.3 GB per call)
+688 closed 2026-07-30 [Bug]: Stop hook's conversational carve-out is inert on Kiro IDE / Kiro CLI / opencode — no transcript_path, so every chat turn mid-stage earns a spurious forwarding-loop nudge
+722 closed 2026-08-06 RFC: Ship AI-DLC as a binary: one installer, one aidlc config, one release boundary
+4599 closed 2026-12-21 [Bug]: On Claude Code, the host's own summarizer calls count as finished helper agents, so the wait for a background reviewer ends early
+## native channel latency is:issue
+1180 closed 2026-09-15 [Feature]: Cheap pre-filter (or lazy-load) for high-frequency Kiro IDE hooks so no-ops skip full aidlc-lib import
+722 closed 2026-08-06 RFC: Ship AI-DLC as a binary: one installer, one aidlc config, one release boundary
+555 closed 2026-07-11 [Bug]: The Kiro IDE harness (`harness/kiro-ide/`) ships CLI-format surfaces — JSON agents, `settings/cli.json`, and legacy `.kiro.hook` files — that Kiro IDE 1.0 does not read (agents/settings) or flags for migration (hooks)

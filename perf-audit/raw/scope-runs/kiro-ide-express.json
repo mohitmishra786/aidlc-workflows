@@ -1,0 +1,154 @@
+{
+ "host": "kiro-ide",
+ "scope": "express",
+ "platform": "linux",
+ "arch": "x64",
+ "bun": "1.4.5",
+ "instrumented": false,
+ "chat": "later chat",
+ "final": "done",
+ "error": null,
+ "person_turns": 16,
+ "wall_ms": 111780,
+ "engine_calls": 50,
+ "engine_ms": 27351,
+ "engine_stdout_bytes": 119348,
+ "hook_processes": 123,
+ "hook_ms": 83281,
+ "hook_stdout_bytes": 2098,
+ "engine_by_verb": {
+  "orchestrate report": {
+   "calls": 14,
+   "ms": 10172,
+   "stdout": 5772
+  },
+  "orchestrate next": {
+   "calls": 10,
+   "ms": 8875,
+   "stdout": 103209
+  },
+  "log decision": {
+   "calls": 8,
+   "ms": 2581,
+   "stdout": 702
+  },
+  "intent create": {
+   "calls": 1,
+   "ms": 1560,
+   "stdout": 267
+  },
+  "log answer": {
+   "calls": 8,
+   "ms": 1468,
+   "stdout": 502
+  },
+  "workspace codekb-scope-diff": {
+   "calls": 3,
+   "ms": 933,
+   "stdout": 271
+  },
+  "aidlc-utility.ts codekb-publish": {
+   "calls": 1,
+   "ms": 558,
+   "stdout": 173
+  },
+  "aidlc-utility.ts codekb-snapshot": {
+   "calls": 1,
+   "ms": 332,
+   "stdout": 293
+  },
+  "aidlc-testing-posture.ts brief": {
+   "calls": 1,
+   "ms": 288,
+   "stdout": 5149
+  },
+  "aidlc-log.ts link": {
+   "calls": 1,
+   "ms": 287,
+   "stdout": 99
+  },
+  "workspace codekb": {
+   "calls": 1,
+   "ms": 201,
+   "stdout": 34
+  },
+  "aidlc-testing-posture.ts render": {
+   "calls": 1,
+   "ms": 95,
+   "stdout": 2877
+  }
+ },
+ "hooks_by_name": {
+  "PreToolUse execute_bash -> guard-tool-call": {
+   "calls": 50,
+   "ms": 31337,
+   "stdout": 0
+  },
+  "PreToolUse fs_write -> guard-tool-call": {
+   "calls": 41,
+   "ms": 26305,
+   "stdout": 0
+  },
+  "UserPromptSubmit -> person-message": {
+   "calls": 16,
+   "ms": 13186,
+   "stdout": 2034
+  },
+  "Stop -> continue-workflow": {
+   "calls": 7,
+   "ms": 8163,
+   "stdout": 0
+  },
+  "PreToolUse invoke_sub_agent -> guard-tool-call": {
+   "calls": 2,
+   "ms": 1809,
+   "stdout": 0
+  },
+  "PreToolUse str_replace -> guard-tool-call": {
+   "calls": 4,
+   "ms": 1706,
+   "stdout": 0
+  },
+  "PostToolUse subagent_aidlc-developer-agent -> log-subagent": {
+   "calls": 2,
+   "ms": 442,
+   "stdout": 0
+  },
+  "SessionStart -> session-start": {
+   "calls": 1,
+   "ms": 333,
+   "stdout": 64
+  }
+ },
+ "named_file_bytes": {
+  ".kiro/aidlc-common/stages/inception/reverse-engineering.md": 30098,
+  ".kiro/aidlc-common/protocols/stage-protocol.md": 105331,
+  ".kiro/aidlc-common/protocols/stage-protocol-ensemble.md": 15665,
+  ".kiro/aidlc-common/stages/inception/requirements-analysis.md": 13623,
+  ".kiro/knowledge/aidlc-shared/ai-dlc-principles.md": 2833,
+  ".kiro/knowledge/aidlc-shared/brownfield.md": 1558,
+  ".kiro/knowledge/aidlc-shared/rules-reading.md": 6524,
+  ".kiro/knowledge/aidlc-shared/verification.md": 3387,
+  ".kiro/knowledge/aidlc-product-agent/requirements-elicitation.md": 4063,
+  ".kiro/knowledge/aidlc-product-agent/requirements-guide.md": 3759,
+  ".kiro/aidlc-common/stages/construction/code-generation.md": 41166,
+  ".kiro/aidlc-common/protocols/stage-protocol-construction.md": 21329,
+  ".kiro/aidlc-common/protocols/stage-protocol-loopback.md": 15703,
+  ".kiro/aidlc-common/stages/construction/build-and-test.md": 20808,
+  ".kiro/knowledge/aidlc-shared/adding-a-repo.md": 3800,
+  ".kiro/knowledge/aidlc-quality-agent/nfr-reliability-guide.md": 4196,
+  ".kiro/knowledge/aidlc-quality-agent/nfr-validation-methods.md": 4730,
+  ".kiro/knowledge/aidlc-quality-agent/test-strategy-patterns.md": 4633,
+  ".kiro/knowledge/aidlc-quality-agent/testing-guide.md": 7692,
+  ".kiro/aidlc-common/stages/operation/deployment-pipeline.md": 3697,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": 34051,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md": 4987,
+  ".kiro/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md": 5567,
+  ".kiro/aidlc-common/stages/operation/deployment-execution.md": 5839,
+  ".kiro/aidlc-common/stages/operation/observability-setup.md": 3816,
+  ".kiro/knowledge/aidlc-operations-agent/incident-response-guide.md": 5952,
+  ".kiro/knowledge/aidlc-operations-agent/nfr-performance-guide.md": 3419,
+  ".kiro/knowledge/aidlc-operations-agent/observability-patterns.md": 5280,
+  ".kiro/knowledge/aidlc-operations-agent/slo-sli-patterns.md": 5946
+ }
+}

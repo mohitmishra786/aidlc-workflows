@@ -1,0 +1,154 @@
+{
+ "host": "claude",
+ "scope": "express",
+ "platform": "linux",
+ "arch": "x64",
+ "bun": "1.4.5",
+ "instrumented": false,
+ "chat": "later chat",
+ "final": "done",
+ "error": null,
+ "person_turns": 16,
+ "wall_ms": 56459,
+ "engine_calls": 50,
+ "engine_ms": 27049,
+ "engine_stdout_bytes": 117527,
+ "hook_processes": 120,
+ "hook_ms": 28484,
+ "hook_stdout_bytes": 5331,
+ "engine_by_verb": {
+  "orchestrate report": {
+   "calls": 14,
+   "ms": 10294,
+   "stdout": 5785
+  },
+  "orchestrate next": {
+   "calls": 10,
+   "ms": 8399,
+   "stdout": 101297
+  },
+  "log decision": {
+   "calls": 8,
+   "ms": 2661,
+   "stdout": 702
+  },
+  "intent create": {
+   "calls": 1,
+   "ms": 1546,
+   "stdout": 267
+  },
+  "log answer": {
+   "calls": 8,
+   "ms": 1431,
+   "stdout": 502
+  },
+  "workspace codekb-scope-diff": {
+   "calls": 3,
+   "ms": 959,
+   "stdout": 284
+  },
+  "aidlc-utility.ts codekb-publish": {
+   "calls": 1,
+   "ms": 532,
+   "stdout": 199
+  },
+  "aidlc-utility.ts codekb-snapshot": {
+   "calls": 1,
+   "ms": 341,
+   "stdout": 319
+  },
+  "aidlc-testing-posture.ts brief": {
+   "calls": 1,
+   "ms": 304,
+   "stdout": 5149
+  },
+  "aidlc-log.ts link": {
+   "calls": 1,
+   "ms": 272,
+   "stdout": 99
+  },
+  "workspace codekb": {
+   "calls": 1,
+   "ms": 197,
+   "stdout": 47
+  },
+  "aidlc-testing-posture.ts render": {
+   "calls": 1,
+   "ms": 112,
+   "stdout": 2877
+  }
+ },
+ "hooks_by_name": {
+  "hook record-human-turn": {
+   "calls": 16,
+   "ms": 9364,
+   "stdout": 5145
+  },
+  "hook plan-approval-guard": {
+   "calls": 28,
+   "ms": 5882,
+   "stdout": 0
+  },
+  "hook write-audit-log": {
+   "calls": 45,
+   "ms": 4963,
+   "stdout": 0
+  },
+  "hook continue-workflow": {
+   "calls": 7,
+   "ms": 4130,
+   "stdout": 0
+  },
+  "hook rebuild-stage-graph": {
+   "calls": 17,
+   "ms": 3139,
+   "stdout": 0
+  },
+  "hook deliver-stage-rules": {
+   "calls": 4,
+   "ms": 538,
+   "stdout": 0
+  },
+  "hook session-start": {
+   "calls": 1,
+   "ms": 236,
+   "stdout": 186
+  },
+  "hook log-subagent": {
+   "calls": 2,
+   "ms": 232,
+   "stdout": 0
+  }
+ },
+ "named_file_bytes": {
+  ".claude/aidlc-common/stages/inception/reverse-engineering.md": 30164,
+  ".claude/aidlc-common/protocols/stage-protocol.md": 105491,
+  ".claude/aidlc-common/protocols/stage-protocol-ensemble.md": 16653,
+  ".claude/aidlc-common/stages/inception/requirements-analysis.md": 13649,
+  ".claude/knowledge/aidlc-shared/ai-dlc-principles.md": 2833,
+  ".claude/knowledge/aidlc-shared/brownfield.md": 1558,
+  ".claude/knowledge/aidlc-shared/rules-reading.md": 6524,
+  ".claude/knowledge/aidlc-shared/verification.md": 3387,
+  ".claude/knowledge/aidlc-product-agent/requirements-elicitation.md": 4063,
+  ".claude/knowledge/aidlc-product-agent/requirements-guide.md": 3759,
+  ".claude/aidlc-common/stages/construction/code-generation.md": 41230,
+  ".claude/aidlc-common/protocols/stage-protocol-construction.md": 21372,
+  ".claude/aidlc-common/protocols/stage-protocol-loopback.md": 15719,
+  ".claude/aidlc-common/stages/construction/build-and-test.md": 20816,
+  ".claude/knowledge/aidlc-shared/adding-a-repo.md": 3804,
+  ".claude/knowledge/aidlc-quality-agent/nfr-reliability-guide.md": 4196,
+  ".claude/knowledge/aidlc-quality-agent/nfr-validation-methods.md": 4730,
+  ".claude/knowledge/aidlc-quality-agent/test-strategy-patterns.md": 4633,
+  ".claude/knowledge/aidlc-quality-agent/testing-guide.md": 7692,
+  ".claude/aidlc-common/stages/operation/deployment-pipeline.md": 3701,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": 34099,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md": 4987,
+  ".claude/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md": 5567,
+  ".claude/aidlc-common/stages/operation/deployment-execution.md": 5843,
+  ".claude/aidlc-common/stages/operation/observability-setup.md": 3820,
+  ".claude/knowledge/aidlc-operations-agent/incident-response-guide.md": 5952,
+  ".claude/knowledge/aidlc-operations-agent/nfr-performance-guide.md": 3419,
+  ".claude/knowledge/aidlc-operations-agent/observability-patterns.md": 5280,
+  ".claude/knowledge/aidlc-operations-agent/slo-sli-patterns.md": 5946
+ }
+}

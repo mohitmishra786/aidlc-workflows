@@ -1,0 +1,3220 @@
+{
+ "generated_for": "core/ at the audited commit",
+ "token_note": "est_tokens = characters / 4, an estimate, not a tokenizer count",
+ "totals": {
+  "core/aidlc-common/protocols": {
+   "files": 18,
+   "bytes": 443375,
+   "lines": 4415,
+   "words": 65239,
+   "est_tokens": 110648
+  },
+  "core/aidlc-common/stages": {
+   "files": 33,
+   "bytes": 312567,
+   "lines": 6302,
+   "words": 41315,
+   "est_tokens": 78028
+  },
+  "core/aidlc-common/conductor.md": {
+   "files": 1,
+   "bytes": 11301,
+   "lines": 166,
+   "words": 1704,
+   "est_tokens": 2813
+  },
+  "core/agents": {
+   "files": 14,
+   "bytes": 132895,
+   "lines": 1976,
+   "words": 19198,
+   "est_tokens": 33129
+  },
+  "core/knowledge": {
+   "files": 61,
+   "bytes": 519230,
+   "lines": 8261,
+   "words": 74985,
+   "est_tokens": 129465
+  },
+  "core/scopes": {
+   "files": 11,
+   "bytes": 21966,
+   "lines": 545,
+   "words": 3078,
+   "est_tokens": 5488
+  },
+  "core/sensors": {
+   "files": 6,
+   "bytes": 23830,
+   "lines": 492,
+   "words": 3400,
+   "est_tokens": 5951
+  },
+  "core/memory": {
+   "files": 8,
+   "bytes": 14213,
+   "lines": 349,
+   "words": 2133,
+   "est_tokens": 3547
+  },
+  "core/skills": {
+   "files": 24,
+   "bytes": 372177,
+   "lines": 6834,
+   "words": 50804,
+   "est_tokens": 92956
+  }
+ },
+ "files": {
+  "core/aidlc-common/protocols": [
+   {
+    "file": "core/aidlc-common/protocols/stage-definition.md",
+    "bytes": 17692,
+    "lines": 232,
+    "words": 2476,
+    "est_tokens": 4409
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-checkpoint.md",
+    "bytes": 17307,
+    "lines": 263,
+    "words": 2570,
+    "est_tokens": 4327
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-collaborators.md",
+    "bytes": 4317,
+    "lines": 47,
+    "words": 614,
+    "est_tokens": 1071
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-construction.md",
+    "bytes": 40893,
+    "lines": 308,
+    "words": 5542,
+    "est_tokens": 10194
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "bytes": 31916,
+    "lines": 143,
+    "words": 4673,
+    "est_tokens": 7968
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-governance.md",
+    "bytes": 1172,
+    "lines": 17,
+    "words": 150,
+    "est_tokens": 290
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-learnings.md",
+    "bytes": 18509,
+    "lines": 121,
+    "words": 2814,
+    "est_tokens": 4605
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-loopback.md",
+    "bytes": 15459,
+    "lines": 243,
+    "words": 2233,
+    "est_tokens": 3856
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-recovery.md",
+    "bytes": 18127,
+    "lines": 298,
+    "words": 2601,
+    "est_tokens": 4516
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-reviewer-repair.md",
+    "bytes": 2656,
+    "lines": 16,
+    "words": 389,
+    "est_tokens": 663
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-reviewer-unit.md",
+    "bytes": 5931,
+    "lines": 40,
+    "words": 895,
+    "est_tokens": 1483
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-reviewer.md",
+    "bytes": 45177,
+    "lines": 485,
+    "words": 6952,
+    "est_tokens": 11293
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-sensors.md",
+    "bytes": 5688,
+    "lines": 62,
+    "words": 864,
+    "est_tokens": 1422
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-summary.md",
+    "bytes": 6025,
+    "lines": 87,
+    "words": 850,
+    "est_tokens": 1506
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-swarm.md",
+    "bytes": 89638,
+    "lines": 707,
+    "words": 12956,
+    "est_tokens": 22367
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-units.md",
+    "bytes": 15063,
+    "lines": 137,
+    "words": 2187,
+    "est_tokens": 3766
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol-wave.md",
+    "bytes": 4950,
+    "lines": 11,
+    "words": 686,
+    "est_tokens": 1237
+   },
+   {
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 102855,
+    "lines": 1198,
+    "words": 15787,
+    "est_tokens": 25675
+   }
+  ],
+  "core/aidlc-common/stages": [
+   {
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 20674,
+    "lines": 391,
+    "words": 2850,
+    "est_tokens": 5159
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/ci-pipeline.md",
+    "bytes": 4181,
+    "lines": 114,
+    "words": 509,
+    "est_tokens": 1044
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 40286,
+    "lines": 675,
+    "words": 5898,
+    "est_tokens": 10067
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/functional-design.md",
+    "bytes": 13600,
+    "lines": 229,
+    "words": 1685,
+    "est_tokens": 3392
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "bytes": 10550,
+    "lines": 215,
+    "words": 1245,
+    "est_tokens": 2626
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/nfr-design.md",
+    "bytes": 9342,
+    "lines": 195,
+    "words": 1036,
+    "est_tokens": 2330
+   },
+   {
+    "file": "core/aidlc-common/stages/construction/nfr-requirements.md",
+    "bytes": 8072,
+    "lines": 185,
+    "words": 890,
+    "est_tokens": 2014
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/approval-handoff.md",
+    "bytes": 4224,
+    "lines": 123,
+    "words": 474,
+    "est_tokens": 1053
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/feasibility.md",
+    "bytes": 3519,
+    "lines": 100,
+    "words": 400,
+    "est_tokens": 880
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/intent-capture.md",
+    "bytes": 13187,
+    "lines": 260,
+    "words": 1814,
+    "est_tokens": 3292
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/market-research.md",
+    "bytes": 2907,
+    "lines": 86,
+    "words": 347,
+    "est_tokens": 727
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/rough-mockups.md",
+    "bytes": 3534,
+    "lines": 100,
+    "words": 421,
+    "est_tokens": 883
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/scope-definition.md",
+    "bytes": 2953,
+    "lines": 91,
+    "words": 337,
+    "est_tokens": 738
+   },
+   {
+    "file": "core/aidlc-common/stages/ideation/team-formation.md",
+    "bytes": 3112,
+    "lines": 92,
+    "words": 379,
+    "est_tokens": 778
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/contract-design.md",
+    "bytes": 6525,
+    "lines": 124,
+    "words": 844,
+    "est_tokens": 1625
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/delivery-planning.md",
+    "bytes": 18045,
+    "lines": 299,
+    "words": 2491,
+    "est_tokens": 4501
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/domain-design.md",
+    "bytes": 11945,
+    "lines": 220,
+    "words": 1540,
+    "est_tokens": 2973
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/practices-discovery.md",
+    "bytes": 14277,
+    "lines": 313,
+    "words": 1889,
+    "est_tokens": 3569
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/refined-mockups.md",
+    "bytes": 8178,
+    "lines": 128,
+    "words": 1094,
+    "est_tokens": 2044
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/requirements-analysis.md",
+    "bytes": 13342,
+    "lines": 278,
+    "words": 1798,
+    "est_tokens": 3328
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/reverse-engineering.md",
+    "bytes": 29282,
+    "lines": 547,
+    "words": 4098,
+    "est_tokens": 7315
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/units-generation.md",
+    "bytes": 16035,
+    "lines": 215,
+    "words": 2281,
+    "est_tokens": 4005
+   },
+   {
+    "file": "core/aidlc-common/stages/inception/user-stories.md",
+    "bytes": 10696,
+    "lines": 230,
+    "words": 1397,
+    "est_tokens": 2666
+   },
+   {
+    "file": "core/aidlc-common/stages/initialization/state-init.md",
+    "bytes": 4429,
+    "lines": 116,
+    "words": 616,
+    "est_tokens": 1105
+   },
+   {
+    "file": "core/aidlc-common/stages/initialization/workspace-detection.md",
+    "bytes": 8737,
+    "lines": 137,
+    "words": 1221,
+    "est_tokens": 2181
+   },
+   {
+    "file": "core/aidlc-common/stages/initialization/workspace-scaffold.md",
+    "bytes": 4860,
+    "lines": 117,
+    "words": 666,
+    "est_tokens": 1214
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/deployment-execution.md",
+    "bytes": 5772,
+    "lines": 139,
+    "words": 764,
+    "est_tokens": 1443
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/deployment-pipeline.md",
+    "bytes": 3630,
+    "lines": 103,
+    "words": 422,
+    "est_tokens": 907
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/environment-provisioning.md",
+    "bytes": 3152,
+    "lines": 89,
+    "words": 365,
+    "est_tokens": 788
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/feedback-optimization.md",
+    "bytes": 3447,
+    "lines": 101,
+    "words": 405,
+    "est_tokens": 862
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/incident-response.md",
+    "bytes": 3030,
+    "lines": 90,
+    "words": 343,
+    "est_tokens": 758
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/observability-setup.md",
+    "bytes": 3749,
+    "lines": 105,
+    "words": 428,
+    "est_tokens": 937
+   },
+   {
+    "file": "core/aidlc-common/stages/operation/performance-validation.md",
+    "bytes": 3295,
+    "lines": 95,
+    "words": 368,
+    "est_tokens": 824
+   }
+  ],
+  "core/aidlc-common/conductor.md": [
+   {
+    "file": "core/aidlc-common/conductor.md",
+    "bytes": 11301,
+    "lines": 166,
+    "words": 1704,
+    "est_tokens": 2813
+   }
+  ],
+  "core/agents": [
+   {
+    "file": "core/agents/aidlc-architect-agent.md",
+    "bytes": 5380,
+    "lines": 84,
+    "words": 682,
+    "est_tokens": 1341
+   },
+   {
+    "file": "core/agents/aidlc-architecture-reviewer-agent.md",
+    "bytes": 8865,
+    "lines": 89,
+    "words": 1464,
+    "est_tokens": 2214
+   },
+   {
+    "file": "core/agents/aidlc-aws-platform-agent.md",
+    "bytes": 4629,
+    "lines": 64,
+    "words": 573,
+    "est_tokens": 1157
+   },
+   {
+    "file": "core/agents/aidlc-compliance-agent.md",
+    "bytes": 4967,
+    "lines": 69,
+    "words": 637,
+    "est_tokens": 1242
+   },
+   {
+    "file": "core/agents/aidlc-composer-agent.md",
+    "bytes": 64674,
+    "lines": 1032,
+    "words": 9778,
+    "est_tokens": 16103
+   },
+   {
+    "file": "core/agents/aidlc-delivery-agent.md",
+    "bytes": 4513,
+    "lines": 65,
+    "words": 626,
+    "est_tokens": 1127
+   },
+   {
+    "file": "core/agents/aidlc-design-agent.md",
+    "bytes": 3814,
+    "lines": 64,
+    "words": 491,
+    "est_tokens": 950
+   },
+   {
+    "file": "core/agents/aidlc-developer-agent.md",
+    "bytes": 4795,
+    "lines": 65,
+    "words": 639,
+    "est_tokens": 1195
+   },
+   {
+    "file": "core/agents/aidlc-devsecops-agent.md",
+    "bytes": 4261,
+    "lines": 72,
+    "words": 544,
+    "est_tokens": 1062
+   },
+   {
+    "file": "core/agents/aidlc-operations-agent.md",
+    "bytes": 5375,
+    "lines": 71,
+    "words": 689,
+    "est_tokens": 1344
+   },
+   {
+    "file": "core/agents/aidlc-pipeline-deploy-agent.md",
+    "bytes": 6250,
+    "lines": 80,
+    "words": 803,
+    "est_tokens": 1562
+   },
+   {
+    "file": "core/agents/aidlc-product-agent.md",
+    "bytes": 4505,
+    "lines": 69,
+    "words": 585,
+    "est_tokens": 1121
+   },
+   {
+    "file": "core/agents/aidlc-product-lead-agent.md",
+    "bytes": 7199,
+    "lines": 88,
+    "words": 1190,
+    "est_tokens": 1797
+   },
+   {
+    "file": "core/agents/aidlc-quality-agent.md",
+    "bytes": 3668,
+    "lines": 64,
+    "words": 497,
+    "est_tokens": 914
+   }
+  ],
+  "core/knowledge": [
+   {
+    "file": "core/knowledge/aidlc-architect-agent/adr-template.md",
+    "bytes": 5312,
+    "lines": 146,
+    "words": 813,
+    "est_tokens": 1324
+   },
+   {
+    "file": "core/knowledge/aidlc-architect-agent/architecture-guide.md",
+    "bytes": 3849,
+    "lines": 84,
+    "words": 534,
+    "est_tokens": 962
+   },
+   {
+    "file": "core/knowledge/aidlc-architect-agent/architecture-patterns.md",
+    "bytes": 7655,
+    "lines": 170,
+    "words": 1133,
+    "est_tokens": 1908
+   },
+   {
+    "file": "core/knowledge/aidlc-architect-agent/ddd-patterns.md",
+    "bytes": 6249,
+    "lines": 134,
+    "words": 899,
+    "est_tokens": 1553
+   },
+   {
+    "file": "core/knowledge/aidlc-architect-agent/nfr-design-guide.md",
+    "bytes": 5081,
+    "lines": 92,
+    "words": 751,
+    "est_tokens": 1270
+   },
+   {
+    "file": "core/knowledge/aidlc-architect-agent/nfr-design-patterns.md",
+    "bytes": 6650,
+    "lines": 149,
+    "words": 982,
+    "est_tokens": 1660
+   },
+   {
+    "file": "core/knowledge/aidlc-architecture-reviewer-agent/reviewing.md",
+    "bytes": 9412,
+    "lines": 154,
+    "words": 1499,
+    "est_tokens": 2351
+   },
+   {
+    "file": "core/knowledge/aidlc-aws-platform-agent/cdk-best-practices.md",
+    "bytes": 6858,
+    "lines": 195,
+    "words": 871,
+    "est_tokens": 1711
+   },
+   {
+    "file": "core/knowledge/aidlc-aws-platform-agent/cost-optimization-patterns.md",
+    "bytes": 6592,
+    "lines": 142,
+    "words": 979,
+    "est_tokens": 1643
+   },
+   {
+    "file": "core/knowledge/aidlc-aws-platform-agent/infrastructure-guide.md",
+    "bytes": 5109,
+    "lines": 108,
+    "words": 733,
+    "est_tokens": 1277
+   },
+   {
+    "file": "core/knowledge/aidlc-aws-platform-agent/well-architected-framework.md",
+    "bytes": 7013,
+    "lines": 145,
+    "words": 1015,
+    "est_tokens": 1752
+   },
+   {
+    "file": "core/knowledge/aidlc-compliance-agent/regulatory-frameworks.md",
+    "bytes": 8105,
+    "lines": 115,
+    "words": 1099,
+    "est_tokens": 2026
+   },
+   {
+    "file": "core/knowledge/aidlc-composer-agent/composing.md",
+    "bytes": 14458,
+    "lines": 218,
+    "words": 2249,
+    "est_tokens": 3615
+   },
+   {
+    "file": "core/knowledge/aidlc-delivery-agent/mob-programming-guide.md",
+    "bytes": 5752,
+    "lines": 99,
+    "words": 933,
+    "est_tokens": 1433
+   },
+   {
+    "file": "core/knowledge/aidlc-delivery-agent/team-topologies.md",
+    "bytes": 5521,
+    "lines": 80,
+    "words": 793,
+    "est_tokens": 1379
+   },
+   {
+    "file": "core/knowledge/aidlc-delivery-agent/workflow-planning-guide.md",
+    "bytes": 6487,
+    "lines": 119,
+    "words": 900,
+    "est_tokens": 1614
+   },
+   {
+    "file": "core/knowledge/aidlc-design-agent/accessibility-wcag.md",
+    "bytes": 5714,
+    "lines": 120,
+    "words": 867,
+    "est_tokens": 1422
+   },
+   {
+    "file": "core/knowledge/aidlc-design-agent/component-spec-template.md",
+    "bytes": 2881,
+    "lines": 90,
+    "words": 482,
+    "est_tokens": 719
+   },
+   {
+    "file": "core/knowledge/aidlc-design-agent/interaction-design-patterns.md",
+    "bytes": 6151,
+    "lines": 146,
+    "words": 929,
+    "est_tokens": 1536
+   },
+   {
+    "file": "core/knowledge/aidlc-design-agent/ux-guide.md",
+    "bytes": 7003,
+    "lines": 139,
+    "words": 1049,
+    "est_tokens": 1750
+   },
+   {
+    "file": "core/knowledge/aidlc-design-agent/wireframing-guide.md",
+    "bytes": 4827,
+    "lines": 109,
+    "words": 719,
+    "est_tokens": 1205
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/api-design-guide.md",
+    "bytes": 3813,
+    "lines": 82,
+    "words": 561,
+    "est_tokens": 946
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/code-analysis-guide.md",
+    "bytes": 5529,
+    "lines": 117,
+    "words": 746,
+    "est_tokens": 1382
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/code-generation-guide.md",
+    "bytes": 7636,
+    "lines": 148,
+    "words": 1100,
+    "est_tokens": 1908
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/code-generation-patterns.md",
+    "bytes": 7276,
+    "lines": 179,
+    "words": 1052,
+    "est_tokens": 1814
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/data-modelling-patterns.md",
+    "bytes": 4345,
+    "lines": 74,
+    "words": 611,
+    "est_tokens": 1086
+   },
+   {
+    "file": "core/knowledge/aidlc-developer-agent/re-artifacts.md",
+    "bytes": 9080,
+    "lines": 179,
+    "words": 1303,
+    "est_tokens": 2259
+   },
+   {
+    "file": "core/knowledge/aidlc-devsecops-agent/devsecops-pipeline-patterns.md",
+    "bytes": 5646,
+    "lines": 106,
+    "words": 798,
+    "est_tokens": 1410
+   },
+   {
+    "file": "core/knowledge/aidlc-devsecops-agent/nfr-requirements-guide.md",
+    "bytes": 9016,
+    "lines": 188,
+    "words": 1325,
+    "est_tokens": 2253
+   },
+   {
+    "file": "core/knowledge/aidlc-devsecops-agent/security-guide.md",
+    "bytes": 5772,
+    "lines": 77,
+    "words": 808,
+    "est_tokens": 1443
+   },
+   {
+    "file": "core/knowledge/aidlc-devsecops-agent/threat-modelling-stride.md",
+    "bytes": 5017,
+    "lines": 100,
+    "words": 755,
+    "est_tokens": 1251
+   },
+   {
+    "file": "core/knowledge/aidlc-operations-agent/incident-response-guide.md",
+    "bytes": 5952,
+    "lines": 107,
+    "words": 880,
+    "est_tokens": 1487
+   },
+   {
+    "file": "core/knowledge/aidlc-operations-agent/nfr-performance-guide.md",
+    "bytes": 3419,
+    "lines": 64,
+    "words": 531,
+    "est_tokens": 855
+   },
+   {
+    "file": "core/knowledge/aidlc-operations-agent/observability-patterns.md",
+    "bytes": 5280,
+    "lines": 100,
+    "words": 760,
+    "est_tokens": 1320
+   },
+   {
+    "file": "core/knowledge/aidlc-operations-agent/slo-sli-patterns.md",
+    "bytes": 5946,
+    "lines": 99,
+    "words": 950,
+    "est_tokens": 1487
+   },
+   {
+    "file": "core/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md",
+    "bytes": 33247,
+    "lines": 533,
+    "words": 4399,
+    "est_tokens": 8143
+   },
+   {
+    "file": "core/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md",
+    "bytes": 4987,
+    "lines": 91,
+    "words": 718,
+    "est_tokens": 1243
+   },
+   {
+    "file": "core/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md",
+    "bytes": 5567,
+    "lines": 100,
+    "words": 765,
+    "est_tokens": 1392
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/corner-checklist.md",
+    "bytes": 12005,
+    "lines": 171,
+    "words": 1847,
+    "est_tokens": 3001
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/functional-design-guide.md",
+    "bytes": 5765,
+    "lines": 127,
+    "words": 851,
+    "est_tokens": 1441
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/market-research-methods.md",
+    "bytes": 5063,
+    "lines": 105,
+    "words": 782,
+    "est_tokens": 1266
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/prioritization-frameworks.md",
+    "bytes": 4485,
+    "lines": 104,
+    "words": 711,
+    "est_tokens": 1116
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/product-guide.md",
+    "bytes": 3874,
+    "lines": 89,
+    "words": 602,
+    "est_tokens": 969
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/requirements-elicitation.md",
+    "bytes": 4063,
+    "lines": 86,
+    "words": 601,
+    "est_tokens": 1010
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/requirements-guide.md",
+    "bytes": 3759,
+    "lines": 88,
+    "words": 542,
+    "est_tokens": 940
+   },
+   {
+    "file": "core/knowledge/aidlc-product-agent/user-story-patterns.md",
+    "bytes": 4979,
+    "lines": 123,
+    "words": 820,
+    "est_tokens": 1238
+   },
+   {
+    "file": "core/knowledge/aidlc-product-lead-agent/reviewing.md",
+    "bytes": 7301,
+    "lines": 135,
+    "words": 1180,
+    "est_tokens": 1821
+   },
+   {
+    "file": "core/knowledge/aidlc-quality-agent/nfr-reliability-guide.md",
+    "bytes": 4196,
+    "lines": 78,
+    "words": 642,
+    "est_tokens": 1049
+   },
+   {
+    "file": "core/knowledge/aidlc-quality-agent/nfr-validation-methods.md",
+    "bytes": 4730,
+    "lines": 84,
+    "words": 690,
+    "est_tokens": 1182
+   },
+   {
+    "file": "core/knowledge/aidlc-quality-agent/test-strategy-patterns.md",
+    "bytes": 4633,
+    "lines": 74,
+    "words": 684,
+    "est_tokens": 1157
+   },
+   {
+    "file": "core/knowledge/aidlc-quality-agent/testing-guide.md",
+    "bytes": 7692,
+    "lines": 171,
+    "words": 1097,
+    "est_tokens": 1922
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/adding-a-repo.md",
+    "bytes": 3733,
+    "lines": 79,
+    "words": 635,
+    "est_tokens": 933
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/ai-dlc-principles.md",
+    "bytes": 2833,
+    "lines": 35,
+    "words": 408,
+    "est_tokens": 702
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/audit-format.md",
+    "bytes": 116052,
+    "lines": 592,
+    "words": 16535,
+    "est_tokens": 28990
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/brownfield.md",
+    "bytes": 1558,
+    "lines": 29,
+    "words": 221,
+    "est_tokens": 390
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/knowledge-readme-template.md",
+    "bytes": 1870,
+    "lines": 34,
+    "words": 224,
+    "est_tokens": 467
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/memory-template.md",
+    "bytes": 851,
+    "lines": 14,
+    "words": 128,
+    "est_tokens": 211
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/rules-reading.md",
+    "bytes": 6524,
+    "lines": 167,
+    "words": 894,
+    "est_tokens": 1622
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/state-template.md",
+    "bytes": 8571,
+    "lines": 109,
+    "words": 1248,
+    "est_tokens": 2142
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/verification.md",
+    "bytes": 3387,
+    "lines": 78,
+    "words": 462,
+    "est_tokens": 842
+   },
+   {
+    "file": "core/knowledge/aidlc-shared/worktree-info-schema.md",
+    "bytes": 37099,
+    "lines": 591,
+    "words": 4890,
+    "est_tokens": 9265
+   }
+  ],
+  "core/scopes": [
+   {
+    "file": "core/scopes/aidlc-bugfix.md",
+    "bytes": 2208,
+    "lines": 56,
+    "words": 303,
+    "est_tokens": 552
+   },
+   {
+    "file": "core/scopes/aidlc-classic.md",
+    "bytes": 3429,
+    "lines": 67,
+    "words": 487,
+    "est_tokens": 857
+   },
+   {
+    "file": "core/scopes/aidlc-enterprise.md",
+    "bytes": 1655,
+    "lines": 42,
+    "words": 249,
+    "est_tokens": 413
+   },
+   {
+    "file": "core/scopes/aidlc-express.md",
+    "bytes": 2252,
+    "lines": 55,
+    "words": 329,
+    "est_tokens": 563
+   },
+   {
+    "file": "core/scopes/aidlc-feature.md",
+    "bytes": 1424,
+    "lines": 38,
+    "words": 211,
+    "est_tokens": 356
+   },
+   {
+    "file": "core/scopes/aidlc-infra.md",
+    "bytes": 2290,
+    "lines": 54,
+    "words": 299,
+    "est_tokens": 572
+   },
+   {
+    "file": "core/scopes/aidlc-mvp.md",
+    "bytes": 1537,
+    "lines": 43,
+    "words": 216,
+    "est_tokens": 384
+   },
+   {
+    "file": "core/scopes/aidlc-poc.md",
+    "bytes": 1682,
+    "lines": 47,
+    "words": 262,
+    "est_tokens": 420
+   },
+   {
+    "file": "core/scopes/aidlc-refactor.md",
+    "bytes": 1772,
+    "lines": 46,
+    "words": 229,
+    "est_tokens": 442
+   },
+   {
+    "file": "core/scopes/aidlc-security-patch.md",
+    "bytes": 1947,
+    "lines": 50,
+    "words": 246,
+    "est_tokens": 486
+   },
+   {
+    "file": "core/scopes/aidlc-workshop.md",
+    "bytes": 1770,
+    "lines": 47,
+    "words": 247,
+    "est_tokens": 443
+   }
+  ],
+  "core/sensors": [
+   {
+    "file": "core/sensors/aidlc-claim-sources.md",
+    "bytes": 8349,
+    "lines": 148,
+    "words": 1244,
+    "est_tokens": 2085
+   },
+   {
+    "file": "core/sensors/aidlc-linter.md",
+    "bytes": 1302,
+    "lines": 40,
+    "words": 150,
+    "est_tokens": 326
+   },
+   {
+    "file": "core/sensors/aidlc-required-sections.md",
+    "bytes": 3589,
+    "lines": 77,
+    "words": 474,
+    "est_tokens": 893
+   },
+   {
+    "file": "core/sensors/aidlc-traceability.md",
+    "bytes": 7304,
+    "lines": 135,
+    "words": 1118,
+    "est_tokens": 1826
+   },
+   {
+    "file": "core/sensors/aidlc-type-check.md",
+    "bytes": 1289,
+    "lines": 41,
+    "words": 145,
+    "est_tokens": 322
+   },
+   {
+    "file": "core/sensors/aidlc-upstream-coverage.md",
+    "bytes": 1997,
+    "lines": 51,
+    "words": 269,
+    "est_tokens": 499
+   }
+  ],
+  "core/memory": [
+   {
+    "file": "core/memory/org.md",
+    "bytes": 4177,
+    "lines": 98,
+    "words": 657,
+    "est_tokens": 1043
+   },
+   {
+    "file": "core/memory/phases/construction.md",
+    "bytes": 1328,
+    "lines": 30,
+    "words": 196,
+    "est_tokens": 331
+   },
+   {
+    "file": "core/memory/phases/ideation.md",
+    "bytes": 1164,
+    "lines": 30,
+    "words": 171,
+    "est_tokens": 290
+   },
+   {
+    "file": "core/memory/phases/inception.md",
+    "bytes": 1166,
+    "lines": 28,
+    "words": 163,
+    "est_tokens": 290
+   },
+   {
+    "file": "core/memory/phases/operation.md",
+    "bytes": 1320,
+    "lines": 29,
+    "words": 196,
+    "est_tokens": 329
+   },
+   {
+    "file": "core/memory/project.md",
+    "bytes": 2478,
+    "lines": 70,
+    "words": 361,
+    "est_tokens": 620
+   },
+   {
+    "file": "core/memory/team.md",
+    "bytes": 1700,
+    "lines": 50,
+    "words": 260,
+    "est_tokens": 425
+   },
+   {
+    "file": "core/memory/templates/.gitkeep",
+    "bytes": 880,
+    "lines": 14,
+    "words": 129,
+    "est_tokens": 219
+   }
+  ],
+  "core/skills": [
+   {
+    "file": "core/skills/aidlc-issue-report/SKILL.md",
+    "bytes": 11645,
+    "lines": 176,
+    "words": 1931,
+    "est_tokens": 2889
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/references/data.md",
+    "bytes": 8436,
+    "lines": 92,
+    "words": 1348,
+    "est_tokens": 2108
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/check.ts",
+    "bytes": 1372,
+    "lines": 27,
+    "words": 193,
+    "est_tokens": 343
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/collect.ts",
+    "bytes": 26328,
+    "lines": 435,
+    "words": 3513,
+    "est_tokens": 6581
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/cover.ts",
+    "bytes": 8908,
+    "lines": 159,
+    "words": 1282,
+    "est_tokens": 2226
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/finish.ts",
+    "bytes": 5242,
+    "lines": 92,
+    "words": 781,
+    "est_tokens": 1311
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/hide.ts",
+    "bytes": 9717,
+    "lines": 167,
+    "words": 1388,
+    "est_tokens": 2428
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-archive.ts",
+    "bytes": 1288,
+    "lines": 29,
+    "words": 187,
+    "est_tokens": 321
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-audit.ts",
+    "bytes": 15804,
+    "lines": 323,
+    "words": 2100,
+    "est_tokens": 3951
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-check.ts",
+    "bytes": 9486,
+    "lines": 196,
+    "words": 1280,
+    "est_tokens": 2371
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-cli.ts",
+    "bytes": 2885,
+    "lines": 54,
+    "words": 438,
+    "est_tokens": 721
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-gate.ts",
+    "bytes": 47256,
+    "lines": 835,
+    "words": 6542,
+    "est_tokens": 11802
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-project.ts",
+    "bytes": 20196,
+    "lines": 386,
+    "words": 2684,
+    "est_tokens": 5048
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-rows.ts",
+    "bytes": 26212,
+    "lines": 466,
+    "words": 3365,
+    "est_tokens": 6552
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-shape.ts",
+    "bytes": 25846,
+    "lines": 476,
+    "words": 3186,
+    "est_tokens": 6462
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-tools.ts",
+    "bytes": 1505,
+    "lines": 33,
+    "words": 216,
+    "est_tokens": 376
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-transcripts.ts",
+    "bytes": 77658,
+    "lines": 1438,
+    "words": 10374,
+    "est_tokens": 19405
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/lib-vocab.ts",
+    "bytes": 6606,
+    "lines": 140,
+    "words": 830,
+    "est_tokens": 1651
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/redact.ts",
+    "bytes": 33525,
+    "lines": 574,
+    "words": 4364,
+    "est_tokens": 8374
+   },
+   {
+    "file": "core/skills/aidlc-issue-report/scripts/set-version.ts",
+    "bytes": 3447,
+    "lines": 48,
+    "words": 479,
+    "est_tokens": 862
+   },
+   {
+    "file": "core/skills/aidlc-knowledge/SKILL.md",
+    "bytes": 15893,
+    "lines": 307,
+    "words": 2573,
+    "est_tokens": 3953
+   },
+   {
+    "file": "core/skills/aidlc-outcomes-pack/SKILL.md",
+    "bytes": 4723,
+    "lines": 133,
+    "words": 647,
+    "est_tokens": 1178
+   },
+   {
+    "file": "core/skills/aidlc-replay/SKILL.md",
+    "bytes": 4025,
+    "lines": 120,
+    "words": 552,
+    "est_tokens": 1002
+   },
+   {
+    "file": "core/skills/aidlc-session-cost/SKILL.md",
+    "bytes": 4174,
+    "lines": 128,
+    "words": 551,
+    "est_tokens": 1041
+   }
+  ]
+ },
+ "sections": {
+  "core/aidlc-common/protocols/stage-protocol.md": [
+   {
+    "title": "Stage Protocol",
+    "level": 1,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 95,
+    "lines": 4,
+    "words": 14,
+    "est_tokens": 24
+   },
+   {
+    "title": "The person drives",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2695,
+    "lines": 42,
+    "words": 451,
+    "est_tokens": 674
+   },
+   {
+    "title": "Talking to the user (the voice contract)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 5659,
+    "lines": 91,
+    "words": 947,
+    "est_tokens": 1415
+   },
+   {
+    "title": "Structured questions (harness-neutral contract)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2523,
+    "lines": 40,
+    "words": 376,
+    "est_tokens": 629
+   },
+   {
+    "title": "Critical Compliance Checklist (most commonly missed steps)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 5106,
+    "lines": 11,
+    "words": 786,
+    "est_tokens": 1273
+   },
+   {
+    "title": "1. Approval Gates",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1804,
+    "lines": 28,
+    "words": 255,
+    "est_tokens": 451
+   },
+   {
+    "title": "HARD STOP RULE (non-negotiable)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 338,
+    "lines": 4,
+    "words": 56,
+    "est_tokens": 85
+   },
+   {
+    "title": "For simple decisions (3 or fewer options):",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2421,
+    "lines": 44,
+    "words": 386,
+    "est_tokens": 605
+   },
+   {
+    "title": "For stages with conditional options:",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 909,
+    "lines": 24,
+    "words": 145,
+    "est_tokens": 227
+   },
+   {
+    "title": "Reading the person's reply at a checkpoint",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 5464,
+    "lines": 82,
+    "words": 915,
+    "est_tokens": 1366
+   },
+   {
+    "title": "Revision loop escape hatch",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1398,
+    "lines": 22,
+    "words": 210,
+    "est_tokens": 349
+   },
+   {
+    "title": "2. Completion Messages",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 73,
+    "lines": 4,
+    "words": 11,
+    "est_tokens": 18
+   },
+   {
+    "title": "Part 0: Enter the approval gate (mandatory: the held gate is recorded before the human answers it)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 7029,
+    "lines": 13,
+    "words": 1078,
+    "est_tokens": 1756
+   },
+   {
+    "title": "Part 1: Announcement (mandatory)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 86,
+    "lines": 5,
+    "words": 12,
+    "est_tokens": 22
+   },
+   {
+    "title": "Part 2: Summary (mandatory)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1051,
+    "lines": 16,
+    "words": 156,
+    "est_tokens": 263
+   },
+   {
+    "title": "Part 3: Review + Approval (mandatory)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 803,
+    "lines": 18,
+    "words": 120,
+    "est_tokens": 201
+   },
+   {
+    "title": "Part 4: Progress update (mandatory — after user approves)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 270,
+    "lines": 5,
+    "words": 43,
+    "est_tokens": 67
+   },
+   {
+    "title": "3. Question Format",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 70,
+    "lines": 4,
+    "words": 13,
+    "est_tokens": 18
+   },
+   {
+    "title": "Question flow (all question counts)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 4379,
+    "lines": 64,
+    "words": 738,
+    "est_tokens": 1095
+   },
+   {
+    "title": "Depth-aware question generation",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 12931,
+    "lines": 107,
+    "words": 2092,
+    "est_tokens": 3224
+   },
+   {
+    "title": "Consuming grounded artifacts",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 740,
+    "lines": 16,
+    "words": 106,
+    "est_tokens": 185
+   },
+   {
+    "title": "Answer analysis (MANDATORY)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1274,
+    "lines": 22,
+    "words": 204,
+    "est_tokens": 318
+   },
+   {
+    "title": "Error handling for invalid/missing answers",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 580,
+    "lines": 6,
+    "words": 94,
+    "est_tokens": 145
+   },
+   {
+    "title": "Contradiction detection (MANDATORY)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 747,
+    "lines": 13,
+    "words": 106,
+    "est_tokens": 187
+   },
+   {
+    "title": "Overconfidence prevention",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2023,
+    "lines": 12,
+    "words": 343,
+    "est_tokens": 506
+   },
+   {
+    "title": "4. State Tracking",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 228,
+    "lines": 6,
+    "words": 33,
+    "est_tokens": 57
+   },
+   {
+    "title": "MANDATORY: Task transitions before every stage",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1251,
+    "lines": 17,
+    "words": 189,
+    "est_tokens": 312
+   },
+   {
+    "title": "MANDATORY: Conversation event logging checklist",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2788,
+    "lines": 21,
+    "words": 397,
+    "est_tokens": 696
+   },
+   {
+    "title": "Stage progress notation",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 618,
+    "lines": 10,
+    "words": 99,
+    "est_tokens": 153
+   },
+   {
+    "title": "Silent bookkeeping writes",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 5097,
+    "lines": 58,
+    "words": 680,
+    "est_tokens": 1272
+   },
+   {
+    "title": "MANDATORY: Plan-Level Checkbox Enforcement",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 500,
+    "lines": 7,
+    "words": 72,
+    "est_tokens": 125
+   },
+   {
+    "title": "Generating ISO timestamps",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 538,
+    "lines": 9,
+    "words": 83,
+    "est_tokens": 135
+   },
+   {
+    "title": "Audit trail rules",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 3824,
+    "lines": 16,
+    "words": 568,
+    "est_tokens": 956
+   },
+   {
+    "title": "5. Agent Persona Loading",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 427,
+    "lines": 10,
+    "words": 70,
+    "est_tokens": 107
+   },
+   {
+    "title": "For inline stages and the inline lead of a mob:",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2191,
+    "lines": 32,
+    "words": 337,
+    "est_tokens": 548
+   },
+   {
+    "title": "For subagent stages:",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2240,
+    "lines": 31,
+    "words": 313,
+    "est_tokens": 560
+   },
+   {
+    "title": "11 Agents (v2):",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 281,
+    "lines": 5,
+    "words": 16,
+    "est_tokens": 70
+   },
+   {
+    "title": "6. Error Recovery",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 146,
+    "lines": 6,
+    "words": 24,
+    "est_tokens": 36
+   },
+   {
+    "title": "8. Depth Guidance",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 124,
+    "lines": 4,
+    "words": 21,
+    "est_tokens": 31
+   },
+   {
+    "title": "Scope-to-depth mapping",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 681,
+    "lines": 21,
+    "words": 118,
+    "est_tokens": 170
+   },
+   {
+    "title": "Depth levels",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 705,
+    "lines": 10,
+    "words": 97,
+    "est_tokens": 175
+   },
+   {
+    "title": "Depth-Level Examples",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 1872,
+    "lines": 23,
+    "words": 235,
+    "est_tokens": 468
+   },
+   {
+    "title": "Test Strategy",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 2178,
+    "lines": 37,
+    "words": 313,
+    "est_tokens": 542
+   },
+   {
+    "title": "9. Terminology",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 5306,
+    "lines": 31,
+    "words": 735,
+    "est_tokens": 1323
+   },
+   {
+    "title": "10. Content Validation",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 27,
+    "lines": 2,
+    "words": 4,
+    "est_tokens": 7
+   },
+   {
+    "title": "Mermaid diagram validation",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 425,
+    "lines": 9,
+    "words": 61,
+    "est_tokens": 106
+   },
+   {
+    "title": "Pre-creation checklist",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 327,
+    "lines": 6,
+    "words": 49,
+    "est_tokens": 82
+   },
+   {
+    "title": "Template overrides",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 935,
+    "lines": 8,
+    "words": 141,
+    "est_tokens": 231
+   },
+   {
+    "title": "ASCII Diagram Standards",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 910,
+    "lines": 39,
+    "words": 119,
+    "est_tokens": 228
+   },
+   {
+    "title": "Character escaping",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 386,
+    "lines": 9,
+    "words": 61,
+    "est_tokens": 97
+   },
+   {
+    "title": "12. Phase Boundary Verification",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 224,
+    "lines": 4,
+    "words": 32,
+    "est_tokens": 56
+   },
+   {
+    "title": "13. Learnings Ritual",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 298,
+    "lines": 6,
+    "words": 48,
+    "est_tokens": 74
+   },
+   {
+    "title": "Artifact Re-use (backward jump / redo)",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 3992,
+    "lines": 42,
+    "words": 597,
+    "est_tokens": 996
+   },
+   {
+    "title": "Rules every agent follows",
+    "level": 2,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 30,
+    "lines": 2,
+    "words": 5,
+    "est_tokens": 8
+   },
+   {
+    "title": "Conversation language",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 3560,
+    "lines": 17,
+    "words": 562,
+    "est_tokens": 890
+   },
+   {
+    "title": "Commits",
+    "level": 3,
+    "file": "core/aidlc-common/protocols/stage-protocol.md",
+    "bytes": 279,
+    "lines": 4,
+    "words": 51,
+    "est_tokens": 70
+   }
+  ],
+  "core/aidlc-common/stages/construction/code-generation.md": [
+   {
+    "title": "(preamble)",
+    "level": 0,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 1778,
+    "lines": 72,
+    "words": 181,
+    "est_tokens": 445
+   },
+   {
+    "title": "Code Generation",
+    "level": 1,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 19,
+    "lines": 2,
+    "words": 3,
+    "est_tokens": 5
+   },
+   {
+    "title": "Steps",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 10,
+    "lines": 2,
+    "words": 2,
+    "est_tokens": 3
+   },
+   {
+    "title": "Critical Rules",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 2205,
+    "lines": 13,
+    "words": 351,
+    "est_tokens": 551
+   },
+   {
+    "title": "Step 1: Read All Unit Artifacts",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 2282,
+    "lines": 35,
+    "words": 235,
+    "est_tokens": 571
+   },
+   {
+    "title": "Step 2: PART 1 — Planning",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 10971,
+    "lines": 169,
+    "words": 1702,
+    "est_tokens": 2740
+   },
+   {
+    "title": "Step 3: Plan Approval",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 11124,
+    "lines": 176,
+    "words": 1682,
+    "est_tokens": 2781
+   },
+   {
+    "title": "Step 4: PART 2 — Generation",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 3326,
+    "lines": 51,
+    "words": 515,
+    "est_tokens": 831
+   },
+   {
+    "title": "Step 5: Generate Code Summary",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 4427,
+    "lines": 92,
+    "words": 650,
+    "est_tokens": 1107
+   },
+   {
+    "title": "Step 6: Completion Handoff",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 862,
+    "lines": 15,
+    "words": 121,
+    "est_tokens": 216
+   },
+   {
+    "title": "Step 7: Completion",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 1974,
+    "lines": 18,
+    "words": 293,
+    "est_tokens": 493
+   },
+   {
+    "title": "Sensors",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 984,
+    "lines": 23,
+    "words": 118,
+    "est_tokens": 246
+   },
+   {
+    "title": "Learn",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/code-generation.md",
+    "bytes": 325,
+    "lines": 8,
+    "words": 45,
+    "est_tokens": 81
+   }
+  ],
+  "core/aidlc-common/stages/construction/build-and-test.md": [
+   {
+    "title": "(preamble)",
+    "level": 0,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 1481,
+    "lines": 56,
+    "words": 147,
+    "est_tokens": 370
+   },
+   {
+    "title": "Build and Test",
+    "level": 1,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 18,
+    "lines": 2,
+    "words": 4,
+    "est_tokens": 5
+   },
+   {
+    "title": "Steps",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 10,
+    "lines": 2,
+    "words": 2,
+    "est_tokens": 3
+   },
+   {
+    "title": "Step 1: Analyze Testing Requirements",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 2478,
+    "lines": 41,
+    "words": 347,
+    "est_tokens": 620
+   },
+   {
+    "title": "Step 2: Generate Build Instructions",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 560,
+    "lines": 13,
+    "words": 70,
+    "est_tokens": 140
+   },
+   {
+    "title": "Step 3-7: Generate Test Instructions (Strategy-Aware)",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 1825,
+    "lines": 31,
+    "words": 232,
+    "est_tokens": 453
+   },
+   {
+    "title": "Step 8: Generate Build and Test Summary",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 940,
+    "lines": 17,
+    "words": 138,
+    "est_tokens": 235
+   },
+   {
+    "title": "Step 9: Execute Build and Tests",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 9891,
+    "lines": 152,
+    "words": 1424,
+    "est_tokens": 2467
+   },
+   {
+    "title": "Step 10: Cross-Unit Final Coverage Gate",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 847,
+    "lines": 14,
+    "words": 125,
+    "est_tokens": 212
+   },
+   {
+    "title": "Step 11: Completion Handoff",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 303,
+    "lines": 6,
+    "words": 40,
+    "est_tokens": 76
+   },
+   {
+    "title": "Step 12: Completion",
+    "level": 3,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 1233,
+    "lines": 31,
+    "words": 185,
+    "est_tokens": 308
+   },
+   {
+    "title": "Sensors",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 764,
+    "lines": 19,
+    "words": 91,
+    "est_tokens": 191
+   },
+   {
+    "title": "Learn",
+    "level": 2,
+    "file": "core/aidlc-common/stages/construction/build-and-test.md",
+    "bytes": 325,
+    "lines": 8,
+    "words": 45,
+    "est_tokens": 81
+   }
+  ]
+ },
+ "repeated_sentence_bytes": 82434,
+ "repeated": [
+  {
+   "sentence": "That report call owns every lifecycle transition and advancement; never perform one in prose, and never narrate this bookkeeping to the user.",
+   "files": [
+    "core/aidlc-common/stages/construction/build-and-test.md",
+    "core/aidlc-common/stages/construction/ci-pipeline.md",
+    "core/aidlc-common/stages/construction/code-generation.md",
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md",
+    "core/aidlc-common/stages/ideation/approval-handoff.md",
+    "core/aidlc-common/stages/ideation/feasibility.md",
+    "core/aidlc-common/stages/ideation/intent-capture.md",
+    "core/aidlc-common/stages/ideation/market-research.md",
+    "core/aidlc-common/stages/ideation/rough-mockups.md",
+    "core/aidlc-common/stages/ideation/scope-definition.md",
+    "core/aidlc-common/stages/ideation/team-formation.md",
+    "core/aidlc-common/stages/inception/contract-design.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md",
+    "core/aidlc-common/stages/inception/domain-design.md",
+    "core/aidlc-common/stages/inception/refined-mockups.md",
+    "core/aidlc-common/stages/inception/requirements-analysis.md",
+    "core/aidlc-common/stages/inception/reverse-engineering.md",
+    "core/aidlc-common/stages/inception/units-generation.md",
+    "core/aidlc-common/stages/operation/deployment-execution.md",
+    "core/aidlc-common/stages/operation/deployment-pipeline.md",
+    "core/aidlc-common/stages/operation/environment-provisioning.md",
+    "core/aidlc-common/stages/operation/feedback-optimization.md",
+    "core/aidlc-common/stages/operation/incident-response.md",
+    "core/aidlc-common/stages/operation/observability-setup.md",
+    "core/aidlc-common/stages/operation/performance-validation.md"
+   ]
+  },
+  {
+   "sentence": "working, and take the learnings step before the approval gate; that module says",
+   "files": [
+    "core/aidlc-common/stages/construction/build-and-test.md",
+    "core/aidlc-common/stages/construction/ci-pipeline.md",
+    "core/aidlc-common/stages/construction/code-generation.md",
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md",
+    "core/aidlc-common/stages/ideation/approval-handoff.md",
+    "core/aidlc-common/stages/ideation/feasibility.md",
+    "core/aidlc-common/stages/ideation/intent-capture.md",
+    "core/aidlc-common/stages/ideation/market-research.md",
+    "core/aidlc-common/stages/ideation/rough-mockups.md",
+    "core/aidlc-common/stages/ideation/scope-definition.md",
+    "core/aidlc-common/stages/ideation/team-formation.md",
+    "core/aidlc-common/stages/inception/contract-design.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md",
+    "core/aidlc-common/stages/inception/domain-design.md",
+    "core/aidlc-common/stages/inception/practices-discovery.md",
+    "core/aidlc-common/stages/inception/refined-mockups.md",
+    "core/aidlc-common/stages/inception/requirements-analysis.md",
+    "core/aidlc-common/stages/inception/reverse-engineering.md",
+    "core/aidlc-common/stages/inception/units-generation.md",
+    "core/aidlc-common/stages/inception/user-stories.md",
+    "core/aidlc-common/stages/initialization/state-init.md",
+    "core/aidlc-common/stages/initialization/workspace-detection.md",
+    "core/aidlc-common/stages/initialization/workspace-scaffold.md",
+    "core/aidlc-common/stages/operation/deployment-execution.md",
+    "core/aidlc-common/stages/operation/deployment-pipeline.md",
+    "core/aidlc-common/stages/operation/environment-provisioning.md",
+    "core/aidlc-common/stages/operation/feedback-optimization.md",
+    "core/aidlc-common/stages/operation/incident-response.md",
+    "core/aidlc-common/stages/operation/observability-setup.md",
+    "core/aidlc-common/stages/operation/performance-validation.md"
+   ]
+  },
+  {
+   "sentence": "Collect answers following stageprotocol.md §3 question flow (collect answers, write back to file).",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md",
+    "core/aidlc-common/stages/inception/contract-design.md",
+    "core/aidlc-common/stages/inception/domain-design.md",
+    "core/aidlc-common/stages/inception/user-stories.md"
+   ]
+  },
+  {
+   "sentence": "Every file you make on your own, a scratch file, a helper script, a command's output, stays inside the project (nothing in /tmp or any folder outside it), and a command's output is read from the tool result, never sent t",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "a chat left idle past its prompt cache's lifetime (five minutes by default with API or cloud billing) loses that cache, and the next step then writes the whole conversation to it again.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md",
+    "core/aidlc-common/protocols/stage-protocol-swarm.md"
+   ]
+  },
+  {
+   "sentence": "Read, list, and search (your own knowledge files included) with your file tools where you have them; where the shell is your only way to read, use one plain read command (no cd before it, no pipe or second command after ",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "{{INVOKE}} engine log decision stage \"<directive.stage\" checkpoint verificationcommand commandfile verificationcommand.txt decision \"Use this command to verify each completed Unit?\" options \"Approve,Request Changes\"",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-checkpoint.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md"
+   ]
+  },
+  {
+   "sentence": "Write and edit files yourself with your file tools, never through the shell (no heredoc, no echo, printf, or python3 writing a file, no sed i, no mkdir; the filewrite tool creates any missing folder).",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "Some sections include code samples that the codeshape sensors can also flag.",
+   "files": [
+    "core/aidlc-common/stages/construction/ci-pipeline.md",
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "Use stageprotocol.md completion template with completion emoji:",
+   "files": [
+    "core/aidlc-common/stages/ideation/intent-capture.md",
+    "core/aidlc-common/stages/inception/contract-design.md",
+    "core/aidlc-common/stages/inception/domain-design.md",
+    "core/aidlc-common/stages/inception/requirements-analysis.md",
+    "core/aidlc-common/stages/inception/units-generation.md",
+    "core/aidlc-common/stages/inception/user-stories.md"
+   ]
+  },
+  {
+   "sentence": "A command the person asks for, or one the plan names (a package install, a build, a scaffolder, a migration, a formatter, a code generator, even a mkdir), still runs as written.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "Limit code to short illustrative snippets (pseudocode or interfacelevel, ≤15 lines) that clarify a design decision.",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md"
+   ]
+  },
+  {
+   "sentence": "Run every AIDLC command exactly as written, as a command of its own (no cd before it, no pipe or second command after it), keeping its path as written (never a full path):",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "Work from the requirements and the reverseengineered code knowledge base at aidlc/spaces/<activespace/codekb/<repo/ (the directory codekbpath repo <repo prints).",
+   "files": [
+    "core/aidlc-common/stages/inception/delivery-planning.md",
+    "core/aidlc-common/stages/inception/units-generation.md"
+   ]
+  },
+  {
+   "sentence": "QUESTIONONLY mode (invoked by orchestrator during a Bolt's question phase):",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "ARTIFACTONLY mode (invoked by orchestrator during a Bolt's design phase):",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "This stage supports two execution modes, controlled by the orchestrator:",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "{{INVOKE}} engine log answer stage \"<directive.stage\" checkpoint verificationcommand commandfile verificationcommand.txt details \"Approve\"",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-checkpoint.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md"
+   ]
+  },
+  {
+   "sentence": "Full mode (default — singleunit projects or direct stage invocation):",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "linter and typecheck inspect matching TypeScript/JavaScript snippets.",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "requiredsections, upstreamcoverage, linter, typecheck, traceability.",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "Do not stash, reset, check out over, restore or clean the person's working tree, and do not install what the plan does not name:",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "\"If you want the previous attempt back, ask me to restore it.\" Do not invent a restore operation for an evidenceonly attempt.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-construction.md",
+    "core/aidlc-common/protocols/stage-protocol-swarm.md"
+   ]
+  },
+  {
+   "sentence": "Read the architecture and component inventory if present, and treat the existing code structure as the defacto domain design.",
+   "files": [
+    "core/aidlc-common/stages/inception/delivery-planning.md",
+    "core/aidlc-common/stages/inception/units-generation.md"
+   ]
+  },
+  {
+   "sentence": "Read the answered questions file from the perunit directory.",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "When Domain Design was skipped because the changes modify only existing components, its catalogue is absent by design.",
+   "files": [
+    "core/aidlc-common/stages/inception/delivery-planning.md",
+    "core/aidlc-common/stages/inception/units-generation.md"
+   ]
+  },
+  {
+   "sentence": "When it does not, generate directly from the answers with no confirmation prompt, confirmation entry, or receipt.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-summary.md",
+    "core/aidlc-common/protocols/stage-protocol.md"
+   ]
+  },
+  {
+   "sentence": "scopedocument.md, intentbacklog.md, scopedefinitionquestions.md (under this stage's record dir, engineresolved)",
+   "files": [
+    "core/aidlc-common/protocols/stage-definition.md",
+    "core/aidlc-common/stages/ideation/scope-definition.md"
+   ]
+  },
+  {
+   "sentence": "Read infrastructure design from <record/construction/infrastructuredesign/",
+   "files": [
+    "core/aidlc-common/stages/operation/environment-provisioning.md",
+    "core/aidlc-common/stages/operation/incident-response.md",
+    "core/aidlc-common/stages/operation/observability-setup.md"
+   ]
+  },
+  {
+   "sentence": "Quote a pattern meant for the program, not the shell (include='.ts'), and never start an argument with =:",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "Read functional design artifacts from <record/construction/{unitname}/functionaldesign/ (if they exist).",
+   "files": [
+    "core/aidlc-common/stages/construction/nfr-design.md",
+    "core/aidlc-common/stages/construction/nfr-requirements.md"
+   ]
+  },
+  {
+   "sentence": "If any are blank, present the unanswered questions as structured questions and write answers back.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol.md",
+    "core/aidlc-common/stages/inception/requirements-analysis.md"
+   ]
+  },
+  {
+   "sentence": "Domain design (component catalogue) from <record/inception/domaindesign/components.md (if exists)",
+   "files": [
+    "core/aidlc-common/stages/construction/code-generation.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md"
+   ]
+  },
+  {
+   "sentence": "After collecting answers, perform MANDATORY ambiguity analysis:",
+   "files": [
+    "core/aidlc-common/stages/construction/functional-design.md",
+    "core/aidlc-common/stages/construction/infrastructure-design.md",
+    "core/aidlc-common/stages/construction/nfr-design.md"
+   ]
+  },
+  {
+   "sentence": "{{INVOKE}} engine state setconstructionverificationcommand commandfile verificationcommand.txt",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-checkpoint.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md"
+   ]
+  },
+  {
+   "sentence": "Approve (Continue to <directive.nextstage, the stage the engine names) / Request Changes.",
+   "files": [
+    "core/aidlc-common/stages/ideation/approval-handoff.md",
+    "core/aidlc-common/stages/inception/delivery-planning.md"
+   ]
+  },
+  {
+   "sentence": "Read infrastructure design from <record/construction/infrastructuredesign/ (if exists)",
+   "files": [
+    "core/aidlc-common/stages/construction/ci-pipeline.md",
+    "core/aidlc-common/stages/operation/deployment-pipeline.md"
+   ]
+  },
+  {
+   "sentence": "for a beforeandafter comparison, run the check on the unchanged tree before you edit.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+    "core/aidlc-common/protocols/stage-protocol-reviewer.md"
+   ]
+  },
+  {
+   "sentence": "\"Nothing of its working files remained to save; only its review evidence was kept.\"",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-construction.md",
+    "core/aidlc-common/protocols/stage-protocol-swarm.md"
+   ]
+  },
+  {
+   "sentence": "omit [savedfiles text]; the fallback descriptor does not establish what was saved.",
+   "files": [
+    "core/aidlc-common/protocols/stage-protocol-construction.md",
+    "core/aidlc-common/protocols/stage-protocol-swarm.md"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "run": "claude-express",
+   "host": "claude",
+   "scope": "express",
+   "final": "done",
+   "person_turns": 16,
+   "engine_calls": 50,
+   "engine_stdout": 117527,
+   "bookkeeping_calls": 39,
+   "bookkeeping_stdout": 15963,
+   "hook_processes": 120,
+   "hook_stdout": 5331,
+   "rules_bytes": 26340,
+   "rules_full_deliveries": 3,
+   "lead_persona_deliveries": 5,
+   "lead_persona_bytes": 30507,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 13569,
+   "distinct_files_named": 29,
+   "distinct_file_bytes": 390887,
+   "named_file_bytes_with_repeats": 1391315,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 14,
+     "ms": 10294,
+     "stdout": 5785
+    },
+    "orchestrate next": {
+     "calls": 10,
+     "ms": 8399,
+     "stdout": 101297
+    },
+    "log decision": {
+     "calls": 8,
+     "ms": 2661,
+     "stdout": 702
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1546,
+     "stdout": 267
+    },
+    "log answer": {
+     "calls": 8,
+     "ms": 1431,
+     "stdout": 502
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 959,
+     "stdout": 284
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 532,
+     "stdout": 199
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 341,
+     "stdout": 319
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 304,
+     "stdout": 5149
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 272,
+     "stdout": 99
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 197,
+     "stdout": 47
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 112,
+     "stdout": 2877
+    }
+   },
+   "stages": {
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 24729,
+     "rules_bytes": 8676,
+     "persona_bytes": 11527,
+     "notes_bytes": 2374,
+     "stage_file": 30164,
+     "knowledge": 0,
+     "protocols": 122144,
+     "new_file_bytes": 152308
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 9351,
+     "rules_bytes": 0,
+     "persona_bytes": 5353,
+     "notes_bytes": 2075,
+     "stage_file": 13649,
+     "knowledge": 22124,
+     "protocols": 105491,
+     "new_file_bytes": 35773
+    },
+    "code-generation": {
+     "directives": 2,
+     "directive_bytes": 16619,
+     "rules_bytes": 8837,
+     "persona_bytes": 0,
+     "notes_bytes": 3833,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 159235,
+     "new_file_bytes": 78321
+    },
+    "build-and-test": {
+     "directives": 1,
+     "directive_bytes": 8367,
+     "rules_bytes": 0,
+     "persona_bytes": 4519,
+     "notes_bytes": 1207,
+     "stage_file": 20816,
+     "knowledge": 39357,
+     "protocols": 142582,
+     "new_file_bytes": 45871
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 19702,
+     "rules_bytes": 8827,
+     "persona_bytes": 7197,
+     "notes_bytes": 1272,
+     "stage_file": 3701,
+     "knowledge": 62759,
+     "protocols": 105491,
+     "new_file_bytes": 48354
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 11048,
+     "rules_bytes": 0,
+     "persona_bytes": 7197,
+     "notes_bytes": 1416,
+     "stage_file": 5843,
+     "knowledge": 62759,
+     "protocols": 105491,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 10567,
+     "rules_bytes": 0,
+     "persona_bytes": 6241,
+     "notes_bytes": 1392,
+     "stage_file": 3820,
+     "knowledge": 38703,
+     "protocols": 105491,
+     "new_file_bytes": 24417
+    }
+   },
+   "growth": [
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 177037
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 222161
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 317101
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 371339
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 439395
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 456286
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 491270
+    }
+   ]
+  },
+  {
+   "run": "copilot-express",
+   "host": "copilot",
+   "scope": "express",
+   "final": "done",
+   "person_turns": 16,
+   "engine_calls": 54,
+   "engine_stdout": 162403,
+   "bookkeeping_calls": 37,
+   "bookkeeping_stdout": 7846,
+   "hook_processes": 230,
+   "hook_stdout": 71278,
+   "rules_bytes": 70336,
+   "rules_full_deliveries": 8,
+   "lead_persona_deliveries": 5,
+   "lead_persona_bytes": 30399,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11527,
+   "note_bytes": 14096,
+   "distinct_files_named": 29,
+   "distinct_file_bytes": 389643,
+   "named_file_bytes_with_repeats": 1387575,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 14,
+     "ms": 10956,
+     "stdout": 5772
+    },
+    "orchestrate next": {
+     "calls": 10,
+     "ms": 8397,
+     "stdout": 98421
+    },
+    "log decision": {
+     "calls": 8,
+     "ms": 2820,
+     "stdout": 702
+    },
+    "orchestrate continue": {
+     "calls": 4,
+     "ms": 2279,
+     "stdout": 47843
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1722,
+     "stdout": 267
+    },
+    "log answer": {
+     "calls": 8,
+     "ms": 1651,
+     "stdout": 502
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 1039,
+     "stdout": 271
+    },
+    "workspace codekb-publish": {
+     "calls": 1,
+     "ms": 630,
+     "stdout": 173
+    },
+    "workspace codekb-snapshot": {
+     "calls": 1,
+     "ms": 395,
+     "stdout": 293
+    },
+    "testing-posture brief": {
+     "calls": 1,
+     "ms": 334,
+     "stdout": 5149
+    },
+    "log link": {
+     "calls": 1,
+     "ms": 329,
+     "stdout": 99
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 202,
+     "stdout": 34
+    },
+    "testing-posture render": {
+     "calls": 1,
+     "ms": 164,
+     "stdout": 2877
+    }
+   },
+   "stages": {
+    "reverse-engineering": {
+     "directives": 2,
+     "directive_bytes": 24914,
+     "rules_bytes": 8675,
+     "persona_bytes": 11527,
+     "notes_bytes": 2376,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 151062
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 17751,
+     "rules_bytes": 8675,
+     "persona_bytes": 5331,
+     "notes_bytes": 1958,
+     "stage_file": 13648,
+     "knowledge": 22124,
+     "protocols": 105487,
+     "new_file_bytes": 35772
+    },
+    "code-generation": {
+     "directives": 2,
+     "directive_bytes": 26369,
+     "rules_bytes": 17672,
+     "persona_bytes": 0,
+     "notes_bytes": 4841,
+     "stage_file": 41230,
+     "knowledge": 0,
+     "protocols": 157997,
+     "new_file_bytes": 78324
+    },
+    "build-and-test": {
+     "directives": 1,
+     "directive_bytes": 16959,
+     "rules_bytes": 8836,
+     "persona_bytes": 4498,
+     "notes_bytes": 1084,
+     "stage_file": 20816,
+     "knowledge": 39357,
+     "protocols": 142581,
+     "new_file_bytes": 45871
+    },
+    "deployment-pipeline": {
+     "directives": 2,
+     "directive_bytes": 19969,
+     "rules_bytes": 8826,
+     "persona_bytes": 7175,
+     "notes_bytes": 1271,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 48354
+    },
+    "deployment-execution": {
+     "directives": 2,
+     "directive_bytes": 19934,
+     "rules_bytes": 8826,
+     "persona_bytes": 7175,
+     "notes_bytes": 1295,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 5843
+    },
+    "observability-setup": {
+     "directives": 2,
+     "directive_bytes": 19452,
+     "rules_bytes": 8826,
+     "persona_bytes": 6220,
+     "notes_bytes": 1271,
+     "stage_file": 0,
+     "knowledge": 0,
+     "protocols": 0,
+     "new_file_bytes": 24417
+    }
+   },
+   "growth": [
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 175976
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 229499
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 334192
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 397022
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 465345
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 491122
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 534991
+    }
+   ]
+  },
+  {
+   "run": "kiro-express",
+   "host": "kiro",
+   "scope": "express",
+   "final": "done",
+   "person_turns": 16,
+   "engine_calls": 49,
+   "engine_stdout": 119143,
+   "bookkeeping_calls": 39,
+   "bookkeeping_stdout": 15872,
+   "hook_processes": 402,
+   "hook_stdout": 2538,
+   "rules_bytes": 26334,
+   "rules_full_deliveries": 3,
+   "lead_persona_deliveries": 5,
+   "lead_persona_bytes": 32924,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 13594,
+   "distinct_files_named": 29,
+   "distinct_file_bytes": 389370,
+   "named_file_bytes_with_repeats": 1386296,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 14,
+     "ms": 10496,
+     "stdout": 5772
+    },
+    "orchestrate next": {
+     "calls": 9,
+     "ms": 8210,
+     "stdout": 103004
+    },
+    "log decision": {
+     "calls": 8,
+     "ms": 2633,
+     "stdout": 702
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1559,
+     "stdout": 267
+    },
+    "log answer": {
+     "calls": 8,
+     "ms": 1479,
+     "stdout": 502
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 921,
+     "stdout": 271
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 532,
+     "stdout": 173
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 327,
+     "stdout": 293
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 271,
+     "stdout": 5149
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 261,
+     "stdout": 99
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 205,
+     "stdout": 34
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 101,
+     "stdout": 2877
+    }
+   },
+   "stages": {
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 24582,
+     "rules_bytes": 8674,
+     "persona_bytes": 11519,
+     "notes_bytes": 2362,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 120914,
+     "new_file_bytes": 151012
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 9771,
+     "rules_bytes": 0,
+     "persona_bytes": 5838,
+     "notes_bytes": 2065,
+     "stage_file": 13623,
+     "knowledge": 22124,
+     "protocols": 105331,
+     "new_file_bytes": 35747
+    },
+    "code-generation": {
+     "directives": 2,
+     "directive_bytes": 16668,
+     "rules_bytes": 8835,
+     "persona_bytes": 0,
+     "notes_bytes": 3892,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 157946,
+     "new_file_bytes": 78198
+    },
+    "build-and-test": {
+     "directives": 1,
+     "directive_bytes": 8826,
+     "rules_bytes": 0,
+     "persona_bytes": 5006,
+     "notes_bytes": 1201,
+     "stage_file": 20808,
+     "knowledge": 39353,
+     "protocols": 142363,
+     "new_file_bytes": 45859
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 20157,
+     "rules_bytes": 8825,
+     "persona_bytes": 7676,
+     "notes_bytes": 1270,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 105331,
+     "new_file_bytes": 48302
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 11505,
+     "rules_bytes": 0,
+     "persona_bytes": 7676,
+     "notes_bytes": 1414,
+     "stage_file": 5839,
+     "knowledge": 62707,
+     "protocols": 105331,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 11030,
+     "rules_bytes": 0,
+     "persona_bytes": 6728,
+     "notes_bytes": 1390,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 105331,
+     "new_file_bytes": 24413
+    }
+   },
+   "growth": [
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 175594
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 221112
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 315978
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 370663
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 439122
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 456466
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 491909
+    }
+   ]
+  },
+  {
+   "run": "kiro-ide-express",
+   "host": "kiro-ide",
+   "scope": "express",
+   "final": "done",
+   "person_turns": 16,
+   "engine_calls": 50,
+   "engine_stdout": 119348,
+   "bookkeeping_calls": 39,
+   "bookkeeping_stdout": 15872,
+   "hook_processes": 123,
+   "hook_stdout": 2098,
+   "rules_bytes": 26334,
+   "rules_full_deliveries": 3,
+   "lead_persona_deliveries": 5,
+   "lead_persona_bytes": 32684,
+   "conductor_persona_deliveries": 1,
+   "conductor_persona_bytes": 11519,
+   "note_bytes": 13594,
+   "distinct_files_named": 29,
+   "distinct_file_bytes": 389452,
+   "named_file_bytes_with_repeats": 1386542,
+   "verbs": {
+    "orchestrate report": {
+     "calls": 14,
+     "ms": 10172,
+     "stdout": 5772
+    },
+    "orchestrate next": {
+     "calls": 10,
+     "ms": 8875,
+     "stdout": 103209
+    },
+    "log decision": {
+     "calls": 8,
+     "ms": 2581,
+     "stdout": 702
+    },
+    "intent create": {
+     "calls": 1,
+     "ms": 1560,
+     "stdout": 267
+    },
+    "log answer": {
+     "calls": 8,
+     "ms": 1468,
+     "stdout": 502
+    },
+    "workspace codekb-scope-diff": {
+     "calls": 3,
+     "ms": 933,
+     "stdout": 271
+    },
+    "aidlc-utility.ts codekb-publish": {
+     "calls": 1,
+     "ms": 558,
+     "stdout": 173
+    },
+    "aidlc-utility.ts codekb-snapshot": {
+     "calls": 1,
+     "ms": 332,
+     "stdout": 293
+    },
+    "aidlc-testing-posture.ts brief": {
+     "calls": 1,
+     "ms": 288,
+     "stdout": 5149
+    },
+    "aidlc-log.ts link": {
+     "calls": 1,
+     "ms": 287,
+     "stdout": 99
+    },
+    "workspace codekb": {
+     "calls": 1,
+     "ms": 201,
+     "stdout": 34
+    },
+    "aidlc-testing-posture.ts render": {
+     "calls": 1,
+     "ms": 95,
+     "stdout": 2877
+    }
+   },
+   "stages": {
+    "reverse-engineering": {
+     "directives": 1,
+     "directive_bytes": 24582,
+     "rules_bytes": 8674,
+     "persona_bytes": 11519,
+     "notes_bytes": 2362,
+     "stage_file": 30098,
+     "knowledge": 0,
+     "protocols": 120996,
+     "new_file_bytes": 151094
+    },
+    "requirements-analysis": {
+     "directives": 1,
+     "directive_bytes": 9723,
+     "rules_bytes": 0,
+     "persona_bytes": 5790,
+     "notes_bytes": 2065,
+     "stage_file": 13623,
+     "knowledge": 22124,
+     "protocols": 105331,
+     "new_file_bytes": 35747
+    },
+    "code-generation": {
+     "directives": 2,
+     "directive_bytes": 16668,
+     "rules_bytes": 8835,
+     "persona_bytes": 0,
+     "notes_bytes": 3892,
+     "stage_file": 41166,
+     "knowledge": 0,
+     "protocols": 158028,
+     "new_file_bytes": 78198
+    },
+    "build-and-test": {
+     "directives": 1,
+     "directive_bytes": 8778,
+     "rules_bytes": 0,
+     "persona_bytes": 4958,
+     "notes_bytes": 1201,
+     "stage_file": 20808,
+     "knowledge": 39353,
+     "protocols": 142363,
+     "new_file_bytes": 45859
+    },
+    "deployment-pipeline": {
+     "directives": 1,
+     "directive_bytes": 20109,
+     "rules_bytes": 8825,
+     "persona_bytes": 7628,
+     "notes_bytes": 1270,
+     "stage_file": 3697,
+     "knowledge": 62707,
+     "protocols": 105331,
+     "new_file_bytes": 48302
+    },
+    "deployment-execution": {
+     "directives": 1,
+     "directive_bytes": 11457,
+     "rules_bytes": 0,
+     "persona_bytes": 7628,
+     "notes_bytes": 1414,
+     "stage_file": 5839,
+     "knowledge": 62707,
+     "protocols": 105331,
+     "new_file_bytes": 5839
+    },
+    "observability-setup": {
+     "directives": 1,
+     "directive_bytes": 10982,
+     "rules_bytes": 0,
+     "persona_bytes": 6680,
+     "notes_bytes": 1390,
+     "stage_file": 3816,
+     "knowledge": 38699,
+     "protocols": 105331,
+     "new_file_bytes": 24413
+    }
+   },
+   "growth": [
+    {
+     "stage": "reverse-engineering",
+     "cumulative_bytes": 175676
+    },
+    {
+     "stage": "requirements-analysis",
+     "cumulative_bytes": 221146
+    },
+    {
+     "stage": "code-generation",
+     "cumulative_bytes": 316012
+    },
+    {
+     "stage": "build-and-test",
+     "cumulative_bytes": 370649
+    },
+    {
+     "stage": "deployment-pipeline",
+     "cumulative_bytes": 439060
+    },
+    {
+     "stage": "deployment-execution",
+     "cumulative_bytes": 456356
+    },
+    {
+     "stage": "observability-setup",
+     "cumulative_bytes": 491751
+    }
+   ]
+  }
+ ]
+}

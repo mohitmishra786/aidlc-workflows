@@ -1,0 +1,279 @@
+{
+ "host": "copilot",
+ "scope": "feature",
+ "platform": "linux",
+ "arch": "x64",
+ "bun": "1.4.5",
+ "instrumented": false,
+ "chat": "later chat",
+ "final": "done",
+ "error": null,
+ "person_turns": 111,
+ "wall_ms": 565947,
+ "engine_calls": 361,
+ "engine_ms": 252415,
+ "engine_stdout_bytes": 814888,
+ "hook_processes": 1384,
+ "hook_ms": 311612,
+ "hook_stdout_bytes": 518026,
+ "engine_by_verb": {
+  "orchestrate report": {
+   "calls": 66,
+   "ms": 84680,
+   "stdout": 42697
+  },
+  "orchestrate next": {
+   "calls": 39,
+   "ms": 57892,
+   "stdout": 449201
+  },
+  "log review": {
+   "calls": 39,
+   "ms": 29629,
+   "stdout": 39272
+  },
+  "log decision": {
+   "calls": 82,
+   "ms": 27129,
+   "stdout": 7205
+  },
+  "log answer": {
+   "calls": 83,
+   "ms": 18070,
+   "stdout": 9595
+  },
+  "orchestrate continue": {
+   "calls": 25,
+   "ms": 17708,
+   "stdout": 250046
+  },
+  "state unit start": {
+   "calls": 5,
+   "ms": 5859,
+   "stdout": 514
+  },
+  "bolt checkpoint": {
+   "calls": 3,
+   "ms": 3909,
+   "stdout": 6065
+  },
+  "state unit complete": {
+   "calls": 5,
+   "ms": 1950,
+   "stdout": 524
+  },
+  "intent create": {
+   "calls": 1,
+   "ms": 1661,
+   "stdout": 263
+  },
+  "workspace codekb-scope-diff": {
+   "calls": 3,
+   "ms": 1007,
+   "stdout": 271
+  },
+  "workspace codekb-publish": {
+   "calls": 1,
+   "ms": 539,
+   "stdout": 173
+  },
+  "workspace codekb-snapshot": {
+   "calls": 1,
+   "ms": 457,
+   "stdout": 293
+  },
+  "testing-posture brief": {
+   "calls": 1,
+   "ms": 330,
+   "stdout": 5122
+  },
+  "log link": {
+   "calls": 1,
+   "ms": 325,
+   "stdout": 99
+  },
+  "state practices-promote": {
+   "calls": 1,
+   "ms": 297,
+   "stdout": 398
+  },
+  "state set-construction-verification-command": {
+   "calls": 1,
+   "ms": 249,
+   "stdout": 134
+  },
+  "workspace codekb": {
+   "calls": 1,
+   "ms": 241,
+   "stdout": 34
+  },
+  "state practices-event": {
+   "calls": 1,
+   "ms": 225,
+   "stdout": 52
+  },
+  "testing-posture render": {
+   "calls": 1,
+   "ms": 134,
+   "stdout": 2862
+  },
+  "bolt set-autonomy": {
+   "calls": 1,
+   "ms": 124,
+   "stdout": 68
+  }
+ },
+ "hooks_by_name": {
+  "UserPromptSubmit -> record-human-turn": {
+   "calls": 111,
+   "ms": 73721,
+   "stdout": 0
+  },
+  "PostToolUse Bash -> post-tool": {
+   "calls": 361,
+   "ms": 66992,
+   "stdout": 0
+  },
+  "PreToolUse Bash -> guard-tool-call": {
+   "calls": 361,
+   "ms": 56243,
+   "stdout": 173228
+  },
+  "PostToolUse Write -> post-tool": {
+   "calls": 152,
+   "ms": 42256,
+   "stdout": 0
+  },
+  "PreToolUse Write -> guard-tool-call": {
+   "calls": 152,
+   "ms": 23381,
+   "stdout": 0
+  },
+  "PostToolUse Edit -> post-tool": {
+   "calls": 81,
+   "ms": 22403,
+   "stdout": 0
+  },
+  "PreToolUse Edit -> guard-tool-call": {
+   "calls": 81,
+   "ms": 11254,
+   "stdout": 0
+  },
+  "PreToolUse Agent -> guard-tool-call": {
+   "calls": 16,
+   "ms": 5083,
+   "stdout": 344578
+  },
+  "Stop -> continue-workflow": {
+   "calls": 20,
+   "ms": 4007,
+   "stdout": 0
+  },
+  "SubagentStop -> log-subagent": {
+   "calls": 16,
+   "ms": 3024,
+   "stdout": 0
+  },
+  "SubagentStart -> subagent-start": {
+   "calls": 16,
+   "ms": 1493,
+   "stdout": 0
+  },
+  "PostToolUse Agent -> post-tool": {
+   "calls": 16,
+   "ms": 1364,
+   "stdout": 0
+  },
+  "SessionStart -> session-start": {
+   "calls": 1,
+   "ms": 390,
+   "stdout": 220
+  }
+ },
+ "named_file_bytes": {
+  ".aidlc/aidlc-common/stages/ideation/intent-capture.md": 13431,
+  ".aidlc/knowledge/aidlc-shared/adding-a-repo.md": 3804,
+  ".aidlc/knowledge/aidlc-shared/ai-dlc-principles.md": 2833,
+  ".aidlc/knowledge/aidlc-shared/brownfield.md": 1558,
+  ".aidlc/knowledge/aidlc-shared/rules-reading.md": 6524,
+  ".aidlc/knowledge/aidlc-shared/verification.md": 3387,
+  ".aidlc/knowledge/aidlc-product-agent/corner-checklist.md": 12005,
+  ".aidlc/knowledge/aidlc-product-agent/functional-design-guide.md": 5765,
+  ".aidlc/knowledge/aidlc-product-agent/market-research-methods.md": 5063,
+  ".aidlc/knowledge/aidlc-product-agent/prioritization-frameworks.md": 4485,
+  ".aidlc/knowledge/aidlc-product-agent/product-guide.md": 3874,
+  ".aidlc/knowledge/aidlc-product-agent/requirements-elicitation.md": 4063,
+  ".aidlc/knowledge/aidlc-product-agent/requirements-guide.md": 3759,
+  ".aidlc/knowledge/aidlc-product-agent/user-story-patterns.md": 4979,
+  ".aidlc/aidlc-common/protocols/stage-protocol.md": 105487,
+  ".aidlc/aidlc-common/protocols/stage-protocol-reviewer.md": 43840,
+  ".aidlc/aidlc-common/protocols/stage-protocol-learnings.md": 18837,
+  ".aidlc/aidlc-common/protocols/stage-protocol-summary.md": 6199,
+  ".aidlc/aidlc-common/protocols/stage-protocol-sensors.md": 5972,
+  ".aidlc/aidlc-common/stages/ideation/market-research.md": 2978,
+  ".aidlc/aidlc-common/stages/ideation/feasibility.md": 3590,
+  ".aidlc/knowledge/aidlc-architect-agent/adr-template.md": 5312,
+  ".aidlc/knowledge/aidlc-architect-agent/architecture-guide.md": 3849,
+  ".aidlc/knowledge/aidlc-architect-agent/architecture-patterns.md": 7655,
+  ".aidlc/knowledge/aidlc-architect-agent/ddd-patterns.md": 6249,
+  ".aidlc/knowledge/aidlc-architect-agent/nfr-design-guide.md": 5081,
+  ".aidlc/knowledge/aidlc-architect-agent/nfr-design-patterns.md": 6650,
+  ".aidlc/aidlc-common/stages/ideation/scope-definition.md": 3024,
+  ".aidlc/aidlc-common/stages/ideation/team-formation.md": 3183,
+  ".aidlc/knowledge/aidlc-delivery-agent/mob-programming-guide.md": 5752,
+  ".aidlc/knowledge/aidlc-delivery-agent/team-topologies.md": 5521,
+  ".aidlc/knowledge/aidlc-delivery-agent/workflow-planning-guide.md": 6487,
+  ".aidlc/aidlc-common/stages/ideation/rough-mockups.md": 3605,
+  ".aidlc/knowledge/aidlc-design-agent/accessibility-wcag.md": 5714,
+  ".aidlc/knowledge/aidlc-design-agent/component-spec-template.md": 2881,
+  ".aidlc/knowledge/aidlc-design-agent/interaction-design-patterns.md": 6151,
+  ".aidlc/knowledge/aidlc-design-agent/ux-guide.md": 7003,
+  ".aidlc/knowledge/aidlc-design-agent/wireframing-guide.md": 4827,
+  ".aidlc/aidlc-common/stages/ideation/approval-handoff.md": 4295,
+  ".aidlc/aidlc-common/stages/inception/reverse-engineering.md": 30159,
+  ".aidlc/aidlc-common/protocols/stage-protocol-ensemble.md": 15416,
+  ".aidlc/aidlc-common/stages/inception/practices-discovery.md": 14561,
+  ".aidlc/aidlc-common/stages/inception/requirements-analysis.md": 13648,
+  ".aidlc/aidlc-common/stages/inception/user-stories.md": 10909,
+  ".aidlc/aidlc-common/stages/inception/refined-mockups.md": 8240,
+  ".aidlc/aidlc-common/stages/inception/domain-design.md": 12158,
+  ".aidlc/aidlc-common/stages/inception/units-generation.md": 16177,
+  ".aidlc/aidlc-common/stages/inception/contract-design.md": 6596,
+  ".aidlc/aidlc-common/stages/inception/delivery-planning.md": 18471,
+  ".aidlc/aidlc-common/stages/construction/functional-design.md": 13733,
+  ".aidlc/aidlc-common/protocols/stage-protocol-reviewer-repair.md": 2656,
+  ".aidlc/aidlc-common/protocols/stage-protocol-construction.md": 21375,
+  ".aidlc/aidlc-common/protocols/stage-protocol-units.md": 15560,
+  ".aidlc/aidlc-common/protocols/stage-protocol-reviewer-unit.md": 5931,
+  ".aidlc/aidlc-common/stages/construction/nfr-requirements.md": 8214,
+  ".aidlc/aidlc-common/stages/construction/nfr-design.md": 9484,
+  ".aidlc/aidlc-common/stages/construction/infrastructure-design.md": 10692,
+  ".aidlc/knowledge/aidlc-aws-platform-agent/cdk-best-practices.md": 6858,
+  ".aidlc/knowledge/aidlc-aws-platform-agent/cost-optimization-patterns.md": 6592,
+  ".aidlc/knowledge/aidlc-aws-platform-agent/infrastructure-guide.md": 5109,
+  ".aidlc/knowledge/aidlc-aws-platform-agent/well-architected-framework.md": 7013,
+  ".aidlc/aidlc-common/stages/construction/code-generation.md": 41230,
+  ".aidlc/aidlc-common/protocols/stage-protocol-loopback.md": 15719,
+  ".aidlc/aidlc-common/protocols/stage-protocol-checkpoint.md": 17993,
+  ".aidlc/aidlc-common/stages/construction/build-and-test.md": 20816,
+  ".aidlc/knowledge/aidlc-quality-agent/nfr-reliability-guide.md": 4196,
+  ".aidlc/knowledge/aidlc-quality-agent/nfr-validation-methods.md": 4730,
+  ".aidlc/knowledge/aidlc-quality-agent/test-strategy-patterns.md": 4633,
+  ".aidlc/knowledge/aidlc-quality-agent/testing-guide.md": 7692,
+  ".aidlc/aidlc-common/stages/construction/ci-pipeline.md": 4252,
+  ".aidlc/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md": 34099,
+  ".aidlc/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md": 4987,
+  ".aidlc/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md": 5567,
+  ".aidlc/aidlc-common/stages/operation/deployment-pipeline.md": 3701,
+  ".aidlc/aidlc-common/stages/operation/environment-provisioning.md": 3223,
+  ".aidlc/aidlc-common/stages/operation/deployment-execution.md": 5843,
+  ".aidlc/aidlc-common/stages/operation/observability-setup.md": 3820,
+  ".aidlc/knowledge/aidlc-operations-agent/incident-response-guide.md": 5952,
+  ".aidlc/knowledge/aidlc-operations-agent/nfr-performance-guide.md": 3419,
+  ".aidlc/knowledge/aidlc-operations-agent/observability-patterns.md": 5280,
+  ".aidlc/knowledge/aidlc-operations-agent/slo-sli-patterns.md": 5946,
+  ".aidlc/aidlc-common/stages/operation/incident-response.md": 3101,
+  ".aidlc/aidlc-common/stages/operation/performance-validation.md": 3366,
+  ".aidlc/aidlc-common/stages/operation/feedback-optimization.md": 3518
+ }
+}
