@@ -1,0 +1,4 @@
+usage trace claude: ledger=true steps=3
+usage trace kiro: ledger=false steps=12
+usage trace copilot: ledger=false steps=9
+plane2 report written

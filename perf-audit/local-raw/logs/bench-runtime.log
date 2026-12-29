@@ -1,0 +1,62 @@
+probe claude --status status=0 bytes=875
+probe claude now status=2 bytes=0
+claude hook fold-usage (active): p50=42.022ms max=42.516ms status={"0":10}
+claude hook fold-usage (idle): p50=40.712ms max=41.136ms status={"0":10}
+claude hook guard-tool-call (active): p50=38.95ms max=40.323ms status={"0":10}
+claude hook guard-tool-call (idle): p50=38.865ms max=39.716ms status={"0":10}
+claude hook deliver-stage-rules (active): p50=45.643ms max=50.556ms status={"0":10}
+claude hook record-human-turn (active): p50=564.263ms max=570.162ms status={"0":10}
+claude hook session-start (active): p50=90.051ms max=93.105ms status={"0":10}
+claude hook session-start (idle): p50=91.069ms max=97.811ms status={"0":10}
+claude hook session-end (active): p50=34.797ms max=35.823ms status={"0":10}
+claude hook write-audit-log (active): p50=35.778ms max=36.589ms status={"0":10}
+claude hook run-sensors (active): p50=39.499ms max=40.433ms status={"0":10}
+claude hook rebuild-stage-graph (active): p50=35.033ms max=36.011ms status={"0":10}
+claude hook sync-workflow-state (active): p50=63.134ms max=66.184ms status={"0":10}
+claude hook validate-state (active): p50=42.751ms max=43.289ms status={"0":10}
+claude hook log-subagent (active): p50=41.944ms max=43.785ms status={"0":10}
+claude hook continue-workflow (active): p50=168.388ms max=171.432ms status={"0":10}
+claude hook continue-workflow (idle): p50=43.276ms max=44.528ms status={"0":10}
+claude hook plan-approval-guard (active): p50=46.837ms max=48.755ms status={"0":10}
+claude hook review-freeze (active): p50=35.724ms max=42.594ms status={"0":10}
+claude hook reviewer-scope (active): p50=34.982ms max=35.927ms status={"0":10}
+claude hook state-transition-guard (active): p50=35.503ms max=36.073ms status={"0":10}
+claude hook statusline (active): p50=21.394ms max=21.738ms status={"0":10}
+kiro adapter session-start (active): p50=117.886ms max=125.328ms status={"0":10}
+kiro adapter session-start (idle): p50=123.889ms max=126.814ms status={"0":10}
+kiro adapter verb-intercept (active): p50=618.285ms max=643.226ms status={"0":10}
+kiro adapter verb-intercept (idle): p50=80.67ms max=88.552ms status={"0":10}
+kiro adapter guard-tool-call (active): p50=40.409ms max=40.948ms status={"0":10}
+kiro adapter state-transition-guard (active): p50=70.936ms max=75.504ms status={"0":10}
+kiro adapter review-freeze (active): p50=68.594ms max=70.416ms status={"0":10}
+kiro adapter deliver-stage-rules (active): p50=87.57ms max=92.417ms status={"0":10}
+kiro adapter plan-approval-guard (active): p50=94.777ms max=100.024ms status={"2":10}
+kiro adapter audit-and-sensors (active): p50=109.262ms max=110.622ms status={"0":10}
+kiro adapter rebuild-stage-graph (active): p50=68.915ms max=69.256ms status={"0":10}
+kiro adapter sync-workflow-state (active): p50=40.168ms max=41.072ms status={"0":10}
+kiro adapter log-subagent (active): p50=76.132ms max=78.586ms status={"0":10}
+kiro adapter continue-workflow (active): p50=196.633ms max=205.589ms status={"0":10}
+kiro adapter continue-workflow (idle): p50=77.061ms max=77.623ms status={"0":10}
+copilot adapter session-start (active): p50=125.555ms max=126.147ms status={"0":10}
+copilot adapter session-start (idle): p50=125.886ms max=132.094ms status={"0":10}
+copilot adapter record-human-turn (active): p50=623.105ms max=626.669ms status={"0":10}
+copilot adapter record-human-turn (idle): p50=71.959ms max=74.768ms status={"0":10}
+copilot adapter guard-tool-call (active): p50=60.694ms max=61.039ms status={"0":10}
+copilot adapter post-tool-write (active): p50=99.939ms max=100.584ms status={"0":10}
+copilot adapter post-tool-bash (active): p50=61.588ms max=68.649ms status={"0":10}
+copilot adapter validate-state (active): p50=67.634ms max=68.686ms status={"0":10}
+copilot adapter subagent-start (active): p50=31.434ms max=31.861ms status={"0":10}
+copilot adapter log-subagent (active): p50=67.296ms max=68.239ms status={"0":10}
+copilot adapter continue-workflow (active): p50=77.151ms max=78.444ms status={"0":10}
+copilot adapter continue-workflow (idle): p50=67.738ms max=68.279ms status={"0":10}
+next directive claude/express: p50=128.412ms stdout=18063B status={"0":8}
+next directive claude/feature: p50=130.431ms stdout=18565B status={"0":8}
+next directive claude/enterprise: p50=130.166ms stdout=18564B status={"0":8}
+next directive kiro/express: p50=130.706ms stdout=18506B status={"0":8}
+next directive kiro/feature: p50=134.969ms stdout=18998B status={"0":8}
+next directive kiro/enterprise: p50=131.147ms stdout=18997B status={"0":8}
+next directive copilot/express: p50=127.024ms stdout=8995B status={"0":8}
+next directive copilot/feature: p50=129.126ms stdout=8995B status={"0":8}
+next directive copilot/enterprise: p50=129.914ms stdout=8995B status={"0":8}
+runtime: 63 benchmarks written
+EXIT=0

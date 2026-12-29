@@ -1,0 +1,1456 @@
+{
+  "generatedAt": "2026-12-29T20:14:07.509Z",
+  "entries": [
+    {
+      "entry": "core/tools/aidlc.ts",
+      "entryBytes": 188312,
+      "staticModules": 6,
+      "staticBytes": 323630,
+      "allReachableModules": 141,
+      "directStatic": [
+        "core/tools/aidlc-claude-turn-pending.ts",
+        "core/tools/aidlc-color.ts",
+        "core/tools/aidlc-command.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-version.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-attest.ts",
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-bolt.ts",
+        "core/tools/aidlc-channel.ts",
+        "core/tools/aidlc-claude-own-command.ts",
+        "core/tools/aidlc-completions.ts",
+        "core/tools/aidlc-doctor.ts",
+        "core/tools/aidlc-graph.ts",
+        "core/tools/aidlc-hook-front-gate.ts",
+        "core/tools/aidlc-hook-trace.ts",
+        "core/tools/aidlc-init.ts",
+        "core/tools/aidlc-install-paths.ts",
+        "core/tools/aidlc-jump.ts",
+        "core/tools/aidlc-kiro-ide-terminal.ts",
+        "core/tools/aidlc-knowledge.ts",
+        "core/tools/aidlc-launcher-voucher.ts",
+        "core/tools/aidlc-learnings.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-lifecycle.ts",
+        "core/tools/aidlc-log.ts",
+        "core/tools/aidlc-machine-config.ts",
+        "core/tools/aidlc-metrics.ts",
+        "core/tools/aidlc-native-launcher.ts",
+        "core/tools/aidlc-orchestrate.ts",
+        "core/tools/aidlc-plan-approval-ask.ts",
+        "core/tools/aidlc-plugin-commands.ts",
+        "core/tools/aidlc-plugin-script.ts",
+        "core/tools/aidlc-plugin.ts",
+        "core/tools/aidlc-review-brief.ts",
+        "core/tools/aidlc-runner-gen.ts",
+        "core/tools/aidlc-runtime.ts",
+        "core/tools/aidlc-sensor-claim-sources.ts",
+        "core/tools/aidlc-sensor-linter.ts",
+        "core/tools/aidlc-sensor-required-sections.ts",
+        "core/tools/aidlc-sensor-traceability.ts",
+        "core/tools/aidlc-sensor-type-check.ts",
+        "core/tools/aidlc-sensor-upstream-coverage.ts",
+        "core/tools/aidlc-sensor.ts",
+        "core/tools/aidlc-settings.ts",
+        "core/tools/aidlc-state.ts",
+        "core/tools/aidlc-swarm.ts",
+        "core/tools/aidlc-testing-posture.ts",
+        "core/tools/aidlc-unit.ts",
+        "core/tools/aidlc-update.ts",
+        "core/tools/aidlc-utility.ts",
+        "core/tools/aidlc-validate.ts",
+        "core/tools/aidlc-windows-uninstall.ts",
+        "core/tools/aidlc-workspace-sync.ts",
+        "core/tools/aidlc-worktree.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "path": "core/tools/aidlc-command.ts",
+          "bytes": 35519
+        },
+        {
+          "path": "core/tools/aidlc-claude-turn-pending.ts",
+          "bytes": 2734
+        },
+        {
+          "path": "core/tools/aidlc-color.ts",
+          "bytes": 1986
+        },
+        {
+          "path": "core/tools/aidlc-version.ts",
+          "bytes": 258
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-continue-workflow.ts",
+      "entryBytes": 110700,
+      "staticModules": 79,
+      "staticBytes": 7155048,
+      "allReachableModules": 147,
+      "directStatic": [
+        "core/hooks/aidlc-plan-approval-guard.ts",
+        "core/tools/aidlc-channel.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-record-core.ts",
+        "core/tools/aidlc-runtime-budget.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-state-upgrade.ts",
+        "core/tools/aidlc-usage.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-plan-approval-ask.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/hooks/aidlc-plan-approval-guard.ts",
+          "bytes": 176451
+        },
+        {
+          "path": "core/tools/aidlc-plan-approval-ask.ts",
+          "bytes": 160765
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-deliver-stage-rules.ts",
+      "entryBytes": 26562,
+      "staticModules": 72,
+      "staticBytes": 6374562,
+      "allReachableModules": 143,
+      "directStatic": [
+        "core/hooks/aidlc-log-subagent.ts",
+        "core/tools/aidlc-graph.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-rules-held.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-steering.ts",
+        "core/tools/aidlc-testing-posture.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-fold-usage.ts",
+      "entryBytes": 7068,
+      "staticModules": 1,
+      "staticBytes": 7068,
+      "allReachableModules": 145,
+      "directStatic": [],
+      "dynamicImports": [
+        "core/hooks/aidlc-state-transition-guard.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-usage.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/hooks/aidlc-fold-usage.ts",
+          "bytes": 7068
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-log-subagent.ts",
+      "entryBytes": 10238,
+      "staticModules": 70,
+      "staticBytes": 6313891,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-lib.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-plan-approval-guard.ts",
+      "entryBytes": 176451,
+      "staticModules": 77,
+      "staticBytes": 6968439,
+      "allReachableModules": 146,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/hooks/runtime-integrity.ts",
+        "core/hooks/system-install.ts",
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-before-pick.ts",
+        "core/tools/aidlc-command.ts",
+        "core/tools/aidlc-guard-operation.ts",
+        "core/tools/aidlc-install-paths.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-lock-line.ts",
+        "core/tools/aidlc-message-store.ts",
+        "core/tools/aidlc-plan-approval-ask.ts",
+        "core/tools/aidlc-question-store.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-settings.ts",
+        "core/tools/aidlc-testing-posture.ts",
+        "core/tools/aidlc-unit-landing.ts",
+        "core/tools/aidlc-workspace-repos.ts"
+      ],
+      "dynamicImports": [
+        "core/hooks/aidlc-review-freeze.ts",
+        "core/tools/aidlc-guard-switch.ts",
+        "core/tools/aidlc-unit-teams.ts",
+        "core/tools/aidlc-unit.ts",
+        "core/tools/aidlc-worktree.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/hooks/aidlc-plan-approval-guard.ts",
+          "bytes": 176451
+        },
+        {
+          "path": "core/tools/aidlc-plan-approval-ask.ts",
+          "bytes": 160765
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-rebuild-stage-graph.ts",
+      "entryBytes": 20662,
+      "staticModules": 70,
+      "staticBytes": 6324315,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-record-core.ts",
+        "core/tools/aidlc-runtime-budget.ts",
+        "core/tools/aidlc-runtime-paths.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-plan-approval-ask.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-record-human-turn.ts",
+      "entryBytes": 61497,
+      "staticModules": 74,
+      "staticBytes": 6664081,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-claude-turn-origin.ts",
+        "core/tools/aidlc-claude-turn-pending.ts",
+        "core/tools/aidlc-guard-switch.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-message-store.ts",
+        "core/tools/aidlc-plan-approval-ask.ts",
+        "core/tools/aidlc-question-store.ts",
+        "core/tools/aidlc-questions.ts",
+        "core/tools/aidlc-reply-reader.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-testing-posture.ts",
+        "core/tools/aidlc-unit-teams.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-orchestrate.ts",
+        "core/tools/aidlc-utility.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-plan-approval-ask.ts",
+          "bytes": 160765
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-review-freeze.ts",
+      "entryBytes": 18197,
+      "staticModules": 71,
+      "staticBytes": 6415251,
+      "allReachableModules": 143,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/tools/aidlc-lib.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-reviewer-scope.ts",
+      "entryBytes": 54290,
+      "staticModules": 71,
+      "staticBytes": 6451344,
+      "allReachableModules": 143,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-unit-landing.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-run-sensors.ts",
+      "entryBytes": 13466,
+      "staticModules": 71,
+      "staticBytes": 6323238,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-graph.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-runtime-budget.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-sensor-record.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-session-end.ts",
+      "entryBytes": 4959,
+      "staticModules": 70,
+      "staticBytes": 6308612,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-lib.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-session-start.ts",
+      "entryBytes": 53639,
+      "staticModules": 87,
+      "staticBytes": 7215751,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-attest.ts",
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-brought-files.ts",
+        "core/tools/aidlc-channel.ts",
+        "core/tools/aidlc-git.ts",
+        "core/tools/aidlc-graph.ts",
+        "core/tools/aidlc-includes.ts",
+        "core/tools/aidlc-kiro-ide-terminal.ts",
+        "core/tools/aidlc-kiro-ide-workflows.ts",
+        "core/tools/aidlc-kiro-review-copy.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-locks.ts",
+        "core/tools/aidlc-recorded-switches.ts",
+        "core/tools/aidlc-rules-held.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-statusline-choice.ts",
+        "core/tools/aidlc-unit-holders.ts",
+        "core/tools/aidlc-unit-teams.ts",
+        "core/tools/aidlc-usage.ts",
+        "core/tools/aidlc-version.ts",
+        "core/tools/aidlc-workspace-manifest.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        },
+        {
+          "path": "core/tools/aidlc-plugin.ts",
+          "bytes": 169839
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-state-transition-guard.ts",
+      "entryBytes": 48206,
+      "staticModules": 72,
+      "staticBytes": 6523258,
+      "allReachableModules": 144,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/hooks/runtime-integrity.ts",
+        "core/tools/aidlc-command.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-runtime-paths.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-statusline.ts",
+      "entryBytes": 28615,
+      "staticModules": 5,
+      "staticBytes": 141124,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-unit-dag.ts",
+        "core/tools/aidlc-unit-walk-view.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-usage.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-runtime-paths.ts",
+          "bytes": 94821
+        },
+        {
+          "path": "core/hooks/aidlc-statusline.ts",
+          "bytes": 28615
+        },
+        {
+          "path": "core/tools/aidlc-unit-dag.ts",
+          "bytes": 13098
+        },
+        {
+          "path": "core/tools/aidlc-unit-walk-view.ts",
+          "bytes": 4332
+        },
+        {
+          "path": "core/tools/aidlc-version.ts",
+          "bytes": 258
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-sync-workflow-state.ts",
+      "entryBytes": 8769,
+      "staticModules": 97,
+      "staticBytes": 8189251,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-utility.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-config-diagnostics.ts",
+          "bytes": 170787
+        },
+        {
+          "path": "core/tools/aidlc-plugin.ts",
+          "bytes": 169839
+        },
+        {
+          "path": "core/tools/aidlc-plan-approval-ask.ts",
+          "bytes": 160765
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-validate-state.ts",
+      "entryBytes": 3450,
+      "staticModules": 71,
+      "staticBytes": 6341212,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-rules-held.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/aidlc-write-audit-log.ts",
+      "entryBytes": 9778,
+      "staticModules": 70,
+      "staticBytes": 6313431,
+      "allReachableModules": 142,
+      "directStatic": [
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-lib.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/review-freeze-command.ts",
+      "entryBytes": 93401,
+      "staticModules": 1,
+      "staticBytes": 93401,
+      "allReachableModules": 1,
+      "directStatic": [],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/hooks/review-freeze-command.ts",
+          "bytes": 93401
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/runtime-integrity.ts",
+      "entryBytes": 77998,
+      "staticModules": 71,
+      "staticBytes": 6475052,
+      "allReachableModules": 143,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-settings.ts"
+      ],
+      "dynamicImports": [],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    },
+    {
+      "entry": "core/hooks/system-install.ts",
+      "entryBytes": 12563,
+      "staticModules": 71,
+      "staticBytes": 6409617,
+      "allReachableModules": 143,
+      "directStatic": [
+        "core/hooks/review-freeze-command.ts",
+        "core/tools/aidlc-audit.ts",
+        "core/tools/aidlc-lib.ts",
+        "core/tools/aidlc-message-store.ts",
+        "core/tools/aidlc-questions.ts",
+        "core/tools/aidlc-runtime-paths.ts",
+        "core/tools/aidlc-testing-posture.ts"
+      ],
+      "dynamicImports": [
+        "core/tools/aidlc-plan-approval-ask.ts"
+      ],
+      "parseErrors": [],
+      "topModules": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        },
+        {
+          "path": "core/tools/aidlc-graph.ts",
+          "bytes": 216756
+        },
+        {
+          "path": "core/tools/aidlc-directive.ts",
+          "bytes": 189987
+        },
+        {
+          "path": "core/tools/aidlc.ts",
+          "bytes": 188312
+        },
+        {
+          "path": "core/tools/aidlc-record-core.ts",
+          "bytes": 184816
+        },
+        {
+          "path": "core/tools/aidlc-unit-teams.ts",
+          "bytes": 136474
+        },
+        {
+          "path": "core/tools/aidlc-review-brief.ts",
+          "bytes": 123947
+        },
+        {
+          "path": "core/tools/aidlc-audit.ts",
+          "bytes": 123827
+        },
+        {
+          "path": "core/tools/aidlc-construction-checkpoints.ts",
+          "bytes": 116636
+        }
+      ]
+    }
+  ],
+  "largestReachableModules": [
+    {
+      "path": "core/tools/aidlc-lib.ts",
+      "bytes": 1709825
+    },
+    {
+      "path": "core/tools/aidlc-orchestrate.ts",
+      "bytes": 1552399
+    },
+    {
+      "path": "core/tools/aidlc-unit.ts",
+      "bytes": 1137573
+    },
+    {
+      "path": "core/tools/aidlc-utility.ts",
+      "bytes": 788118
+    },
+    {
+      "path": "core/tools/aidlc-init.ts",
+      "bytes": 659956
+    },
+    {
+      "path": "core/tools/aidlc-state.ts",
+      "bytes": 482380
+    },
+    {
+      "path": "core/tools/aidlc-testing-posture.ts",
+      "bytes": 331025
+    },
+    {
+      "path": "core/tools/aidlc-log.ts",
+      "bytes": 311791
+    },
+    {
+      "path": "core/tools/aidlc-knowledge.ts",
+      "bytes": 258111
+    },
+    {
+      "path": "core/tools/aidlc-graph.ts",
+      "bytes": 216756
+    },
+    {
+      "path": "core/tools/aidlc-worktree.ts",
+      "bytes": 216313
+    },
+    {
+      "path": "core/tools/aidlc-directive.ts",
+      "bytes": 189987
+    },
+    {
+      "path": "core/tools/aidlc.ts",
+      "bytes": 188312
+    },
+    {
+      "path": "core/tools/aidlc-record-core.ts",
+      "bytes": 184816
+    },
+    {
+      "path": "core/tools/aidlc-swarm.ts",
+      "bytes": 176682
+    },
+    {
+      "path": "core/hooks/aidlc-plan-approval-guard.ts",
+      "bytes": 176451
+    },
+    {
+      "path": "core/tools/aidlc-config-diagnostics.ts",
+      "bytes": 170787
+    },
+    {
+      "path": "core/tools/aidlc-plugin.ts",
+      "bytes": 169839
+    },
+    {
+      "path": "core/tools/aidlc-plan-approval-ask.ts",
+      "bytes": 160765
+    },
+    {
+      "path": "core/tools/aidlc-lifecycle.ts",
+      "bytes": 141250
+    },
+    {
+      "path": "core/tools/aidlc-unit-teams.ts",
+      "bytes": 136474
+    },
+    {
+      "path": "core/tools/aidlc-review-brief.ts",
+      "bytes": 123947
+    },
+    {
+      "path": "core/tools/aidlc-audit.ts",
+      "bytes": 123827
+    },
+    {
+      "path": "core/tools/aidlc-construction-checkpoints.ts",
+      "bytes": 116636
+    },
+    {
+      "path": "core/hooks/aidlc-continue-workflow.ts",
+      "bytes": 110700
+    },
+    {
+      "path": "core/tools/aidlc-locks.ts",
+      "bytes": 106789
+    },
+    {
+      "path": "core/tools/aidlc-runtime-paths.ts",
+      "bytes": 94821
+    },
+    {
+      "path": "core/hooks/review-freeze-command.ts",
+      "bytes": 93401
+    },
+    {
+      "path": "core/tools/aidlc-distribution.ts",
+      "bytes": 90815
+    },
+    {
+      "path": "core/tools/aidlc-guard-switch.ts",
+      "bytes": 86264
+    }
+  ],
+  "totalUniqueReachableModules": 161,
+  "totalReachableBytes": 13449487
+}

@@ -1,0 +1,11 @@
+payload sweep: claude/express done (10 stage-runs)
+payload sweep: claude/feature done (43 stage-runs)
+payload sweep: claude/enterprise done (76 stage-runs)
+payload sweep: kiro/express done (86 stage-runs)
+payload sweep: kiro/feature done (119 stage-runs)
+payload sweep: kiro/enterprise done (152 stage-runs)
+payload sweep: copilot/express done (162 stage-runs)
+payload sweep: copilot/feature done (195 stage-runs)
+payload sweep: copilot/enterprise done (228 stage-runs)
+payloads: 228 stage-runs, 294 directives, failures=0
+EXIT=0

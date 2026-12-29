@@ -1,0 +1,2890 @@
+{
+  "generatedAt": "2026-12-29T20:25:54.803Z",
+  "bun": "1.5.0",
+  "platform": "darwin/arm64",
+  "cache": {
+    "startupPayload": {
+      "claude": {
+        "harnessDir": ".claude",
+        "rootInstruction": {
+          "path": "dist/claude/.claude/CLAUDE.md",
+          "bytes": 24617
+        },
+        "skillFiles": [
+          {
+            "file": ".claude/skills/aidlc/SKILL.md",
+            "bytes": 53432
+          },
+          {
+            "file": ".claude/skills/aidlc/composer.md",
+            "bytes": 13119
+          },
+          {
+            "file": ".claude/skills/aidlc/question-rendering.md",
+            "bytes": 8679
+          },
+          {
+            "file": ".claude/skills/aidlc/tables.md",
+            "bytes": 7519
+          }
+        ],
+        "skillBytes": 82749,
+        "rules": [
+          {
+            "file": ".claude/rules/aidlc.md",
+            "bytes": 1749
+          }
+        ],
+        "rulesBytes": 1749,
+        "extra": []
+      },
+      "kiro": {
+        "harnessDir": ".kiro",
+        "rootInstruction": {
+          "path": "dist/kiro/AGENTS.md",
+          "bytes": 8173
+        },
+        "skillFiles": [
+          {
+            "file": ".kiro/skills/aidlc/SKILL.md",
+            "bytes": 58444
+          },
+          {
+            "file": ".kiro/skills/aidlc/composer.md",
+            "bytes": 13182
+          },
+          {
+            "file": ".kiro/skills/aidlc/question-rendering.md",
+            "bytes": 12038
+          },
+          {
+            "file": ".kiro/skills/aidlc/tables.md",
+            "bytes": 7142
+          }
+        ],
+        "skillBytes": 90806,
+        "rules": [],
+        "rulesBytes": 0,
+        "extra": [
+          {
+            "path": ".kiro/agents/aidlc.json#prompt",
+            "bytes": 2122
+          }
+        ]
+      },
+      "copilot": {
+        "harnessDir": ".aidlc",
+        "rootInstruction": {
+          "path": "dist/copilot/AGENTS.md",
+          "bytes": 26356
+        },
+        "skillFiles": [
+          {
+            "file": ".github/skills/aidlc/SKILL.md",
+            "bytes": 56051
+          },
+          {
+            "file": ".github/skills/aidlc/composer.md",
+            "bytes": 13125
+          },
+          {
+            "file": ".github/skills/aidlc/question-rendering.md",
+            "bytes": 9303
+          },
+          {
+            "file": ".github/skills/aidlc/tables.md",
+            "bytes": 7156
+          }
+        ],
+        "skillBytes": 85635,
+        "rules": [],
+        "rulesBytes": 0,
+        "extra": []
+      }
+    },
+    "ruleBundles": {
+      "claude/express": {
+        "count": 10,
+        "hashes": {
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+        }
+      },
+      "claude/feature": {
+        "count": 33,
+        "hashes": {
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      },
+      "claude/enterprise": {
+        "count": 33,
+        "hashes": {
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      },
+      "kiro/express": {
+        "count": 10,
+        "hashes": {
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+        }
+      },
+      "kiro/feature": {
+        "count": 33,
+        "hashes": {
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      },
+      "kiro/enterprise": {
+        "count": 33,
+        "hashes": {
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      },
+      "copilot/express": {
+        "count": 10,
+        "hashes": {
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+        }
+      },
+      "copilot/feature": {
+        "count": 32,
+        "hashes": {
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      },
+      "copilot/enterprise": {
+        "count": 32,
+        "hashes": {
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+          ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+        }
+      }
+    },
+    "prefixes": [
+      {
+        "harness": "claude",
+        "scope": "express",
+        "firstHops": 10,
+        "uniqueFirstHops": 10,
+        "firstKeys": {
+          "narration": 10
+        },
+        "globalLongestCommonPrefixChars": 14,
+        "globalLongestCommonPrefixBytes": 14,
+        "globalLongestCommonPrefixPreview": "{\"narration\":\"",
+        "adjacentPairs": 9,
+        "medianCommonPrefixChars": 23,
+        "maxCommonPrefixChars": 40,
+        "maxPairExample": {
+          "from": "deployment-pipeline",
+          "to": "deployment-execution",
+          "commonPrefixChars": 40,
+          "commonPrefixBytes": 40,
+          "shorterBytes": 20903,
+          "pct": 0.19
+        },
+        "minPairExample": {
+          "from": "code-generation",
+          "to": "build-and-test",
+          "commonPrefixChars": 14,
+          "commonPrefixBytes": 14,
+          "shorterBytes": 18631,
+          "pct": 0.11
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10142,
+            "pct": 0.33
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10097,
+            "pct": 0.23
+          },
+          {
+            "from": "state-init",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 24599,
+            "pct": 0.14
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18063,
+            "pct": 0.08
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13127,
+            "pct": 0.11
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18631,
+            "pct": 0.11
+          },
+          {
+            "from": "build-and-test",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20762,
+            "pct": 0.16
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "deployment-execution",
+            "commonPrefixChars": 40,
+            "commonPrefixBytes": 40,
+            "shorterBytes": 20903,
+            "pct": 0.19
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20277,
+            "pct": 0.14
+          }
+        ]
+      },
+      {
+        "harness": "claude",
+        "scope": "feature",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 32,
+          "kind": 1
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 29,
+        "maxCommonPrefixChars": 33,
+        "maxPairExample": {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "commonPrefixBytes": 33,
+          "shorterBytes": 10300,
+          "pct": 0.32
+        },
+        "minPairExample": {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 18756,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10300,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10260,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8986,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 18756,
+            "pct": 0.02
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19474,
+            "pct": 0.15
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18653,
+            "pct": 0.16
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18649,
+            "pct": 0.16
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18441,
+            "pct": 0.16
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19027,
+            "pct": 0.16
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13252,
+            "pct": 0.11
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12417,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18565,
+            "pct": 0.11
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19332,
+            "pct": 0.16
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18778,
+            "pct": 0.15
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19678,
+            "pct": 0.15
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20044,
+            "pct": 0.15
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19734,
+            "pct": 0.15
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19282,
+            "pct": 0.15
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 21617,
+            "pct": 0.07
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 20872,
+            "pct": 0.07
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 20980,
+            "pct": 0.16
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20256,
+            "pct": 0.14
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 14652,
+            "pct": 0.1
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18344,
+            "pct": 0.1
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20888,
+            "pct": 0.16
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20996,
+            "pct": 0.14
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18987,
+            "pct": 0.15
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21245,
+            "pct": 0.15
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20456,
+            "pct": 0.14
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20181,
+            "pct": 0.14
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18405,
+            "pct": 0.16
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20386,
+            "pct": 0.16
+          }
+        ]
+      },
+      {
+        "harness": "claude",
+        "scope": "enterprise",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 32,
+          "kind": 1
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 29,
+        "maxCommonPrefixChars": 33,
+        "maxPairExample": {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "commonPrefixBytes": 33,
+          "shorterBytes": 10299,
+          "pct": 0.32
+        },
+        "minPairExample": {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 18755,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10299,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10259,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8986,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 18755,
+            "pct": 0.02
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20098,
+            "pct": 0.15
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19011,
+            "pct": 0.15
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18648,
+            "pct": 0.16
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19118,
+            "pct": 0.16
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19704,
+            "pct": 0.15
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13612,
+            "pct": 0.1
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12579,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18564,
+            "pct": 0.11
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19550,
+            "pct": 0.16
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19455,
+            "pct": 0.15
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20521,
+            "pct": 0.15
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20402,
+            "pct": 0.14
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20196,
+            "pct": 0.14
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19818,
+            "pct": 0.15
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 22142,
+            "pct": 0.07
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 21808,
+            "pct": 0.06
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 21442,
+            "pct": 0.15
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20858,
+            "pct": 0.14
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 14651,
+            "pct": 0.1
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18784,
+            "pct": 0.1
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20887,
+            "pct": 0.15
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20995,
+            "pct": 0.14
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19589,
+            "pct": 0.15
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21798,
+            "pct": 0.15
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20455,
+            "pct": 0.14
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20180,
+            "pct": 0.14
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18404,
+            "pct": 0.16
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20848,
+            "pct": 0.16
+          }
+        ]
+      },
+      {
+        "harness": "kiro",
+        "scope": "express",
+        "firstHops": 10,
+        "uniqueFirstHops": 10,
+        "firstKeys": {
+          "narration": 10
+        },
+        "globalLongestCommonPrefixChars": 14,
+        "globalLongestCommonPrefixBytes": 14,
+        "globalLongestCommonPrefixPreview": "{\"narration\":\"",
+        "adjacentPairs": 9,
+        "medianCommonPrefixChars": 23,
+        "maxCommonPrefixChars": 40,
+        "maxPairExample": {
+          "from": "deployment-pipeline",
+          "to": "deployment-execution",
+          "commonPrefixChars": 40,
+          "commonPrefixBytes": 40,
+          "shorterBytes": 21350,
+          "pct": 0.19
+        },
+        "minPairExample": {
+          "from": "code-generation",
+          "to": "build-and-test",
+          "commonPrefixChars": 14,
+          "commonPrefixBytes": 14,
+          "shorterBytes": 19080,
+          "pct": 0.11
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10126,
+            "pct": 0.33
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10081,
+            "pct": 0.23
+          },
+          {
+            "from": "state-init",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 24560,
+            "pct": 0.14
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18506,
+            "pct": 0.08
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13101,
+            "pct": 0.11
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 19080,
+            "pct": 0.11
+          },
+          {
+            "from": "build-and-test",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21209,
+            "pct": 0.15
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "deployment-execution",
+            "commonPrefixChars": 40,
+            "commonPrefixBytes": 40,
+            "shorterBytes": 21350,
+            "pct": 0.19
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20730,
+            "pct": 0.14
+          }
+        ]
+      },
+      {
+        "harness": "kiro",
+        "scope": "feature",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 32,
+          "kind": 1
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 29,
+        "maxCommonPrefixChars": 33,
+        "maxPairExample": {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "commonPrefixBytes": 33,
+          "shorterBytes": 10280,
+          "pct": 0.32
+        },
+        "minPairExample": {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 19193,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10280,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10240,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8980,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 19193,
+            "pct": 0.02
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19915,
+            "pct": 0.15
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19090,
+            "pct": 0.15
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19098,
+            "pct": 0.15
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18882,
+            "pct": 0.15
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19476,
+            "pct": 0.15
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13208,
+            "pct": 0.11
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12393,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18998,
+            "pct": 0.11
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19763,
+            "pct": 0.15
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19219,
+            "pct": 0.15
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20115,
+            "pct": 0.15
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20481,
+            "pct": 0.14
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20171,
+            "pct": 0.14
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19731,
+            "pct": 0.15
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 22042,
+            "pct": 0.07
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 21305,
+            "pct": 0.07
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 21413,
+            "pct": 0.16
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20695,
+            "pct": 0.14
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 14616,
+            "pct": 0.1
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18787,
+            "pct": 0.1
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21325,
+            "pct": 0.15
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21437,
+            "pct": 0.14
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19434,
+            "pct": 0.15
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21686,
+            "pct": 0.15
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20903,
+            "pct": 0.14
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20628,
+            "pct": 0.14
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18852,
+            "pct": 0.15
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20833,
+            "pct": 0.15
+          }
+        ]
+      },
+      {
+        "harness": "kiro",
+        "scope": "enterprise",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 32,
+          "kind": 1
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 29,
+        "maxCommonPrefixChars": 33,
+        "maxPairExample": {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "commonPrefixBytes": 33,
+          "shorterBytes": 10279,
+          "pct": 0.32
+        },
+        "minPairExample": {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 19192,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10279,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10239,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8980,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 19192,
+            "pct": 0.02
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20523,
+            "pct": 0.15
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19438,
+            "pct": 0.15
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19097,
+            "pct": 0.15
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19539,
+            "pct": 0.15
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20133,
+            "pct": 0.15
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 13571,
+            "pct": 0.1
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12553,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 18997,
+            "pct": 0.11
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19979,
+            "pct": 0.15
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 19876,
+            "pct": 0.15
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20934,
+            "pct": 0.15
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20829,
+            "pct": 0.14
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20621,
+            "pct": 0.14
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20251,
+            "pct": 0.14
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 22551,
+            "pct": 0.07
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 22215,
+            "pct": 0.06
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 21863,
+            "pct": 0.15
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21281,
+            "pct": 0.14
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 14615,
+            "pct": 0.1
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 14,
+            "commonPrefixBytes": 14,
+            "shorterBytes": 19215,
+            "pct": 0.1
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21324,
+            "pct": 0.15
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21436,
+            "pct": 0.14
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20020,
+            "pct": 0.14
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 22223,
+            "pct": 0.14
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20902,
+            "pct": 0.14
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 20627,
+            "pct": 0.14
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 18851,
+            "pct": 0.15
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 29,
+            "commonPrefixBytes": 29,
+            "shorterBytes": 21283,
+            "pct": 0.15
+          }
+        ]
+      },
+      {
+        "harness": "copilot",
+        "scope": "express",
+        "firstHops": 10,
+        "uniqueFirstHops": 10,
+        "firstKeys": {
+          "narration": 4,
+          "kind": 6
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 9,
+        "medianCommonPrefixChars": 33,
+        "maxCommonPrefixChars": 44,
+        "maxPairExample": {
+          "from": "deployment-pipeline",
+          "to": "deployment-execution",
+          "commonPrefixChars": 44,
+          "commonPrefixBytes": 44,
+          "shorterBytes": 9145,
+          "pct": 0.48
+        },
+        "minPairExample": {
+          "from": "code-generation",
+          "to": "build-and-test",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 9149,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10142,
+            "pct": 0.33
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10097,
+            "pct": 0.23
+          },
+          {
+            "from": "state-init",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8993,
+            "pct": 0.02
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 35,
+            "commonPrefixBytes": 35,
+            "shorterBytes": 8995,
+            "pct": 0.39
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "code-generation",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 13126,
+            "pct": 0.02
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 9149,
+            "pct": 0.02
+          },
+          {
+            "from": "build-and-test",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "deployment-execution",
+            "commonPrefixChars": 44,
+            "commonPrefixBytes": 44,
+            "shorterBytes": 9145,
+            "pct": 0.48
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          }
+        ]
+      },
+      {
+        "harness": "copilot",
+        "scope": "feature",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 6,
+          "kind": 27
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 33,
+        "maxCommonPrefixChars": 37,
+        "maxPairExample": {
+          "from": "nfr-requirements",
+          "to": "nfr-design",
+          "commonPrefixChars": 37,
+          "commonPrefixBytes": 37,
+          "shorterBytes": 9145,
+          "pct": 0.4
+        },
+        "minPairExample": {
+          "from": "code-generation",
+          "to": "build-and-test",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 9149,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10298,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10258,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 11863,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8988,
+            "pct": 0.37
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8984,
+            "pct": 0.37
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8987,
+            "pct": 0.37
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8986,
+            "pct": 0.37
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 13269,
+            "pct": 0.02
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12413,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8995,
+            "pct": 0.02
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8986,
+            "pct": 0.37
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8987,
+            "pct": 0.37
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8990,
+            "pct": 0.37
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8991,
+            "pct": 0.37
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9152,
+            "pct": 0.37
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9151,
+            "pct": 0.36
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 37,
+            "commonPrefixBytes": 37,
+            "shorterBytes": 9145,
+            "pct": 0.4
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9156,
+            "pct": 0.36
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 14646,
+            "pct": 0.02
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 9149,
+            "pct": 0.02
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9146,
+            "pct": 0.36
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9149,
+            "pct": 0.36
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9145,
+            "pct": 0.36
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9142,
+            "pct": 0.36
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9147,
+            "pct": 0.36
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9146,
+            "pct": 0.36
+          }
+        ]
+      },
+      {
+        "harness": "copilot",
+        "scope": "enterprise",
+        "firstHops": 33,
+        "uniqueFirstHops": 33,
+        "firstKeys": {
+          "narration": 6,
+          "kind": 27
+        },
+        "globalLongestCommonPrefixChars": 2,
+        "globalLongestCommonPrefixBytes": 2,
+        "globalLongestCommonPrefixPreview": "{\"",
+        "adjacentPairs": 32,
+        "medianCommonPrefixChars": 33,
+        "maxCommonPrefixChars": 37,
+        "maxPairExample": {
+          "from": "nfr-requirements",
+          "to": "nfr-design",
+          "commonPrefixChars": 37,
+          "commonPrefixBytes": 37,
+          "shorterBytes": 9145,
+          "pct": 0.4
+        },
+        "minPairExample": {
+          "from": "code-generation",
+          "to": "build-and-test",
+          "commonPrefixChars": 2,
+          "commonPrefixBytes": 2,
+          "shorterBytes": 9149,
+          "pct": 0.02
+        },
+        "pairs": [
+          {
+            "from": "workspace-scaffold",
+            "to": "workspace-detection",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 10297,
+            "pct": 0.32
+          },
+          {
+            "from": "workspace-detection",
+            "to": "state-init",
+            "commonPrefixChars": 23,
+            "commonPrefixBytes": 23,
+            "shorterBytes": 10257,
+            "pct": 0.22
+          },
+          {
+            "from": "state-init",
+            "to": "intent-capture",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 11863,
+            "pct": 0.02
+          },
+          {
+            "from": "intent-capture",
+            "to": "market-research",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8988,
+            "pct": 0.37
+          },
+          {
+            "from": "market-research",
+            "to": "feasibility",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8984,
+            "pct": 0.37
+          },
+          {
+            "from": "feasibility",
+            "to": "scope-definition",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "scope-definition",
+            "to": "team-formation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8987,
+            "pct": 0.37
+          },
+          {
+            "from": "team-formation",
+            "to": "rough-mockups",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8986,
+            "pct": 0.37
+          },
+          {
+            "from": "rough-mockups",
+            "to": "approval-handoff",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "approval-handoff",
+            "to": "reverse-engineering",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 13630,
+            "pct": 0.02
+          },
+          {
+            "from": "reverse-engineering",
+            "to": "practices-discovery",
+            "commonPrefixChars": 30,
+            "commonPrefixBytes": 30,
+            "shorterBytes": 12574,
+            "pct": 0.24
+          },
+          {
+            "from": "practices-discovery",
+            "to": "requirements-analysis",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 8995,
+            "pct": 0.02
+          },
+          {
+            "from": "requirements-analysis",
+            "to": "user-stories",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8986,
+            "pct": 0.37
+          },
+          {
+            "from": "user-stories",
+            "to": "refined-mockups",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "refined-mockups",
+            "to": "domain-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8987,
+            "pct": 0.37
+          },
+          {
+            "from": "domain-design",
+            "to": "units-generation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8990,
+            "pct": 0.37
+          },
+          {
+            "from": "units-generation",
+            "to": "contract-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8989,
+            "pct": 0.37
+          },
+          {
+            "from": "contract-design",
+            "to": "delivery-planning",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 8991,
+            "pct": 0.37
+          },
+          {
+            "from": "delivery-planning",
+            "to": "functional-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9152,
+            "pct": 0.37
+          },
+          {
+            "from": "functional-design",
+            "to": "nfr-requirements",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9151,
+            "pct": 0.36
+          },
+          {
+            "from": "nfr-requirements",
+            "to": "nfr-design",
+            "commonPrefixChars": 37,
+            "commonPrefixBytes": 37,
+            "shorterBytes": 9145,
+            "pct": 0.4
+          },
+          {
+            "from": "nfr-design",
+            "to": "infrastructure-design",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9156,
+            "pct": 0.36
+          },
+          {
+            "from": "infrastructure-design",
+            "to": "code-generation",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 14645,
+            "pct": 0.02
+          },
+          {
+            "from": "code-generation",
+            "to": "build-and-test",
+            "commonPrefixChars": 2,
+            "commonPrefixBytes": 2,
+            "shorterBytes": 9149,
+            "pct": 0.02
+          },
+          {
+            "from": "build-and-test",
+            "to": "ci-pipeline",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9146,
+            "pct": 0.36
+          },
+          {
+            "from": "ci-pipeline",
+            "to": "deployment-pipeline",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          },
+          {
+            "from": "deployment-pipeline",
+            "to": "environment-provisioning",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9149,
+            "pct": 0.36
+          },
+          {
+            "from": "environment-provisioning",
+            "to": "deployment-execution",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9145,
+            "pct": 0.36
+          },
+          {
+            "from": "deployment-execution",
+            "to": "observability-setup",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9144,
+            "pct": 0.36
+          },
+          {
+            "from": "observability-setup",
+            "to": "incident-response",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9142,
+            "pct": 0.36
+          },
+          {
+            "from": "incident-response",
+            "to": "performance-validation",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9147,
+            "pct": 0.36
+          },
+          {
+            "from": "performance-validation",
+            "to": "feedback-optimization",
+            "commonPrefixChars": 33,
+            "commonPrefixBytes": 33,
+            "shorterBytes": 9146,
+            "pct": 0.36
+          }
+        ]
+      }
+    ]
+  },
+  "usageWiring": {
+    "claude": {
+      "wiringFile": "dist/claude/.claude/settings.json",
+      "foldUsageOccurrences": 2,
+      "wireTextLength": 22544
+    },
+    "kiro": {
+      "wiringFile": "dist/kiro/.kiro/agents/aidlc.json",
+      "foldUsageOccurrences": 0,
+      "wireTextLength": 21342
+    },
+    "copilot": {
+      "wiringFile": "dist/copilot/.github/hooks/aidlc.json",
+      "foldUsageOccurrences": 0,
+      "wireTextLength": 2946
+    },
+    "adapterFiles": {
+      "kiro": [
+        {
+          "file": "dist/kiro/.kiro/hooks/aidlc-kiro-adapter.ts",
+          "foldUsageOccurrences": 0
+        }
+      ],
+      "copilot": [
+        {
+          "file": "dist/copilot/.aidlc/hooks/aidlc-copilot-adapter.ts",
+          "foldUsageOccurrences": 0
+        }
+      ]
+    }
+  },
+  "usageTrace": {
+    "claude": {
+      "harness": "claude",
+      "transcriptPathWritten": "transcript.jsonl",
+      "steps": [
+        {
+          "name": "session-start",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.claude/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.claude/tools/aidlc.ts",
+            "engine",
+            "hook",
+            "session-start"
+          ],
+          "status": 0,
+          "ms": 127.37,
+          "stdoutBytes": 15468,
+          "stderrBytes": 0,
+          "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: 11111111-1111-4111-8111-111111111111\\nLifecycle Phase: INCEPTION\\nCurrent Stage: r",
+          "stderrPreview": ""
+        },
+        {
+          "name": "fold-usage",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.claude/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.claude/tools/aidlc.ts",
+            "engine",
+            "hook",
+            "fold-usage"
+          ],
+          "status": 0,
+          "ms": 54.89,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "continue-workflow",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.claude/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.claude/tools/aidlc.ts",
+            "engine",
+            "hook",
+            "continue-workflow"
+          ],
+          "status": 0,
+          "ms": 184.5,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        }
+      ],
+      "sessionsFiles": [
+        {
+          "path": "aidlc/.aidlc-engine/sessions/.current-session",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/11111111-1111-4111-8111-111111111111",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/11111111-1111-4111-8111-111111111111.binding.json",
+          "bytes": 116
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/11111111-1111-4111-8111-111111111111.rules-held.json",
+          "bytes": 1066
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/11111111-1111-4111-8111-111111111111.transcript",
+          "bytes": 127
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/current.transcript",
+          "bytes": 127
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/no-git-said",
+          "bytes": 21
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/19347",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37100",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37101",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/usage-ledger.json",
+          "bytes": 5628
+        }
+      ],
+      "usageLedgerExists": true,
+      "ledger": {
+        "path": "aidlc/.aidlc-engine/sessions/usage-ledger.json",
+        "bytes": 5628,
+        "schemaVersion": 3,
+        "topLevelKeys": [
+          "schemaVersion",
+          "cursors",
+          "totals",
+          "byStage",
+          "byModel",
+          "byAgent",
+          "workflows"
+        ],
+        "workflowKeys": [
+          "intent:00000000-0000-7000-8000-000000000001"
+        ],
+        "sessionKeys": [],
+        "cursorFiles": [
+          "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/plane2-claude-1798575955184/transcript.jsonl"
+        ]
+      }
+    },
+    "kiro": {
+      "harness": "kiro",
+      "transcriptPathWritten": "transcript.jsonl",
+      "steps": [
+        {
+          "name": "adapter:session-start",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "session-start"
+          ],
+          "status": 0,
+          "ms": 128.54,
+          "stdoutBytes": 2757,
+          "stderrBytes": 0,
+          "stdoutPreview": "AIDLC WORKFLOW ACTIVE\nScope: feature\nRuntime Session: 0c11a000-0000-4000-8000-000000000001\nLifecycle Phase: INCEPTION\nCurrent Stage: requirements-analysis\nStatu",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:verb-intercept",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "verb-intercept"
+          ],
+          "status": 0,
+          "ms": 669.55,
+          "stdoutBytes": 123,
+          "stderrBytes": 0,
+          "stdoutPreview": "This message of the person's is on record as 81fca7a6: a decision you record from it can name it with --message 81fca7a6.\n\n",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:guard-tool-call",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "guard-tool-call"
+          ],
+          "status": 0,
+          "ms": 51.26,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:state-transition-guard",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "state-transition-guard"
+          ],
+          "status": 0,
+          "ms": 70.93,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:review-freeze",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "review-freeze"
+          ],
+          "status": 0,
+          "ms": 70.94,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:deliver-stage-rules",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "deliver-stage-rules"
+          ],
+          "status": 0,
+          "ms": 94.74,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:plan-approval-guard",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "plan-approval-guard"
+          ],
+          "status": 2,
+          "ms": 94.68,
+          "stdoutBytes": 0,
+          "stderrBytes": 296,
+          "stdoutPreview": "",
+          "stderrPreview": "Code generation cannot start: AI-DLC is not on the build step. Run `bun --config=.kiro/tools/aidlc-bunfig.toml --no-env-file .kiro/tools/aidlc-orchestrate.ts ne"
+        },
+        {
+          "name": "adapter:audit-and-sensors",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "audit-and-sensors"
+          ],
+          "status": 0,
+          "ms": 110.12,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:rebuild-stage-graph",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "rebuild-stage-graph"
+          ],
+          "status": 0,
+          "ms": 68.59,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:sync-workflow-state",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "sync-workflow-state"
+          ],
+          "status": 0,
+          "ms": 39.69,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:log-subagent",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "log-subagent"
+          ],
+          "status": 0,
+          "ms": 75.42,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:continue-workflow",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.kiro/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.kiro/tools/aidlc.ts",
+            "engine",
+            "adapter",
+            "kiro",
+            "continue-workflow"
+          ],
+          "status": 0,
+          "ms": 205.62,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        }
+      ],
+      "sessionsFiles": [
+        {
+          "path": "aidlc/.aidlc-engine/sessions/.current-session",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/0c11a000-0000-4000-8000-000000000001",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/0c11a000-0000-4000-8000-000000000001.binding.json",
+          "bytes": 116
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/kiro-turn-counter",
+          "bytes": 2
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/messages/81fca7a6.json",
+          "bytes": 257
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/no-git-said",
+          "bytes": 21
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/19347",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37100",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37101",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37128",
+          "bytes": 92
+        }
+      ],
+      "usageLedgerExists": false,
+      "ledger": null
+    },
+    "copilot": {
+      "harness": "copilot",
+      "transcriptPathWritten": "transcript.jsonl",
+      "steps": [
+        {
+          "name": "adapter:session-start",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "session-start"
+          ],
+          "status": 0,
+          "ms": 134.68,
+          "stdoutBytes": 16550,
+          "stderrBytes": 0,
+          "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: c0b11070-0000-4000-8000-000000000001\\nLifecycle Phase: INCEPTION\\nCurrent Stage: r",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:record-human-turn",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "record-human-turn"
+          ],
+          "status": 0,
+          "ms": 658.57,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:guard-tool-call",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "guard-tool-call"
+          ],
+          "status": 0,
+          "ms": 74.14,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:post-tool-write",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "post-tool"
+          ],
+          "status": 0,
+          "ms": 121.78,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:post-tool-bash",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "post-tool"
+          ],
+          "status": 0,
+          "ms": 60.26,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:validate-state",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "validate-state"
+          ],
+          "status": 0,
+          "ms": 68.24,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:subagent-start",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "subagent-start"
+          ],
+          "status": 0,
+          "ms": 31.51,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:log-subagent",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "log-subagent"
+          ],
+          "status": 0,
+          "ms": 78.48,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        },
+        {
+          "name": "adapter:continue-workflow",
+          "argv": [
+            "/Users/chessman/.bun/bin/bun",
+            "--config=<fixture>/.aidlc/tools/aidlc-bunfig.toml",
+            "--no-env-file",
+            "<fixture>/.aidlc/hooks/aidlc-copilot-adapter.ts",
+            "continue-workflow"
+          ],
+          "status": 0,
+          "ms": 76.79,
+          "stdoutBytes": 0,
+          "stderrBytes": 0,
+          "stdoutPreview": "",
+          "stderrPreview": ""
+        }
+      ],
+      "sessionsFiles": [
+        {
+          "path": "aidlc/.aidlc-engine/sessions/.current-session",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/c0b11070-0000-4000-8000-000000000001",
+          "bytes": 37
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/c0b11070-0000-4000-8000-000000000001.binding.json",
+          "bytes": 107
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/copilot-compacted",
+          "bytes": 14
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/copilot-heartbeat.json",
+          "bytes": 85
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/messages/eee8ac9a.json",
+          "bytes": 257
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/no-git-said",
+          "bytes": 21
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/19347",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37100",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37101",
+          "bytes": 92
+        },
+        {
+          "path": "aidlc/.aidlc-engine/sessions/pids/37164",
+          "bytes": 92
+        }
+      ],
+      "usageLedgerExists": false,
+      "ledger": null
+    }
+  }
+}

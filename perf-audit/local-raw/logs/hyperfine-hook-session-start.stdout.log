@@ -1,0 +1,10 @@
+Benchmark 1: bun-copy (25 runs)
+                mean     ±       σ          min     …     max
+  Wall Time     93.3 ms  ±     3.7 ms      89.8 ms  …   104.8 ms
+  Memory        55.2 MiB ±     0.5 MiB     54.0 MiB …    56.3 MiB
+ 
+Benchmark 2: native-binary (25 runs)
+                mean     ±       σ          min     …     max
+  Wall Time    153.1 ms  ±     5.0 ms     150.4 ms  …   173.1 ms           +64.0%  (1.6x slower)
+  Memory        64.3 MiB ±     0.3 MiB     63.5 MiB …    64.9 MiB          +16.4%
+ 

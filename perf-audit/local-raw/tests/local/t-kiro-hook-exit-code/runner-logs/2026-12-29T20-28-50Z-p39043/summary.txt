@@ -1,0 +1,21 @@
+AI-DLC Test Run Summary
+======================
+Timestamp: 2026-12-29T20:28:52Z
+Tiers: unit
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+Per-file results:
+  File                                     Status Assertions     Failed   Duration
+  ----                                     ------ ----------     ------   --------
+  t-kiro-hook-exit-code                    PASS            3          0  0.967004s
+
+Totals:
+  Test files: 1
+  Failed files: 0
+  Total assertions: 3
+  Failed assertions: 0
+  Coverage: COMPLETE
+  Executed test cases: 3
+  Skipped test cases: 0
+  Skipped files: 0
+  Result: PASS

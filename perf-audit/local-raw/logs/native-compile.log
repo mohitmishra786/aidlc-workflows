@@ -1,0 +1,5 @@
+  [51ms]  bundle  140 modules
+  [19ms] compile  /Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/bin/native/aidlc
+
+---STDERR---
+

@@ -1,0 +1,9 @@
+checked_at: 2026-12-29T20:26:54Z
+binary: /opt/homebrew/bin/agy
+version: 1.6.5
+config_dirs: none
+--- agy usage (timeout 20s) ---
+zsh:7: command not found: gtimeout
+Gemini Models	Weekly Limit Remaining	100%	2027-01-02T12:58:34Z
+Gemini Models	Five Hour Limit Remaining	100%	2026-12-30T01:25:07Z
+exit_status: 0

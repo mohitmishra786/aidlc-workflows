@@ -1,0 +1,481 @@
+$ bun scripts/package.ts && bun scripts/package.ts --check && bun run typecheck && bun run lint
+[claude] regenerated dist/claude/.claude
+[claude] regenerated dist-release/claude/.claude
+[codex] regenerated dist/codex/.codex
+[codex] regenerated dist-release/codex/.codex
+[copilot] regenerated dist/copilot/.aidlc
+[copilot] regenerated dist-release/copilot/.aidlc
+[cursor] regenerated dist/cursor/.cursor
+[cursor] regenerated dist-release/cursor/.cursor
+[kiro] regenerated dist/kiro/.kiro
+[kiro] regenerated dist-release/kiro/.kiro
+[kiro-ide] regenerated dist/kiro-ide/.kiro
+[kiro-ide] regenerated dist-release/kiro-ide/.kiro
+[opencode] regenerated dist/opencode/.aidlc
+[opencode] regenerated dist-release/opencode/.aidlc
+[plugin:test-pro] emitted dist/plugins/test-pro/claude/
+[plugin:test-pro] emitted dist/plugins/test-pro/codex/
+[plugin:test-pro] emitted dist/plugins/test-pro/copilot/
+[plugin:test-pro] emitted dist/plugins/test-pro/cursor/
+[plugin:test-pro] emitted dist/plugins/test-pro/kiro/
+[plugin:test-pro] emitted dist/plugins/test-pro/kiro-ide/
+[plugin:test-pro] emitted dist/plugins/test-pro/opencode/
+[plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+[plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+[plugins] emitted dist/plugins/.plugin/marketplace.json
+[plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+package --check: deterministic across two independent build(s) for claude, codex, copilot, cursor, kiro, kiro-ide, opencode.
+$ NODE_OPTIONS=--max-old-space-size=8192 tsc --noEmit -p tsconfig.json && NODE_OPTIONS=--max-old-space-size=8192 tsc --noEmit -p tsconfig.tests.json && NODE_OPTIONS=--max-old-space-size=8192 tsc --noEmit -p tsconfig.adapters.json
+$ biome check --error-on-warnings core harness scripts plugins tests
+core/tools/aidlc-distribution.ts:378:53 lint/complexity/noUselessEscapeInRegex  FIXABLE  ━━━━━━━━━━━
+
+  i The character doesn't need to be escaped.
+  
+    377 │ export function isSafeOnboardingPath(value: unknown, harnessDir: string): value is string {
+  > 378 │   return typeof value === "string" && /^[A-Za-z0-9._\/-]+$/.test(value) &&
+        │                                                     ^^
+    379 │     !value.split("/").some((segment) => segment === "" || segment === "." || segment === "..") &&
+    380 │     value.startsWith(`${harnessDir}/`);
+  
+  i The character should only be escaped if it is outside a character class or under the `v` flag.
+  
+  i Safe fix: Unescape the character.
+  
+    378 │ ··return·typeof·value·===·"string"·&&·/^[A-Za-z0-9._\/-]+$/.test(value)·&&
+        │                                                     -                     
+
+core/tools/aidlc-lib.ts:12774:5 lint/complexity/noExtraBooleanCast  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Avoid redundant double-negation.
+  
+    12772 │     attemptEventDefinitelyBefore(workflows[0], receipt) &&
+    12773 │     auditBlockField(receipt.block, "Value") === value &&
+  > 12774 │     !!auditBlockField(receipt.block, "Session")?.trim() &&
+          │     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    12775 │     auditBlockField(receipt.block, "User Input") === "Approve"
+    12776 │     ? receipt
+  
+  i It is not necessary to use double-negation when a value will already be coerced to a boolean.
+  
+  i Safe fix: Remove redundant double-negation
+  
+    12774 │ ····!!auditBlockField(receipt.block,·"Session")?.trim()·&&
+          │     --                                                    
+
+tests/fixtures/distribution-2.10.0/aidlc-distribution.ts:100:53 lint/complexity/noUselessEscapeInRegex  FIXABLE  ━━━━━━━━━━
+
+  i The character doesn't need to be escaped.
+  
+     99 │ export function isSafeOnboardingPath(value: unknown, harnessDir: string): value is string {
+  > 100 │   return typeof value === "string" && /^[A-Za-z0-9._\/-]+$/.test(value) &&
+        │                                                     ^^
+    101 │     !value.split("/").some((segment) => segment === "" || segment === "." || segment === "..") &&
+    102 │     value.startsWith(`${harnessDir}/`);
+  
+  i The character should only be escaped if it is outside a character class or under the `v` flag.
+  
+  i Safe fix: Unescape the character.
+  
+    100 │ ··return·typeof·value·===·"string"·&&·/^[A-Za-z0-9._\/-]+$/.test(value)·&&
+        │                                                     -                     
+
+tests/harness/persons-words-readers.ts:1170:4 lint/complexity/useLiteralKeys  FIXABLE  ━━━━━━━━━━━━━
+
+  i The computed expression can be simplified to a string literal.
+  
+    1168 │   [`${LIB}#parseLiteralShellInvocation`]: { use: "decides", why: "as above", from: [`${LIB}#isTerminalConfigurationDispatch`] },
+    1169 │   [`${LIB}#isTerminalConfigurationDispatch`]: { use: "decides", why: "reads the engine's own step message (which may quote their request) for a configuration command" },
+  > 1170 │   [`core/tools/aidlc-record-core.ts#addPendingPersonLines`]: { use: "keeps", why: "keeps a step's narration, or a setter's lines, for the person's next line", from: [`${ORCH}#sayPendingPersonLines`, `core/tools/aidlc-utility.ts#handleIntent`, `core/tools/aidlc-utility.ts#handleScopeChange`] },
+         │    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    1171 │   [`${LIB}#authoritativeProjectDescription`]: { use: "decides", why: "a shape read: splits a pasted <document> block, exact markers, from the directions around it", from: [`${ORCH}#authoritativeRequest`, `${ORCH}#documentSplitSentence`, `${ORCH}#namedDocumentNote`, `${ORCH}#pastedDocumentNote`] },
+    1172 │   "core/tools/aidlc-question-store.ts#parseQuestion": { use: "keeps", why: "the question store's own read: checks a record's shape" },
+  
+  i Unsafe fix: Use a literal key instead.
+  
+    1168 1168 │     [`${LIB}#parseLiteralShellInvocation`]: { use: "decides", why: "as above", from: [`${LIB}#isTerminalConfigurationDispatch`] },
+    1169 1169 │     [`${LIB}#isTerminalConfigurationDispatch`]: { use: "decides", why: "reads the engine's own step message (which may quote their request) for a configuration command" },
+    1170      │ - ··[`core/tools/aidlc-record-core.ts#addPendingPersonLines`]:·{·use:·"keeps",·why:·"keeps·a·step's·narration,·or·a·setter's·lines,·for·the·person's·next·line",·from:·[`${ORCH}#sayPendingPersonLines`,·`core/tools/aidlc-utility.ts#handleIntent`,·`core/tools/aidlc-utility.ts#handleScopeChange`]·},
+         1170 │ + ··"core/tools/aidlc-record-core.ts#addPendingPersonLines":·{·use:·"keeps",·why:·"keeps·a·step's·narration,·or·a·setter's·lines,·for·the·person's·next·line",·from:·[`${ORCH}#sayPendingPersonLines`,·`core/tools/aidlc-utility.ts#handleIntent`,·`core/tools/aidlc-utility.ts#handleScopeChange`]·},
+    1171 1171 │     [`${LIB}#authoritativeProjectDescription`]: { use: "decides", why: "a shape read: splits a pasted <document> block, exact markers, from the directions around it", from: [`${ORCH}#authoritativeRequest`, `${ORCH}#documentSplitSentence`, `${ORCH}#namedDocumentNote`, `${ORCH}#pastedDocumentNote`] },
+    1172 1172 │     "core/tools/aidlc-question-store.ts#parseQuestion": { use: "keeps", why: "the question store's own read: checks a record's shape" },
+  
+
+tests/harness/scope-run.ts:145:18 lint/complexity/useIndexOf  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  i Prefer Array#indexOf() over Array#findIndex() when looking for the index of an item.
+  
+    143 │       };
+    144 │       const scopes: string[] = [];
+  > 145 │       const at = lines.findIndex((l) => l === "scopes:");
+        │                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    146 │       if (at >= 0) {
+    147 │         for (const l of lines.slice(at + 1)) {
+  
+  i This callback only tests for equality against a single value. This value can be passed directly to indexOf() instead.
+  
+  i Unsafe fix: Replace Array#findIndex() with Array#indexOf()
+  
+     143  143 │         };
+     144  144 │         const scopes: string[] = [];
+     145      │ - ······const·at·=·lines.findIndex((l)·=>·l·===·"scopes:");
+          145 │ + ······const·at·=·lines.indexOf("scopes:");
+     146  146 │         if (at >= 0) {
+     147  147 │           for (const l of lines.slice(at + 1)) {
+  
+
+tests/integration/t-unit-push-way-back.test.ts:143:3 lint/complexity/noUselessLoneBlockStatements  FIXABLE  ━━━━━━━━━━
+
+  i This block statement doesn't serve any purpose and can be safely removed.
+  
+    142 │ describe("a Unit's push and its way back stay the person's moves", () => {
+  > 143 │   {
+        │   ^
+  > 144 │     test("the push refused, the person's yes takes it back to Code Generation", () => {
+         ...
+  > 170 │     });
+  > 171 │   }
+        │   ^
+    172 │ 
+    173 │   test("Not now ends the build once; the push is not asked again", () => {
+  
+  i Standalone block statements without any block-level declarations are redundant in JavaScript and can be removed to simplify the code.
+  
+  i Safe fix: Remove redundant block.
+  
+    141 141 │   
+    142 142 │   describe("a Unit's push and its way back stay the person's moves", () => {
+    143     │ - ··{
+    144 143 │       test("the push refused, the person's yes takes it back to Code Generation", () => {
+    145 144 │         const { host, person, agent, push, record, dir } = builtToPush("codex", false);
+    ······· │ 
+    169 168 │         expect(statusOf(record)).not.toBe("Completed");
+    170 169 │       });
+    171     │ - ··}
+    172 170 │   
+    173 171 │     test("Not now ends the build once; the push is not asked again", () => {
+  
+
+tests/integration/t127-single-stage-invariant.test.ts:987:7 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    985 │     writeFileSync(
+    986 │       join(planDir, "code-generation-plan.md"),
+  > 987 │       "# Code Generation Plan\n\n## Summary\n\n- Builds: slugify\n\n## Steps\n\n- [ ] Step 1: write slugify\n\n" + render.stdout,
+        │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    988 │       "utf-8",
+    989 │     );
+  
+  i Unsafe fix: Use a template literal.
+  
+     985  985 │       writeFileSync(
+     986  986 │         join(planDir, "code-generation-plan.md"),
+     987      │ - ······"#·Code·Generation·Plan\n\n##·Summary\n\n-·Builds:·slugify\n\n##·Steps\n\n-·[·]·Step·1:·write·slugify\n\n"·+·render.stdout,
+          987 │ + ······`#·Code·Generation·Plan\n\n##·Summary\n\n-·Builds:·slugify\n\n##·Steps\n\n-·[·]·Step·1:·write·slugify\n\n${render.stdout}`,
+     988  988 │         "utf-8",
+     989  989 │       );
+  
+
+tests/unit/t-ci-update-from-previous.test.ts:45:45 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    43 │ function trace(dir: string, ...phases: object[]): string {
+    44 │   mkdirSync(dir, { recursive: true });
+  > 45 │   writeFileSync(join(dir, "hook-1.ndjson"), phases.map((phase) => JSON.stringify(phase)).join("\n") + "\n");
+       │                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    46 │   return dir;
+    47 │ }
+  
+  i Unsafe fix: Use a template literal.
+  
+     43  43 │   function trace(dir: string, ...phases: object[]): string {
+     44  44 │     mkdirSync(dir, { recursive: true });
+     45     │ - ··writeFileSync(join(dir,·"hook-1.ndjson"),·phases.map((phase)·=>·JSON.stringify(phase)).join("\n")·+·"\n");
+         45 │ + ··writeFileSync(join(dir,·"hook-1.ndjson"),·`${phases.map((phase)·=>·JSON.stringify(phase)).join("\n")}\n`);
+     46  46 │     return dir;
+     47  47 │   }
+  
+
+tests/unit/t-collaborators-switch.test.ts:136:9 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    134 │       writeFileSync(
+    135 │         seededStateFile(intentProj),
+  > 136 │         stateWithScope("feature") + "- **Collaborators**: on (set by you)\n",
+        │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    137 │       );
+    138 │       expect(effectiveSupportAgentsForProject(intentProj, re!)).toEqual(re!.support_agents);
+  
+  i Unsafe fix: Use a template literal.
+  
+    134 134 │         writeFileSync(
+    135 135 │           seededStateFile(intentProj),
+    136     │ - ········stateWithScope("feature")·+·"-·**Collaborators**:·on·(set·by·you)\n",
+        136 │ + ········`${stateWithScope("feature")}-·**Collaborators**:·on·(set·by·you)\n`,
+    137 137 │         );
+    138 138 │         expect(effectiveSupportAgentsForProject(intentProj, re!)).toEqual(re!.support_agents);
+  
+
+tests/unit/t-host-worktree-project-dir.test.ts:53:5 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    51 │   writeFileSync(
+    52 │     path,
+  > 53 │     [
+       │     ^
+  > 54 │       JSON.stringify({ type: "bridge-session", sessionId: "s1" }),
+  > 55 │       ...cwds.map((cwd) => JSON.stringify({ type: "user", cwd, sessionId: "s1" })),
+  > 56 │     ].join("\n") + "\n",
+       │     ^^^^^^^^^^^^^^^^^^^
+    57 │   );
+    58 │   return path;
+  
+  i Unsafe fix: Use a template literal.
+  
+     51  51 │     writeFileSync(
+     52  52 │       path,
+     53     │ - ····[
+         53 │ + ····`${[
+     54  54 │         JSON.stringify({ type: "bridge-session", sessionId: "s1" }),
+     55  55 │         ...cwds.map((cwd) => JSON.stringify({ type: "user", cwd, sessionId: "s1" })),
+     56     │ - ····].join("\n")·+·"\n",
+         56 │ + ····].join("\n")}\n`,
+     57  57 │     );
+     58  58 │     return path;
+  
+
+tests/unit/t-issue-report-run-facts.test.ts:275:148 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    273 │ claude(${JSON.stringify(project)}, 0, ${Date.parse(at(59))}, local);
+    274 │ console.log(JSON.stringify(local.prompts.length));`;
+  > 275 │   const r = spawnSync(process.execPath, ["-e", code], { encoding: "utf8", env: { ...process.env, HOME: home, USERPROFILE: home, CLAUDE_CONFIG_DIR: join(home, ".claude", "") + "/" } });
+        │                                                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    276 │   expect(JSON.parse(r.stdout)).toBe(1);
+    277 │ });
+  
+  i Unsafe fix: Use a template literal.
+  
+     273  273 │   claude(${JSON.stringify(project)}, 0, ${Date.parse(at(59))}, local);
+     274  274 │   console.log(JSON.stringify(local.prompts.length));`;
+     275      │ - ··const·r·=·spawnSync(process.execPath,·["-e",·code],·{·encoding:·"utf8",·env:·{·...process.env,·HOME:·home,·USERPROFILE:·home,·CLAUDE_CONFIG_DIR:·join(home,·".claude",·"")·+·"/"·}·});
+          275 │ + ··const·r·=·spawnSync(process.execPath,·["-e",·code],·{·encoding:·"utf8",·env:·{·...process.env,·HOME:·home,·USERPROFILE:·home,·CLAUDE_CONFIG_DIR:·`${join(home,·".claude",·"")}/`·}·});
+     276  276 │     expect(JSON.parse(r.stdout)).toBe(1);
+     277  277 │   });
+  
+
+tests/unit/t-kiro-typed-harness-names.test.ts:708:37 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    706 │     expect(stamp(dir)).toBe("kiro");
+    707 │     expect(handed.stdout).toContain("To go back: get ");
+  > 708 │     expect(handed.stdout).toContain("then run `" + withCopyLaunchOptions("bun .claude/tools/aidlc.ts config --from <that file> --yes --harness kiro") + "`.");
+        │                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    709 │   });
+    710 │ 
+  
+  i Unsafe fix: Use a template literal.
+  
+    706 706 │       expect(stamp(dir)).toBe("kiro");
+    707 707 │       expect(handed.stdout).toContain("To go back: get ");
+    708     │ - ····expect(handed.stdout).toContain("then·run·`"·+·withCopyLaunchOptions("bun·.claude/tools/aidlc.ts·config·--from·<that·file>·--yes·--harness·kiro")·+·"`.");
+        708 │ + ····expect(handed.stdout).toContain(`then·run·\`${withCopyLaunchOptions("bun·.claude/tools/aidlc.ts·config·--from·<that·file>·--yes·--harness·kiro")}\`.`);
+    709 709 │     });
+    710 710 │   
+  
+
+tests/unit/t-knowledge-office-readers.test.ts:148:66 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    146 │     "First.\n\nSecond.\nMoved."],
+    147 │   ["a sentence edited after the move",
+  > 148 │     para(from(words("Refunds take 14 days.")), FROM_MARK) + para(words("Policy. ") + to(words("Refunds take ")) + `<w:del w:id="7">${run("<w:delText>14</w:delText>")}</w:del><w:ins w:id="8">${words("30")}</w:ins>` + to(words(" days."))),
+        │                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    149 │     "Policy. Refunds take 30 days."],
+    150 │   ["part of a sentence, with a tab, a break and a nonbreaking hyphen in it",
+  
+  i Unsafe fix: Use a template literal.
+  
+    146 146 │       "First.\n\nSecond.\nMoved."],
+    147 147 │     ["a sentence edited after the move",
+    148     │ - ····para(from(words("Refunds·take·14·days.")),·FROM_MARK)·+·para(words("Policy.·")·+·to(words("Refunds·take·"))·+·`<w:del·w:id="7">${run("<w:delText>14</w:delText>")}</w:del><w:ins·w:id="8">${words("30")}</w:ins>`·+·to(words("·days."))),
+        148 │ + ····para(from(words("Refunds·take·14·days.")),·FROM_MARK)·+·para(`${words("Policy.·")·+·to(words("Refunds·take·"))}<w:del·w:id="7">${run("<w:delText>14</w:delText>")}</w:del><w:ins·w:id="8">${words("30")}</w:ins>${to(words("·days."))}`),
+    149 149 │       "Policy. Refunds take 30 days."],
+    150 150 │     ["part of a sentence, with a tab, a break and a nonbreaking hyphen in it",
+  
+
+tests/unit/t341-construction-checkpoints.test.ts:497:24 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    495 │     expect(approveConstructionCheckpoint(dir, "alpha", "unit", "Approve", "t341-checkpoint").approved).toBe(true);
+    496 │     const marker = `FAILURE_MARKER_${randomUUID()}`;
+  > 497 │     const diagnostic = "discarded output prefix\n" + "x".repeat(10 * 1024) + `\x1b[31m${marker}\n`;
+        │                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    498 │     recordCommand(dir, writeCheck(dir,
+    499 │       `process.stdout.write(${JSON.stringify(diagnostic)});\n` +
+  
+  i Unsafe fix: Use a template literal.
+  
+     495  495 │       expect(approveConstructionCheckpoint(dir, "alpha", "unit", "Approve", "t341-checkpoint").approved).toBe(true);
+     496  496 │       const marker = `FAILURE_MARKER_${randomUUID()}`;
+     497      │ - ····const·diagnostic·=·"discarded·output·prefix\n"·+·"x".repeat(10·*·1024)·+·`\x1b[31m${marker}\n`;
+          497 │ + ····const·diagnostic·=·`discarded·output·prefix\n${"x".repeat(10·*·1024)}\x1b[31m${marker}\n`;
+     498  498 │       recordCommand(dir, writeCheck(dir,
+     499  499 │         `process.stdout.write(${JSON.stringify(diagnostic)});\n` +
+  
+
+tests/unit/t341-construction-checkpoints.test.ts:511:25 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    509 │     for (const tail of [failed.verification!.stdout_tail, failed.verification!.stderr_tail]) {
+    510 │       expect(tail.length).toBeLessThanOrEqual(2048);
+  > 511 │       expect(tail).toBe("x".repeat(2048 - marker.length - 6) + `\ufffd[31m${marker}\n`);
+        │                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    512 │       expect(tail).not.toContain("\x1b");
+    513 │     }
+  
+  i Unsafe fix: Use a template literal.
+  
+     509  509 │       for (const tail of [failed.verification!.stdout_tail, failed.verification!.stderr_tail]) {
+     510  510 │         expect(tail.length).toBeLessThanOrEqual(2048);
+     511      │ - ······expect(tail).toBe("x".repeat(2048·-·marker.length·-·6)·+·`\ufffd[31m${marker}\n`);
+          511 │ + ······expect(tail).toBe(`${"x".repeat(2048·-·marker.length·-·6)}\ufffd[31m${marker}\n`);
+     512  512 │         expect(tail).not.toContain("\x1b");
+     513  513 │       }
+  
+
+tests/unit/t341-construction-checkpoints.test.ts:571:26 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    569 │   test("tails truncate bytes at UTF-8 boundaries while preserving complete multibyte output", async () => {
+    570 │     const dir = project();
+  > 571 │     const stdoutSuffix = "é".repeat(1022) + "\n";
+        │                          ^^^^^^^^^^^^^^^^^^^^^^^
+    572 │     const stdout = "\u{1f642}" + stdoutSuffix;
+    573 │     const stderr = "€" + "x".repeat(2045);
+  
+  i Unsafe fix: Use a template literal.
+  
+     569  569 │     test("tails truncate bytes at UTF-8 boundaries while preserving complete multibyte output", async () => {
+     570  570 │       const dir = project();
+     571      │ - ····const·stdoutSuffix·=·"é".repeat(1022)·+·"\n";
+          571 │ + ····const·stdoutSuffix·=·`${"é".repeat(1022)}\n`;
+     572  572 │       const stdout = "\u{1f642}" + stdoutSuffix;
+     573  573 │       const stderr = "€" + "x".repeat(2045);
+  
+
+tests/unit/t341-construction-checkpoints.test.ts:572:20 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    570 │     const dir = project();
+    571 │     const stdoutSuffix = "é".repeat(1022) + "\n";
+  > 572 │     const stdout = "\u{1f642}" + stdoutSuffix;
+        │                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    573 │     const stderr = "€" + "x".repeat(2045);
+    574 │     recordCommand(dir, writeCheck(dir,
+  
+  i Unsafe fix: Use a template literal.
+  
+     570  570 │       const dir = project();
+     571  571 │       const stdoutSuffix = "é".repeat(1022) + "\n";
+     572      │ - ····const·stdout·=·"\u{1f642}"·+·stdoutSuffix;
+          572 │ + ····const·stdout·=·`\u{1f642}${stdoutSuffix}`;
+     573  573 │       const stderr = "€" + "x".repeat(2045);
+     574  574 │       recordCommand(dir, writeCheck(dir,
+  
+
+tests/unit/t341-construction-checkpoints.test.ts:573:20 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    571 │     const stdoutSuffix = "é".repeat(1022) + "\n";
+    572 │     const stdout = "\u{1f642}" + stdoutSuffix;
+  > 573 │     const stderr = "€" + "x".repeat(2045);
+        │                    ^^^^^^^^^^^^^^^^^^^^^^
+    574 │     recordCommand(dir, writeCheck(dir,
+    575 │       `process.stdout.write(${JSON.stringify(stdout)});\n` +
+  
+  i Unsafe fix: Use a template literal.
+  
+     571  571 │       const stdoutSuffix = "é".repeat(1022) + "\n";
+     572  572 │       const stdout = "\u{1f642}" + stdoutSuffix;
+     573      │ - ····const·stderr·=·"€"·+·"x".repeat(2045);
+          573 │ + ····const·stderr·=·`€${"x".repeat(2045)}`;
+     574  574 │       recordCommand(dir, writeCheck(dir,
+     575  575 │         `process.stdout.write(${JSON.stringify(stdout)});\n` +
+  
+
+tests/unit/t349-audit-trail-guard.test.ts:375:7 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    373 │       `sed -i '' 's/CI ?21/done/' ${DOC}`,
+    374 │       `sed -i '' 's/end$/done/' ${DOC}`,
+  > 375 │       "sed -i '' 's/`x`/y/' " + DOC,
+        │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    376 │       `sed -i .bak 's/CI.*21/done/' ${DOC}`,
+    377 │       `sed -Ei '' 's/CI.*21/done/' ${DOC}`,
+  
+  i Unsafe fix: Use a template literal.
+  
+    373 373 │         `sed -i '' 's/CI ?21/done/' ${DOC}`,
+    374 374 │         `sed -i '' 's/end$/done/' ${DOC}`,
+    375     │ - ······"sed·-i·''·'s/`x`/y/'·"·+·DOC,
+        375 │ + ······`sed·-i·''·'s/\`x\`/y/'·${DOC}`,
+    376 376 │         `sed -i .bak 's/CI.*21/done/' ${DOC}`,
+    377 377 │         `sed -Ei '' 's/CI.*21/done/' ${DOC}`,
+  
+
+tests/unit/t349-audit-trail-guard.test.ts:535:7 lint/style/useTemplate  FIXABLE  ━━━━━━━━━━━━━━━━━━━
+
+  i Template literals are preferred over string concatenation.
+  
+    533 │       `cat <<EOF\n# the project's\nEOF\n${listing}`,
+    534 │       `echo it\\'s # the project's\n${listing}`,
+  > 535 │       "n=`\n# the project's\nls aidlc/spaces/`\n" + listing,
+        │       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    536 │     ]) {
+    537 │       expect(bash(command), command).toBeNull();
+  
+  i Unsafe fix: Use a template literal.
+  
+    533 533 │         `cat <<EOF\n# the project's\nEOF\n${listing}`,
+    534 534 │         `echo it\\'s # the project's\n${listing}`,
+    535     │ - ······"n=`\n#·the·project's\nls·aidlc/spaces/`\n"·+·listing,
+        535 │ + ······`n=\`\n#·the·project's\nls·aidlc/spaces/\`\n${listing}`,
+    536 536 │       ]) {
+    537 537 │         expect(bash(command), command).toBeNull();
+  
+
+The number of diagnostics exceeds the limit allowed. Use --max-diagnostics to increase it.
+Diagnostics not shown: 63.
+Checked 1952 files in 3s. No fixes applied.
+Found 83 infos.
+      371.76 real       319.13 user       117.58 sys
+          3298361344  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            10686247  page reclaims
+               18130  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 294  messages sent
+                 294  messages received
+                   0  signals received
+               17309  voluntary context switches
+             3455347  involuntary context switches
+            80684309  instructions retired
+            37797274  cycles elapsed
+             8651208  peak memory footprint

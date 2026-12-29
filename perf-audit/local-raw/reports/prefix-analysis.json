@@ -1,0 +1,507 @@
+{
+  "prefixDetails": [
+    {
+      "harness": "claude",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.16,
+      "weightedCommonPrefixPct": 0.16,
+      "medianCommonPrefixChars": 23,
+      "maxCommonPrefixChars": 40,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10133,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10095,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 14,
+          "shorterChars": 10095,
+          "pct": 0.1
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 14,
+          "shorterChars": 18035,
+          "pct": 0.1
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 14,
+          "shorterChars": 13119,
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "harness": "claude",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.15,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10291,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10258,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 18728,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "claude",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.14,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10290,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10257,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 18727,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.16,
+      "weightedCommonPrefixPct": 0.15,
+      "medianCommonPrefixChars": 23,
+      "maxCommonPrefixChars": 40,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10117,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10079,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 14,
+          "shorterChars": 10079,
+          "pct": 0.1
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 14,
+          "shorterChars": 18478,
+          "pct": 0.1
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 14,
+          "shorterChars": 13093,
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.14,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10271,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10238,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 19165,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.13,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10270,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10237,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 19164,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.24,
+      "weightedCommonPrefixPct": 0.25,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 44,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10133,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10095,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 2,
+          "shorterChars": 8985,
+          "pct": 0
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 35,
+          "shorterChars": 8985,
+          "pct": 0.4
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 2,
+          "shorterChars": 8987,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.32,
+      "weightedCommonPrefixPct": 0.3,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 37,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10289,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10256,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 10256,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 33,
+          "shorterChars": 8980,
+          "pct": 0.4
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 33,
+          "shorterChars": 8976,
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.32,
+      "weightedCommonPrefixPct": 0.3,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 37,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10288,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10255,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 10255,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 33,
+          "shorterChars": 8980,
+          "pct": 0.4
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 33,
+          "shorterChars": 8976,
+          "pct": 0.4
+        }
+      ]
+    }
+  ],
+  "ruleBundles": {
+    "claude/express": {
+      "count": 10,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "claude/feature": {
+      "count": 33,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "claude/enterprise": {
+      "count": 33,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "kiro/express": {
+      "count": 10,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "kiro/feature": {
+      "count": 33,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "kiro/enterprise": {
+      "count": 33,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "copilot/express": {
+      "count": 10,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "copilot/feature": {
+      "count": 32,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "copilot/enterprise": {
+      "count": 32,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-29T20:23:28.879Z",
+  "bun": "1.5.0",
+  "platform": "darwin/arm64",
+  "rows": [
+    {
+      "name": "readAtomicReplacedFileNoFollowOrThrow(existing)",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 4.45,
+      "perOpMs": {
+        "min": 0.0192,
+        "mean": 0.0221,
+        "p50": 0.0213,
+        "p95": 0.0257,
+        "max": 0.0423
+      }
+    },
+    {
+      "name": "readAtomicReplacedFileNoFollowOrThrow(missing) [retries ENOENT]",
+      "iterations": 10,
+      "failures": 0,
+      "totalMs": 1640.44,
+      "perOpMs": {
+        "min": 158.7896,
+        "mean": 164.039,
+        "p50": 165.0079,
+        "p95": 166.7025,
+        "max": 166.7025
+      }
+    },
+    {
+      "name": "readRegularFileNoFollowOrThrow(missing) [single attempt]",
+      "iterations": 500,
+      "failures": 0,
+      "totalMs": 2.66,
+      "perOpMs": {
+        "min": 0.0037,
+        "mean": 0.0052,
+        "p50": 0.0045,
+        "p95": 0.0079,
+        "max": 0.039
+      }
+    },
+    {
+      "name": "existsSync(missing)",
+      "iterations": 5000,
+      "failures": 0,
+      "totalMs": 7.33,
+      "perOpMs": {
+        "min": 0.0012,
+        "mean": 0.0014,
+        "p50": 0.0013,
+        "p95": 0.0016,
+        "max": 0.0297
+      }
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "generatedAt": "2026-12-29T20:19:06.391Z",
+  "bun": "1.5.0",
+  "platform": "darwin",
+  "arch": "arm64",
+  "filesystem": {
+    "cwd": "/Users/chessman/Projects/Github/aidlc-workflows",
+    "temp": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work",
+    "apfsProbe": "mount shows apfs (local, journaled) on /"
+  },
+  "gitFixture": {
+    "initStatus": 0,
+    "commitStatus": 0,
+    "gitVersion": "see gitVersion benchmark"
+  },
+  "inProcess": [
+    {
+      "name": "acquireAuditLock + releaseAuditLock",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 319.91,
+      "opsPerSec": 625.2,
+      "perOpMs": {
+        "min": 1.3698,
+        "mean": 1.5984,
+        "p50": 1.5652,
+        "p95": 1.8175,
+        "max": 5.0948
+      }
+    },
+    {
+      "name": "writeFileAtomic 1 KiB",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 20.46,
+      "opsPerSec": 9776.1,
+      "perOpMs": {
+        "min": 0.0886,
+        "mean": 0.1022,
+        "p50": 0.0993,
+        "p95": 0.117,
+        "max": 0.1263
+      }
+    },
+    {
+      "name": "writeFileAtomic 64 KiB",
+      "iterations": 100,
+      "failures": 0,
+      "totalMs": 10.93,
+      "opsPerSec": 9149,
+      "perOpMs": {
+        "min": 0.0965,
+        "mean": 0.1092,
+        "p50": 0.1028,
+        "p95": 0.1274,
+        "max": 0.1391
+      }
+    },
+    {
+      "name": "writeFileAtomic 1 MiB",
+      "iterations": 30,
+      "failures": 0,
+      "totalMs": 15.73,
+      "opsPerSec": 1907.4,
+      "perOpMs": {
+        "min": 0.1946,
+        "mean": 0.5241,
+        "p50": 0.4362,
+        "p95": 1.036,
+        "max": 1.0733
+      }
+    },
+    {
+      "name": "writeBufferAtomic 64 KiB",
+      "iterations": 100,
+      "failures": 0,
+      "totalMs": 17.58,
+      "opsPerSec": 5689.3,
+      "perOpMs": {
+        "min": 0.0944,
+        "mean": 0.1757,
+        "p50": 0.1108,
+        "p95": 0.289,
+        "max": 2.0506
+      }
+    },
+    {
+      "name": "fs.writeFileSync 1 KiB (baseline)",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 3.02,
+      "opsPerSec": 66310.2,
+      "perOpMs": {
+        "min": 0.0118,
+        "mean": 0.015,
+        "p50": 0.0145,
+        "p95": 0.0183,
+        "max": 0.0243
+      }
+    },
+    {
+      "name": "fs.readFileSync 1 KiB (baseline)",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 1.73,
+      "opsPerSec": 115398.5,
+      "perOpMs": {
+        "min": 0.0081,
+        "mean": 0.0086,
+        "p50": 0.0084,
+        "p95": 0.0097,
+        "max": 0.0159
+      }
+    },
+    {
+      "name": "activeSpace",
+      "iterations": 1000,
+      "failures": 0,
+      "totalMs": 10.59,
+      "opsPerSec": 94431.3,
+      "perOpMs": {
+        "min": 0.0097,
+        "mean": 0.0105,
+        "p50": 0.0101,
+        "p95": 0.011,
+        "max": 0.2325
+      }
+    },
+    {
+      "name": "intentsDir",
+      "iterations": 1000,
+      "failures": 0,
+      "totalMs": 10.56,
+      "opsPerSec": 94717.5,
+      "perOpMs": {
+        "min": 0.0098,
+        "mean": 0.0103,
+        "p50": 0.0102,
+        "p95": 0.0107,
+        "max": 0.0211
+      }
+    },
+    {
+      "name": "spaceRecordRoot",
+      "iterations": 1000,
+      "failures": 0,
+      "totalMs": 10.22,
+      "opsPerSec": 97818.2,
+      "perOpMs": {
+        "min": 0.0098,
+        "mean": 0.0102,
+        "p50": 0.01,
+        "p95": 0.0106,
+        "max": 0.022
+      }
+    },
+    {
+      "name": "listIntentDirs",
+      "iterations": 200,
+      "failures": 0,
+      "totalMs": 5.43,
+      "opsPerSec": 36854.5,
+      "perOpMs": {
+        "min": 0.024,
+        "mean": 0.0271,
+        "p50": 0.0247,
+        "p95": 0.0406,
+        "max": 0.0455
+      }
+    },
+    {
+      "name": "gitMetadataDirectory (no .git)",
+      "iterations": 500,
+      "failures": 0,
+      "totalMs": 1.04,
+      "opsPerSec": 479214.1,
+      "perOpMs": {
+        "min": 0.001,
+        "mean": 0.0021,
+        "p50": 0.0012,
+        "p95": 0.005,
+        "max": 0.0172
+      }
+    },
+    {
+      "name": "mainCheckoutOfWorktree (no .git)",
+      "iterations": 500,
+      "failures": 0,
+      "totalMs": 0.69,
+      "opsPerSec": 719683.3,
+      "perOpMs": {
+        "min": 0.001,
+        "mean": 0.0014,
+        "p50": 0.0011,
+        "p95": 0.0021,
+        "max": 0.023
+      }
+    },
+    {
+      "name": "gitMetadataDirectory (git repo)",
+      "iterations": 500,
+      "failures": 0,
+      "totalMs": 0.98,
+      "opsPerSec": 509640.9,
+      "perOpMs": {
+        "min": 0.0018,
+        "mean": 0.0019,
+        "p50": 0.0019,
+        "p95": 0.0021,
+        "max": 0.0045
+      }
+    },
+    {
+      "name": "gitCommonDirectory + mainCheckoutOfWorktree (git repo)",
+      "iterations": 500,
+      "failures": 0,
+      "totalMs": 3.28,
+      "opsPerSec": 152652.4,
+      "perOpMs": {
+        "min": 0.0059,
+        "mean": 0.0065,
+        "p50": 0.0062,
+        "p95": 0.0075,
+        "max": 0.0189
+      }
+    }
+  ],
+  "subprocess": {
+    "git rev-parse --git-dir (git repo)": {
+      "stats": {
+        "n": 30,
+        "min": 3.4718330000000606,
+        "mean": 3.8751832000000075,
+        "p50": 3.596499999999878,
+        "p95": 4.118290999999999,
+        "p99": 10.420749999999998,
+        "max": 10.420749999999998,
+        "stdev": 1.2483894802939124
+      },
+      "rssBytes": 7438336,
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stdout": ".git"
+    },
+    "git rev-parse --git-dir (no repo)": {
+      "stats": {
+        "n": 30,
+        "min": 3.4707499999999527,
+        "mean": 3.6107806000000133,
+        "p50": 3.5787920000000213,
+        "p95": 3.912667000000056,
+        "p99": 3.9188749999998436,
+        "max": 3.9188749999998436,
+        "stdev": 0.11053996259415044
+      },
+      "rssBytes": 7471104,
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stderr": ""
+    },
+    "git --version": {
+      "stats": {
+        "n": 20,
+        "min": 3.270375000000058,
+        "mean": 3.4221250499999885,
+        "p50": 3.371208999999908,
+        "p95": 3.693708999999899,
+        "p99": 3.795417000000043,
+        "max": 3.795417000000043,
+        "stdev": 0.1366631857980521
+      },
+      "rssBytes": 7012352,
+      "stdout": "git version 2.56.0"
+    }
+  },
+  "nextDirectiveGitComparison": {
+    "plain": {
+      "stats": {
+        "n": 12,
+        "min": 128.93179099999998,
+        "mean": 131.09618391666658,
+        "p50": 130.00679199999968,
+        "p95": 140.926334,
+        "p99": 140.926334,
+        "max": 140.926334,
+        "stdev": 3.3223961944725406
+      },
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stdoutBytes": 18565,
+      "rssBytes": 95944704
+    },
+    "gitRepo": {
+      "stats": {
+        "n": 12,
+        "min": 127.8814999999995,
+        "mean": 130.93696533333335,
+        "p50": 128.96849999999995,
+        "p95": 147.5531249999999,
+        "p99": 147.5531249999999,
+        "max": 147.5531249999999,
+        "stdev": 5.413904683409436
+      },
+      "statuses": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stdoutBytes": 18565,
+      "rssBytes": 95715328
+    }
+  }
+}

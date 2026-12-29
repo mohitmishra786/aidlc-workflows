@@ -1,0 +1,5 @@
+
+---STDERR---
+warn: Both --heap-prof and --heap-prof-md specified; using --heap-prof-md (markdown format)
+Heap profile written to: /Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/profiles/copilot-adapter-post-tool-write/Heap.20261230.015151.30501.0.003.md
+

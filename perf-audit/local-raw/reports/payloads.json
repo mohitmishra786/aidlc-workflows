@@ -1,0 +1,1826 @@
+{
+  "generatedAt": "2026-12-29T20:14:11.356Z",
+  "categories": {
+    "core/aidlc-common/protocols": {
+      "files": 18,
+      "bytes": 443375,
+      "largest": [
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol.md",
+          "bytes": 102855
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-swarm.md",
+          "bytes": 89638
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-reviewer.md",
+          "bytes": 45177
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-construction.md",
+          "bytes": 40893
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+          "bytes": 31916
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-learnings.md",
+          "bytes": 18509
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-recovery.md",
+          "bytes": 18127
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-definition.md",
+          "bytes": 17692
+        }
+      ]
+    },
+    "core/aidlc-common/stages": {
+      "files": 33,
+      "bytes": 312567,
+      "largest": [
+        {
+          "path": "core/aidlc-common/stages/construction/code-generation.md",
+          "bytes": 40286
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/reverse-engineering.md",
+          "bytes": 29282
+        },
+        {
+          "path": "core/aidlc-common/stages/construction/build-and-test.md",
+          "bytes": 20674
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/delivery-planning.md",
+          "bytes": 18045
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/units-generation.md",
+          "bytes": 16035
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/practices-discovery.md",
+          "bytes": 14277
+        },
+        {
+          "path": "core/aidlc-common/stages/construction/functional-design.md",
+          "bytes": 13600
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/requirements-analysis.md",
+          "bytes": 13342
+        }
+      ]
+    },
+    "core/aidlc-common (all)": {
+      "files": 52,
+      "bytes": 767243,
+      "largest": [
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol.md",
+          "bytes": 102855
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-swarm.md",
+          "bytes": 89638
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-reviewer.md",
+          "bytes": 45177
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-construction.md",
+          "bytes": 40893
+        },
+        {
+          "path": "core/aidlc-common/stages/construction/code-generation.md",
+          "bytes": 40286
+        },
+        {
+          "path": "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+          "bytes": 31916
+        },
+        {
+          "path": "core/aidlc-common/stages/inception/reverse-engineering.md",
+          "bytes": 29282
+        },
+        {
+          "path": "core/aidlc-common/stages/construction/build-and-test.md",
+          "bytes": 20674
+        }
+      ]
+    },
+    "core/agents": {
+      "files": 14,
+      "bytes": 132895,
+      "largest": [
+        {
+          "path": "core/agents/aidlc-composer-agent.md",
+          "bytes": 64674
+        },
+        {
+          "path": "core/agents/aidlc-architecture-reviewer-agent.md",
+          "bytes": 8865
+        },
+        {
+          "path": "core/agents/aidlc-product-lead-agent.md",
+          "bytes": 7199
+        },
+        {
+          "path": "core/agents/aidlc-pipeline-deploy-agent.md",
+          "bytes": 6250
+        },
+        {
+          "path": "core/agents/aidlc-architect-agent.md",
+          "bytes": 5380
+        },
+        {
+          "path": "core/agents/aidlc-operations-agent.md",
+          "bytes": 5375
+        },
+        {
+          "path": "core/agents/aidlc-compliance-agent.md",
+          "bytes": 4967
+        },
+        {
+          "path": "core/agents/aidlc-developer-agent.md",
+          "bytes": 4795
+        }
+      ]
+    },
+    "core/knowledge": {
+      "files": 61,
+      "bytes": 519230,
+      "largest": [
+        {
+          "path": "core/knowledge/aidlc-shared/audit-format.md",
+          "bytes": 116052
+        },
+        {
+          "path": "core/knowledge/aidlc-shared/worktree-info-schema.md",
+          "bytes": 37099
+        },
+        {
+          "path": "core/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md",
+          "bytes": 33247
+        },
+        {
+          "path": "core/knowledge/aidlc-composer-agent/composing.md",
+          "bytes": 14458
+        },
+        {
+          "path": "core/knowledge/aidlc-product-agent/corner-checklist.md",
+          "bytes": 12005
+        },
+        {
+          "path": "core/knowledge/aidlc-architecture-reviewer-agent/reviewing.md",
+          "bytes": 9412
+        },
+        {
+          "path": "core/knowledge/aidlc-developer-agent/re-artifacts.md",
+          "bytes": 9080
+        },
+        {
+          "path": "core/knowledge/aidlc-devsecops-agent/nfr-requirements-guide.md",
+          "bytes": 9016
+        }
+      ]
+    },
+    "core/scopes": {
+      "files": 11,
+      "bytes": 21966,
+      "largest": [
+        {
+          "path": "core/scopes/aidlc-classic.md",
+          "bytes": 3429
+        },
+        {
+          "path": "core/scopes/aidlc-infra.md",
+          "bytes": 2290
+        },
+        {
+          "path": "core/scopes/aidlc-express.md",
+          "bytes": 2252
+        },
+        {
+          "path": "core/scopes/aidlc-bugfix.md",
+          "bytes": 2208
+        },
+        {
+          "path": "core/scopes/aidlc-security-patch.md",
+          "bytes": 1947
+        },
+        {
+          "path": "core/scopes/aidlc-refactor.md",
+          "bytes": 1772
+        },
+        {
+          "path": "core/scopes/aidlc-workshop.md",
+          "bytes": 1770
+        },
+        {
+          "path": "core/scopes/aidlc-poc.md",
+          "bytes": 1682
+        }
+      ]
+    },
+    "core/sensors": {
+      "files": 6,
+      "bytes": 23830,
+      "largest": [
+        {
+          "path": "core/sensors/aidlc-claim-sources.md",
+          "bytes": 8349
+        },
+        {
+          "path": "core/sensors/aidlc-traceability.md",
+          "bytes": 7304
+        },
+        {
+          "path": "core/sensors/aidlc-required-sections.md",
+          "bytes": 3589
+        },
+        {
+          "path": "core/sensors/aidlc-upstream-coverage.md",
+          "bytes": 1997
+        },
+        {
+          "path": "core/sensors/aidlc-linter.md",
+          "bytes": 1302
+        },
+        {
+          "path": "core/sensors/aidlc-type-check.md",
+          "bytes": 1289
+        }
+      ]
+    },
+    "core/memory": {
+      "files": 8,
+      "bytes": 14213,
+      "largest": [
+        {
+          "path": "core/memory/org.md",
+          "bytes": 4177
+        },
+        {
+          "path": "core/memory/project.md",
+          "bytes": 2478
+        },
+        {
+          "path": "core/memory/team.md",
+          "bytes": 1700
+        },
+        {
+          "path": "core/memory/phases/construction.md",
+          "bytes": 1328
+        },
+        {
+          "path": "core/memory/phases/operation.md",
+          "bytes": 1320
+        },
+        {
+          "path": "core/memory/phases/inception.md",
+          "bytes": 1166
+        },
+        {
+          "path": "core/memory/phases/ideation.md",
+          "bytes": 1164
+        },
+        {
+          "path": "core/memory/templates/.gitkeep",
+          "bytes": 880
+        }
+      ]
+    },
+    "core/skills": {
+      "files": 24,
+      "bytes": 372177,
+      "largest": [
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/lib-transcripts.ts",
+          "bytes": 77658
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/lib-gate.ts",
+          "bytes": 47256
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/redact.ts",
+          "bytes": 33525
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/collect.ts",
+          "bytes": 26328
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/lib-rows.ts",
+          "bytes": 26212
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/lib-shape.ts",
+          "bytes": 25846
+        },
+        {
+          "path": "core/skills/aidlc-issue-report/scripts/lib-project.ts",
+          "bytes": 20196
+        },
+        {
+          "path": "core/skills/aidlc-knowledge/SKILL.md",
+          "bytes": 15893
+        }
+      ]
+    },
+    "core/hooks": {
+      "files": 20,
+      "bytes": 840509,
+      "largest": [
+        {
+          "path": "core/hooks/aidlc-plan-approval-guard.ts",
+          "bytes": 176451
+        },
+        {
+          "path": "core/hooks/aidlc-continue-workflow.ts",
+          "bytes": 110700
+        },
+        {
+          "path": "core/hooks/review-freeze-command.ts",
+          "bytes": 93401
+        },
+        {
+          "path": "core/hooks/runtime-integrity.ts",
+          "bytes": 77998
+        },
+        {
+          "path": "core/hooks/aidlc-record-human-turn.ts",
+          "bytes": 61497
+        },
+        {
+          "path": "core/hooks/aidlc-reviewer-scope.ts",
+          "bytes": 54290
+        },
+        {
+          "path": "core/hooks/aidlc-session-start.ts",
+          "bytes": 53639
+        },
+        {
+          "path": "core/hooks/aidlc-state-transition-guard.ts",
+          "bytes": 48206
+        }
+      ]
+    },
+    "core/tools": {
+      "files": 140,
+      "bytes": 12606664,
+      "largest": [
+        {
+          "path": "core/tools/aidlc-lib.ts",
+          "bytes": 1709825
+        },
+        {
+          "path": "core/tools/aidlc-orchestrate.ts",
+          "bytes": 1552399
+        },
+        {
+          "path": "core/tools/aidlc-unit.ts",
+          "bytes": 1137573
+        },
+        {
+          "path": "core/tools/aidlc-utility.ts",
+          "bytes": 788118
+        },
+        {
+          "path": "core/tools/aidlc-init.ts",
+          "bytes": 659956
+        },
+        {
+          "path": "core/tools/aidlc-state.ts",
+          "bytes": 482380
+        },
+        {
+          "path": "core/tools/aidlc-testing-posture.ts",
+          "bytes": 331025
+        },
+        {
+          "path": "core/tools/aidlc-log.ts",
+          "bytes": 311791
+        }
+      ]
+    },
+    "core/tools (code only, no data)": {
+      "files": 137,
+      "bytes": 12597241
+    }
+  },
+  "largest": {
+    "protocols": [
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol.md",
+        "bytes": 102855
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-swarm.md",
+        "bytes": 89638
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-reviewer.md",
+        "bytes": 45177
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-construction.md",
+        "bytes": 40893
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-ensemble.md",
+        "bytes": 31916
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-learnings.md",
+        "bytes": 18509
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-recovery.md",
+        "bytes": 18127
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-definition.md",
+        "bytes": 17692
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-checkpoint.md",
+        "bytes": 17307
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-loopback.md",
+        "bytes": 15459
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-units.md",
+        "bytes": 15063
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-summary.md",
+        "bytes": 6025
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-reviewer-unit.md",
+        "bytes": 5931
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-sensors.md",
+        "bytes": 5688
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-wave.md",
+        "bytes": 4950
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-collaborators.md",
+        "bytes": 4317
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-reviewer-repair.md",
+        "bytes": 2656
+      },
+      {
+        "path": "core/aidlc-common/protocols/stage-protocol-governance.md",
+        "bytes": 1172
+      }
+    ],
+    "stages": [
+      {
+        "path": "core/aidlc-common/stages/construction/code-generation.md",
+        "bytes": 40286
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/reverse-engineering.md",
+        "bytes": 29282
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/build-and-test.md",
+        "bytes": 20674
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/delivery-planning.md",
+        "bytes": 18045
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/units-generation.md",
+        "bytes": 16035
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/practices-discovery.md",
+        "bytes": 14277
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/functional-design.md",
+        "bytes": 13600
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/requirements-analysis.md",
+        "bytes": 13342
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/intent-capture.md",
+        "bytes": 13187
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/domain-design.md",
+        "bytes": 11945
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/user-stories.md",
+        "bytes": 10696
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/infrastructure-design.md",
+        "bytes": 10550
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/nfr-design.md",
+        "bytes": 9342
+      },
+      {
+        "path": "core/aidlc-common/stages/initialization/workspace-detection.md",
+        "bytes": 8737
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/refined-mockups.md",
+        "bytes": 8178
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/nfr-requirements.md",
+        "bytes": 8072
+      },
+      {
+        "path": "core/aidlc-common/stages/inception/contract-design.md",
+        "bytes": 6525
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/deployment-execution.md",
+        "bytes": 5772
+      },
+      {
+        "path": "core/aidlc-common/stages/initialization/workspace-scaffold.md",
+        "bytes": 4860
+      },
+      {
+        "path": "core/aidlc-common/stages/initialization/state-init.md",
+        "bytes": 4429
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/approval-handoff.md",
+        "bytes": 4224
+      },
+      {
+        "path": "core/aidlc-common/stages/construction/ci-pipeline.md",
+        "bytes": 4181
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/observability-setup.md",
+        "bytes": 3749
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/deployment-pipeline.md",
+        "bytes": 3630
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/rough-mockups.md",
+        "bytes": 3534
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/feasibility.md",
+        "bytes": 3519
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/feedback-optimization.md",
+        "bytes": 3447
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/performance-validation.md",
+        "bytes": 3295
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/environment-provisioning.md",
+        "bytes": 3152
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/team-formation.md",
+        "bytes": 3112
+      },
+      {
+        "path": "core/aidlc-common/stages/operation/incident-response.md",
+        "bytes": 3030
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/scope-definition.md",
+        "bytes": 2953
+      },
+      {
+        "path": "core/aidlc-common/stages/ideation/market-research.md",
+        "bytes": 2907
+      }
+    ],
+    "agents": [
+      {
+        "path": "core/agents/aidlc-composer-agent.md",
+        "bytes": 64674
+      },
+      {
+        "path": "core/agents/aidlc-architecture-reviewer-agent.md",
+        "bytes": 8865
+      },
+      {
+        "path": "core/agents/aidlc-product-lead-agent.md",
+        "bytes": 7199
+      },
+      {
+        "path": "core/agents/aidlc-pipeline-deploy-agent.md",
+        "bytes": 6250
+      },
+      {
+        "path": "core/agents/aidlc-architect-agent.md",
+        "bytes": 5380
+      },
+      {
+        "path": "core/agents/aidlc-operations-agent.md",
+        "bytes": 5375
+      },
+      {
+        "path": "core/agents/aidlc-compliance-agent.md",
+        "bytes": 4967
+      },
+      {
+        "path": "core/agents/aidlc-developer-agent.md",
+        "bytes": 4795
+      },
+      {
+        "path": "core/agents/aidlc-aws-platform-agent.md",
+        "bytes": 4629
+      },
+      {
+        "path": "core/agents/aidlc-delivery-agent.md",
+        "bytes": 4513
+      },
+      {
+        "path": "core/agents/aidlc-product-agent.md",
+        "bytes": 4505
+      },
+      {
+        "path": "core/agents/aidlc-devsecops-agent.md",
+        "bytes": 4261
+      },
+      {
+        "path": "core/agents/aidlc-design-agent.md",
+        "bytes": 3814
+      },
+      {
+        "path": "core/agents/aidlc-quality-agent.md",
+        "bytes": 3668
+      }
+    ],
+    "knowledge": [
+      {
+        "path": "core/knowledge/aidlc-shared/audit-format.md",
+        "bytes": 116052
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/worktree-info-schema.md",
+        "bytes": 37099
+      },
+      {
+        "path": "core/knowledge/aidlc-pipeline-deploy-agent/branching-strategies.md",
+        "bytes": 33247
+      },
+      {
+        "path": "core/knowledge/aidlc-composer-agent/composing.md",
+        "bytes": 14458
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/corner-checklist.md",
+        "bytes": 12005
+      },
+      {
+        "path": "core/knowledge/aidlc-architecture-reviewer-agent/reviewing.md",
+        "bytes": 9412
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/re-artifacts.md",
+        "bytes": 9080
+      },
+      {
+        "path": "core/knowledge/aidlc-devsecops-agent/nfr-requirements-guide.md",
+        "bytes": 9016
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/state-template.md",
+        "bytes": 8571
+      },
+      {
+        "path": "core/knowledge/aidlc-compliance-agent/regulatory-frameworks.md",
+        "bytes": 8105
+      },
+      {
+        "path": "core/knowledge/aidlc-quality-agent/testing-guide.md",
+        "bytes": 7692
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/architecture-patterns.md",
+        "bytes": 7655
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/code-generation-guide.md",
+        "bytes": 7636
+      },
+      {
+        "path": "core/knowledge/aidlc-product-lead-agent/reviewing.md",
+        "bytes": 7301
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/code-generation-patterns.md",
+        "bytes": 7276
+      },
+      {
+        "path": "core/knowledge/aidlc-aws-platform-agent/well-architected-framework.md",
+        "bytes": 7013
+      },
+      {
+        "path": "core/knowledge/aidlc-design-agent/ux-guide.md",
+        "bytes": 7003
+      },
+      {
+        "path": "core/knowledge/aidlc-aws-platform-agent/cdk-best-practices.md",
+        "bytes": 6858
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/nfr-design-patterns.md",
+        "bytes": 6650
+      },
+      {
+        "path": "core/knowledge/aidlc-aws-platform-agent/cost-optimization-patterns.md",
+        "bytes": 6592
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/rules-reading.md",
+        "bytes": 6524
+      },
+      {
+        "path": "core/knowledge/aidlc-delivery-agent/workflow-planning-guide.md",
+        "bytes": 6487
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/ddd-patterns.md",
+        "bytes": 6249
+      },
+      {
+        "path": "core/knowledge/aidlc-design-agent/interaction-design-patterns.md",
+        "bytes": 6151
+      },
+      {
+        "path": "core/knowledge/aidlc-operations-agent/incident-response-guide.md",
+        "bytes": 5952
+      },
+      {
+        "path": "core/knowledge/aidlc-operations-agent/slo-sli-patterns.md",
+        "bytes": 5946
+      },
+      {
+        "path": "core/knowledge/aidlc-devsecops-agent/security-guide.md",
+        "bytes": 5772
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/functional-design-guide.md",
+        "bytes": 5765
+      },
+      {
+        "path": "core/knowledge/aidlc-delivery-agent/mob-programming-guide.md",
+        "bytes": 5752
+      },
+      {
+        "path": "core/knowledge/aidlc-design-agent/accessibility-wcag.md",
+        "bytes": 5714
+      },
+      {
+        "path": "core/knowledge/aidlc-devsecops-agent/devsecops-pipeline-patterns.md",
+        "bytes": 5646
+      },
+      {
+        "path": "core/knowledge/aidlc-pipeline-deploy-agent/deployment-strategies.md",
+        "bytes": 5567
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/code-analysis-guide.md",
+        "bytes": 5529
+      },
+      {
+        "path": "core/knowledge/aidlc-delivery-agent/team-topologies.md",
+        "bytes": 5521
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/adr-template.md",
+        "bytes": 5312
+      },
+      {
+        "path": "core/knowledge/aidlc-operations-agent/observability-patterns.md",
+        "bytes": 5280
+      },
+      {
+        "path": "core/knowledge/aidlc-aws-platform-agent/infrastructure-guide.md",
+        "bytes": 5109
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/nfr-design-guide.md",
+        "bytes": 5081
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/market-research-methods.md",
+        "bytes": 5063
+      },
+      {
+        "path": "core/knowledge/aidlc-devsecops-agent/threat-modelling-stride.md",
+        "bytes": 5017
+      },
+      {
+        "path": "core/knowledge/aidlc-pipeline-deploy-agent/cicd-patterns.md",
+        "bytes": 4987
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/user-story-patterns.md",
+        "bytes": 4979
+      },
+      {
+        "path": "core/knowledge/aidlc-design-agent/wireframing-guide.md",
+        "bytes": 4827
+      },
+      {
+        "path": "core/knowledge/aidlc-quality-agent/nfr-validation-methods.md",
+        "bytes": 4730
+      },
+      {
+        "path": "core/knowledge/aidlc-quality-agent/test-strategy-patterns.md",
+        "bytes": 4633
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/prioritization-frameworks.md",
+        "bytes": 4485
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/data-modelling-patterns.md",
+        "bytes": 4345
+      },
+      {
+        "path": "core/knowledge/aidlc-quality-agent/nfr-reliability-guide.md",
+        "bytes": 4196
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/requirements-elicitation.md",
+        "bytes": 4063
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/product-guide.md",
+        "bytes": 3874
+      },
+      {
+        "path": "core/knowledge/aidlc-architect-agent/architecture-guide.md",
+        "bytes": 3849
+      },
+      {
+        "path": "core/knowledge/aidlc-developer-agent/api-design-guide.md",
+        "bytes": 3813
+      },
+      {
+        "path": "core/knowledge/aidlc-product-agent/requirements-guide.md",
+        "bytes": 3759
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/adding-a-repo.md",
+        "bytes": 3733
+      },
+      {
+        "path": "core/knowledge/aidlc-operations-agent/nfr-performance-guide.md",
+        "bytes": 3419
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/verification.md",
+        "bytes": 3387
+      },
+      {
+        "path": "core/knowledge/aidlc-design-agent/component-spec-template.md",
+        "bytes": 2881
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/ai-dlc-principles.md",
+        "bytes": 2833
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/knowledge-readme-template.md",
+        "bytes": 1870
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/brownfield.md",
+        "bytes": 1558
+      },
+      {
+        "path": "core/knowledge/aidlc-shared/memory-template.md",
+        "bytes": 851
+      }
+    ]
+  },
+  "startupPayload": {
+    "claude": {
+      "harnessDir": ".claude",
+      "rootInstruction": {
+        "path": "dist/claude/.claude/CLAUDE.md",
+        "bytes": 24617
+      },
+      "skillFiles": [
+        {
+          "file": ".claude/skills/aidlc/SKILL.md",
+          "bytes": 53432
+        },
+        {
+          "file": ".claude/skills/aidlc/composer.md",
+          "bytes": 13119
+        },
+        {
+          "file": ".claude/skills/aidlc/question-rendering.md",
+          "bytes": 8679
+        },
+        {
+          "file": ".claude/skills/aidlc/tables.md",
+          "bytes": 7519
+        }
+      ],
+      "skillBytes": 82749,
+      "rules": [
+        {
+          "file": ".claude/rules/aidlc.md",
+          "bytes": 1749
+        }
+      ],
+      "rulesBytes": 1749,
+      "extra": []
+    },
+    "kiro": {
+      "harnessDir": ".kiro",
+      "rootInstruction": {
+        "path": "dist/kiro/AGENTS.md",
+        "bytes": 8173
+      },
+      "skillFiles": [
+        {
+          "file": ".kiro/skills/aidlc/SKILL.md",
+          "bytes": 58444
+        },
+        {
+          "file": ".kiro/skills/aidlc/composer.md",
+          "bytes": 13182
+        },
+        {
+          "file": ".kiro/skills/aidlc/question-rendering.md",
+          "bytes": 12038
+        },
+        {
+          "file": ".kiro/skills/aidlc/tables.md",
+          "bytes": 7142
+        }
+      ],
+      "skillBytes": 90806,
+      "rules": [],
+      "rulesBytes": 0,
+      "extra": [
+        {
+          "path": ".kiro/agents/aidlc.json#prompt",
+          "bytes": 2122
+        }
+      ]
+    },
+    "copilot": {
+      "harnessDir": ".aidlc",
+      "rootInstruction": {
+        "path": "dist/copilot/AGENTS.md",
+        "bytes": 26356
+      },
+      "skillFiles": [
+        {
+          "file": ".github/skills/aidlc/SKILL.md",
+          "bytes": 56051
+        },
+        {
+          "file": ".github/skills/aidlc/composer.md",
+          "bytes": 13125
+        },
+        {
+          "file": ".github/skills/aidlc/question-rendering.md",
+          "bytes": 9303
+        },
+        {
+          "file": ".github/skills/aidlc/tables.md",
+          "bytes": 7156
+        }
+      ],
+      "skillBytes": 85635,
+      "rules": [],
+      "rulesBytes": 0,
+      "extra": []
+    }
+  },
+  "scopes": {
+    "express": [
+      "workspace-scaffold",
+      "workspace-detection",
+      "state-init",
+      "reverse-engineering",
+      "requirements-analysis",
+      "code-generation",
+      "build-and-test",
+      "deployment-pipeline",
+      "deployment-execution",
+      "observability-setup"
+    ],
+    "feature": [
+      "workspace-scaffold",
+      "workspace-detection",
+      "state-init",
+      "intent-capture",
+      "market-research",
+      "feasibility",
+      "scope-definition",
+      "team-formation",
+      "rough-mockups",
+      "approval-handoff",
+      "reverse-engineering",
+      "practices-discovery",
+      "requirements-analysis",
+      "user-stories",
+      "refined-mockups",
+      "domain-design",
+      "units-generation",
+      "contract-design",
+      "delivery-planning",
+      "functional-design",
+      "nfr-requirements",
+      "nfr-design",
+      "infrastructure-design",
+      "code-generation",
+      "build-and-test",
+      "ci-pipeline",
+      "deployment-pipeline",
+      "environment-provisioning",
+      "deployment-execution",
+      "observability-setup",
+      "incident-response",
+      "performance-validation",
+      "feedback-optimization"
+    ],
+    "enterprise": [
+      "workspace-scaffold",
+      "workspace-detection",
+      "state-init",
+      "intent-capture",
+      "market-research",
+      "feasibility",
+      "scope-definition",
+      "team-formation",
+      "rough-mockups",
+      "approval-handoff",
+      "reverse-engineering",
+      "practices-discovery",
+      "requirements-analysis",
+      "user-stories",
+      "refined-mockups",
+      "domain-design",
+      "units-generation",
+      "contract-design",
+      "delivery-planning",
+      "functional-design",
+      "nfr-requirements",
+      "nfr-design",
+      "infrastructure-design",
+      "code-generation",
+      "build-and-test",
+      "ci-pipeline",
+      "deployment-pipeline",
+      "environment-provisioning",
+      "deployment-execution",
+      "observability-setup",
+      "incident-response",
+      "performance-validation",
+      "feedback-optimization"
+    ]
+  },
+  "sweepSummary": {
+    "harnesses": [
+      "claude",
+      "kiro",
+      "copilot"
+    ],
+    "scopes": [
+      "express",
+      "feature",
+      "enterprise"
+    ],
+    "totalStageRuns": 228,
+    "aggregate": [
+      {
+        "harness": "claude",
+        "scope": "express",
+        "stageRuns": 10,
+        "directives": 10,
+        "steeringHops": 0,
+        "totalBytes": 166736,
+        "meanBytes": 16673.6,
+        "p50Bytes": 18063,
+        "p95Bytes": 24599,
+        "p99Bytes": 24599,
+        "maxBytes": 24599,
+        "minBytes": 10097,
+        "firstMeanBytes": 16673.6,
+        "finalMeanBytes": 16673.6,
+        "finalMaxBytes": 24599,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "claude",
+        "scope": "feature",
+        "stageRuns": 33,
+        "directives": 34,
+        "steeringHops": 1,
+        "totalBytes": 613634,
+        "meanBytes": 18048.1,
+        "p50Bytes": 19027,
+        "p95Bytes": 21448,
+        "p99Bytes": 21617,
+        "maxBytes": 21617,
+        "minBytes": 8986,
+        "firstMeanBytes": 17945,
+        "finalMeanBytes": 18322.7,
+        "finalMaxBytes": 21617,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "claude",
+        "scope": "enterprise",
+        "stageRuns": 33,
+        "directives": 34,
+        "steeringHops": 1,
+        "totalBytes": 624667,
+        "meanBytes": 18372.6,
+        "p50Bytes": 19589,
+        "p95Bytes": 21959,
+        "p99Bytes": 22142,
+        "maxBytes": 22142,
+        "minBytes": 8986,
+        "firstMeanBytes": 18263.9,
+        "finalMeanBytes": 18657,
+        "finalMaxBytes": 22142,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "kiro",
+        "scope": "express",
+        "stageRuns": 10,
+        "directives": 10,
+        "steeringHops": 0,
+        "totalBytes": 168862,
+        "meanBytes": 16886.2,
+        "p50Bytes": 18506,
+        "p95Bytes": 24560,
+        "p99Bytes": 24560,
+        "maxBytes": 24560,
+        "minBytes": 10081,
+        "firstMeanBytes": 16886.2,
+        "finalMeanBytes": 16886.2,
+        "finalMaxBytes": 24560,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "kiro",
+        "scope": "feature",
+        "stageRuns": 33,
+        "directives": 34,
+        "steeringHops": 1,
+        "totalBytes": 625337,
+        "meanBytes": 18392.3,
+        "p50Bytes": 19476,
+        "p95Bytes": 21875,
+        "p99Bytes": 22042,
+        "maxBytes": 22042,
+        "minBytes": 8980,
+        "firstMeanBytes": 18286.7,
+        "finalMeanBytes": 18677.5,
+        "finalMaxBytes": 22042,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "kiro",
+        "scope": "enterprise",
+        "stageRuns": 33,
+        "directives": 34,
+        "steeringHops": 1,
+        "totalBytes": 636079,
+        "meanBytes": 18708.2,
+        "p50Bytes": 20020,
+        "p95Bytes": 22370,
+        "p99Bytes": 22551,
+        "maxBytes": 22551,
+        "minBytes": 8980,
+        "firstMeanBytes": 18597.2,
+        "finalMeanBytes": 19003,
+        "finalMaxBytes": 22551,
+        "budgetBytes": 28672,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "copilot",
+        "scope": "express",
+        "stageRuns": 10,
+        "directives": 16,
+        "steeringHops": 6,
+        "totalBytes": 168410,
+        "meanBytes": 10525.6,
+        "p50Bytes": 9746,
+        "p95Bytes": 15935,
+        "p99Bytes": 15935,
+        "maxBytes": 15935,
+        "minBytes": 8993,
+        "firstMeanBytes": 9807,
+        "finalMeanBytes": 11384,
+        "finalMaxBytes": 15935,
+        "budgetBytes": 19000,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "copilot",
+        "scope": "feature",
+        "stageRuns": 33,
+        "directives": 61,
+        "steeringHops": 28,
+        "totalBytes": 620740,
+        "meanBytes": 10176.1,
+        "p50Bytes": 9833,
+        "p95Bytes": 12413,
+        "p99Bytes": 14646,
+        "maxBytes": 14646,
+        "minBytes": 8984,
+        "firstMeanBytes": 9660.7,
+        "finalMeanBytes": 11034.1,
+        "finalMaxBytes": 14646,
+        "budgetBytes": 19000,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      },
+      {
+        "harness": "copilot",
+        "scope": "enterprise",
+        "stageRuns": 33,
+        "directives": 61,
+        "steeringHops": 28,
+        "totalBytes": 631627,
+        "meanBytes": 10354.5,
+        "p50Bytes": 9925,
+        "p95Bytes": 12914,
+        "p99Bytes": 14645,
+        "maxBytes": 14645,
+        "minBytes": 8984,
+        "firstMeanBytes": 9676.4,
+        "finalMeanBytes": 11364,
+        "finalMaxBytes": 14645,
+        "budgetBytes": 19000,
+        "overBudget": 0,
+        "violations": [],
+        "errors": []
+      }
+    ],
+    "failures": []
+  },
+  "prefixDetails": [
+    {
+      "harness": "claude",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.16,
+      "weightedCommonPrefixPct": 0.16,
+      "medianCommonPrefixChars": 23,
+      "maxCommonPrefixChars": 40,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10133,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10095,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 14,
+          "shorterChars": 10095,
+          "pct": 0.1
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 14,
+          "shorterChars": 18035,
+          "pct": 0.1
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 14,
+          "shorterChars": 13119,
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "harness": "claude",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.15,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10291,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10258,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 18728,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "claude",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.14,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10290,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10257,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8978,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 18727,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.16,
+      "weightedCommonPrefixPct": 0.15,
+      "medianCommonPrefixChars": 23,
+      "maxCommonPrefixChars": 40,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10117,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10079,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 14,
+          "shorterChars": 10079,
+          "pct": 0.1
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 14,
+          "shorterChars": 18478,
+          "pct": 0.1
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 14,
+          "shorterChars": 13093,
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.14,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10271,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10238,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 19165,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "kiro",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.13,
+      "weightedCommonPrefixPct": 0.14,
+      "medianCommonPrefixChars": 29,
+      "maxCommonPrefixChars": 33,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10270,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10237,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 2,
+          "shorterChars": 8972,
+          "pct": 0
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 29,
+          "shorterChars": 19164,
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "express",
+      "adjacentPairs": 9,
+      "avgCommonPrefixPct": 0.24,
+      "weightedCommonPrefixPct": 0.25,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 44,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10133,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10095,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "reverse-engineering",
+          "commonPrefixChars": 2,
+          "shorterChars": 8985,
+          "pct": 0
+        },
+        {
+          "from": "reverse-engineering",
+          "to": "requirements-analysis",
+          "commonPrefixChars": 35,
+          "shorterChars": 8985,
+          "pct": 0.4
+        },
+        {
+          "from": "requirements-analysis",
+          "to": "code-generation",
+          "commonPrefixChars": 2,
+          "shorterChars": 8987,
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "feature",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.32,
+      "weightedCommonPrefixPct": 0.3,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 37,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10289,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10256,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 10256,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 33,
+          "shorterChars": 8980,
+          "pct": 0.4
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 33,
+          "shorterChars": 8976,
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "harness": "copilot",
+      "scope": "enterprise",
+      "adjacentPairs": 32,
+      "avgCommonPrefixPct": 0.32,
+      "weightedCommonPrefixPct": 0.3,
+      "medianCommonPrefixChars": 33,
+      "maxCommonPrefixChars": 37,
+      "examples": [
+        {
+          "from": "workspace-scaffold",
+          "to": "workspace-detection",
+          "commonPrefixChars": 33,
+          "shorterChars": 10288,
+          "pct": 0.3
+        },
+        {
+          "from": "workspace-detection",
+          "to": "state-init",
+          "commonPrefixChars": 23,
+          "shorterChars": 10255,
+          "pct": 0.2
+        },
+        {
+          "from": "state-init",
+          "to": "intent-capture",
+          "commonPrefixChars": 2,
+          "shorterChars": 10255,
+          "pct": 0
+        },
+        {
+          "from": "intent-capture",
+          "to": "market-research",
+          "commonPrefixChars": 33,
+          "shorterChars": 8980,
+          "pct": 0.4
+        },
+        {
+          "from": "market-research",
+          "to": "feasibility",
+          "commonPrefixChars": 33,
+          "shorterChars": 8976,
+          "pct": 0.4
+        }
+      ]
+    }
+  ],
+  "ruleBundles": {
+    "claude/express": {
+      "count": 10,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "claude/feature": {
+      "count": 33,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "claude/enterprise": {
+      "count": 33,
+      "hashes": {
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".claude/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "kiro/express": {
+      "count": 10,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "kiro/feature": {
+      "count": 33,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "kiro/enterprise": {
+      "count": 33,
+      "hashes": {
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".kiro/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "copilot/express": {
+      "count": 10,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 2,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 2,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 3
+      }
+    },
+    "copilot/feature": {
+      "count": 32,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    },
+    "copilot/enterprise": {
+      "count": 32,
+      "hashes": {
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc": 3,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/ideation.md:0:e3b0c44298fc": 6,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/inception.md:0:e3b0c44298fc": 9,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/construction.md:0:e3b0c44298fc": 7,
+        ".aidlc/aidlc-common/protocols/stage-protocol.md#rules-every-agent-follows:0:e3b0c44298fc|aidlc/spaces/default/memory/org.md:0:e3b0c44298fc|aidlc/spaces/default/memory/phases/operation.md:0:e3b0c44298fc": 7
+      }
+    }
+  }
+}

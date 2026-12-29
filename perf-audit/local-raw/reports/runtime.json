@@ -1,0 +1,3929 @@
+{
+  "generatedAt": "2026-12-29T20:17:27.444Z",
+  "environment": {
+    "bun": "1.5.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "26.12.1"
+  },
+  "parameters": {
+    "hookRuns": 10,
+    "scopeRuns": 8
+  },
+  "entries": [
+    {
+      "name": "bun --version",
+      "group": "baseline",
+      "kind": "cli",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--version"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows",
+      "runs": 20,
+      "statusCounts": {
+        "0": 20
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 20,
+        "min": 4.748,
+        "mean": 5.341,
+        "p50": 5.128,
+        "p95": 6.269,
+        "p99": 6.638,
+        "max": 6.638,
+        "stdev": 0.53
+      },
+      "rss": {
+        "maxRssBytes": 8536064,
+        "ms": 17.067
+      },
+      "stdoutBytes": 6,
+      "stderrBytes": 0,
+      "stdoutPreview": "1.5.0\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        6.269,
+        6.099,
+        5.804,
+        5.462,
+        5.136,
+        5.806,
+        5.173,
+        5.024,
+        4.894,
+        5.001,
+        4.904,
+        4.864,
+        5.628,
+        6.638,
+        4.928,
+        4.748,
+        5.273,
+        5.051,
+        4.986,
+        5.128
+      ]
+    },
+    {
+      "name": "bun noop.ts",
+      "group": "baseline",
+      "kind": "cli",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/bench/noop.ts"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows",
+      "runs": 20,
+      "statusCounts": {
+        "0": 20
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 20,
+        "min": 6.353,
+        "mean": 7.502,
+        "p50": 7.242,
+        "p95": 7.987,
+        "p99": 11.733,
+        "max": 11.733,
+        "stdev": 1.108
+      },
+      "rss": {
+        "maxRssBytes": 9109504,
+        "ms": 8.773
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        7.984,
+        11.733,
+        7.987,
+        7.514,
+        7.019,
+        7.968,
+        7.756,
+        7.812,
+        6.899,
+        6.896,
+        7.242,
+        6.901,
+        7.743,
+        7.104,
+        6.982,
+        6.833,
+        6.544,
+        6.353,
+        7.407,
+        7.362
+      ]
+    },
+    {
+      "name": "claude --version",
+      "group": "cli",
+      "harness": "claude",
+      "kind": "cli",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc.ts",
+        "--version"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928",
+      "runs": 20,
+      "statusCounts": {
+        "0": 20
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 20,
+        "min": 15.059,
+        "mean": 16.103,
+        "p50": 15.813,
+        "p95": 17.548,
+        "p99": 17.779,
+        "max": 17.779,
+        "stdev": 0.775
+      },
+      "rss": {
+        "maxRssBytes": 23789568,
+        "ms": 17.563
+      },
+      "stdoutBytes": 30,
+      "stderrBytes": 0,
+      "stdoutPreview": "aidlc 2.12.0 (runtime 2.12.0)\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        16.038,
+        15.421,
+        15.902,
+        15.506,
+        15.483,
+        15.985,
+        15.663,
+        16.115,
+        15.51,
+        15.059,
+        15.763,
+        15.813,
+        15.604,
+        16.146,
+        15.62,
+        17.548,
+        16.85,
+        17.501,
+        17.779,
+        16.761
+      ]
+    },
+    {
+      "name": "claude --help",
+      "group": "cli",
+      "harness": "claude",
+      "kind": "cli",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc.ts",
+        "--help"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928",
+      "runs": 20,
+      "statusCounts": {
+        "0": 20
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 20,
+        "min": 15.195,
+        "mean": 16.301,
+        "p50": 16.136,
+        "p95": 17.253,
+        "p99": 17.494,
+        "max": 17.494,
+        "stdev": 0.611
+      },
+      "rss": {
+        "maxRssBytes": 23134208,
+        "ms": 17.28
+      },
+      "stdoutBytes": 1454,
+      "stderrBytes": 0,
+      "stdoutPreview": "aidlc - structured AI-driven development for your coding agent\n\nUSAGE\n  bun --config=.claude/tools/aidlc-bunfig.toml --no-env-file .claude/tools/aidlc.ts <command> [flags]\n\nSET UP A PROJECT\n  config      Set up, refresh, or pin this project (run bare for the guided setup)\n  doctor      Check this ma",
+      "stderrPreview": "",
+      "samplesMs": [
+        17.156,
+        16.698,
+        16.804,
+        17.253,
+        15.936,
+        16.186,
+        15.8,
+        15.716,
+        16.584,
+        16.562,
+        16.399,
+        16.842,
+        16.016,
+        15.61,
+        15.195,
+        17.494,
+        16.092,
+        16.136,
+        15.801,
+        15.732
+      ]
+    },
+    {
+      "name": "claude doctor --json",
+      "group": "cli",
+      "harness": "claude",
+      "kind": "cli",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928/.claude/tools/aidlc.ts",
+        "doctor",
+        "--json"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-cli-1798575448240-00cb2fb2be4928",
+      "runs": 10,
+      "statusCounts": {
+        "1": 10
+      },
+      "exitCodes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "stats": {
+        "n": 10,
+        "min": 208.9,
+        "mean": 211.149,
+        "p50": 210.798,
+        "p95": 214.389,
+        "p99": 214.389,
+        "max": 214.389,
+        "stdev": 1.797
+      },
+      "rss": {
+        "maxRssBytes": 78839808,
+        "ms": 209.682
+      },
+      "stdoutBytes": 8206,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"schemaVersion\":1,\"ok\":false,\"code\":1,\"status\":\"failed\",\"message\":\"64 passed, 3 warnings, 1 failed\",\"data\":{\"checks\":[{\"pass\":false,\"severity\":\"warn\",\"label\":\"Runtime hook PATH: bun is on this shell's PATH (/Users/chessman/.bun/bin/bun) but not on the system-wide PATH\",\"fix\":\"Nothing needs changing",
+      "stderrPreview": "",
+      "samplesMs": [
+        214.389,
+        213.733,
+        210.915,
+        210.798,
+        212.03,
+        210.754,
+        211.051,
+        208.9,
+        209.406,
+        209.519
+      ]
+    },
+    {
+      "name": "claude hook fold-usage (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575451739-9a8b3af674fa6/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575451739-9a8b3af674fa6/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "fold-usage"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575451739-9a8b3af674fa6",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 41.482,
+        "mean": 41.978,
+        "p50": 42.022,
+        "p95": 42.516,
+        "p99": 42.516,
+        "max": 42.516,
+        "stdev": 0.34
+      },
+      "rss": {
+        "maxRssBytes": 46137344,
+        "ms": 43.145
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        42.187,
+        42.516,
+        42.023,
+        42.035,
+        41.642,
+        41.519,
+        42.338,
+        42.012,
+        42.022,
+        41.482
+      ]
+    },
+    {
+      "name": "claude hook fold-usage (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575452325-74e3703f3d7228/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575452325-74e3703f3d7228/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "fold-usage"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-fold-usage-1798575452325-74e3703f3d7228",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 40.21,
+        "mean": 40.659,
+        "p50": 40.712,
+        "p95": 41.136,
+        "p99": 41.136,
+        "max": 41.136,
+        "stdev": 0.313
+      },
+      "rss": {
+        "maxRssBytes": 45187072,
+        "ms": 42.074
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        40.958,
+        40.887,
+        40.844,
+        40.462,
+        40.292,
+        40.21,
+        41.136,
+        40.736,
+        40.355,
+        40.712
+      ]
+    },
+    {
+      "name": "claude hook guard-tool-call (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575452895-550b4e08aa516/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575452895-550b4e08aa516/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "guard-tool-call"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575452895-550b4e08aa516",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 38.578,
+        "mean": 39.169,
+        "p50": 38.95,
+        "p95": 40.323,
+        "p99": 40.323,
+        "max": 40.323,
+        "stdev": 0.534
+      },
+      "rss": {
+        "maxRssBytes": 43139072,
+        "ms": 43.929
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        38.792,
+        39.355,
+        38.971,
+        38.884,
+        38.95,
+        39.092,
+        38.578,
+        38.893,
+        39.849,
+        40.323
+      ]
+    },
+    {
+      "name": "claude hook guard-tool-call (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575453453-bfcc72c75c7f6/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575453453-bfcc72c75c7f6/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "guard-tool-call"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-guard-tool-call-1798575453453-bfcc72c75c7f6",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 38.714,
+        "mean": 38.98,
+        "p50": 38.865,
+        "p95": 39.716,
+        "p99": 39.716,
+        "max": 39.716,
+        "stdev": 0.299
+      },
+      "rss": {
+        "maxRssBytes": 42975232,
+        "ms": 57.868
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        39.114,
+        38.726,
+        39.111,
+        38.815,
+        38.865,
+        38.894,
+        39.716,
+        38.714,
+        38.781,
+        39.068
+      ]
+    },
+    {
+      "name": "claude hook deliver-stage-rules (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-deliver-stage-rules-1798575454021-67d8c0f63a7cd/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-deliver-stage-rules-1798575454021-67d8c0f63a7cd/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "deliver-stage-rules"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-deliver-stage-rules-1798575454021-67d8c0f63a7cd",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 45.207,
+        "mean": 46.255,
+        "p50": 45.643,
+        "p95": 50.556,
+        "p99": 50.556,
+        "max": 50.556,
+        "stdev": 1.578
+      },
+      "rss": {
+        "maxRssBytes": 45268992,
+        "ms": 47.673
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        45.207,
+        45.52,
+        45.322,
+        45.716,
+        46.349,
+        45.491,
+        46.6,
+        50.556,
+        46.146,
+        45.643
+      ]
+    },
+    {
+      "name": "claude hook record-human-turn (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-record-human-turn-1798575454663-46287fe981663/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-record-human-turn-1798575454663-46287fe981663/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "record-human-turn"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-record-human-turn-1798575454663-46287fe981663",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 558.306,
+        "mean": 564.306,
+        "p50": 564.263,
+        "p95": 570.162,
+        "p99": 570.162,
+        "max": 570.162,
+        "stdev": 3.602
+      },
+      "rss": {
+        "maxRssBytes": 46792704,
+        "ms": 565.031
+      },
+      "stdoutBytes": 348,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"additionalContext\":\"This message of the person's is on record as 1e747038: a decision you record from it can name it with --message 1e747038.\",\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"This message of the person's is on record as 1e747038: a decision you record ",
+      "stderrPreview": "",
+      "samplesMs": [
+        565.189,
+        561.234,
+        558.306,
+        567.561,
+        570.162,
+        561.653,
+        567.211,
+        565.928,
+        561.555,
+        564.263
+      ]
+    },
+    {
+      "name": "claude hook session-start (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575461533-57ece450bc3b78/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575461533-57ece450bc3b78/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575461533-57ece450bc3b78",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 88.533,
+        "mean": 90.398,
+        "p50": 90.051,
+        "p95": 93.105,
+        "p99": 93.105,
+        "max": 93.105,
+        "stdev": 1.324
+      },
+      "rss": {
+        "maxRssBytes": 57737216,
+        "ms": 94.874
+      },
+      "stdoutBytes": 5660,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: 11111111-1111-4111-8111-111111111111\\nLifecycle Phase: INCEPTION\\nCurrent Stage: requirements-analysis\\nStatus: Running\\nActive Agent: aidlc-product-agent\\nLast Completed: practices-discovery\\nNext Action: Run requirements",
+      "stderrPreview": "",
+      "samplesMs": [
+        90.477,
+        88.533,
+        90.051,
+        91.267,
+        90.691,
+        89.697,
+        89.051,
+        89.649,
+        93.105,
+        91.462
+      ]
+    },
+    {
+      "name": "claude hook session-start (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575462711-e04a07a3ed5ee8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575462711-e04a07a3ed5ee8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-start-1798575462711-e04a07a3ed5ee8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 90.147,
+        "mean": 91.854,
+        "p50": 91.069,
+        "p95": 97.811,
+        "p99": 97.811,
+        "max": 97.811,
+        "stdev": 2.252
+      },
+      "rss": {
+        "maxRssBytes": 53526528,
+        "ms": 93.877
+      },
+      "stdoutBytes": 220,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC Runtime Session: 11111111-1111-4111-8111-111111111111\",\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"AIDLC Runtime Session: 11111111-1111-4111-8111-111111111111\"}}\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        90.147,
+        90.339,
+        90.426,
+        91.069,
+        91.188,
+        91.686,
+        92.233,
+        90.908,
+        92.737,
+        97.811
+      ]
+    },
+    {
+      "name": "claude hook session-end (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-end-1798575463908-a1e021ed755708/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-end-1798575463908-a1e021ed755708/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "session-end"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-session-end-1798575463908-a1e021ed755708",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 34.633,
+        "mean": 35.019,
+        "p50": 34.797,
+        "p95": 35.823,
+        "p99": 35.823,
+        "max": 35.823,
+        "stdev": 0.4
+      },
+      "rss": {
+        "maxRssBytes": 40615936,
+        "ms": 36.525
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        35.157,
+        35.823,
+        34.633,
+        35.474,
+        34.705,
+        34.797,
+        35.248,
+        34.977,
+        34.708,
+        34.669
+      ]
+    },
+    {
+      "name": "claude hook write-audit-log (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-write-audit-log-1798575464414-3035f5748cb07/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-write-audit-log-1798575464414-3035f5748cb07/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "write-audit-log"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-write-audit-log-1798575464414-3035f5748cb07",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 35.679,
+        "mean": 35.992,
+        "p50": 35.778,
+        "p95": 36.589,
+        "p99": 36.589,
+        "max": 36.589,
+        "stdev": 0.368
+      },
+      "rss": {
+        "maxRssBytes": 41926656,
+        "ms": 37.349
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        36.486,
+        36.48,
+        36.589,
+        35.715,
+        35.744,
+        35.819,
+        35.679,
+        35.778,
+        35.888,
+        35.745
+      ]
+    },
+    {
+      "name": "claude hook run-sensors (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-run-sensors-1798575464929-7c964e4ccb8ae8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-run-sensors-1798575464929-7c964e4ccb8ae8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "run-sensors"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-run-sensors-1798575464929-7c964e4ccb8ae8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 39.15,
+        "mean": 39.617,
+        "p50": 39.499,
+        "p95": 40.433,
+        "p99": 40.433,
+        "max": 40.433,
+        "stdev": 0.355
+      },
+      "rss": {
+        "maxRssBytes": 42795008,
+        "ms": 40.746
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        39.737,
+        39.801,
+        40.433,
+        39.809,
+        39.546,
+        39.371,
+        39.499,
+        39.457,
+        39.368,
+        39.15
+      ]
+    },
+    {
+      "name": "claude hook rebuild-stage-graph (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-rebuild-stage-graph-1798575465490-955704982f975/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-rebuild-stage-graph-1798575465490-955704982f975/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "rebuild-stage-graph"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-rebuild-stage-graph-1798575465490-955704982f975",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 34.497,
+        "mean": 35.131,
+        "p50": 35.033,
+        "p95": 36.011,
+        "p99": 36.011,
+        "max": 36.011,
+        "stdev": 0.441
+      },
+      "rss": {
+        "maxRssBytes": 40763392,
+        "ms": 37.641
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        35.464,
+        35.4,
+        36.011,
+        34.497,
+        34.888,
+        35.033,
+        34.932,
+        35.088,
+        34.646,
+        35.346
+      ]
+    },
+    {
+      "name": "claude hook sync-workflow-state (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-sync-workflow-state-1798575465996-3e2ee0a132b5a8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-sync-workflow-state-1798575465996-3e2ee0a132b5a8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "sync-workflow-state"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-sync-workflow-state-1798575465996-3e2ee0a132b5a8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 61.883,
+        "mean": 63.598,
+        "p50": 63.134,
+        "p95": 66.184,
+        "p99": 66.184,
+        "max": 66.184,
+        "stdev": 1.347
+      },
+      "rss": {
+        "maxRssBytes": 51183616,
+        "ms": 64.102
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        66.184,
+        63.608,
+        62.892,
+        63.033,
+        61.883,
+        62.488,
+        63.624,
+        65.7,
+        63.432,
+        63.134
+      ]
+    },
+    {
+      "name": "claude hook validate-state (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-validate-state-1798575466840-d37448a7b3ec38/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-validate-state-1798575466840-d37448a7b3ec38/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "validate-state"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-validate-state-1798575466840-d37448a7b3ec38",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 42.577,
+        "mean": 42.851,
+        "p50": 42.751,
+        "p95": 43.289,
+        "p99": 43.289,
+        "max": 43.289,
+        "stdev": 0.235
+      },
+      "rss": {
+        "maxRssBytes": 43565056,
+        "ms": 44.464
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        43.013,
+        42.828,
+        42.751,
+        43.043,
+        42.62,
+        42.634,
+        43.289,
+        43.043,
+        42.715,
+        42.577
+      ]
+    },
+    {
+      "name": "claude hook log-subagent (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-log-subagent-1798575467451-e739ea5c8b84f/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-log-subagent-1798575467451-e739ea5c8b84f/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "log-subagent"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-log-subagent-1798575467451-e739ea5c8b84f",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 41.357,
+        "mean": 42.18,
+        "p50": 41.944,
+        "p95": 43.785,
+        "p99": 43.785,
+        "max": 43.785,
+        "stdev": 0.704
+      },
+      "rss": {
+        "maxRssBytes": 42336256,
+        "ms": 43.633
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        41.357,
+        42.208,
+        41.699,
+        41.944,
+        41.453,
+        42.488,
+        42.268,
+        43.785,
+        41.94,
+        42.657
+      ]
+    },
+    {
+      "name": "claude hook continue-workflow (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575468040-3f50f3f0bd73f8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575468040-3f50f3f0bd73f8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575468040-3f50f3f0bd73f8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 166.152,
+        "mean": 168.449,
+        "p50": 168.388,
+        "p95": 171.432,
+        "p99": 171.432,
+        "max": 171.432,
+        "stdev": 1.657
+      },
+      "rss": {
+        "maxRssBytes": 90865664,
+        "ms": 168.986
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        169.36,
+        171.432,
+        170.023,
+        168.618,
+        169.096,
+        166.152,
+        168.388,
+        166.809,
+        168.168,
+        166.444
+      ]
+    },
+    {
+      "name": "claude hook continue-workflow (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575470155-a753a2e249ce68/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575470155-a753a2e249ce68/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-continue-workflow-1798575470155-a753a2e249ce68",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 42.738,
+        "mean": 43.45,
+        "p50": 43.276,
+        "p95": 44.528,
+        "p99": 44.528,
+        "max": 44.528,
+        "stdev": 0.515
+      },
+      "rss": {
+        "maxRssBytes": 43745280,
+        "ms": 45.075
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        43.423,
+        43.057,
+        43.275,
+        43.276,
+        43.53,
+        42.738,
+        43.224,
+        44.528,
+        44.106,
+        43.344
+      ]
+    },
+    {
+      "name": "claude hook plan-approval-guard (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-plan-approval-guard-1798575470758-9f8534836a6aa8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-plan-approval-guard-1798575470758-9f8534836a6aa8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "plan-approval-guard"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-plan-approval-guard-1798575470758-9f8534836a6aa8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 46.581,
+        "mean": 47.156,
+        "p50": 46.837,
+        "p95": 48.755,
+        "p99": 48.755,
+        "max": 48.755,
+        "stdev": 0.651
+      },
+      "rss": {
+        "maxRssBytes": 45694976,
+        "ms": 48.416
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        46.793,
+        47.032,
+        47.5,
+        47.552,
+        46.837,
+        47.068,
+        46.581,
+        46.616,
+        46.829,
+        48.755
+      ]
+    },
+    {
+      "name": "claude hook review-freeze (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-review-freeze-1798575471404-45ee563d251eb8/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-review-freeze-1798575471404-45ee563d251eb8/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "review-freeze"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-review-freeze-1798575471404-45ee563d251eb8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 35.104,
+        "mean": 36.419,
+        "p50": 35.724,
+        "p95": 42.594,
+        "p99": 42.594,
+        "max": 42.594,
+        "stdev": 2.199
+      },
+      "rss": {
+        "maxRssBytes": 41680896,
+        "ms": 36.916
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        35.724,
+        36.43,
+        35.759,
+        35.81,
+        35.104,
+        35.678,
+        35.617,
+        42.594,
+        36.092,
+        35.382
+      ]
+    },
+    {
+      "name": "claude hook reviewer-scope (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-reviewer-scope-1798575471921-e7b2d4be0bdb7/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-reviewer-scope-1798575471921-e7b2d4be0bdb7/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "reviewer-scope"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-reviewer-scope-1798575471921-e7b2d4be0bdb7",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 34.414,
+        "mean": 35.161,
+        "p50": 34.982,
+        "p95": 35.927,
+        "p99": 35.927,
+        "max": 35.927,
+        "stdev": 0.519
+      },
+      "rss": {
+        "maxRssBytes": 41140224,
+        "ms": 36.948
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        35.547,
+        35.927,
+        35.659,
+        34.755,
+        34.414,
+        34.703,
+        35.034,
+        34.831,
+        34.982,
+        35.758
+      ]
+    },
+    {
+      "name": "claude hook state-transition-guard (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-state-transition-guard-1798575472431-d592929464de2/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-state-transition-guard-1798575472431-d592929464de2/.claude/tools/aidlc.ts",
+        "engine",
+        "hook",
+        "state-transition-guard"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-state-transition-guard-1798575472431-d592929464de2",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 35.002,
+        "mean": 35.567,
+        "p50": 35.503,
+        "p95": 36.073,
+        "p99": 36.073,
+        "max": 36.073,
+        "stdev": 0.329
+      },
+      "rss": {
+        "maxRssBytes": 41861120,
+        "ms": 37.356
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        35.751,
+        35.39,
+        35.533,
+        36.073,
+        35.713,
+        35.345,
+        35.339,
+        35.503,
+        36.021,
+        35.002
+      ]
+    },
+    {
+      "name": "claude hook statusline (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-statusline-1798575472939-0adc48537f1f4/.claude/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-statusline-1798575472939-0adc48537f1f4/.claude/tools/aidlc.ts",
+        "engine",
+        "statusline"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-hook-statusline-1798575472939-0adc48537f1f4",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 21.039,
+        "mean": 21.413,
+        "p50": 21.394,
+        "p95": 21.738,
+        "p99": 21.738,
+        "max": 21.738,
+        "stdev": 0.192
+      },
+      "rss": {
+        "maxRssBytes": 30326784,
+        "ms": 23.865
+      },
+      "stdoutBytes": 107,
+      "stderrBytes": 0,
+      "stdoutPreview": "[AIDLC] fixture · INCEPTION [▓▓░░░░░░░░] 2/9 > Requirements Analysis -- Product Agent\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        21.738,
+        21.495,
+        21.603,
+        21.245,
+        21.383,
+        21.394,
+        21.315,
+        21.451,
+        21.466,
+        21.039
+      ]
+    },
+    {
+      "name": "kiro adapter session-start (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575473281-ff49a3f9556a7/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575473281-ff49a3f9556a7/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575473281-ff49a3f9556a7",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 114.145,
+        "mean": 118.796,
+        "p50": 117.886,
+        "p95": 125.328,
+        "p99": 125.328,
+        "max": 125.328,
+        "stdev": 4.267
+      },
+      "rss": {
+        "maxRssBytes": 55099392,
+        "ms": 117.136
+      },
+      "stdoutBytes": 2757,
+      "stderrBytes": 0,
+      "stdoutPreview": "AIDLC WORKFLOW ACTIVE\nScope: feature\nRuntime Session: 0c11a000-0000-4000-8000-000000000001\nLifecycle Phase: INCEPTION\nCurrent Stage: requirements-analysis\nStatus: Running\nActive Agent: aidlc-product-agent\nLast Completed: practices-discovery\nNext Action: Run requirements-analysis\nA BARE /aidlc re-ent",
+      "stderrPreview": "",
+      "samplesMs": [
+        117.997,
+        115.636,
+        115.191,
+        114.145,
+        124.1,
+        124.555,
+        117.886,
+        125.328,
+        117.955,
+        115.17
+      ]
+    },
+    {
+      "name": "kiro adapter session-start (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575474789-dc6f7a2316edf8/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575474789-dc6f7a2316edf8/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-session-start-1798575474789-dc6f7a2316edf8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 122.871,
+        "mean": 124.315,
+        "p50": 123.889,
+        "p95": 126.814,
+        "p99": 126.814,
+        "max": 126.814,
+        "stdev": 1.15
+      },
+      "rss": {
+        "maxRssBytes": 50790400,
+        "ms": 125.386
+      },
+      "stdoutBytes": 59,
+      "stderrBytes": 0,
+      "stdoutPreview": "AIDLC Runtime Session: 0c11a000-0000-4000-8000-000000000001",
+      "stderrPreview": "",
+      "samplesMs": [
+        124.969,
+        124.347,
+        122.871,
+        123.889,
+        125.091,
+        123.796,
+        123.323,
+        123.345,
+        126.814,
+        124.711
+      ]
+    },
+    {
+      "name": "kiro adapter verb-intercept (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575476368-dbf07af0f66158/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575476368-dbf07af0f66158/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "verb-intercept"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575476368-dbf07af0f66158",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 595.864,
+        "mean": 618.66,
+        "p50": 618.285,
+        "p95": 643.226,
+        "p99": 643.226,
+        "max": 643.226,
+        "stdev": 15.249
+      },
+      "rss": {
+        "maxRssBytes": 47136768,
+        "ms": 633.364
+      },
+      "stdoutBytes": 123,
+      "stderrBytes": 0,
+      "stdoutPreview": "This message of the person's is on record as bc1af2d3: a decision you record from it can name it with --message bc1af2d3.\n\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        595.864,
+        596.024,
+        618.285,
+        635.798,
+        612.878,
+        643.226,
+        616.645,
+        618.953,
+        619.057,
+        629.866
+      ]
+    },
+    {
+      "name": "kiro adapter verb-intercept (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575483890-103f371a330278/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575483890-103f371a330278/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "verb-intercept"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-verb-intercept-1798575483890-103f371a330278",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 79.537,
+        "mean": 82.154,
+        "p50": 80.67,
+        "p95": 88.552,
+        "p99": 88.552,
+        "max": 88.552,
+        "stdev": 3.205
+      },
+      "rss": {
+        "maxRssBytes": 44236800,
+        "ms": 83.072
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        79.975,
+        80.291,
+        79.537,
+        79.637,
+        80.686,
+        88.552,
+        87.005,
+        81.64,
+        83.549,
+        80.67
+      ]
+    },
+    {
+      "name": "kiro adapter guard-tool-call (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-guard-tool-call-1798575484961-ba88e638846fe/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-guard-tool-call-1798575484961-ba88e638846fe/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "guard-tool-call"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-guard-tool-call-1798575484961-ba88e638846fe",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 39.964,
+        "mean": 40.419,
+        "p50": 40.409,
+        "p95": 40.948,
+        "p99": 40.948,
+        "max": 40.948,
+        "stdev": 0.339
+      },
+      "rss": {
+        "maxRssBytes": 44040192,
+        "ms": 41.859
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        40.816,
+        39.964,
+        40.575,
+        39.97,
+        40.143,
+        40.466,
+        40.409,
+        40.948,
+        40.655,
+        40.247
+      ]
+    },
+    {
+      "name": "kiro adapter state-transition-guard (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-state-transition-guard-1798575485528-1a191d95ce01a/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-state-transition-guard-1798575485528-1a191d95ce01a/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "state-transition-guard"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-state-transition-guard-1798575485528-1a191d95ce01a",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 70.155,
+        "mean": 71.348,
+        "p50": 70.936,
+        "p95": 75.504,
+        "p99": 75.504,
+        "max": 75.504,
+        "stdev": 1.568
+      },
+      "rss": {
+        "maxRssBytes": 44154880,
+        "ms": 70.77
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        70.71,
+        71.342,
+        70.155,
+        71.584,
+        71.74,
+        70.936,
+        71.086,
+        75.504,
+        70.263,
+        70.164
+      ]
+    },
+    {
+      "name": "kiro adapter review-freeze (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-review-freeze-1798575486469-78e00a71604af8/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-review-freeze-1798575486469-78e00a71604af8/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "review-freeze"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-review-freeze-1798575486469-78e00a71604af8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 68.405,
+        "mean": 69.009,
+        "p50": 68.594,
+        "p95": 70.416,
+        "p99": 70.416,
+        "max": 70.416,
+        "stdev": 0.676
+      },
+      "rss": {
+        "maxRssBytes": 44367872,
+        "ms": 69.886
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        68.405,
+        69.158,
+        68.842,
+        68.581,
+        68.594,
+        70.416,
+        69.677,
+        69.53,
+        68.411,
+        68.471
+      ]
+    },
+    {
+      "name": "kiro adapter deliver-stage-rules (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-deliver-stage-rules-1798575487383-95f4c3f4d8c36/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-deliver-stage-rules-1798575487383-95f4c3f4d8c36/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "deliver-stage-rules"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-deliver-stage-rules-1798575487383-95f4c3f4d8c36",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 87.089,
+        "mean": 88.155,
+        "p50": 87.57,
+        "p95": 92.417,
+        "p99": 92.417,
+        "max": 92.417,
+        "stdev": 1.551
+      },
+      "rss": {
+        "maxRssBytes": 52248576,
+        "ms": 89.054
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        87.547,
+        87.089,
+        87.304,
+        87.549,
+        87.606,
+        92.417,
+        87.808,
+        87.57,
+        88.499,
+        88.161
+      ]
+    },
+    {
+      "name": "kiro adapter plan-approval-guard (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-plan-approval-guard-1798575488526-d4d78234e431d8/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-plan-approval-guard-1798575488526-d4d78234e431d8/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "plan-approval-guard"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-plan-approval-guard-1798575488526-d4d78234e431d8",
+      "runs": 10,
+      "statusCounts": {
+        "2": 10
+      },
+      "exitCodes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "stats": {
+        "n": 10,
+        "min": 93.24,
+        "mean": 95.654,
+        "p50": 94.777,
+        "p95": 100.024,
+        "p99": 100.024,
+        "max": 100.024,
+        "stdev": 2.025
+      },
+      "rss": {
+        "maxRssBytes": 55083008,
+        "ms": 95.501
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 296,
+      "stdoutPreview": "",
+      "stderrPreview": "Code generation cannot start: AI-DLC is not on the build step. Run `bun --config=.kiro/tools/aidlc-bunfig.toml --no-env-file .kiro/tools/aidlc-orchestrate.ts next` exactly as written, as a command of its own (no `cd` before it, no pipe or second command after it), and follow the step it prints.\n",
+      "samplesMs": [
+        96.985,
+        94.38,
+        95.339,
+        97.225,
+        96.34,
+        100.024,
+        94.777,
+        93.96,
+        94.267,
+        93.24
+      ]
+    },
+    {
+      "name": "kiro adapter audit-and-sensors (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-audit-and-sensors-1798575489757-3adf39dba439c/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-audit-and-sensors-1798575489757-3adf39dba439c/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "audit-and-sensors"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-audit-and-sensors-1798575489757-3adf39dba439c",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 108.372,
+        "mean": 109.395,
+        "p50": 109.262,
+        "p95": 110.622,
+        "p99": 110.622,
+        "max": 110.622,
+        "stdev": 0.791
+      },
+      "rss": {
+        "maxRssBytes": 43728896,
+        "ms": 110.889
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        110.622,
+        109.023,
+        109.262,
+        110.57,
+        108.689,
+        110.075,
+        108.643,
+        108.372,
+        109.412,
+        109.281
+      ]
+    },
+    {
+      "name": "kiro adapter rebuild-stage-graph (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-rebuild-stage-graph-1798575491157-4a0121b7d2673/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-rebuild-stage-graph-1798575491157-4a0121b7d2673/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "rebuild-stage-graph"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-rebuild-stage-graph-1798575491157-4a0121b7d2673",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 68.402,
+        "mean": 68.901,
+        "p50": 68.915,
+        "p95": 69.256,
+        "p99": 69.256,
+        "max": 69.256,
+        "stdev": 0.293
+      },
+      "rss": {
+        "maxRssBytes": 43827200,
+        "ms": 70.67
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        69.225,
+        68.915,
+        69.124,
+        69.075,
+        68.402,
+        68.777,
+        68.468,
+        68.822,
+        68.945,
+        69.256
+      ]
+    },
+    {
+      "name": "kiro adapter sync-workflow-state (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-sync-workflow-state-1798575492067-7f2c4799569928/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-sync-workflow-state-1798575492067-7f2c4799569928/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "sync-workflow-state"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-sync-workflow-state-1798575492067-7f2c4799569928",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 39.488,
+        "mean": 40.246,
+        "p50": 40.168,
+        "p95": 41.072,
+        "p99": 41.072,
+        "max": 41.072,
+        "stdev": 0.404
+      },
+      "rss": {
+        "maxRssBytes": 44154880,
+        "ms": 41.48
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        40.243,
+        39.488,
+        40.017,
+        40.168,
+        40.321,
+        40.098,
+        41.072,
+        40.36,
+        40.128,
+        40.564
+      ]
+    },
+    {
+      "name": "kiro adapter log-subagent (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-log-subagent-1798575492631-58cde59bd6805/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-log-subagent-1798575492631-58cde59bd6805/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "log-subagent"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-log-subagent-1798575492631-58cde59bd6805",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 75.964,
+        "mean": 76.636,
+        "p50": 76.132,
+        "p95": 78.586,
+        "p99": 78.586,
+        "max": 78.586,
+        "stdev": 0.847
+      },
+      "rss": {
+        "maxRssBytes": 44236800,
+        "ms": 77.664
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        78.586,
+        76.498,
+        77.539,
+        76.566,
+        76.05,
+        75.964,
+        76.132,
+        76.915,
+        76.013,
+        76.094
+      ]
+    },
+    {
+      "name": "kiro adapter continue-workflow (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575493635-94d101dfaa5c68/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575493635-94d101dfaa5c68/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575493635-94d101dfaa5c68",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 194.042,
+        "mean": 197.459,
+        "p50": 196.633,
+        "p95": 205.589,
+        "p99": 205.589,
+        "max": 205.589,
+        "stdev": 3.465
+      },
+      "rss": {
+        "maxRssBytes": 86196224,
+        "ms": 196.185
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        196.633,
+        197.67,
+        199.276,
+        199.844,
+        205.589,
+        195.26,
+        196.807,
+        194.265,
+        195.203,
+        194.042
+      ]
+    },
+    {
+      "name": "kiro adapter continue-workflow (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575496108-ab68ae4934a798/.kiro/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575496108-ab68ae4934a798/.kiro/tools/aidlc.ts",
+        "engine",
+        "adapter",
+        "kiro",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-adapter-continue-workflow-1798575496108-ab68ae4934a798",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 76.419,
+        "mean": 77.107,
+        "p50": 77.061,
+        "p95": 77.623,
+        "p99": 77.623,
+        "max": 77.623,
+        "stdev": 0.426
+      },
+      "rss": {
+        "maxRssBytes": 44892160,
+        "ms": 78.088
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        77.545,
+        76.565,
+        77.623,
+        76.419,
+        77.229,
+        77.019,
+        77.287,
+        76.741,
+        77.061,
+        77.577
+      ]
+    },
+    {
+      "name": "copilot adapter session-start (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575497119-057148fabd2f88/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575497119-057148fabd2f88/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575497119-057148fabd2f88",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 125.325,
+        "mean": 125.682,
+        "p50": 125.555,
+        "p95": 126.147,
+        "p99": 126.147,
+        "max": 126.147,
+        "stdev": 0.316
+      },
+      "rss": {
+        "maxRssBytes": 54247424,
+        "ms": 127.234
+      },
+      "stdoutBytes": 6742,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: c0b11070-0000-4000-8000-000000000001\\nLifecycle Phase: INCEPTION\\nCurrent Stage: requirements-analysis\\nStatus: Running\\nActive Agent: aidlc-product-agent\\nLast Completed: practices-discovery\\nNext Action: Run requirements",
+      "stderrPreview": "",
+      "samplesMs": [
+        125.774,
+        125.325,
+        125.347,
+        125.378,
+        126.147,
+        126.062,
+        125.998,
+        125.555,
+        125.811,
+        125.425
+      ]
+    },
+    {
+      "name": "copilot adapter session-start (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575498715-3de16e466a6cd/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575498715-3de16e466a6cd/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "session-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-session-start-1798575498715-3de16e466a6cd",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 125.143,
+        "mean": 127.175,
+        "p50": 125.886,
+        "p95": 132.094,
+        "p99": 132.094,
+        "max": 132.094,
+        "stdev": 2.385
+      },
+      "rss": {
+        "maxRssBytes": 50118656,
+        "ms": 128.062
+      },
+      "stdoutBytes": 220,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC Runtime Session: c0b11070-0000-4000-8000-000000000001\",\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"AIDLC Runtime Session: c0b11070-0000-4000-8000-000000000001\"}}\n",
+      "stderrPreview": "",
+      "samplesMs": [
+        130.441,
+        132.094,
+        125.429,
+        125.143,
+        125.886,
+        125.853,
+        125.188,
+        126.331,
+        128.213,
+        127.17
+      ]
+    },
+    {
+      "name": "copilot adapter record-human-turn (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575500335-b5b8a5f8d240c8/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575500335-b5b8a5f8d240c8/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "record-human-turn"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575500335-b5b8a5f8d240c8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 611.795,
+        "mean": 621.795,
+        "p50": 623.105,
+        "p95": 626.669,
+        "p99": 626.669,
+        "max": 626.669,
+        "stdev": 4.624
+      },
+      "rss": {
+        "maxRssBytes": 46219264,
+        "ms": 617.056
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        624.073,
+        626.056,
+        623.105,
+        611.795,
+        619.044,
+        625.839,
+        617.811,
+        623.165,
+        626.669,
+        620.39
+      ]
+    },
+    {
+      "name": "copilot adapter record-human-turn (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575507882-5717c778cad1a/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575507882-5717c778cad1a/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "record-human-turn"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-record-human-turn-1798575507882-5717c778cad1a",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 71.361,
+        "mean": 72.192,
+        "p50": 71.959,
+        "p95": 74.768,
+        "p99": 74.768,
+        "max": 74.768,
+        "stdev": 0.982
+      },
+      "rss": {
+        "maxRssBytes": 44400640,
+        "ms": 75.723
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        71.507,
+        71.361,
+        71.982,
+        71.855,
+        71.959,
+        71.579,
+        72.21,
+        74.768,
+        72.005,
+        72.698
+      ]
+    },
+    {
+      "name": "copilot adapter guard-tool-call (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-guard-tool-call-1798575508834-a703765534f668/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-guard-tool-call-1798575508834-a703765534f668/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "guard-tool-call"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-guard-tool-call-1798575508834-a703765534f668",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 60.46,
+        "mean": 60.722,
+        "p50": 60.694,
+        "p95": 61.039,
+        "p99": 61.039,
+        "max": 61.039,
+        "stdev": 0.187
+      },
+      "rss": {
+        "maxRssBytes": 46383104,
+        "ms": 62.069
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        61.039,
+        60.46,
+        60.669,
+        60.694,
+        60.851,
+        60.815,
+        60.751,
+        60.902,
+        60.51,
+        60.529
+      ]
+    },
+    {
+      "name": "copilot adapter post-tool-write (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-write-1798575509660-1506751f51df/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-write-1798575509660-1506751f51df/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "post-tool"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-write-1798575509660-1506751f51df",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 99.339,
+        "mean": 99.912,
+        "p50": 99.939,
+        "p95": 100.584,
+        "p99": 100.584,
+        "max": 100.584,
+        "stdev": 0.407
+      },
+      "rss": {
+        "maxRssBytes": 40271872,
+        "ms": 102.11
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        99.457,
+        100.268,
+        99.939,
+        99.389,
+        99.339,
+        100.054,
+        100.075,
+        100.142,
+        100.584,
+        99.871
+      ]
+    },
+    {
+      "name": "copilot adapter post-tool-bash (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-bash-1798575510945-452e1376f134e8/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-bash-1798575510945-452e1376f134e8/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "post-tool"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-post-tool-bash-1798575510945-452e1376f134e8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 60.044,
+        "mean": 62.294,
+        "p50": 61.588,
+        "p95": 68.649,
+        "p99": 68.649,
+        "max": 68.649,
+        "stdev": 2.406
+      },
+      "rss": {
+        "maxRssBytes": 37978112,
+        "ms": 61.919
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        62.814,
+        61.886,
+        61.588,
+        62.797,
+        68.649,
+        62.23,
+        61.401,
+        60.8,
+        60.044,
+        60.734
+      ]
+    },
+    {
+      "name": "copilot adapter validate-state (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-validate-state-1798575511778-a253d46f2f48d/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-validate-state-1798575511778-a253d46f2f48d/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "validate-state"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-validate-state-1798575511778-a253d46f2f48d",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 67.339,
+        "mean": 67.778,
+        "p50": 67.634,
+        "p95": 68.686,
+        "p99": 68.686,
+        "max": 68.686,
+        "stdev": 0.412
+      },
+      "rss": {
+        "maxRssBytes": 39878656,
+        "ms": 69.772
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        67.456,
+        68.686,
+        67.725,
+        67.503,
+        67.829,
+        67.988,
+        67.339,
+        68.166,
+        67.634,
+        67.451
+      ]
+    },
+    {
+      "name": "copilot adapter subagent-start (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-subagent-start-1798575512676-22b4809e78fe88/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-subagent-start-1798575512676-22b4809e78fe88/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "subagent-start"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-subagent-start-1798575512676-22b4809e78fe88",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 31.137,
+        "mean": 31.456,
+        "p50": 31.434,
+        "p95": 31.861,
+        "p99": 31.861,
+        "max": 31.861,
+        "stdev": 0.177
+      },
+      "rss": {
+        "maxRssBytes": 40189952,
+        "ms": 33.208
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        31.444,
+        31.434,
+        31.424,
+        31.372,
+        31.503,
+        31.406,
+        31.472,
+        31.861,
+        31.137,
+        31.506
+      ]
+    },
+    {
+      "name": "copilot adapter log-subagent (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-log-subagent-1798575513136-8b1b7cc64c07f8/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-log-subagent-1798575513136-8b1b7cc64c07f8/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "log-subagent"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-log-subagent-1798575513136-8b1b7cc64c07f8",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 67.137,
+        "mean": 67.476,
+        "p50": 67.296,
+        "p95": 68.239,
+        "p99": 68.239,
+        "max": 68.239,
+        "stdev": 0.327
+      },
+      "rss": {
+        "maxRssBytes": 38846464,
+        "ms": 69.135
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        67.455,
+        67.217,
+        67.137,
+        67.582,
+        67.755,
+        67.284,
+        68.239,
+        67.277,
+        67.513,
+        67.296
+      ]
+    },
+    {
+      "name": "copilot adapter continue-workflow (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575514029-b85ee7350f5e68/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575514029-b85ee7350f5e68/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575514029-b85ee7350f5e68",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 75.827,
+        "mean": 77.187,
+        "p50": 77.151,
+        "p95": 78.444,
+        "p99": 78.444,
+        "max": 78.444,
+        "stdev": 0.694
+      },
+      "rss": {
+        "maxRssBytes": 43925504,
+        "ms": 78.452
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        75.827,
+        77.275,
+        77.193,
+        78.444,
+        76.627,
+        77.126,
+        77.887,
+        77.387,
+        76.958,
+        77.151
+      ]
+    },
+    {
+      "name": "copilot adapter continue-workflow (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "--config=/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575515039-3a800b4979b898/.aidlc/tools/aidlc-bunfig.toml",
+        "--no-env-file",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575515039-3a800b4979b898/.aidlc/hooks/aidlc-copilot-adapter.ts",
+        "continue-workflow"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-adapter-continue-workflow-1798575515039-3a800b4979b898",
+      "runs": 10,
+      "statusCounts": {
+        "0": 10
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 10,
+        "min": 67.458,
+        "mean": 67.801,
+        "p50": 67.738,
+        "p95": 68.279,
+        "p99": 68.279,
+        "max": 68.279,
+        "stdev": 0.223
+      },
+      "rss": {
+        "maxRssBytes": 39272448,
+        "ms": 69.075
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutPreview": "",
+      "stderrPreview": "",
+      "samplesMs": [
+        67.647,
+        67.738,
+        67.899,
+        67.877,
+        67.663,
+        68.279,
+        67.67,
+        67.458,
+        67.947,
+        67.835
+      ]
+    },
+    {
+      "name": "next directive claude/express",
+      "group": "scope-next",
+      "harness": "claude",
+      "scope": "express",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-express-1798575515938-dec70f3fbd9598/.claude/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-express-1798575515938-dec70f3fbd9598"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-express-1798575515938-dec70f3fbd9598",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 127.444,
+        "mean": 131.245,
+        "p50": 128.412,
+        "p95": 149.335,
+        "p99": 149.335,
+        "max": 149.335,
+        "stdev": 7.388
+      },
+      "rss": {
+        "maxRssBytes": 91324416,
+        "ms": 130.244
+      },
+      "stdoutBytes": 18063,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 2 of 7), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".claude/knowledge/aidlc-shared/a",
+      "stderrPreview": "",
+      "samplesMs": [
+        149.335,
+        127.444,
+        130.646,
+        128.701,
+        128.31,
+        129.659,
+        128.412,
+        127.454
+      ]
+    },
+    {
+      "name": "next directive claude/feature",
+      "group": "scope-next",
+      "harness": "claude",
+      "scope": "feature",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-feature-1798575517528-3e5fd194054d1/.claude/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-feature-1798575517528-3e5fd194054d1"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-feature-1798575517528-3e5fd194054d1",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 129.528,
+        "mean": 132.106,
+        "p50": 130.431,
+        "p95": 144.712,
+        "p99": 144.712,
+        "max": 144.712,
+        "stdev": 5.127
+      },
+      "rss": {
+        "maxRssBytes": 95141888,
+        "ms": 132.273
+      },
+      "stdoutBytes": 18565,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".claude/knowledge/aidlc-shared",
+      "stderrPreview": "",
+      "samplesMs": [
+        144.712,
+        131.336,
+        129.655,
+        130.49,
+        130.731,
+        130.431,
+        129.528,
+        129.969
+      ]
+    },
+    {
+      "name": "next directive claude/enterprise",
+      "group": "scope-next",
+      "harness": "claude",
+      "scope": "enterprise",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-enterprise-1798575519115-c131eee4d19d1/.claude/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-enterprise-1798575519115-c131eee4d19d1"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-claude-scope-enterprise-1798575519115-c131eee4d19d1",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 129.444,
+        "mean": 132.25,
+        "p50": 130.166,
+        "p95": 145.588,
+        "p99": 145.588,
+        "max": 145.588,
+        "stdev": 5.433
+      },
+      "rss": {
+        "maxRssBytes": 96354304,
+        "ms": 132.938
+      },
+      "stdoutBytes": 18564,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".claude/knowledge/aidlc-shared",
+      "stderrPreview": "",
+      "samplesMs": [
+        145.588,
+        129.444,
+        131.688,
+        130.166,
+        129.956,
+        129.867,
+        130.466,
+        130.821
+      ]
+    },
+    {
+      "name": "next directive kiro/express",
+      "group": "scope-next",
+      "harness": "kiro",
+      "scope": "express",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-express-1798575520712-36cbda7a1f9648/.kiro/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-express-1798575520712-36cbda7a1f9648"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-express-1798575520712-36cbda7a1f9648",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 129.492,
+        "mean": 132.507,
+        "p50": 130.706,
+        "p95": 141.609,
+        "p99": 141.609,
+        "max": 141.609,
+        "stdev": 4.002
+      },
+      "rss": {
+        "maxRssBytes": 96124928,
+        "ms": 131.563
+      },
+      "stdoutBytes": 18506,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 2 of 7), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".kiro/knowledge/aidlc-shared/add",
+      "stderrPreview": "",
+      "samplesMs": [
+        141.609,
+        129.692,
+        130.605,
+        131.359,
+        130.706,
+        132.1,
+        134.49,
+        129.492
+      ]
+    },
+    {
+      "name": "next directive kiro/feature",
+      "group": "scope-next",
+      "harness": "kiro",
+      "scope": "feature",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-feature-1798575522311-ea8dcc0859d818/.kiro/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-feature-1798575522311-ea8dcc0859d818"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-feature-1798575522311-ea8dcc0859d818",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 130.595,
+        "mean": 135.966,
+        "p50": 134.969,
+        "p95": 144.067,
+        "p99": 144.067,
+        "max": 144.067,
+        "stdev": 4.995
+      },
+      "rss": {
+        "maxRssBytes": 96092160,
+        "ms": 132.521
+      },
+      "stdoutBytes": 18998,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".kiro/knowledge/aidlc-shared/a",
+      "stderrPreview": "",
+      "samplesMs": [
+        144.067,
+        131.251,
+        139.547,
+        134.969,
+        135.543,
+        140.561,
+        130.595,
+        131.19
+      ]
+    },
+    {
+      "name": "next directive kiro/enterprise",
+      "group": "scope-next",
+      "harness": "kiro",
+      "scope": "enterprise",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-enterprise-1798575523934-89680262bc94/.kiro/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-enterprise-1798575523934-89680262bc94"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-kiro-scope-enterprise-1798575523934-89680262bc94",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 129.573,
+        "mean": 132.934,
+        "p50": 131.147,
+        "p95": 145.532,
+        "p99": 145.532,
+        "max": 145.532,
+        "stdev": 5.155
+      },
+      "rss": {
+        "maxRssBytes": 96665600,
+        "ms": 132.69
+      },
+      "stdoutBytes": 18997,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-product-agent\",\"support_agents\":[],\"mode\":\"inline\",\"inline_context_paths\":[\".kiro/knowledge/aidlc-shared/a",
+      "stderrPreview": "",
+      "samplesMs": [
+        145.532,
+        130.933,
+        131.802,
+        131.253,
+        129.573,
+        131.147,
+        132.403,
+        130.831
+      ]
+    },
+    {
+      "name": "next directive copilot/express",
+      "group": "scope-next",
+      "harness": "copilot",
+      "scope": "express",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-express-1798575525541-9aa33ee940b61/.aidlc/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-express-1798575525541-9aa33ee940b61"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-express-1798575525541-9aa33ee940b61",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 126.584,
+        "mean": 127.375,
+        "p50": 127.024,
+        "p95": 128.096,
+        "p99": 128.096,
+        "max": 128.096,
+        "stdev": 0.56
+      },
+      "rss": {
+        "maxRssBytes": 96223232,
+        "ms": 129.284
+      },
+      "stdoutBytes": 8995,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"kind\":\"load-steering\",\"stage\":\"requirements-analysis\",\"bundle\":\"sha256:ddc209f11d6573428c753e775e3c32f898927482fc057aae2576a4b1b88fdc06\",\"part\":1,\"parts\":1,\"receipt\":\"Bi3hWyJn\",\"next\":\"bun \\\"--config=.aidlc/tools/aidlc-bunfig.toml\\\" --no-env-file .aidlc/tools/aidlc-orchestrate.ts continue Bi3hWyJn",
+      "stderrPreview": "",
+      "samplesMs": [
+        126.974,
+        127.487,
+        127.936,
+        127.909,
+        127.024,
+        128.096,
+        126.99,
+        126.584
+      ]
+    },
+    {
+      "name": "next directive copilot/feature",
+      "group": "scope-next",
+      "harness": "copilot",
+      "scope": "feature",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-feature-1798575526912-a7f3c89a736208/.aidlc/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-feature-1798575526912-a7f3c89a736208"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-feature-1798575526912-a7f3c89a736208",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 127.908,
+        "mean": 129.608,
+        "p50": 129.126,
+        "p95": 131.918,
+        "p99": 131.918,
+        "max": 131.918,
+        "stdev": 1.405
+      },
+      "rss": {
+        "maxRssBytes": 93913088,
+        "ms": 129.349
+      },
+      "stdoutBytes": 8995,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"kind\":\"load-steering\",\"stage\":\"requirements-analysis\",\"bundle\":\"sha256:ddc209f11d6573428c753e775e3c32f898927482fc057aae2576a4b1b88fdc06\",\"part\":1,\"parts\":1,\"receipt\":\"pNiWCWku\",\"next\":\"bun \\\"--config=.aidlc/tools/aidlc-bunfig.toml\\\" --no-env-file .aidlc/tools/aidlc-orchestrate.ts continue pNiWCWku",
+      "stderrPreview": "",
+      "samplesMs": [
+        129.126,
+        130.625,
+        131.918,
+        130.898,
+        129.471,
+        128.473,
+        128.443,
+        127.908
+      ]
+    },
+    {
+      "name": "next directive copilot/enterprise",
+      "group": "scope-next",
+      "harness": "copilot",
+      "scope": "enterprise",
+      "kind": "engine",
+      "argv": [
+        "/Users/chessman/.bun/bin/bun",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-enterprise-1798575528306-b991dda5397b2/.aidlc/tools/aidlc-orchestrate.ts",
+        "next",
+        "--project-dir",
+        "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-enterprise-1798575528306-b991dda5397b2"
+      ],
+      "cwd": "/Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/fixtures/work/bench-copilot-scope-enterprise-1798575528306-b991dda5397b2",
+      "runs": 8,
+      "statusCounts": {
+        "0": 8
+      },
+      "exitCodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "n": 8,
+        "min": 129.112,
+        "mean": 130.064,
+        "p50": 129.914,
+        "p95": 131.458,
+        "p99": 131.458,
+        "max": 131.458,
+        "stdev": 0.804
+      },
+      "rss": {
+        "maxRssBytes": 95813632,
+        "ms": 136.449
+      },
+      "stdoutBytes": 8995,
+      "stderrBytes": 0,
+      "stdoutPreview": "{\"kind\":\"load-steering\",\"stage\":\"requirements-analysis\",\"bundle\":\"sha256:ddc209f11d6573428c753e775e3c32f898927482fc057aae2576a4b1b88fdc06\",\"part\":1,\"parts\":1,\"receipt\":\"ge9pHW-1\",\"next\":\"bun \\\"--config=.aidlc/tools/aidlc-bunfig.toml\\\" --no-env-file .aidlc/tools/aidlc-orchestrate.ts continue ge9pHW-1",
+      "stderrPreview": "",
+      "samplesMs": [
+        131.458,
+        130.308,
+        129.648,
+        130.777,
+        129.117,
+        129.914,
+        130.177,
+        129.112
+      ]
+    }
+  ]
+}

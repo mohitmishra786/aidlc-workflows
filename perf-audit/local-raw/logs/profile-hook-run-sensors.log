@@ -1,0 +1,6 @@
+
+---STDERR---
+warn: Both --heap-prof and --heap-prof-md specified; using --heap-prof-md (markdown format)
+[aidlc] Sensors are now watching this workspace. See the AI-DLC documentation to learn how rules and the learning loop work.
+Heap profile written to: /Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/profiles/hook-run-sensors/Heap.20261230.015150.30489.0.003.md
+

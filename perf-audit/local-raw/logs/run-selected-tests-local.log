@@ -1,0 +1,4 @@
+Running unit t-kiro-hooks-off.test.ts ... PASS (7.6 s, cases 9, assertions 9, failed 0)
+Running unit t-kiro-hook-exit-code.test.ts ... PASS (7.4 s, cases 3, assertions 3, failed 0)
+Running unit t-kiro-ide-hook-front-gate.test.ts ... PASS (18.2 s, cases 32, assertions 32, failed 0)
+Running unit t147-kiro-hook-adapter.test.ts ... 

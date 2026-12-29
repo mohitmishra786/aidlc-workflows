@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="3" assertions="219" failures="0" skipped="0" time="0.967004">
+  <testsuite name="tests/unit/t-kiro-hook-exit-code.test.ts" file="tests/unit/t-kiro-hook-exit-code.test.ts" tests="3" assertions="219" failures="0" skipped="0" time="0.963828" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:28:51.029Z">
+    <testsuite name="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" file="tests/unit/t-kiro-hook-exit-code.test.ts" line="60" tests="3" assertions="219" failures="0" skipped="0" time="0.958" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:28:51.029Z">
+      <testcase name="every hook command the Kiro CLI agents ship ends with the manifest&apos;s exit shape" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="0.001156" file="tests/unit/t-kiro-hook-exit-code.test.ts" line="61" assertions="212" />
+      <testcase name="a refusal run the way Kiro runs it exits 2, the call as told exits 0, and the prompt hook&apos;s context is unchanged" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="0.530808" file="tests/unit/t-kiro-hook-exit-code.test.ts" line="74" assertions="6" />
+      <testcase name="the native release&apos;s line keeps the launcher&apos;s exit code through the same shell" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="0.427322" file="tests/unit/t-kiro-hook-exit-code.test.ts" line="110" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

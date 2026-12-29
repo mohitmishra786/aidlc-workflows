@@ -1,0 +1,244 @@
+{
+  "generatedAt": "2026-12-29T20:29:10.207Z",
+  "tag": "local",
+  "bun": "1.5.0",
+  "platform": "darwin/arm64",
+  "selection": [
+    {
+      "tier": "unit",
+      "file": "t-kiro-hooks-off.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t-kiro-hook-exit-code.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t-kiro-ide-hook-front-gate.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t147-kiro-hook-adapter.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t250-copilot-adapter-security.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t-copilot-directive-budget.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t267-usage.test.ts"
+    },
+    {
+      "tier": "unit",
+      "file": "t271-usage-tracking-kill-switch.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-scope-host-kiro.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-scope-host-copilot.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-scope-host-kiro-ide.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-scope-run-express.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-scope-run-feature.test.ts"
+    },
+    {
+      "tier": "integration",
+      "file": "t-guard-matrix-composed.test.ts"
+    }
+  ],
+  "totalWallMs": 33115,
+  "results": [
+    {
+      "tier": "unit",
+      "file": "t-kiro-hooks-off.test.ts",
+      "status": "PASS",
+      "exitCode": 0,
+      "signal": null,
+      "wallMs": 7572,
+      "wallSeconds": 7.57,
+      "command": [
+        "tests/run-tests.ts",
+        "--unit",
+        "--filter",
+        "^t-kiro-hooks-off\\.test\\.ts$",
+        "--no-llm",
+        "--verbose"
+      ],
+      "summary": {
+        "result": "PASS",
+        "passLine": "9 pass",
+        "failLine": "0 fail",
+        "testFiles": 1,
+        "failedFiles": 0,
+        "totalAssertions": 9,
+        "failedAssertions": 0,
+        "executedTestCases": 9,
+        "skippedTestCases": 0,
+        "skippedFiles": 0
+      },
+      "stdoutLog": "perf-audit/local-raw/tests/local/t-kiro-hooks-off/stdout.log",
+      "runnerLogs": "perf-audit/local-raw/tests/local/t-kiro-hooks-off/runner-logs",
+      "stdoutTail": [
+        "Test budget: {\"caseDefaultMs\":600000,\"fileAllowanceMs\":7200000,\"fileDeadlineMs\":1798583323229,\"cleanupReserveMs\":300000,\"runDeadlineMs\":null}",
+        "bun test v1.5.0 (9749a871a)",
+        "",
+        " 9 pass",
+        " 0 fail",
+        " 45 expect() calls",
+        "Ran 9 tests across 1 file. [1358.00ms]",
+        "--- PASS: t-kiro-hooks-off.test.ts ---",
+        "=== DONE t-kiro-hooks-off.test.ts (PASS) ===",
+        "",
+        "==============================",
+        "SUMMARY",
+        "==============================",
+        "Guard profile: fixture (synthetic guard skips and direct audit authority enabled)",
+        "Test files: 1",
+        "Failed files: 0",
+        "Total assertions: 9",
+        "Failed assertions: 0",
+        "Coverage: COMPLETE",
+        "Executed test cases: 9",
+        "Skipped test cases: 0",
+        "Skipped files: 0",
+        "Log directory: logs/2026-12-29T20-28-43Z-p38886",
+        "==============================",
+        "RESULT: PASS"
+      ],
+      "errorMessage": null
+    },
+    {
+      "tier": "unit",
+      "file": "t-kiro-hook-exit-code.test.ts",
+      "status": "PASS",
+      "exitCode": 0,
+      "signal": null,
+      "wallMs": 7373,
+      "wallSeconds": 7.37,
+      "command": [
+        "tests/run-tests.ts",
+        "--unit",
+        "--filter",
+        "^t-kiro-hook-exit-code\\.test\\.ts$",
+        "--no-llm",
+        "--verbose"
+      ],
+      "summary": {
+        "result": "PASS",
+        "passLine": "3 pass",
+        "failLine": "0 fail",
+        "testFiles": 1,
+        "failedFiles": 0,
+        "totalAssertions": 3,
+        "failedAssertions": 0,
+        "executedTestCases": 3,
+        "skippedTestCases": 0,
+        "skippedFiles": 0
+      },
+      "stdoutLog": "perf-audit/local-raw/tests/local/t-kiro-hook-exit-code/stdout.log",
+      "runnerLogs": "perf-audit/local-raw/tests/local/t-kiro-hook-exit-code/runner-logs",
+      "stdoutTail": [
+        "Test budget: {\"caseDefaultMs\":600000,\"fileAllowanceMs\":7200000,\"fileDeadlineMs\":1798583330989,\"cleanupReserveMs\":300000,\"runDeadlineMs\":null}",
+        "bun test v1.5.0 (9749a871a)",
+        "",
+        " 3 pass",
+        " 0 fail",
+        " 219 expect() calls",
+        "Ran 3 tests across 1 file. [966.00ms]",
+        "--- PASS: t-kiro-hook-exit-code.test.ts ---",
+        "=== DONE t-kiro-hook-exit-code.test.ts (PASS) ===",
+        "",
+        "==============================",
+        "SUMMARY",
+        "==============================",
+        "Guard profile: fixture (synthetic guard skips and direct audit authority enabled)",
+        "Test files: 1",
+        "Failed files: 0",
+        "Total assertions: 3",
+        "Failed assertions: 0",
+        "Coverage: COMPLETE",
+        "Executed test cases: 3",
+        "Skipped test cases: 0",
+        "Skipped files: 0",
+        "Log directory: logs/2026-12-29T20-28-50Z-p39043",
+        "==============================",
+        "RESULT: PASS"
+      ],
+      "errorMessage": null
+    },
+    {
+      "tier": "unit",
+      "file": "t-kiro-ide-hook-front-gate.test.ts",
+      "status": "PASS",
+      "exitCode": 0,
+      "signal": null,
+      "wallMs": 18170,
+      "wallSeconds": 18.17,
+      "command": [
+        "tests/run-tests.ts",
+        "--unit",
+        "--filter",
+        "^t-kiro-ide-hook-front-gate\\.test\\.ts$",
+        "--no-llm",
+        "--verbose"
+      ],
+      "summary": {
+        "result": "PASS",
+        "passLine": "32 pass",
+        "failLine": "0 fail",
+        "testFiles": 1,
+        "failedFiles": 0,
+        "totalAssertions": 32,
+        "failedAssertions": 0,
+        "executedTestCases": 32,
+        "skippedTestCases": 0,
+        "skippedFiles": 0
+      },
+      "stdoutLog": "perf-audit/local-raw/tests/local/t-kiro-ide-hook-front-gate/stdout.log",
+      "runnerLogs": "perf-audit/local-raw/tests/local/t-kiro-ide-hook-front-gate/runner-logs",
+      "stdoutTail": [
+        "Test budget: {\"caseDefaultMs\":600000,\"fileAllowanceMs\":7200000,\"fileDeadlineMs\":1798583340390,\"cleanupReserveMs\":300000,\"runDeadlineMs\":null}",
+        "bun test v1.5.0 (9749a871a)",
+        "",
+        " 32 pass",
+        " 0 fail",
+        " 117 expect() calls",
+        "Ran 32 tests across 1 file. [9.72s]",
+        "--- PASS: t-kiro-ide-hook-front-gate.test.ts ---",
+        "=== DONE t-kiro-ide-hook-front-gate.test.ts (PASS) ===",
+        "",
+        "==============================",
+        "SUMMARY",
+        "==============================",
+        "Guard profile: fixture (synthetic guard skips and direct audit authority enabled)",
+        "Test files: 1",
+        "Failed files: 0",
+        "Total assertions: 32",
+        "Failed assertions: 0",
+        "Coverage: COMPLETE",
+        "Executed test cases: 32",
+        "Skipped test cases: 0",
+        "Skipped files: 0",
+        "Log directory: logs/2026-12-29T20-29-00Z-p39267",
+        "==============================",
+        "RESULT: PASS"
+      ],
+      "errorMessage": null
+    }
+  ]
+}

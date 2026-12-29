@@ -1,0 +1,6 @@
+{"additionalContext":"This message of the person's is on record as 45f87732: a decision you record from it can name it with --message 45f87732.","hookSpecificOutput":{"hookEventName":"UserPromptSubmit","additionalContext":"This message of the person's is on record as 45f87732: a decision you record from it can name it with --message 45f87732."}}
+
+---STDERR---
+warn: Both --heap-prof and --heap-prof-md specified; using --heap-prof-md (markdown format)
+Heap profile written to: /Users/chessman/Projects/Github/aidlc-workflows/perf-audit/local-raw/profiles/hook-record-human-turn/Heap.20261230.015149.30468.0.003.md
+

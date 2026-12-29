@@ -1,0 +1,35 @@
+Verbose mode: logging to /Users/chessman/Projects/Github/aidlc-workflows/tests/logs/2026-12-29T20-29-00Z-p39267
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Unit Tests (unit, process, and workflow contracts)
+
+=== START t-kiro-ide-hook-front-gate.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583340390,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.5.0 (9749a871a)
+
+ 32 pass
+ 0 fail
+ 117 expect() calls
+Ran 32 tests across 1 file. [9.72s]
+--- PASS: t-kiro-ide-hook-front-gate.test.ts ---
+=== DONE t-kiro-ide-hook-front-gate.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 32
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 32
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T20-29-00Z-p39267
+==============================
+RESULT: PASS
+
+--- STDERR ---

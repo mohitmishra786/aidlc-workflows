@@ -1,0 +1,32 @@
+checked_at: 2026-12-29T20:27:28Z
+binary: /opt/homebrew/bin/agy
+version: 1.6.5
+config_dirs: none
+auth_probe: agy usage succeeded (Gemini Models weekly/five-hour limits visible; output above in agy-probe.log)
+fixture: /tmp/aidlc-bench-fixture (empty dir at start; no AI-DLC wiring)
+--- minimal bare-agent control: one print-mode prompt ---
+command: cd /tmp/aidlc-bench-fixture && /usr/bin/time -l agy -p 'Reply with exactly: READY' --output-format json --disable-slash-commands
+--- stdout ---
+{"conversation_id":"ec51e635-3e0f-449a-a71e-745c52eedb5d","status":"SUCCESS","response":"READY\n","duration_seconds":3.088257,"num_turns":1,"usage":{"input_tokens":17966,"output_tokens":30,"thinking_tokens":28,"cache_read_tokens":0,"total_tokens":17996}}
+
+--- /usr/bin/time -l ---
+        9.67 real         0.50 user         0.28 sys
+           275480576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               38024  page reclaims
+                 725  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 210  messages sent
+                 585  messages received
+                  76  signals received
+                 295  voluntary context switches
+               12083  involuntary context switches
+          4696790771  instructions retired
+          1890969000  cycles elapsed
+           196756560  peak memory footprint
+--- note ---
+agy was used only as a standalone bare-agent control; it is not wired into AI-DLC and no repo files were changed.

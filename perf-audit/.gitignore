@@ -1,0 +1,5 @@
+# Local raw outputs that are too large or host-specific to commit.
+local-raw/fixtures/
+local-raw/live-fixtures/
+local-raw/live-ab/
+local-raw/bin/
