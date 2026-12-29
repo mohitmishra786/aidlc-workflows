@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 1,
+  "selectedFiles": 1,
+  "recordedFiles": 1,
+  "files": [
+    {
+      "file": "tests/integration/t-scope-run-feature.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 1,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "complete": true
+    }
+  ]
+}

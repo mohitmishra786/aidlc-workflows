@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="73" assertions="295" failures="0" skipped="0" time="1.8485113">
+  <testsuite name="tests\unit\t267-usage.test.ts" file="tests\unit\t267-usage.test.ts" tests="73" assertions="295" failures="0" skipped="0" time="1.8413418" hostname="">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="Task 1 - normalizeModel + computeCost" file="tests\unit\t267-usage.test.ts" line="164" tests="17" assertions="99" failures="0" skipped="0" time="0.003" hostname="">
+      <testcase name="normalizeModel resolves the real Bedrock forms" classname="Task 1 - normalizeModel + computeCost" time="0.001267" file="tests\unit\t267-usage.test.ts" line="165" assertions="8" />
+      <testcase name="normalizeModel wildcards the region prefix" classname="Task 1 - normalizeModel + computeCost" time="0.00068" file="tests\unit\t267-usage.test.ts" line="180" assertions="8" />
+      <testcase name="normalizeModel is GENERATION-aware, not family-collapse" classname="Task 1 - normalizeModel + computeCost" time="0.000314" file="tests\unit\t267-usage.test.ts" line="196" assertions="9" />
+      <testcase name="normalizeModel returns null for an UNKNOWN generation" classname="Task 1 - normalizeModel + computeCost" time="0.000255" file="tests\unit\t267-usage.test.ts" line="212" assertions="3" />
+      <testcase name="normalizeModel requires Claude/provider and generation-token boundaries" classname="Task 1 - normalizeModel + computeCost" time="0.000221" file="tests\unit\t267-usage.test.ts" line="220" assertions="5" />
+      <testcase name="normalizeModel resolves a point release to its OWN key, never its major (#1577)" classname="Task 1 - normalizeModel + computeCost" time="0.000364" file="tests\unit\t267-usage.test.ts" line="228" assertions="19" />
+      <testcase name="normalizeModel returns null for an unpriced point release of a priced major" classname="Task 1 - normalizeModel + computeCost" time="0.000247" file="tests\unit\t267-usage.test.ts" line="258" assertions="8" />
+      <testcase name="computeCost prices each point release on its own published row (#1577)" classname="Task 1 - normalizeModel + computeCost" time="0.000759" file="tests\unit\t267-usage.test.ts" line="273" assertions="11" />
+      <testcase name="the shipped model-rates.json carries exactly DEFAULT_RATES" classname="Task 1 - normalizeModel + computeCost" time="0.000143" file="tests\unit\t267-usage.test.ts" line="306" assertions="1" />
+      <testcase name="normalizeModel returns null for unknown / synthetic / empty" classname="Task 1 - normalizeModel + computeCost" time="0.000236" file="tests\unit\t267-usage.test.ts" line="313" assertions="3" />
+      <testcase name="computeCost - known model, exact hand-computed USD (public list prices)" classname="Task 1 - normalizeModel + computeCost" time="0.000246" file="tests\unit\t267-usage.test.ts" line="319" assertions="2" />
+      <testcase name="computeCost - each generation prices on its OWN key" classname="Task 1 - normalizeModel + computeCost" time="0.000281" file="tests\unit\t267-usage.test.ts" line="339" assertions="8" />
+      <testcase name="computeCost - an UNKNOWN generation =&gt; usd null (NOT priced as opus-4-8)" classname="Task 1 - normalizeModel + computeCost" time="0.000236" file="tests\unit\t267-usage.test.ts" line="366" assertions="2" />
+      <testcase name="computeCost - small realistic bundle for sonnet-4-6" classname="Task 1 - normalizeModel + computeCost" time="0.000295" file="tests\unit\t267-usage.test.ts" line="379" assertions="1" />
+      <testcase name="computeCost - unknown model =&gt; usd null, tokens preserved by caller" classname="Task 1 - normalizeModel + computeCost" time="0.000294" file="tests\unit\t267-usage.test.ts" line="394" assertions="4" />
+      <testcase name="AIDLC_MODEL_RATES override layers ON TOP of the shipped defaults" classname="Task 1 - normalizeModel + computeCost" time="0.001787" file="tests\unit\t267-usage.test.ts" line="409" assertions="6" />
+      <testcase name="AIDLC_MODEL_RATES: a malformed override file leaves the defaults intact" classname="Task 1 - normalizeModel + computeCost" time="0.001215" file="tests\unit\t267-usage.test.ts" line="448" assertions="1" />
+    </testsuite>
+    <testsuite name="Task 2 - Claude extraction (main + sub-agents)" file="tests\unit\t267-usage.test.ts" line="464" tests="8" assertions="24" failures="0" skipped="0" time="0.01" hostname="">
+      <testcase name="readClaudeTranscript parses assistant usage rows; splits cache TTLs" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.001601" file="tests\unit\t267-usage.test.ts" line="465" assertions="6" />
+      <testcase name="readClaudeTranscript falls back to flat cache total as 5m when split absent" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.001087" file="tests\unit\t267-usage.test.ts" line="500" assertions="2" />
+      <testcase name="readClaudeTranscript trusts flat cache total when Bedrock ships a zeroed nested split" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.001088" file="tests\unit\t267-usage.test.ts" line="526" assertions="2" />
+      <testcase name="readClaudeSession reads main + subagents/agent-*.jsonl with meta sidecar" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.003024" file="tests\unit\t267-usage.test.ts" line="556" assertions="6" />
+      <testcase name="malformed JSONL line =&gt; good lines parsed, no throw" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.001107" file="tests\unit\t267-usage.test.ts" line="596" assertions="1" />
+      <testcase name="missing subagents/ dir =&gt; main rows only, no throw" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.000991" file="tests\unit\t267-usage.test.ts" line="612" assertions="2" />
+      <testcase name="missing file =&gt; [] (no throw)" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.000139" file="tests\unit\t267-usage.test.ts" line="624" assertions="2" />
+      <testcase name="readTranscript handles Claude; non-Claude / unknown =&gt; []" classname="Task 2 - Claude extraction (main + sub-agents)" time="0.003416" file="tests\unit\t267-usage.test.ts" line="629" assertions="3" />
+    </testsuite>
+    <testsuite name="Task 4 - attributeAgents + parent-join fallback" file="tests\unit\t267-usage.test.ts" line="664" tests="2" assertions="4" failures="0" skipped="0" time="0" hostname="">
+      <testcase name="sidecar map wins; main =&gt; &apos;main&apos;; missing =&gt; &apos;subagent&apos;" classname="Task 4 - attributeAgents + parent-join fallback" time="0.00008" file="tests\unit\t267-usage.test.ts" line="665" assertions="3" />
+      <testcase name="buildAgentTypeMapFromParent joins tool_use_id -&gt; agentId -&gt; subagent_type" classname="Task 4 - attributeAgents + parent-join fallback" time="0.000128" file="tests\unit\t267-usage.test.ts" line="710" assertions="1" />
+    </testsuite>
+    <testsuite name="Task 3 - updateLedger per-file cursors" file="tests\unit\t267-usage.test.ts" line="741" tests="6" assertions="18" failures="0" skipped="0" time="0.03" hostname="">
+      <testcase name="fold across main + 2 sub-agents; re-fold is idempotent" classname="Task 3 - updateLedger per-file cursors" time="0.008281" file="tests\unit\t267-usage.test.ts" line="742" assertions="4" />
+      <testcase name="append: a second batch appends new rows to one file, only they count" classname="Task 3 - updateLedger per-file cursors" time="0.004803" file="tests\unit\t267-usage.test.ts" line="759" assertions="1" />
+      <testcase name="uuid-collision: same uuid in two files, one copy 232 the other 0 =&gt; total 232, both counted, not deduped, not dropped" classname="Task 3 - updateLedger per-file cursors" time="0.004693" file="tests\unit\t267-usage.test.ts" line="774" assertions="4" />
+      <testcase name="corrupt ledger on disk =&gt; loadLedger empty, updateLedger still succeeds" classname="Task 3 - updateLedger per-file cursors" time="0.004298" file="tests\unit\t267-usage.test.ts" line="793" assertions="3" />
+      <testcase name="byModel keeps unknown-model tokens with no cost" classname="Task 3 - updateLedger per-file cursors" time="0.003563" file="tests\unit\t267-usage.test.ts" line="804" assertions="2" />
+      <testcase name="workflow and session aggregates stay isolated" classname="Task 3 - updateLedger per-file cursors" time="0.007602" file="tests\unit\t267-usage.test.ts" line="816" assertions="4" />
+    </testsuite>
+    <testsuite name="Task 5 - stageUsageAuditFields" file="tests\unit\t267-usage.test.ts" line="887" tests="8" assertions="33" failures="0" skipped="0" time="0.028" hostname="">
+      <testcase name="known-model stage =&gt; expected field strings incl. Cost USD + token breakdowns" classname="Task 5 - stageUsageAuditFields" time="0.004457" file="tests\unit\t267-usage.test.ts" line="888" assertions="8" />
+      <testcase name="cache-write tokens surface as Cache Write + the 4th quad slot" classname="Task 5 - stageUsageAuditFields" time="0.004174" file="tests\unit\t267-usage.test.ts" line="908" assertions="4" />
+      <testcase name="unknown-model stage =&gt; tokens present, Cost USD: null (not omitted)" classname="Task 5 - stageUsageAuditFields" time="0.004244" file="tests\unit\t267-usage.test.ts" line="930" assertions="5" />
+      <testcase name="mixed known+unknown stage =&gt; cost of known portion + unknown visible" classname="Task 5 - stageUsageAuditFields" time="0.004095" file="tests\unit\t267-usage.test.ts" line="944" assertions="3" />
+      <testcase name="absent stage bucket =&gt; {} (no fields)" classname="Task 5 - stageUsageAuditFields" time="0.000974" file="tests\unit\t267-usage.test.ts" line="962" assertions="1" />
+      <testcase name="multi-stage: By Model / By Agent are STAGE-scoped, not global" classname="Task 5 - stageUsageAuditFields" time="0.00554" file="tests\unit\t267-usage.test.ts" line="967" assertions="7" />
+      <testcase name="loadLedger tolerates a flat-Totals byStage entry (normalizeByStage coercion) without throwing" classname="Task 5 - stageUsageAuditFields" time="0.003325" file="tests\unit\t267-usage.test.ts" line="997" assertions="3" />
+      <testcase name="workflow rollup includes all stages, not only the final stage" classname="Task 5 - stageUsageAuditFields" time="0.004996" file="tests\unit\t267-usage.test.ts" line="1036" assertions="2" />
+    </testsuite>
+    <testsuite name="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" file="tests\unit\t267-usage.test.ts" line="1067" tests="9" assertions="34" failures="0" skipped="0" time="0.917" hostname="">
+      <testcase name="writeCurrentTranscriptPath =&gt; readCurrentTranscriptPath round-trips" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.004301" file="tests\unit\t267-usage.test.ts" line="1068" assertions="3" />
+      <testcase name="foldTranscriptIntoLedger creates usage-ledger.json with correct totals; idempotent" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.00623" file="tests\unit\t267-usage.test.ts" line="1078" assertions="6" />
+      <testcase name="foldTranscriptIntoLedger on a missing transcript =&gt; no throw, empty ledger" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.003538" file="tests\unit\t267-usage.test.ts" line="1114" assertions="1" />
+      <testcase name="PreToolUse hook seals the lifecycle call under the current stage" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.093962" file="tests\unit\t267-usage.test.ts" line="1120" assertions="4" />
+      <testcase name="the fold books usage to the active directive&apos;s stage, not to Current Stage" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.09924" file="tests\unit\t267-usage.test.ts" line="1201" assertions="3" />
+      <testcase name="a session that left its workflow folds none of its usage" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.270625" file="tests\unit\t267-usage.test.ts" line="1239" assertions="6" />
+      <testcase name="usage produced while outside every workflow is not folded into the workflow joined later" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.177353" file="tests\unit\t267-usage.test.ts" line="1271" assertions="4" />
+      <testcase name="a stale ledger first met outside every workflow is left for the rebuild" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.082626" file="tests\unit\t267-usage.test.ts" line="1307" assertions="2" />
+      <testcase name="quoted lifecycle text does not flush an active subagent group" classname="Task 6 - transcript path round-trip + foldTranscriptIntoLedger" time="0.183986" file="tests\unit\t267-usage.test.ts" line="1335" assertions="5" />
+    </testsuite>
+    <testsuite name="dedupeByMessageId / split-line dedup" file="tests\unit\t267-usage.test.ts" line="1415" tests="6" assertions="19" failures="0" skipped="0" time="0.006" hostname="">
+      <testcase name="3 lines sharing message.id &apos;m&apos; collapse to ONE row; usage counted once" classname="dedupeByMessageId / split-line dedup" time="0.001716" file="tests\unit\t267-usage.test.ts" line="1416" assertions="5" />
+      <testcase name="id-less fallback: lines without message.id are each counted, never merged" classname="dedupeByMessageId / split-line dedup" time="0.001201" file="tests\unit\t267-usage.test.ts" line="1439" assertions="2" />
+      <testcase name="dedupeByMessageId is a pure contiguous-run collapse" classname="dedupeByMessageId / split-line dedup" time="0.000292" file="tests\unit\t267-usage.test.ts" line="1455" assertions="1" />
+      <testcase name="NEW-STYLE dedup: leading usage=0 lines lose to the trailing real-usage line (max-usage representative)" classname="dedupeByMessageId / split-line dedup" time="0.000242" file="tests\unit\t267-usage.test.ts" line="1466" assertions="4" />
+      <testcase name="dedup takes the MAX-usage line even when the real-usage line is not last" classname="dedupeByMessageId / split-line dedup" time="0.00021" file="tests\unit\t267-usage.test.ts" line="1479" assertions="3" />
+      <testcase name="cross-file uuid collision still counted after dedup (per-file invariant)" classname="dedupeByMessageId / split-line dedup" time="0.004889" file="tests\unit\t267-usage.test.ts" line="1491" assertions="4" />
+    </testsuite>
+    <testsuite name="offset-aware fold, holdback, byteOffset" file="tests\unit\t267-usage.test.ts" line="1510" tests="17" assertions="64" failures="0" skipped="0" time="0.762" hostname="">
+      <testcase name="HOLDBACK (old-style straddle): message &apos;m&apos; folded across two calls counts EXACTLY once" classname="offset-aware fold, holdback, byteOffset" time="0.006307" file="tests\unit\t267-usage.test.ts" line="1511" assertions="5" />
+      <testcase name="NEW-STYLE straddle: usage=0 leading line then real-usage line across a chunk boundary - no tokens lost" classname="offset-aware fold, holdback, byteOffset" time="0.01182" file="tests\unit\t267-usage.test.ts" line="1546" assertions="6" />
+      <testcase name="INCREMENTAL-EQUALS-WHOLEFILE: new-style file revealed in growing chunks (incl. mid-line boundary) == single flush fold" classname="offset-aware fold, holdback, byteOffset" time="0.019719" file="tests\unit\t267-usage.test.ts" line="1589" assertions="4" />
+      <testcase name="flush semantics: flush=false holds back the last group; a later close (or flush) counts it once" classname="offset-aware fold, holdback, byteOffset" time="0.008421" file="tests\unit\t267-usage.test.ts" line="1626" assertions="4" />
+      <testcase name="byteOffset skip: re-folding a flushed file with no new bytes changes nothing; offset == file size" classname="offset-aware fold, holdback, byteOffset" time="0.005454" file="tests\unit\t267-usage.test.ts" line="1651" assertions="4" />
+      <testcase name="syntactically partial trailing line is retained until the next fold" classname="offset-aware fold, holdback, byteOffset" time="0.005737" file="tests\unit\t267-usage.test.ts" line="1670" assertions="3" />
+      <testcase name="partial EOF continuation with the same message id is counted once" classname="offset-aware fold, holdback, byteOffset" time="0.005504" file="tests\unit\t267-usage.test.ts" line="1693" assertions="2" />
+      <testcase name="flush parses a complete final JSON object without a trailing newline" classname="offset-aware fold, holdback, byteOffset" time="0.004076" file="tests\unit\t267-usage.test.ts" line="1717" assertions="2" />
+      <testcase name="held-back group retains the stage captured before a transition" classname="offset-aware fold, holdback, byteOffset" time="0.007401" file="tests\unit\t267-usage.test.ts" line="1735" assertions="2" />
+      <testcase name="PreToolUse seal-main counts the completing call in its current stage" classname="offset-aware fold, holdback, byteOffset" time="0.004019" file="tests\unit\t267-usage.test.ts" line="1765" assertions="1" />
+      <testcase name="multi-stage scoping still correct under incremental fold" classname="offset-aware fold, holdback, byteOffset" time="0.007843" file="tests\unit\t267-usage.test.ts" line="1785" assertions="4" />
+      <testcase name="truncation/rotation (size &lt; byteOffset) resets and re-reads the file" classname="offset-aware fold, holdback, byteOffset" time="0.00557" file="tests\unit\t267-usage.test.ts" line="1812" assertions="3" />
+      <testcase name="offset-aware fold attributes sub-agent rows via sidecar each fold; per-file holdback" classname="offset-aware fold, holdback, byteOffset" time="0.005354" file="tests\unit\t267-usage.test.ts" line="1836" assertions="6" />
+      <testcase name="cross-session: a longer second session folds ADDITIVELY with NO skipped turns" classname="offset-aware fold, holdback, byteOffset" time="0.005868" file="tests\unit\t267-usage.test.ts" line="1864" assertions="6" />
+      <testcase name="migration: an OLD-shape ledger is discarded; fold rebuilds == a single clean fold" classname="offset-aware fold, holdback, byteOffset" time="0.008137" file="tests\unit\t267-usage.test.ts" line="1896" assertions="6" />
+      <testcase name="migration: a v3 ledger with byteOffset cursors is PRESERVED (not reset)" classname="offset-aware fold, holdback, byteOffset" time="0.002528" file="tests\unit\t267-usage.test.ts" line="1936" assertions="3" />
+      <testcase name="concurrent processes preserve every transcript fold under repeated stress" classname="offset-aware fold, holdback, byteOffset" time="0.656804" file="tests\unit\t267-usage.test.ts" line="1957" assertions="3" />
+    </testsuite>
+  </testsuite>
+</testsuites>

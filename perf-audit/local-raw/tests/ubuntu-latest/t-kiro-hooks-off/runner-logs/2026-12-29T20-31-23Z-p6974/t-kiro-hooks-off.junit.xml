@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="9" assertions="45" failures="0" skipped="0" time="1.537977969">
+  <testsuite name="tests/unit/t-kiro-hooks-off.test.ts" file="tests/unit/t-kiro-hooks-off.test.ts" tests="9" assertions="45" failures="0" skipped="0" time="1.535888325" hostname="ip-10-0-132-189">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" file="tests/unit/t-kiro-hooks-off.test.ts" line="112" tests="9" assertions="45" failures="0" skipped="0" time="1.412" hostname="ip-10-0-132-189">
+      <testcase name="the shipped hook files are all on; a hook Kiro switched off is found with its file time, and another harness has nothing" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.001634" file="tests/unit/t-kiro-hooks-off.test.ts" line="120" assertions="7" />
+      <testcase name="the step names the hooks doctor fails on, and leaves the ones doctor only warns about to doctor" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.000702" file="tests/unit/t-kiro-hooks-off.test.ts" line="133" assertions="2" />
+      <testcase name="a hook file saved with a byte order mark is read the same" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.000688" file="tests/unit/t-kiro-hooks-off.test.ts" line="140" assertions="5" />
+      <testcase name="the line names the hook, since when, what is no longer protected, and the way back: the hook&apos;s file, or Kiro IDE&apos;s panel, in doctor&apos;s words" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.004319" file="tests/unit/t-kiro-hooks-off.test.ts" line="151" assertions="4" />
+      <testcase name="the engine&apos;s next step says a switch-off once, and again only after the hook was on and off again" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="1.394669" file="tests/unit/t-kiro-hooks-off.test.ts" line="167" assertions="8" />
+      <testcase name="a reply not recorded while the reply hook is off names Agent Hooks and the hook&apos;s file, not the trust step" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.005347" file="tests/unit/t-kiro-hooks-off.test.ts" line="182" assertions="6" />
+      <testcase name="with a gate open and no heartbeat, the switched-off reply hook is named before the hooks-off step" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.007109" file="tests/unit/t-kiro-hooks-off.test.ts" line="202" assertions="5" />
+      <testcase name="a reply not given yet is not a lost one: with the reply hook off, that refusal says nothing about Agent Hooks" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.000868" file="tests/unit/t-kiro-hooks-off.test.ts" line="221" assertions="2" />
+      <testcase name="the said mark follows the file time, and the reply hook is told apart" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.00124" file="tests/unit/t-kiro-hooks-off.test.ts" line="230" assertions="6" />
+    </testsuite>
+  </testsuite>
+</testsuites>

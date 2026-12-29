@@ -1,0 +1,43 @@
+Verbose mode: logging to /Users/chessman/Projects/Github/aidlc-workflows/tests/logs/2026-12-29T20-43-12Z-p11123
+--no-llm: forcing all live-model gates closed; deterministic tests still run
+WARNING: timeout (GNU coreutils) not found -- live compatibility tests may fail
+  Linux:  sudo yum install coreutils   # or apt-get install coreutils
+  macOS:  brew install coreutils && add gnubin to PATH (see docs/reference/11-contributing.md)
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Integration Tests (Claude CLI end-to-end)
+
+=== START t-guard-matrix-composed.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798584192631,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.5.0 (9749a871a)
+
+tests/integration/t-guard-matrix-composed.test.ts:
+guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: 53082 ms
+guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: 51754 ms
+
+ 4 pass
+ 0 fail
+ 4 expect() calls
+Ran 4 tests across 1 file. [106.02s]
+--- PASS: t-guard-matrix-composed.test.ts ---
+=== DONE t-guard-matrix-composed.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 4
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 4
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T20-43-12Z-p11123
+==============================
+RESULT: PASS
+
+--- STDERR ---

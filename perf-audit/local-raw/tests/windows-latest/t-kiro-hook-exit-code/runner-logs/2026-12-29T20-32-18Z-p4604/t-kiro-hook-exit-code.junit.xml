@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="3" assertions="219" failures="0" skipped="0" time="4.5730262">
+  <testsuite name="tests\unit\t-kiro-hook-exit-code.test.ts" file="tests\unit\t-kiro-hook-exit-code.test.ts" tests="3" assertions="219" failures="0" skipped="0" time="4.5660597" hostname="">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" file="tests\unit\t-kiro-hook-exit-code.test.ts" line="60" tests="3" assertions="219" failures="0" skipped="0" time="4.555" hostname="">
+      <testcase name="every hook command the Kiro CLI agents ship ends with the manifest&apos;s exit shape" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="0.001933" file="tests\unit\t-kiro-hook-exit-code.test.ts" line="61" assertions="212" />
+      <testcase name="a refusal run the way Kiro runs it exits 2, the call as told exits 0, and the prompt hook&apos;s context is unchanged" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="4.332482" file="tests\unit\t-kiro-hook-exit-code.test.ts" line="74" assertions="6" />
+      <testcase name="the native release&apos;s line keeps the launcher&apos;s exit code through the same shell" classname="a Kiro CLI hook&apos;s exit code reaches Kiro as the hook set it" time="0.222586" file="tests\unit\t-kiro-hook-exit-code.test.ts" line="110" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

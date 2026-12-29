@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="32" assertions="105" failures="0" skipped="2" time="30.5124915">
+  <testsuite name="tests\unit\t-kiro-ide-hook-front-gate.test.ts" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" tests="32" assertions="105" failures="0" skipped="2" time="30.5054862" hostname="">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="a shell command that changed nothing the hook reads skips the engine" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="184" tests="9" assertions="36" failures="0" skipped="0" time="7.82" hostname="">
+      <testcase name="rebuild-stage-graph: the second call does not load the engine" classname="a shell command that changed nothing the hook reads skips the engine" time="0.847274" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="185" assertions="4" />
+      <testcase name="sync-workflow-state: the second call does not load the engine" classname="a shell command that changed nothing the hook reads skips the engine" time="0.898222" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="185" assertions="4" />
+      <testcase name="rebuild-stage-graph with no AI-DLC work in the folder does not load the engine" classname="a shell command that changed nothing the hook reads skips the engine" time="0.565577" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="191" assertions="2" />
+      <testcase name="sync-workflow-state with no AI-DLC work in the folder does not load the engine" classname="a shell command that changed nothing the hook reads skips the engine" time="0.754325" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="191" assertions="2" />
+      <testcase name="the after-shell card skips the engine when neither hook has anything to do" classname="a shell command that changed nothing the hook reads skips the engine" time="1.099587" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="198" assertions="6" />
+      <testcase name="the one guard card always loads the engine" classname="a shell command that changed nothing the hook reads skips the engine" time="1.109189" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="205" assertions="5" />
+      <testcase name="a skipped rebuild still says the hook fired" classname="a shell command that changed nothing the hook reads skips the engine" time="0.878755" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="212" assertions="5" />
+      <testcase name="rebuild-stage-graph: finding nothing to do leaves the mark where the engine keeps hook health" classname="a shell command that changed nothing the hook reads skips the engine" time="0.675712" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="221" assertions="4" />
+      <testcase name="sync-workflow-state: finding nothing to do leaves the mark where the engine keeps hook health" classname="a shell command that changed nothing the hook reads skips the engine" time="0.99554" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="221" assertions="4" />
+    </testsuite>
+    <testsuite name="anything that might matter runs the full hook" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="229" tests="23" assertions="69" failures="0" skipped="2" time="22.62" hostname="">
+      <testcase name="a new stage started after the mark: the sync moves the stage" classname="anything that might matter runs the full hook" time="1.19894" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="230" assertions="5" />
+      <testcase name="a new stage started after the marks: the after-shell card runs and the sync moves the stage" classname="anything that might matter runs the full hook" time="1.470049" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="241" assertions="6" />
+      <testcase name="a transition after the mark: the rebuild compiles the graph" classname="anything that might matter runs the full hook" time="1.131195" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="252" assertions="4" />
+      <testcase name="rebuild-stage-graph: another chat writes the audit after the mark" classname="anything that might matter runs the full hook" time="1.110345" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="264" assertions="3" />
+      <testcase name="sync-workflow-state: another chat writes the audit after the mark" classname="anything that might matter runs the full hook" time="1.010311" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="264" assertions="3" />
+      <testcase name="rebuild-stage-graph: a write just before the mark, inside the margin (a race or a 2 s clock)" classname="anything that might matter runs the full hook" time="0.924171" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="271" assertions="3" />
+      <testcase name="sync-workflow-state: a write just before the mark, inside the margin (a race or a 2 s clock)" classname="anything that might matter runs the full hook" time="1.049345" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="271" assertions="3" />
+      <testcase name="rebuild-stage-graph: the same timestamp on the mark and a write (a coarse file system)" classname="anything that might matter runs the full hook" time="0.904511" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="279" assertions="3" />
+      <testcase name="sync-workflow-state: the same timestamp on the mark and a write (a coarse file system)" classname="anything that might matter runs the full hook" time="1.048656" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="279" assertions="3" />
+      <testcase name="rebuild-stage-graph: the mark is ahead of the clock (the clock moved back)" classname="anything that might matter runs the full hook" time="1.012484" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="288" assertions="3" />
+      <testcase name="sync-workflow-state: the mark is ahead of the clock (the clock moved back)" classname="anything that might matter runs the full hook" time="1.033755" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="288" assertions="3" />
+      <testcase name="rebuild-stage-graph: a file the hook reads is ahead of the clock" classname="anything that might matter runs the full hook" time="0.941466" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="295" assertions="3" />
+      <testcase name="sync-workflow-state: a file the hook reads is ahead of the clock" classname="anything that might matter runs the full hook" time="1.118411" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="295" assertions="3" />
+      <testcase name="sync: the state file changed after the mark" classname="anything that might matter runs the full hook" time="1.11892" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="302" assertions="3" />
+      <testcase name="rebuild: the graph was compiled after the mark" classname="anything that might matter runs the full hook" time="1.053846" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="309" assertions="3" />
+      <testcase name="rebuild-stage-graph: a second piece of work the hook has not looked at" classname="anything that might matter runs the full hook" time="0.975567" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="316" assertions="3" />
+      <testcase name="sync-workflow-state: a second piece of work the hook has not looked at" classname="anything that might matter runs the full hook" time="1.033727" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="316" assertions="3" />
+      <testcase name="rebuild-stage-graph: the flat layout from before spaces" classname="anything that might matter runs the full hook" time="1.188426" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="327" assertions="3" />
+      <testcase name="sync-workflow-state: the flat layout from before spaces" classname="anything that might matter runs the full hook" time="1.300685" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="327" assertions="3" />
+      <testcase name="rebuild-stage-graph: hook debugging is on" classname="anything that might matter runs the full hook" time="0.955535" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="334" assertions="3" />
+      <testcase name="sync-workflow-state: hook debugging is on" classname="anything that might matter runs the full hook" time="1.050797" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="334" assertions="3" />
+      <testcase name="rebuild-stage-graph: a linked audit folder" classname="anything that might matter runs the full hook" time="0" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="340" assertions="0">
+        <skipped />
+      </testcase>
+      <testcase name="sync-workflow-state: a linked audit folder" classname="anything that might matter runs the full hook" time="0" file="tests\unit\t-kiro-ide-hook-front-gate.test.ts" line="340" assertions="0">
+        <skipped />
+      </testcase>
+    </testsuite>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,27 @@
+Test: t-guard-matrix-composed.test.ts
+File: D:\a\aidlc-workflows\aidlc-workflows\tests\integration\t-guard-matrix-composed.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 4
+Skipped test cases: 0
+Timestamp: 2026-12-29T21:07:40Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798585436602,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests\integration\t-guard-matrix-composed.test.ts:
+guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: 107369 ms
+(pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [111864.82ms]
+(pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [2.07ms]
+guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: 106950 ms
+(pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [111394.47ms]
+(pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [1.29ms]
+
+::endgroup::
+
+ 4 pass
+ 0 fail
+ 4 expect() calls
+Ran 4 tests across 1 file. [223.77s]

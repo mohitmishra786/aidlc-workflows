@@ -1,0 +1,45 @@
+Verbose mode: logging to /Users/runner/work/aidlc-workflows/aidlc-workflows/tests/logs/2026-12-29T20-50-17Z-p36338
+--no-llm: forcing all live-model gates closed; deterministic tests still run
+WARNING: timeout (GNU coreutils) not found -- live compatibility tests may fail
+  Linux:  sudo yum install coreutils   # or apt-get install coreutils
+  macOS:  brew install coreutils && add gnubin to PATH (see docs/reference/11-contributing.md)
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Integration Tests (Claude CLI end-to-end)
+
+=== START t-scope-host-kiro-ide.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798584617304,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/integration/t-scope-host-kiro-ide.test.ts:
+scope host kiro-ide: 248632 ms, 335 calls, 25 person turns
+(pass) the classic scope on the kiro-ide tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [249408.78ms]
+
+::endgroup::
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [249.57s]
+--- PASS: t-scope-host-kiro-ide.test.ts ---
+=== DONE t-scope-host-kiro-ide.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 1
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 1
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T20-50-17Z-p36338
+==============================
+RESULT: PASS
+
+--- STDERR ---

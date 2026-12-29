@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 1,
+  "selectedFiles": 1,
+  "recordedFiles": 1,
+  "files": [
+    {
+      "file": "tests/unit/t-copilot-directive-budget.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 38,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 38
+      },
+      "complete": true
+    }
+  ]
+}

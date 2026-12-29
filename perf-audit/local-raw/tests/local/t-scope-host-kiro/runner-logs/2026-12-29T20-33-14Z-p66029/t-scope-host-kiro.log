@@ -1,0 +1,20 @@
+Test: t-scope-host-kiro.test.ts
+File: /Users/chessman/Projects/Github/aidlc-workflows/tests/integration/t-scope-host-kiro.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 1
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:35:11Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583595044,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.5.0 (9749a871a)
+
+tests/integration/t-scope-host-kiro.test.ts:
+scope host kiro: 115779 ms, 884 calls, 25 person turns
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [116.39s]

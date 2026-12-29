@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "complete": false,
+  "requestedFiles": 1,
+  "selectedFiles": 1,
+  "recordedFiles": 1,
+  "files": [
+    {
+      "file": "tests/unit/t-kiro-ide-hook-front-gate.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 32,
+        "failed": 0,
+        "skipped": 2,
+        "passed": 30
+      },
+      "complete": false
+    }
+  ]
+}

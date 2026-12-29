@@ -1,0 +1,23 @@
+Test: t-scope-host-kiro-ide.test.ts
+File: /home/runner/work/aidlc-workflows/aidlc-workflows/tests/integration/t-scope-host-kiro-ide.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 1
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:43:29Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7199999,"fileDeadlineMs":1798584069601,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/integration/t-scope-host-kiro-ide.test.ts:
+scope host kiro-ide: 139147 ms, 335 calls, 25 person turns
+(pass) the classic scope on the kiro-ide tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [139549.26ms]
+
+::endgroup::
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [139.62s]

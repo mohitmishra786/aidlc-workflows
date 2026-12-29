@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="9" assertions="45" failures="0" skipped="0" time="3.278723">
+  <testsuite name="tests/unit/t-kiro-hooks-off.test.ts" file="tests/unit/t-kiro-hooks-off.test.ts" tests="9" assertions="45" failures="0" skipped="0" time="3.273709" hostname="sat12-bq147-82db88e2-80b5-49aa-8419-bfcf1a198b62-1E4477B8169F.local">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" file="tests/unit/t-kiro-hooks-off.test.ts" line="112" tests="9" assertions="45" failures="0" skipped="0" time="3.155" hostname="sat12-bq147-82db88e2-80b5-49aa-8419-bfcf1a198b62-1E4477B8169F.local">
+      <testcase name="the shipped hook files are all on; a hook Kiro switched off is found with its file time, and another harness has nothing" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.005002" file="tests/unit/t-kiro-hooks-off.test.ts" line="120" assertions="7" />
+      <testcase name="the step names the hooks doctor fails on, and leaves the ones doctor only warns about to doctor" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.003985" file="tests/unit/t-kiro-hooks-off.test.ts" line="133" assertions="2" />
+      <testcase name="a hook file saved with a byte order mark is read the same" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.003184" file="tests/unit/t-kiro-hooks-off.test.ts" line="140" assertions="5" />
+      <testcase name="the line names the hook, since when, what is no longer protected, and the way back: the hook&apos;s file, or Kiro IDE&apos;s panel, in doctor&apos;s words" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.006128" file="tests/unit/t-kiro-hooks-off.test.ts" line="151" assertions="4" />
+      <testcase name="the engine&apos;s next step says a switch-off once, and again only after the hook was on and off again" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="3.100819" file="tests/unit/t-kiro-hooks-off.test.ts" line="167" assertions="8" />
+      <testcase name="a reply not recorded while the reply hook is off names Agent Hooks and the hook&apos;s file, not the trust step" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.01386" file="tests/unit/t-kiro-hooks-off.test.ts" line="182" assertions="6" />
+      <testcase name="with a gate open and no heartbeat, the switched-off reply hook is named before the hooks-off step" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.017998" file="tests/unit/t-kiro-hooks-off.test.ts" line="202" assertions="5" />
+      <testcase name="a reply not given yet is not a lost one: with the reply hook off, that refusal says nothing about Agent Hooks" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.003851" file="tests/unit/t-kiro-hooks-off.test.ts" line="221" assertions="2" />
+      <testcase name="the said mark follows the file time, and the reply hook is told apart" classname="t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply" time="0.005683" file="tests/unit/t-kiro-hooks-off.test.ts" line="230" assertions="6" />
+    </testsuite>
+  </testsuite>
+</testsuites>

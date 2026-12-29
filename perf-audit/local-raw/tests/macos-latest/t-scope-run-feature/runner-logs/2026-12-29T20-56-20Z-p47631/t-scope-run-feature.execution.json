@@ -1,0 +1,25 @@
+{
+  "file": "/Users/runner/work/aidlc-workflows/aidlc-workflows/tests/integration/t-scope-run-feature.test.ts",
+  "platform": "darwin",
+  "noLlm": true,
+  "requireCoverage": false,
+  "worker": null,
+  "gates": {
+    "AIDLC_CLAUDE_SDK_LIVE": "0",
+    "AIDLC_TUI_LIVE": "0",
+    "AIDLC_KIRO_ACP_LIVE": "0",
+    "AIDLC_KIRO_TUI_LIVE": "0",
+    "AIDLC_CODEX_EXEC_LIVE": "0",
+    "AIDLC_COPILOT_EXEC_LIVE": "0",
+    "AIDLC_CURSOR_RUN_LIVE": "0",
+    "AIDLC_KIRO_IDE_LIVE": "0",
+    "AIDLC_OPENCODE_RUN_LIVE": "0",
+    "AIDLC_RELEASE_CONTRACT_LIVE": null,
+    "AIDLC_NO_LLM": null,
+    "AIDLC_KIRO_IDE_CASE": null,
+    "AIDLC_KIRO_RELEASE_TREE": null,
+    "AIDLC_REQUIRE_COMPILED_COVERAGE": null,
+    "AIDLC_TEST_PACKAGE_READY": "1",
+    "AIDLC_TUI_BACKEND": null
+  }
+}

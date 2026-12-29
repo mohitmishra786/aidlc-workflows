@@ -1,0 +1,21 @@
+AI-DLC Test Run Summary
+======================
+Timestamp: 2026-12-29T20:41:52Z
+Tiers: unit
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+Per-file results:
+  File                                     Status Assertions     Failed   Duration
+  ----                                     ------ ----------     ------   --------
+  t271-usage-tracking-kill-switch          PASS            4          0 0.0872432s
+
+Totals:
+  Test files: 1
+  Failed files: 0
+  Total assertions: 4
+  Failed assertions: 0
+  Coverage: COMPLETE
+  Executed test cases: 4
+  Skipped test cases: 0
+  Skipped files: 0
+  Result: PASS

@@ -1,0 +1,21 @@
+AI-DLC Test Run Summary
+======================
+Timestamp: 2026-12-29T20:33:58Z
+Tiers: unit
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+Per-file results:
+  File                                     Status Assertions     Failed   Duration
+  ----                                     ------ ----------     ------   --------
+  t250-copilot-adapter-security            PASS           74          0 64.698958925s
+
+Totals:
+  Test files: 1
+  Failed files: 0
+  Total assertions: 74
+  Failed assertions: 0
+  Coverage: COMPLETE
+  Executed test cases: 74
+  Skipped test cases: 0
+  Skipped files: 0
+  Result: PASS

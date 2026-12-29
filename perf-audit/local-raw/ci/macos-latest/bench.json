@@ -1,0 +1,1061 @@
+{
+  "generatedAt": "2026-12-29T20:30:42.734Z",
+  "tag": "macos-latest",
+  "bun": "1.4.4",
+  "platform": "darwin/arm64",
+  "nodePlatform": "darwin",
+  "runs": 5,
+  "entries": [
+    {
+      "name": "bun --version",
+      "group": "baseline",
+      "kind": "cli",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 5.036,
+        "mean": 5.346,
+        "p50": 5.13,
+        "p95": 6.083,
+        "max": 6.083,
+        "stdev": 0.431
+      },
+      "stdoutBytes": 6,
+      "stderrBytes": 0,
+      "samplesMs": [
+        5.112,
+        6.083,
+        5.036,
+        5.13,
+        5.372
+      ],
+      "stdoutPreview": "1.4.4\n",
+      "stderrPreview": ""
+    },
+    {
+      "name": "bun noop.ts",
+      "group": "baseline",
+      "kind": "script",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 8.599,
+        "mean": 8.937,
+        "p50": 8.853,
+        "p95": 9.371,
+        "max": 9.371,
+        "stdev": 0.333
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        9.371,
+        8.599,
+        8.671,
+        9.191,
+        8.853
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook fold-usage (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 76.469,
+        "mean": 108.319,
+        "p50": 117.46,
+        "p95": 131.916,
+        "max": 131.916,
+        "stdev": 22.291
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        117.46,
+        94.983,
+        76.469,
+        120.767,
+        131.916
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook fold-usage (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 114.762,
+        "mean": 138.27,
+        "p50": 126.314,
+        "p95": 196.621,
+        "max": 196.621,
+        "stdev": 33.277
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        196.621,
+        114.762,
+        132.618,
+        121.033,
+        126.314
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook guard-tool-call (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 76.99,
+        "mean": 83.756,
+        "p50": 84.035,
+        "p95": 89.51,
+        "max": 89.51,
+        "stdev": 4.497
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        85.029,
+        83.214,
+        84.035,
+        89.51,
+        76.99
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook deliver-stage-rules (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 85.527,
+        "mean": 96.698,
+        "p50": 97.738,
+        "p95": 108.669,
+        "max": 108.669,
+        "stdev": 8.553
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        99.077,
+        97.738,
+        108.669,
+        85.527,
+        92.48
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook record-human-turn (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 1139.026,
+        "mean": 1381.26,
+        "p50": 1398.522,
+        "p95": 1549.452,
+        "max": 1549.452,
+        "stdev": 152.677
+      },
+      "stdoutBytes": 348,
+      "stderrBytes": 0,
+      "samplesMs": [
+        1549.452,
+        1398.522,
+        1456.37,
+        1139.026,
+        1362.931
+      ],
+      "stdoutPreview": "{\"additionalContext\":\"This message of the person's is on record as 4d87df90: a decision you record from it can name it with --message 4d87df90.\",\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook record-human-turn (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 112.684,
+        "mean": 125.132,
+        "p50": 127.239,
+        "p95": 140.52,
+        "max": 140.52,
+        "stdev": 10.844
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        128.154,
+        117.064,
+        112.684,
+        127.239,
+        140.52
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook session-start (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 192.657,
+        "mean": 210.195,
+        "p50": 216.087,
+        "p95": 229.663,
+        "max": 229.663,
+        "stdev": 16.342
+      },
+      "stdoutBytes": 5660,
+      "stderrBytes": 0,
+      "samplesMs": [
+        229.663,
+        193.707,
+        216.087,
+        218.861,
+        192.657
+      ],
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: 11111111-1111-4111-8111-111111111111\\nLifecycle Phase: INCEPTION\\nCurrent Stage: requirements-analysis\\nStatus: Running\\nA",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook session-start (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 174.9,
+        "mean": 190.682,
+        "p50": 176.283,
+        "p95": 247.014,
+        "max": 247.014,
+        "stdev": 31.53
+      },
+      "stdoutBytes": 220,
+      "stderrBytes": 0,
+      "samplesMs": [
+        179.192,
+        247.014,
+        176.283,
+        176.023,
+        174.9
+      ],
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC Runtime Session: 11111111-1111-4111-8111-111111111111\",\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"AIDLC Runtime Session: 11111111-1111-4111-8",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook run-sensors (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 81.164,
+        "mean": 99.015,
+        "p50": 101.514,
+        "p95": 123.146,
+        "max": 123.146,
+        "stdev": 17.191
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        123.146,
+        101.514,
+        105.498,
+        81.164,
+        83.754
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook continue-workflow (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 355.211,
+        "mean": 410.551,
+        "p50": 411.091,
+        "p95": 453.835,
+        "max": 453.835,
+        "stdev": 36.453
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        453.835,
+        403.808,
+        411.091,
+        355.211,
+        428.81
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook continue-workflow (idle)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 87.701,
+        "mean": 105.086,
+        "p50": 96.321,
+        "p95": 144.675,
+        "max": 144.675,
+        "stdev": 22.699
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        87.701,
+        144.675,
+        101.851,
+        94.88,
+        96.321
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "claude hook statusline (active)",
+      "group": "claude-hooks",
+      "harness": "claude",
+      "kind": "hook",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 36.602,
+        "mean": 42.604,
+        "p50": 43.086,
+        "p95": 48.938,
+        "max": 48.938,
+        "stdev": 4.464
+      },
+      "stdoutBytes": 107,
+      "stderrBytes": 0,
+      "samplesMs": [
+        43.086,
+        36.602,
+        43.418,
+        48.938,
+        40.976
+      ],
+      "stdoutPreview": "[AIDLC] fixture · INCEPTION [▓▓░░░░░░░░] 2/9 > Requirements Analysis -- Product Agent\n",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter session-start (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 229.229,
+        "mean": 244.037,
+        "p50": 239.521,
+        "p95": 276.585,
+        "max": 276.585,
+        "stdev": 18.703
+      },
+      "stdoutBytes": 2757,
+      "stderrBytes": 0,
+      "samplesMs": [
+        276.585,
+        239.949,
+        229.229,
+        239.521,
+        234.899
+      ],
+      "stdoutPreview": "AIDLC WORKFLOW ACTIVE\nScope: feature\nRuntime Session: 0c11a000-0000-4000-8000-000000000001\nLifecycle Phase: INCEPTION\nCurrent Stage: requirements-analysis\nStatus: Running\nActive Agent: aidlc-product-a",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter session-start (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 199.864,
+        "mean": 227.032,
+        "p50": 228.066,
+        "p95": 246.837,
+        "max": 246.837,
+        "stdev": 17.085
+      },
+      "stdoutBytes": 59,
+      "stderrBytes": 0,
+      "samplesMs": [
+        228.066,
+        227.355,
+        246.837,
+        199.864,
+        233.037
+      ],
+      "stdoutPreview": "AIDLC Runtime Session: 0c11a000-0000-4000-8000-000000000001",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter verb-intercept (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 1264.644,
+        "mean": 1413.367,
+        "p50": 1400.355,
+        "p95": 1574.322,
+        "max": 1574.322,
+        "stdev": 115.552
+      },
+      "stdoutBytes": 123,
+      "stderrBytes": 0,
+      "samplesMs": [
+        1464.817,
+        1362.695,
+        1574.322,
+        1400.355,
+        1264.644
+      ],
+      "stdoutPreview": "This message of the person's is on record as 6abfd29e: a decision you record from it can name it with --message 6abfd29e.\n\n",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter verb-intercept (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 134.611,
+        "mean": 146.096,
+        "p50": 143.874,
+        "p95": 160.48,
+        "max": 160.48,
+        "stdev": 9.689
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        141.788,
+        134.611,
+        143.874,
+        149.729,
+        160.48
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter guard-tool-call (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 71.222,
+        "mean": 76.756,
+        "p50": 75.477,
+        "p95": 87.254,
+        "max": 87.254,
+        "stdev": 6.14
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        71.222,
+        87.254,
+        75.477,
+        74.045,
+        75.784
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter deliver-stage-rules (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 149.751,
+        "mean": 155.447,
+        "p50": 153.249,
+        "p95": 165.689,
+        "max": 165.689,
+        "stdev": 6.081
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        165.689,
+        153.058,
+        155.488,
+        153.249,
+        149.751
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter audit-and-sensors (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 216.657,
+        "mean": 263.264,
+        "p50": 245.18,
+        "p95": 372.398,
+        "max": 372.398,
+        "stdev": 63.181
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        257.932,
+        245.18,
+        216.657,
+        224.153,
+        372.398
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter continue-workflow (active)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 374.134,
+        "mean": 463.37,
+        "p50": 449.024,
+        "p95": 546.434,
+        "max": 546.434,
+        "stdev": 65.991
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        449.024,
+        374.134,
+        546.434,
+        440.916,
+        506.34
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "kiro adapter continue-workflow (idle)",
+      "group": "kiro-adapter",
+      "harness": "kiro",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 154.451,
+        "mean": 173.436,
+        "p50": 159.748,
+        "p95": 216.95,
+        "max": 216.95,
+        "stdev": 25.69
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        176.373,
+        159.655,
+        154.451,
+        216.95,
+        159.748
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter session-start (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 212.199,
+        "mean": 306.44,
+        "p50": 296.004,
+        "p95": 365.328,
+        "max": 365.328,
+        "stdev": 63.378
+      },
+      "stdoutBytes": 6742,
+      "stderrBytes": 0,
+      "samplesMs": [
+        365.117,
+        365.328,
+        293.552,
+        212.199,
+        296.004
+      ],
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC WORKFLOW ACTIVE\\nScope: feature\\nRuntime Session: c0b11070-0000-4000-8000-000000000001\\nLifecycle Phase: INCEPTION\\nCurrent Stage: requirements-analysis\\nStatus: Running\\nA",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter session-start (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 208.949,
+        "mean": 237.524,
+        "p50": 221.46,
+        "p95": 275.578,
+        "max": 275.578,
+        "stdev": 29.39
+      },
+      "stdoutBytes": 220,
+      "stderrBytes": 0,
+      "samplesMs": [
+        208.949,
+        262.155,
+        275.578,
+        221.46,
+        219.476
+      ],
+      "stdoutPreview": "{\"additionalContext\":\"AIDLC Runtime Session: c0b11070-0000-4000-8000-000000000001\",\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"AIDLC Runtime Session: c0b11070-0000-4000-8",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter record-human-turn (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 1248.057,
+        "mean": 1399.024,
+        "p50": 1396.495,
+        "p95": 1504.072,
+        "max": 1504.072,
+        "stdev": 96.666
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        1457.679,
+        1396.495,
+        1248.057,
+        1388.819,
+        1504.072
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter record-human-turn (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 134.308,
+        "mean": 169.061,
+        "p50": 178.301,
+        "p95": 195.172,
+        "max": 195.172,
+        "stdev": 23.445
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        195.172,
+        179.335,
+        178.301,
+        158.192,
+        134.308
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter guard-tool-call (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 127.645,
+        "mean": 143.382,
+        "p50": 142.801,
+        "p95": 159.538,
+        "max": 159.538,
+        "stdev": 11.336
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        141.878,
+        145.046,
+        142.801,
+        159.538,
+        127.645
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter post-tool-write (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 161.911,
+        "mean": 174.496,
+        "p50": 176.558,
+        "p95": 186.289,
+        "max": 186.289,
+        "stdev": 9.472
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        186.289,
+        179.168,
+        168.553,
+        176.558,
+        161.911
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter validate-state (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 117.542,
+        "mean": 141.342,
+        "p50": 129.689,
+        "p95": 166.924,
+        "max": 166.924,
+        "stdev": 23.109
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        129.689,
+        127.163,
+        117.542,
+        165.392,
+        166.924
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter continue-workflow (active)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 153.487,
+        "mean": 204.686,
+        "p50": 209.12,
+        "p95": 253.505,
+        "max": 253.505,
+        "stdev": 40.278
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        253.505,
+        209.12,
+        153.487,
+        176.614,
+        230.705
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "copilot adapter continue-workflow (idle)",
+      "group": "copilot-adapter",
+      "harness": "copilot",
+      "kind": "adapter",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 111.502,
+        "mean": 144.816,
+        "p50": 159.857,
+        "p95": 173.37,
+        "max": 173.37,
+        "stdev": 30.485
+      },
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "samplesMs": [
+        112.17,
+        111.502,
+        173.37,
+        167.182,
+        159.857
+      ],
+      "stdoutPreview": "",
+      "stderrPreview": ""
+    },
+    {
+      "name": "next directive claude/express",
+      "group": "scope-next",
+      "harness": "claude",
+      "scope": "express",
+      "kind": "next",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 355.074,
+        "mean": 411.048,
+        "p50": 394.079,
+        "p95": 519.133,
+        "max": 519.133,
+        "stdev": 62.729
+      },
+      "stdoutBytes": 18565,
+      "stderrBytes": 0,
+      "samplesMs": [
+        355.074,
+        390.399,
+        519.133,
+        394.079,
+        396.553
+      ],
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-produc",
+      "stderrPreview": ""
+    },
+    {
+      "name": "next directive kiro/feature",
+      "group": "scope-next",
+      "harness": "kiro",
+      "scope": "feature",
+      "kind": "next",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 293.328,
+        "mean": 344.388,
+        "p50": 332.941,
+        "p95": 401.835,
+        "max": 401.835,
+        "stdev": 41.721
+      },
+      "stdoutBytes": 18998,
+      "stderrBytes": 0,
+      "samplesMs": [
+        401.835,
+        293.328,
+        332.941,
+        325.569,
+        368.266
+      ],
+      "stdoutPreview": "{\"narration\":\"Now working on Requirements Analysis (stage 10 of 30), wearing the product manager hat.\",\"kind\":\"run-stage\",\"stage\":\"requirements-analysis\",\"phase\":\"inception\",\"lead_agent\":\"aidlc-produc",
+      "stderrPreview": ""
+    },
+    {
+      "name": "next directive copilot/enterprise",
+      "group": "scope-next",
+      "harness": "copilot",
+      "scope": "enterprise",
+      "kind": "next",
+      "runs": 5,
+      "statusCounts": {
+        "0": 5
+      },
+      "stats": {
+        "n": 5,
+        "min": 250.535,
+        "mean": 310.913,
+        "p50": 313.623,
+        "p95": 347.911,
+        "max": 347.911,
+        "stdev": 36.594
+      },
+      "stdoutBytes": 8995,
+      "stderrBytes": 0,
+      "samplesMs": [
+        347.911,
+        329.034,
+        313.623,
+        250.535,
+        313.462
+      ],
+      "stdoutPreview": "{\"kind\":\"load-steering\",\"stage\":\"requirements-analysis\",\"bundle\":\"sha256:ddc209f11d6573428c753e775e3c32f898927482fc057aae2576a4b1b88fdc06\",\"part\":1,\"parts\":1,\"receipt\":\"n77upgng\",\"next\":\"bun \\\"--confi",
+      "stderrPreview": ""
+    }
+  ]
+}

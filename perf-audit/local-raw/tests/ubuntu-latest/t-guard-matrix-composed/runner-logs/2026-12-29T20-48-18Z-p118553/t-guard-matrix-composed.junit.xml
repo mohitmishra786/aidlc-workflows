@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="4" assertions="4" failures="0" skipped="0" time="114.350189526">
+  <testsuite name="tests/integration/t-guard-matrix-composed.test.ts" file="tests/integration/t-guard-matrix-composed.test.ts" tests="4" assertions="4" failures="0" skipped="0" time="114.348335739" hostname="ip-10-0-132-189">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="a composed scope with the guards off" file="tests/integration/t-guard-matrix-composed.test.ts" line="639" tests="4" assertions="4" failures="0" skipped="0" time="114.258" hostname="ip-10-0-132-189">
+      <testcase name="Unit 2 edits Unit 1&apos;s approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done" classname="a composed scope with the guards off" time="57.051654" file="tests/integration/t-guard-matrix-composed.test.ts" line="666" assertions="1" />
+      <testcase name="Unit 2 edits Unit 1&apos;s approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed" classname="a composed scope with the guards off" time="0.00082" file="tests/integration/t-guard-matrix-composed.test.ts" line="674" assertions="1" />
+      <testcase name="the person hand-edits Unit 1&apos;s approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done" classname="a composed scope with the guards off" time="57.207774" file="tests/integration/t-guard-matrix-composed.test.ts" line="666" assertions="1" />
+      <testcase name="the person hand-edits Unit 1&apos;s approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed" classname="a composed scope with the guards off" time="0.000624" file="tests/integration/t-guard-matrix-composed.test.ts" line="674" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

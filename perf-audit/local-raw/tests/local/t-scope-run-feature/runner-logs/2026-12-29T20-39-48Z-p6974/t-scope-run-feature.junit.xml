@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="197.189018">
+  <testsuite name="tests/integration/t-scope-run-feature.test.ts" file="tests/integration/t-scope-run-feature.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="197.186108" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:39:49.042Z">
+    <testsuite name="the feature scope, from the person&apos;s first request to done" file="tests/integration/t-scope-run-feature.test.ts" line="2154" tests="1" assertions="1" failures="0" skipped="0" time="197.043" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:39:49.042Z">
+      <testcase name="runs its stages, asks the person at every gate, keeps its switches, and ends done" classname="the feature scope, from the person&apos;s first request to done" time="197.043757" file="tests/integration/t-scope-run-feature.test.ts" line="2156" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

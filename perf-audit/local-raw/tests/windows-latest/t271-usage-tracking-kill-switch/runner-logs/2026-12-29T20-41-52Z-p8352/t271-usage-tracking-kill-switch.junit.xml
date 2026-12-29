@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="4" assertions="18" failures="0" skipped="0" time="0.0872432">
+  <testsuite name="tests\unit\t271-usage-tracking-kill-switch.test.ts" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" tests="4" assertions="18" failures="0" skipped="0" time="0.0803085" hostname="">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" line="74" tests="4" assertions="18" failures="0" skipped="0" time="0.012" hostname="">
+      <testcase name="flag parse: exactly &apos;1&apos; disables; unset/other values do not" classname="t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch" time="0.002482" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" line="75" assertions="6" />
+      <testcase name="producer: disabled fold writes no ledger file and returns empty totals" classname="t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch" time="0.00166" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" line="88" assertions="2" />
+      <testcase name="producer: disabled writeCurrentTranscriptPath persists nothing" classname="t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch" time="0.000739" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" line="96" assertions="2" />
+      <testcase name="consumers: disabled reads return empty even over a recorded ledger; the ledger file survives" classname="t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch" time="0.009777" file="tests\unit\t271-usage-tracking-kill-switch.test.ts" line="105" assertions="8" />
+    </testsuite>
+  </testsuite>
+</testsuites>

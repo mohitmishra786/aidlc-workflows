@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="159.630244951">
+  <testsuite name="tests/integration/t-scope-host-kiro.test.ts" file="tests/integration/t-scope-host-kiro.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="159.628222671" hostname="ip-10-0-132-189">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="the classic scope on the kiro tree, through its own hooks" file="tests/integration/t-scope-host-kiro.test.ts" line="1244" tests="1" assertions="1" failures="0" skipped="0" time="159.553" hostname="ip-10-0-132-189">
+      <testcase name="two Units one at a time, a fresh clone and a second chat: every step is the person&apos;s and the run ends done" classname="the classic scope on the kiro tree, through its own hooks" time="159.553242" file="tests/integration/t-scope-host-kiro.test.ts" line="1246" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

@@ -1,0 +1,23 @@
+Test: t-scope-host-copilot.test.ts
+File: D:\a\aidlc-workflows\aidlc-workflows\tests\integration\t-scope-host-copilot.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 1
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:50:59Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798584449581,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests\integration\t-scope-host-copilot.test.ts:
+scope host copilot: 204098 ms, 541 calls, 25 person turns
+(pass) the classic scope on the copilot tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [209360.03ms]
+
+::endgroup::
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [209.68s]

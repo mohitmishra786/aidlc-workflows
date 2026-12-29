@@ -1,0 +1,94 @@
+Test: t267-usage.test.ts
+File: /home/runner/work/aidlc-workflows/aidlc-workflows/tests/unit/t267-usage.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 73
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:36:04Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7199999,"fileDeadlineMs":1798583763568,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/unit/t267-usage.test.ts:
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel resolves the real Bedrock forms [0.66ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel wildcards the region prefix [0.17ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel is GENERATION-aware, not family-collapse [0.10ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel returns null for an UNKNOWN generation [0.08ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel requires Claude/provider and generation-token boundaries [0.05ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel resolves a point release to its OWN key, never its major (#1577) [0.26ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel returns null for an unpriced point release of a priced major [0.14ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost prices each point release on its own published row (#1577) [0.25ms]
+(pass) Task 1 - normalizeModel + computeCost > the shipped model-rates.json carries exactly DEFAULT_RATES [0.05ms]
+(pass) Task 1 - normalizeModel + computeCost > normalizeModel returns null for unknown / synthetic / empty [0.09ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost - known model, exact hand-computed USD (public list prices) [0.08ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost - each generation prices on its OWN key [0.08ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost - an UNKNOWN generation => usd null (NOT priced as opus-4-8) [0.05ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost - small realistic bundle for sonnet-4-6 [0.06ms]
+(pass) Task 1 - normalizeModel + computeCost > computeCost - unknown model => usd null, tokens preserved by caller [0.06ms]
+(pass) Task 1 - normalizeModel + computeCost > AIDLC_MODEL_RATES override layers ON TOP of the shipped defaults [0.42ms]
+(pass) Task 1 - normalizeModel + computeCost > AIDLC_MODEL_RATES: a malformed override file leaves the defaults intact [0.22ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > readClaudeTranscript parses assistant usage rows; splits cache TTLs [0.44ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > readClaudeTranscript falls back to flat cache total as 5m when split absent [0.18ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > readClaudeTranscript trusts flat cache total when Bedrock ships a zeroed nested split [0.13ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > readClaudeSession reads main + subagents/agent-*.jsonl with meta sidecar [0.49ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > malformed JSONL line => good lines parsed, no throw [0.18ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > missing subagents/ dir => main rows only, no throw [0.13ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > missing file => [] (no throw) [0.06ms]
+(pass) Task 2 - Claude extraction (main + sub-agents) > readTranscript handles Claude; non-Claude / unknown => [] [0.18ms]
+(pass) Task 4 - attributeAgents + parent-join fallback > sidecar map wins; main => 'main'; missing => 'subagent' [0.04ms]
+(pass) Task 4 - attributeAgents + parent-join fallback > buildAgentTypeMapFromParent joins tool_use_id -> agentId -> subagent_type [0.13ms]
+(pass) Task 3 - updateLedger per-file cursors > fold across main + 2 sub-agents; re-fold is idempotent [4.53ms]
+(pass) Task 3 - updateLedger per-file cursors > append: a second batch appends new rows to one file, only they count [1.31ms]
+(pass) Task 3 - updateLedger per-file cursors > uuid-collision: same uuid in two files, one copy 232 the other 0 => total 232, both counted, not deduped, not dropped [1.28ms]
+(pass) Task 3 - updateLedger per-file cursors > corrupt ledger on disk => loadLedger empty, updateLedger still succeeds [1.01ms]
+(pass) Task 3 - updateLedger per-file cursors > byModel keeps unknown-model tokens with no cost [0.77ms]
+(pass) Task 3 - updateLedger per-file cursors > workflow and session aggregates stay isolated [2.70ms]
+(pass) Task 5 - stageUsageAuditFields > known-model stage => expected field strings incl. Cost USD + token breakdowns [1.06ms]
+(pass) Task 5 - stageUsageAuditFields > cache-write tokens surface as Cache Write + the 4th quad slot [1.13ms]
+(pass) Task 5 - stageUsageAuditFields > unknown-model stage => tokens present, Cost USD: null (not omitted) [1.12ms]
+(pass) Task 5 - stageUsageAuditFields > mixed known+unknown stage => cost of known portion + unknown visible [0.91ms]
+(pass) Task 5 - stageUsageAuditFields > absent stage bucket => {} (no fields) [0.23ms]
+(pass) Task 5 - stageUsageAuditFields > multi-stage: By Model / By Agent are STAGE-scoped, not global [1.83ms]
+(pass) Task 5 - stageUsageAuditFields > loadLedger tolerates a flat-Totals byStage entry (normalizeByStage coercion) without throwing [0.44ms]
+(pass) Task 5 - stageUsageAuditFields > workflow rollup includes all stages, not only the final stage [1.65ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > writeCurrentTranscriptPath => readCurrentTranscriptPath round-trips [0.41ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > foldTranscriptIntoLedger creates usage-ledger.json with correct totals; idempotent [2.08ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > foldTranscriptIntoLedger on a missing transcript => no throw, empty ledger [0.76ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > PreToolUse hook seals the lifecycle call under the current stage [57.84ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > the fold books usage to the active directive's stage, not to Current Stage [56.06ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > a session that left its workflow folds none of its usage [161.45ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > usage produced while outside every workflow is not folded into the workflow joined later [111.34ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > a stale ledger first met outside every workflow is left for the rebuild [54.07ms]
+(pass) Task 6 - transcript path round-trip + foldTranscriptIntoLedger > quoted lifecycle text does not flush an active subagent group [111.29ms]
+(pass) dedupeByMessageId / split-line dedup > 3 lines sharing message.id 'm' collapse to ONE row; usage counted once [0.41ms]
+(pass) dedupeByMessageId / split-line dedup > id-less fallback: lines without message.id are each counted, never merged [0.29ms]
+(pass) dedupeByMessageId / split-line dedup > dedupeByMessageId is a pure contiguous-run collapse [0.16ms]
+(pass) dedupeByMessageId / split-line dedup > NEW-STYLE dedup: leading usage=0 lines lose to the trailing real-usage line (max-usage representative) [0.11ms]
+(pass) dedupeByMessageId / split-line dedup > dedup takes the MAX-usage line even when the real-usage line is not last [0.07ms]
+(pass) dedupeByMessageId / split-line dedup > cross-file uuid collision still counted after dedup (per-file invariant) [1.55ms]
+(pass) offset-aware fold, holdback, byteOffset > HOLDBACK (old-style straddle): message 'm' folded across two calls counts EXACTLY once [2.09ms]
+(pass) offset-aware fold, holdback, byteOffset > NEW-STYLE straddle: usage=0 leading line then real-usage line across a chunk boundary - no tokens lost [2.59ms]
+(pass) offset-aware fold, holdback, byteOffset > INCREMENTAL-EQUALS-WHOLEFILE: new-style file revealed in growing chunks (incl. mid-line boundary) == single flush fold [6.99ms]
+(pass) offset-aware fold, holdback, byteOffset > flush semantics: flush=false holds back the last group; a later close (or flush) counts it once [3.16ms]
+(pass) offset-aware fold, holdback, byteOffset > byteOffset skip: re-folding a flushed file with no new bytes changes nothing; offset == file size [1.52ms]
+(pass) offset-aware fold, holdback, byteOffset > syntactically partial trailing line is retained until the next fold [1.52ms]
+(pass) offset-aware fold, holdback, byteOffset > partial EOF continuation with the same message id is counted once [1.56ms]
+(pass) offset-aware fold, holdback, byteOffset > flush parses a complete final JSON object without a trailing newline [0.86ms]
+(pass) offset-aware fold, holdback, byteOffset > held-back group retains the stage captured before a transition [1.50ms]
+(pass) offset-aware fold, holdback, byteOffset > PreToolUse seal-main counts the completing call in its current stage [0.93ms]
+(pass) offset-aware fold, holdback, byteOffset > multi-stage scoping still correct under incremental fold [2.08ms]
+(pass) offset-aware fold, holdback, byteOffset > truncation/rotation (size < byteOffset) resets and re-reads the file [1.69ms]
+(pass) offset-aware fold, holdback, byteOffset > offset-aware fold attributes sub-agent rows via sidecar each fold; per-file holdback [1.14ms]
+(pass) offset-aware fold, holdback, byteOffset > cross-session: a longer second session folds ADDITIVELY with NO skipped turns [2.23ms]
+(pass) offset-aware fold, holdback, byteOffset > migration: an OLD-shape ledger is discarded; fold rebuilds == a single clean fold [2.00ms]
+(pass) offset-aware fold, holdback, byteOffset > migration: a v3 ledger with byteOffset cursors is PRESERVED (not reset) [0.28ms]
+(pass) offset-aware fold, holdback, byteOffset > concurrent processes preserve every transcript fold under repeated stress [556.92ms]
+
+::endgroup::
+
+ 73 pass
+ 0 fail
+ 295 expect() calls
+Ran 73 tests across 1 file. [1215.00ms]

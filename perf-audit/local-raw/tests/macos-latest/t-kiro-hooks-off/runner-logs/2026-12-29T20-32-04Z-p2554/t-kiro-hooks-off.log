@@ -1,0 +1,30 @@
+Test: t-kiro-hooks-off.test.ts
+File: /Users/runner/work/aidlc-workflows/aidlc-workflows/tests/unit/t-kiro-hooks-off.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 9
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:32:08Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583524859,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/unit/t-kiro-hooks-off.test.ts:
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > the shipped hook files are all on; a hook Kiro switched off is found with its file time, and another harness has nothing [5.00ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > the step names the hooks doctor fails on, and leaves the ones doctor only warns about to doctor [3.98ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > a hook file saved with a byte order mark is read the same [3.18ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > the line names the hook, since when, what is no longer protected, and the way back: the hook's file, or Kiro IDE's panel, in doctor's words [6.13ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > the engine's next step says a switch-off once, and again only after the hook was on and off again [3100.82ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > a reply not recorded while the reply hook is off names Agent Hooks and the hook's file, not the trust step [13.86ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > with a gate open and no heartbeat, the switched-off reply hook is named before the hooks-off step [18.00ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > a reply not given yet is not a lost one: with the reply hook off, that refusal says nothing about Agent Hooks [3.85ms]
+(pass) t-kiro-hooks-off: a hook the person switched off in Kiro is said once by the next step, and named at a refused reply > the said mark follows the file time, and the reply hook is told apart [5.68ms]
+
+::endgroup::
+
+ 9 pass
+ 0 fail
+ 45 expect() calls
+Ran 9 tests across 1 file. [3.28s]

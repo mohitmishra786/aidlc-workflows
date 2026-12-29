@@ -1,0 +1,43 @@
+Verbose mode: logging to D:\a\aidlc-workflows\aidlc-workflows\tests\logs\2026-12-29T20-41-52Z-p8352
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Unit Tests (unit, process, and workflow contracts)
+
+=== START t271-usage-tracking-kill-switch.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798584112739,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests\unit\t271-usage-tracking-kill-switch.test.ts:
+(pass) t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch > flag parse: exactly '1' disables; unset/other values do not [2.48ms]
+(pass) t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch > producer: disabled fold writes no ledger file and returns empty totals [1.66ms]
+(pass) t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch > producer: disabled writeCurrentTranscriptPath persists nothing [0.74ms]
+(pass) t271 - AIDLC_DISABLE_USAGE_TRACKING kill switch > consumers: disabled reads return empty even over a recorded ledger; the ledger file survives [9.78ms]
+
+::endgroup::
+
+ 4 pass
+ 0 fail
+ 18 expect() calls
+Ran 4 tests across 1 file. [87.00ms]
+--- PASS: t271-usage-tracking-kill-switch.test.ts ---
+=== DONE t271-usage-tracking-kill-switch.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 4
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 4
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T20-41-52Z-p8352
+==============================
+RESULT: PASS
+
+--- STDERR ---

@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 1,
+  "selectedFiles": 1,
+  "recordedFiles": 1,
+  "files": [
+    {
+      "file": "tests/integration/t-guard-matrix-composed.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 4,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "complete": true
+    }
+  ]
+}

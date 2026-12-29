@@ -1,0 +1,58 @@
+Test: t-kiro-ide-hook-front-gate.test.ts
+File: D:\a\aidlc-workflows\aidlc-workflows\tests\unit\t-kiro-ide-hook-front-gate.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 30
+Skipped test cases: 2
+Timestamp: 2026-12-29T20:33:08Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583557418,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests\unit\t-kiro-ide-hook-front-gate.test.ts:
+(pass) a shell command that changed nothing the hook reads skips the engine > rebuild-stage-graph: the second call does not load the engine [847.27ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > sync-workflow-state: the second call does not load the engine [898.22ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > rebuild-stage-graph with no AI-DLC work in the folder does not load the engine [565.58ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > sync-workflow-state with no AI-DLC work in the folder does not load the engine [754.33ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > the after-shell card skips the engine when neither hook has anything to do [1099.59ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > the one guard card always loads the engine [1109.19ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > a skipped rebuild still says the hook fired [878.75ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > rebuild-stage-graph: finding nothing to do leaves the mark where the engine keeps hook health [675.71ms]
+(pass) a shell command that changed nothing the hook reads skips the engine > sync-workflow-state: finding nothing to do leaves the mark where the engine keeps hook health [995.54ms]
+(pass) anything that might matter runs the full hook > a new stage started after the mark: the sync moves the stage [1198.94ms]
+(pass) anything that might matter runs the full hook > a new stage started after the marks: the after-shell card runs and the sync moves the stage [1470.05ms]
+(pass) anything that might matter runs the full hook > a transition after the mark: the rebuild compiles the graph [1131.19ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: another chat writes the audit after the mark [1110.35ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: another chat writes the audit after the mark [1010.31ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: a write just before the mark, inside the margin (a race or a 2 s clock) [924.17ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: a write just before the mark, inside the margin (a race or a 2 s clock) [1049.35ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: the same timestamp on the mark and a write (a coarse file system) [904.51ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: the same timestamp on the mark and a write (a coarse file system) [1048.66ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: the mark is ahead of the clock (the clock moved back) [1012.48ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: the mark is ahead of the clock (the clock moved back) [1033.76ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: a file the hook reads is ahead of the clock [941.47ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: a file the hook reads is ahead of the clock [1118.41ms]
+(pass) anything that might matter runs the full hook > sync: the state file changed after the mark [1118.92ms]
+(pass) anything that might matter runs the full hook > rebuild: the graph was compiled after the mark [1053.85ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: a second piece of work the hook has not looked at [975.57ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: a second piece of work the hook has not looked at [1033.73ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: the flat layout from before spaces [1188.43ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: the flat layout from before spaces [1300.69ms]
+(pass) anything that might matter runs the full hook > rebuild-stage-graph: hook debugging is on [955.53ms]
+(pass) anything that might matter runs the full hook > sync-workflow-state: hook debugging is on [1050.80ms]
+(skip) anything that might matter runs the full hook > rebuild-stage-graph: a linked audit folder
+(skip) anything that might matter runs the full hook > sync-workflow-state: a linked audit folder
+
+::endgroup::
+
+2 tests skipped:
+(skip) anything that might matter runs the full hook > rebuild-stage-graph: a linked audit folder
+(skip) anything that might matter runs the full hook > sync-workflow-state: a linked audit folder
+
+ 30 pass
+ 2 skip
+ 0 fail
+ 105 expect() calls
+Ran 32 tests across 1 file. [30.51s]

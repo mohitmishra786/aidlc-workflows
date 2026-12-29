@@ -1,0 +1,95 @@
+Test: t250-copilot-adapter-security.test.ts
+File: /home/runner/work/aidlc-workflows/aidlc-workflows/tests/unit/t250-copilot-adapter-security.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 74
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:33:58Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583573487,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/unit/t250-copilot-adapter-security.test.ts:
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 1: malformed JSON dispatches Stop enforcement while advisory targets fail open [408.35ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 2: empty stdin fails open (exit 0) on every target [450.61ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 3: an unmapped tool name allows without dispatch (guard-tool-call) [51.93ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 4: an unmapped tool name is a clean no-op on post-tool [52.33ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 5: an unknown target allows without dispatch (switch default) [51.45ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 6: absolute file_path OUTSIDE the project is not forwarded (guard-tool-call) [52.82ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 7: `..` traversal escaping the project is not forwarded (post-tool) [51.64ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 8: an in-project relative file_path IS forwarded (confinement not over-broad) [58.44ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 8a: an extended-length Windows cwd still confines plain-form paths [0.09ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 8b: an extended-length prefix written with forward slashes still confines in-project paths [0.04ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 9: a sibling-prefix path (projectRoot + suffix, NOT a child) is rejected [52.78ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 10: an in-project file symlink to an external target is rejected [52.29ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 11: a prospective write through an external directory symlink or junction is rejected [51.99ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 11a: apply_patch confines and fans out Add, Update, Delete, and Move paths [141.30ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 11b: multi-file replacements fan out through every mutation hook [128.01ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12: a shell-metachar command is forwarded as an inert data field, not executed [54.48ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12a: a bare continue gains only the attempt flag; chained or extra-receipt forms are denied [443.96ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12b: a claimed command that already carries AI-DLC's attempt id runs with this call's own id instead [1148.37ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12b-2: a copied attempt id is dropped where AI-DLC does not claim the command, and the person's own words keep the flag [283.54ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12c: a refusal of an AI-DLC command names what it did not accept and the form to run, and says chaining only for a chain [1063.65ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 12e: a workflow step refused for its shell form names the form that runs [895.12ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13: a core-hook exit 2 becomes a deny-JSON projection (exit 0); reviewer-scope is skipped [55.47ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13a: plan approval normalizes Copilot agent input and blocks before rule injection [60.42ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13a2: plan approval receives the Copilot session id on dispatch and file writes [114.69ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13b: dispatch-rule failures block before plan approval [64.19ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13c: review freeze blocks shell writes after reviewer scope [56.37ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 13d: reviewer-scope failures block before review freeze [54.99ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 14: a non-2 core exit code is NOT a block (allow, exit 0, no deny-JSON) [54.72ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 15: a missing core hook binary fails open (spawn error → exit 0) [54.57ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 16: concurrent SubagentStart transactions retain every entry and remain ambiguous [399.13ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 17: concurrent SubagentStop transactions remove every matching entry [1184.73ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 17a: win32 mkdir ["EPERM","EEXIST",null] preserves ownership and reports persistent denial [185.52ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 17a: win32 mkdir ["EPERM"] preserves ownership and reports persistent denial [2188.16ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 17a: linux mkdir ["EPERM",null] preserves ownership and reports persistent denial [162.52ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 17a: win32 mkdir ["EACCES",null] preserves ownership and reports persistent denial [159.14ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 18: ordinary VS Code session ids isolate active reviewers across host sessions [378.88ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 19: an interrupted process's stale ledger lock is reclaimed [53.33ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: lock failure cannot acknowledge a SubagentStop as successful [219.64ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: owner-write failure cannot acknowledge a SubagentStop as successful [226.81ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: read failure cannot acknowledge a SubagentStop as successful [214.20ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: write failure cannot acknowledge a SubagentStop as successful [216.20ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: commit failure cannot acknowledge a SubagentStop as successful [212.33ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 20: release failure cannot acknowledge a SubagentStop as successful [154.69ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 21: a failed SubagentStart does not report success or replace another identity [104.56ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 22: owner-change preserves the successor rather than publishing an old snapshot [104.34ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 22: state-change preserves the successor rather than publishing an old snapshot [106.19ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 23: a held lock returns an explicit failure without modifying its owner or ledger [2130.36ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 24: malformed ledger data is preserved on mutation while guard lookup remains advisory [109.03ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 25: the inferred SessionEnd names the prior session and skips a heartbeat without one [240.97ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 26: AI-DLC workflow commands get an allow beside the rewrite in VS Code, and only the rewrite on the CLI [1795.96ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27: every AI-DLC command family a stage runs gets an allow in VS Code and no decision on the CLI [5536.00ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27b: each AI-DLC command family the shipped stage prose names runs without an Allow prompt [4186.51ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27c: commands that throw away or merge the person's work keep the Allow prompt; routine siblings stay click-free [1635.59ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27d: commands that change the stages, gates, or reviews the person sees, reach the remote, or run outside code keep the Allow prompt [4691.83ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27e: a caller's own command, script, or a path outside the project keeps the Allow prompt [875.72ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27f: a bare aidlc the project could supply itself keeps the Allow prompt [667.28ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27g: a recompose runs click-free only once the person has answered since the last gate [384.34ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27j: a project-type change runs click-free only once the person has spoken since the last gate [489.75ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27i: a Construction checkpoints change the person asked for runs click-free; autonomy keeps the prompt [553.42ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27l: a check the person asked to switch runs click-free; any other setting keeps the prompt [1283.71ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27l2: the person's words handed to a setter are text, never a path [1122.72ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27h: in a Windows terminal a backslash is a plain path separator; under a POSIX shell it keeps the prompt [1995.95ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27k: in PowerShell a cd to the project before an AI-DLC command runs like the bare command; any other cd or chain keeps today's answer [3088.82ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27m: the Copilot CLI's shell call reaches the plan-approval guard read as PowerShell on Windows, and as POSIX elsewhere [220.11ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27l: a person's words in quotes may hold parentheses, semicolons, and spaced pipes or arrows without an Allow click [5687.64ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27m: in a Windows terminal a single-quoted path may hold backslashes, as the engine's own review command prints it [948.64ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27n: --version, --status, --help, and --doctor run without an Allow click, like version, status, help, and doctor [1336.35ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27o: AI-DLC's own checks run without an Allow click; the project's linter, type checker, and sensor fire keep it [501.59ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 27p: the copy channel's aidlc-utility.ts commands get the same answer as their engine spelling [911.40ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 28: chained, redirected, substituted, wrapped, host-only, machine, and other commands get no allow; denies are unchanged [2231.58ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 29: a guard that denies keeps its deny, and a guard that crashes withholds the allow [1327.79ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 30: an argument another shell would read differently keeps the prompt: PowerShell, cmd, and aidlc.cmd's re-parse [6861.88ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 30b: a command behind an environment assignment in any shell keeps the prompt [494.56ms]
+(pass) t250 Copilot adapter security (fail-open + path confinement) > 31: a global flag before the verb reads the same verb the dispatcher routes [1064.79ms]
+
+::endgroup::
+
+ 74 pass
+ 0 fail
+ 1857 expect() calls
+Ran 74 tests across 1 file. [64.70s]

@@ -1,0 +1,59 @@
+Test: t-copilot-directive-budget.test.ts
+File: /home/runner/work/aidlc-workflows/aidlc-workflows/tests/unit/t-copilot-directive-budget.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 38
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:35:55Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7199999,"fileDeadlineMs":1798583646743,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/unit/t-copilot-directive-budget.test.ts:
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > Copilot declares a directive budget under VS Code's cut; no other harness declares one [0.23ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the state fixture places every shipped stage [0.31ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > stock memory: every stage's results fit, and an oversized stage takes one extra continue [6056.06ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > grown memory: every stage steers in parts that each fit, then reaches its run-stage [12914.18ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a notice rides on every part and each part, cut as full as the budget allows, still fits [1315.45ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > asking again after the rules part, as a new chat or /aidlc --resume does, gets the rules again [1377.29ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the first stage with a long knowledge roster sends the conductor persona ahead of its run-stage [618.87ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a step that still cannot fit is an error the person can act on, not a failed command [220.91ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > a project's harness.json cannot put its own words in the size error [214.88ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the size message names the host's limit only when a harness declares one [70.42ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the size message gives advice that fits what made the step long [0.39ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > when the persona goes ahead, rules that now fit ride with the run-stage [744.65ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > the stage and scope runners follow the rules parts to the run-stage [940.76ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > with Claude installed beside Copilot, every engine keeps Copilot's smaller limit [509.25ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > functional-design steers on Copilot, and a step that steers on Copilot stays one message on Claude [381.33ms]
+(pass) t-copilot-directive-budget: every Copilot directive fits VS Code's terminal result (#1411) > Reverse Engineering for 60 registered repos fits, with whole per-repo link chains in order [495.28ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > the updated native engine keeps every stage within the budget of the project's older harness.json [6649.65ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a budget already in the project's harness.json wins over the release's [661.32ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a larger budget in the project's harness.json cannot raise the release's [869.02ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a limit that changes between two rules parts starts the rules over, so none are skipped or repeated [3677.69ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > without a readable runtime copy of the project's harness, the engine keeps its old limit [1235.83ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > with Claude installed beside Copilot, the native engine takes Copilot's limit from its release copy [517.00ms]
+(pass) t-copilot-directive-budget: a workflow already under way when AI-DLC is updated (#1411) > a Bun engine reads its own tree, so the project's older harness.json needs nothing more [6056.47ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > approved once, the plan is built after its rules parts and is not asked about again (light memory) [11537.21ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > approved once, the plan is built after its rules parts and is not asked about again (grown memory) [19315.46ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with the rules as shipped, the approved build arrives in one message that holds every rule once [3696.67ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, the build is handed over after the rules part with its record, so it can start [4127.55ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, a handover whose record could not be written is finished by the next `next` (light memory) [5378.48ms]
+(pass) t-copilot-directive-budget: Code Generation's rules in parts keep Plan Approval on Copilot (#1411) > with Plan Approval off, a handover whose record could not be written is finished by the next `next` (grown memory) [9393.14ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy off) [1204.07ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy relaxed) [1185.97ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > the workflow's opening stage, with the conductor persona, starts its Unit (Guard Policy strict) [1174.96ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > after Inception, a grown lead persona: the agent's step lists the persona and fits, and the Unit starts [945.00ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > after Inception, 130 knowledge files for the lead: the agent's step lists the persona and fits, and the Unit starts [1012.46ms]
+(pass) t-copilot-directive-budget: a Unit whose step is longer than one command result still starts > on Claude, a lead persona grown past the common limit still starts its Unit [942.06ms]
+(pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > the workflow's opening stage lists both Units in its wave, and every part fits [454.69ms]
+(pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > a wave step too long for even one Unit is the size error that says what to change [254.00ms]
+(pass) t-copilot-directive-budget: building the Units in parallel hands them out within the budget > a Unit's questions picked up with the person's kept replies still go out before its wave [1470.99ms]
+
+::endgroup::
+
+ 38 pass
+ 0 fail
+ 2091 expect() calls
+Ran 38 tests across 1 file. [108.42s]

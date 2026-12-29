@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 1,
+  "selectedFiles": 1,
+  "recordedFiles": 1,
+  "files": [
+    {
+      "file": "tests/unit/t267-usage.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 73,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 73
+      },
+      "complete": true
+    }
+  ]
+}

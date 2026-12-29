@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="232.369539975">
+  <testsuite name="tests/integration/t-scope-run-feature.test.ts" file="tests/integration/t-scope-run-feature.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="232.367632556" hostname="ip-10-0-132-189">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="the feature scope, from the person&apos;s first request to done" file="tests/integration/t-scope-run-feature.test.ts" line="2154" tests="1" assertions="1" failures="0" skipped="0" time="232.295" hostname="ip-10-0-132-189">
+      <testcase name="runs its stages, asks the person at every gate, keeps its switches, and ends done" classname="the feature scope, from the person&apos;s first request to done" time="232.295507" file="tests/integration/t-scope-run-feature.test.ts" line="2156" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

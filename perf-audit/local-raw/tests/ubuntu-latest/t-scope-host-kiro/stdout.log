@@ -1,0 +1,42 @@
+Verbose mode: logging to /home/runner/work/aidlc-workflows/aidlc-workflows/tests/logs/2026-12-29T20-36-21Z-p36201
+--no-llm: forcing all live-model gates closed; deterministic tests still run
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Integration Tests (Claude CLI end-to-end)
+
+=== START t-scope-host-kiro.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583781789,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/integration/t-scope-host-kiro.test.ts:
+scope host kiro: 159188 ms, 884 calls, 25 person turns
+(pass) the classic scope on the kiro tree, through its own hooks > two Units one at a time, a fresh clone and a second chat: every step is the person's and the run ends done [159553.24ms]
+
+::endgroup::
+
+ 1 pass
+ 0 fail
+ 1 expect() calls
+Ran 1 test across 1 file. [159.63s]
+--- PASS: t-scope-host-kiro.test.ts ---
+=== DONE t-scope-host-kiro.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 1
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 1
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T20-36-21Z-p36201
+==============================
+RESULT: PASS
+
+--- STDERR ---

@@ -1,0 +1,24 @@
+Test: t-kiro-hook-exit-code.test.ts
+File: /home/runner/work/aidlc-workflows/aidlc-workflows/tests/unit/t-kiro-hook-exit-code.test.ts
+Status: PASS
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Exit code: 0
+Executed test cases: 3
+Skipped test cases: 0
+Timestamp: 2026-12-29T20:31:34Z
+
+--- Output ---
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798583493502,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests/unit/t-kiro-hook-exit-code.test.ts:
+(pass) a Kiro CLI hook's exit code reaches Kiro as the hook set it > every hook command the Kiro CLI agents ship ends with the manifest's exit shape [1.15ms]
+(pass) a Kiro CLI hook's exit code reaches Kiro as the hook set it > a refusal run the way Kiro runs it exits 2, the call as told exits 0, and the prompt hook's context is unchanged [680.84ms]
+(pass) a Kiro CLI hook's exit code reaches Kiro as the hook set it > the native release's line keeps the launcher's exit code through the same shell [2.73ms]
+
+::endgroup::
+
+ 3 pass
+ 0 fail
+ 219 expect() calls
+Ran 3 tests across 1 file. [691.00ms]

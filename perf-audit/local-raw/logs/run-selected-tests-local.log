@@ -1,4 +1,15 @@
 Running unit t-kiro-hooks-off.test.ts ... PASS (7.6 s, cases 9, assertions 9, failed 0)
 Running unit t-kiro-hook-exit-code.test.ts ... PASS (7.4 s, cases 3, assertions 3, failed 0)
 Running unit t-kiro-ide-hook-front-gate.test.ts ... PASS (18.2 s, cases 32, assertions 32, failed 0)
-Running unit t147-kiro-hook-adapter.test.ts ... 
+Running unit t147-kiro-hook-adapter.test.ts ... PASS (49.0 s, cases 97, assertions 97, failed 0)
+Running unit t250-copilot-adapter-security.test.ts ... PASS (60.6 s, cases 74, assertions 74, failed 0)
+Running unit t-copilot-directive-budget.test.ts ... PASS (115.6 s, cases 38, assertions 38, failed 0)
+Running unit t267-usage.test.ts ... PASS (7.3 s, cases 73, assertions 73, failed 0)
+Running unit t271-usage-tracking-kill-switch.test.ts ... PASS (6.2 s, cases 4, assertions 4, failed 0)
+Running integration t-scope-host-kiro.test.ts ... PASS (122.7 s, cases 1, assertions 1, failed 0)
+Running integration t-scope-host-copilot.test.ts ... PASS (101.9 s, cases 1, assertions 1, failed 0)
+Running integration t-scope-host-kiro-ide.test.ts ... PASS (129.9 s, cases 1, assertions 1, failed 0)
+Running integration t-scope-run-express.test.ts ... PASS (38.7 s, cases 1, assertions 1, failed 0)
+Running integration t-scope-run-feature.test.ts ... PASS (204.3 s, cases 1, assertions 1, failed 0)
+Running integration t-guard-matrix-composed.test.ts ... PASS (112.5 s, cases 4, assertions 4, failed 0)
+Done: 14/14 passed, 981.6 s total.

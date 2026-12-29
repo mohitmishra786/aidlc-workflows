@@ -1,0 +1,46 @@
+Verbose mode: logging to D:\a\aidlc-workflows\aidlc-workflows\tests\logs\2026-12-29T21-03-56Z-p2388
+--no-llm: forcing all live-model gates closed; deterministic tests still run
+AI-DLC Testing Harness
+======================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+## Integration Tests (Claude CLI end-to-end)
+
+=== START t-guard-matrix-composed.test.ts ===
+Test budget: {"caseDefaultMs":600000,"fileAllowanceMs":7200000,"fileDeadlineMs":1798585436602,"cleanupReserveMs":300000,"runDeadlineMs":null}
+bun test v1.4.4 (38afee6c8)
+
+::group::tests\integration\t-guard-matrix-composed.test.ts:
+guard matrix: Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: 107369 ms
+(pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [111864.82ms]
+(pass) a composed scope with the guards off > Unit 2 edits Unit 1's approved file and claims it, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [2.07ms]
+guard matrix: the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: 106950 ms
+(pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: nothing refuses or asks the person again, and the run reaches done [111394.47ms]
+(pass) a composed scope with the guards off > the person hand-edits Unit 1's approved source, Guard Policy off, review advisory, plan approval on, on a composed scope: the record keeps at most one row and one line per changed Unit, naming what changed [1.29ms]
+
+::endgroup::
+
+ 4 pass
+ 0 fail
+ 4 expect() calls
+Ran 4 tests across 1 file. [223.77s]
+--- PASS: t-guard-matrix-composed.test.ts ---
+=== DONE t-guard-matrix-composed.test.ts (PASS) ===
+
+==============================
+SUMMARY
+==============================
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+Test files: 1
+Failed files: 0
+Total assertions: 4
+Failed assertions: 0
+Coverage: COMPLETE
+Executed test cases: 4
+Skipped test cases: 0
+Skipped files: 0
+Log directory: logs/2026-12-29T21-03-56Z-p2388
+==============================
+RESULT: PASS
+
+--- STDERR ---

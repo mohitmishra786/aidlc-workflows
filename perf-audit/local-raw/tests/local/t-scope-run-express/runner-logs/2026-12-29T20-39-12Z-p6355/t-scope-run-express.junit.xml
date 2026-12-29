@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="28.941204">
+  <testsuite name="tests/integration/t-scope-run-express.test.ts" file="tests/integration/t-scope-run-express.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="28.938514" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:39:12.938Z">
+    <testsuite name="the express scope, from the person&apos;s first request to done" file="tests/integration/t-scope-run-express.test.ts" line="2154" tests="1" assertions="1" failures="0" skipped="0" time="28.85" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:39:12.938Z">
+      <testcase name="runs its stages, asks the person at every gate, keeps its switches, and ends done" classname="the express scope, from the person&apos;s first request to done" time="28.850849" file="tests/integration/t-scope-run-express.test.ts" line="2156" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

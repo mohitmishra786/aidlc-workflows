@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="88.905357">
+  <testsuite name="tests/integration/t-scope-run-express.test.ts" file="tests/integration/t-scope-run-express.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="88.899286" hostname="sat12-bq147-82db88e2-80b5-49aa-8419-bfcf1a198b62-1E4477B8169F.local">
+    <properties>
+      <property name="ci" value="https://github.com/mohitmishra786/aidlc-workflows/actions/runs/52607482943" />
+      <property name="commit" value="37700b35cc58ac8416d19085733c02a6af7c0960" />
+    </properties>
+    <testsuite name="the express scope, from the person&apos;s first request to done" file="tests/integration/t-scope-run-express.test.ts" line="2154" tests="1" assertions="1" failures="0" skipped="0" time="88.69" hostname="sat12-bq147-82db88e2-80b5-49aa-8419-bfcf1a198b62-1E4477B8169F.local">
+      <testcase name="runs its stages, asks the person at every gate, keeps its switches, and ends done" classname="the express scope, from the person&apos;s first request to done" time="88.690195" file="tests/integration/t-scope-run-express.test.ts" line="2156" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>

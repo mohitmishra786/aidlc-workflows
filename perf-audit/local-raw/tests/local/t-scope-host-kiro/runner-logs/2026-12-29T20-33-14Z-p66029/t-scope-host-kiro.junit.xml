@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="bun test" tests="1" assertions="1" failures="0" skipped="0" time="116.389244">
+  <testsuite name="tests/integration/t-scope-host-kiro.test.ts" file="tests/integration/t-scope-host-kiro.test.ts" tests="1" assertions="1" failures="0" skipped="0" time="116.387077" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:33:15.077Z">
+    <testsuite name="the classic scope on the kiro tree, through its own hooks" file="tests/integration/t-scope-host-kiro.test.ts" line="1244" tests="1" assertions="1" failures="0" skipped="0" time="116.294" hostname="Mohits-MacBook-Air.local" timestamp="2026-12-29T20:33:15.077Z">
+      <testcase name="two Units one at a time, a fresh clone and a second chat: every step is the person&apos;s and the run ends done" classname="the classic scope on the kiro tree, through its own hooks" time="116.294206" file="tests/integration/t-scope-host-kiro.test.ts" line="1246" assertions="1" />
+    </testsuite>
+  </testsuite>
+</testsuites>
