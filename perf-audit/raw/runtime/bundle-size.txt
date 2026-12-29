@@ -1,0 +1,3 @@
+bundle size, bun build --target=bun of dist-release/claude/.claude/tools/aidlc.ts (Bun 1.4.5)
+one bundle: 7808985 bytes
+with --splitting: 117 chunks, entry 2219 bytes

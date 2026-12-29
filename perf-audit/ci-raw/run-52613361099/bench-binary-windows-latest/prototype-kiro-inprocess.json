@@ -1,0 +1,160 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "arch": "x64",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "bun_options": null,
+ "date": "2026-12-29T21:14:01.825Z",
+ "rows": [
+  {
+   "mode": "A shipped: 4 commands, guards as children",
+   "commands": 4,
+   "processes": 7,
+   "n": 15,
+   "p50_total_ms": 1033.7,
+   "p95_total_ms": 1244.7,
+   "p50_slowest_ms": 324.1
+  },
+  {
+   "mode": "B 4 commands, guards in process",
+   "commands": 4,
+   "processes": 4,
+   "n": 15,
+   "p50_total_ms": 768.4,
+   "p95_total_ms": 854.6,
+   "p50_slowest_ms": 212.7
+  },
+  {
+   "mode": "C 1 command, 4 guards in process",
+   "commands": 1,
+   "processes": 1,
+   "n": 15,
+   "p50_total_ms": 217.9,
+   "p95_total_ms": 242.1,
+   "p50_slowest_ms": 217.9
+  }
+ ],
+ "verdicts": [
+  {
+   "command": "ls -la",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "bun test",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "aidlc --status",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "rm -rf aidlc",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "git commit -am x",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "aidlc engine state approve",
+   "codes": [
+    0,
+    0,
+    0
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": ""
+  },
+  {
+   "command": "echo x > aidlc/.aidlc-engine/sessions/foo.json",
+   "codes": [
+    2,
+    2,
+    2
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+  },
+  {
+   "command": "echo x > .kiro/hooks/aidlc-review-freeze.ts",
+   "codes": [
+    2,
+    2,
+    2
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+  },
+  {
+   "command": "rm .kiro/hooks/aidlc-review-freeze.ts",
+   "codes": [
+    2,
+    2,
+    2
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+  },
+  {
+   "command": "printf x | tee aidlc/.aidlc-sessions/s.json",
+   "codes": [
+    2,
+    2,
+    2
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+  },
+  {
+   "command": "sed -i s/a/b/ .kiro/hooks/aidlc-kiro-adapter.ts",
+   "codes": [
+    2,
+    2,
+    2
+   ],
+   "same_code": true,
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them. A tool call cannot invoke a hook, choos"
+  }
+ ]
+}

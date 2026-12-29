@@ -1,0 +1,5 @@
+poc | --integration --filter 't-scope-run-poc\.test' | exit 0 | 46 s
+=== START t-scope-run-poc.test.ts ===
+ 1 pass
+ 0 fail
+Ran 1 test across 1 file. [46.08s]

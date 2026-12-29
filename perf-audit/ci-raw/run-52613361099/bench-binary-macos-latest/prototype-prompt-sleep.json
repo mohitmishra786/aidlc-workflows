@@ -1,0 +1,62 @@
+{
+ "bun": "1.4.4",
+ "platform": "darwin",
+ "arch": "arm64",
+ "cpu": "Apple M1 (Virtual)",
+ "bun_options": null,
+ "date": "2026-12-29T21:14:52.340Z",
+ "rows": [
+  {
+   "host": "claude",
+   "hook": "hook record-human-turn",
+   "n": 15,
+   "shipped_p50": 2076.6,
+   "shipped_p95": 2460.1,
+   "prototype_p50": 287.6,
+   "prototype_p95": 408.5,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro",
+   "hook": "adapter kiro verb-intercept",
+   "n": 15,
+   "shipped_p50": 2151.5,
+   "shipped_p95": 2467.4,
+   "prototype_p50": 309,
+   "prototype_p95": 344.9,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro-ide",
+   "hook": "adapter kiro-ide person-message",
+   "n": 15,
+   "shipped_p50": 2014.8,
+   "shipped_p95": 2640.8,
+   "prototype_p50": 291.3,
+   "prototype_p95": 319.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "copilot",
+   "hook": "adapter copilot record-human-turn",
+   "n": 15,
+   "shipped_p50": 2020.9,
+   "shipped_p95": 2487.4,
+   "prototype_p50": 283.6,
+   "prototype_p95": 384.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  }
+ ]
+}

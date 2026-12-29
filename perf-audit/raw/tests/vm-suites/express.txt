@@ -1,0 +1,5 @@
+express | --integration --filter 't-scope-run-express\.test' | exit 0 | 50 s
+=== START t-scope-run-express.test.ts ===
+ 1 pass
+ 0 fail
+Ran 1 test across 1 file. [49.44s]

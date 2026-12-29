@@ -1,0 +1,46 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "rows": [
+  {
+   "host": "kiro",
+   "call": "preToolUse -> review-freeze",
+   "exit": 0,
+   "call_goes_ahead": true,
+   "stdout": "",
+   "stderr": "",
+   "drop_records": [],
+   "doctor_exit": 0,
+   "doctor_lines": []
+  },
+  {
+   "host": "kiro-ide",
+   "call": "PreToolUse -> guard-tool-call",
+   "exit": 1,
+   "call_goes_ahead": true,
+   "stdout": "",
+   "stderr": "",
+   "drop_records": [],
+   "doctor_exit": 0,
+   "doctor_lines": []
+  },
+  {
+   "host": "copilot",
+   "call": "PreToolUse -> guard-tool-call",
+   "exit": 0,
+   "call_goes_ahead": true,
+   "stdout": "",
+   "stderr": "",
+   "drop_records": [
+    {
+     "file": "aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\hooks-health\\review-freeze.drops",
+     "text": "2026-12-29T21:17:53Z\treview-freeze exited 1 under the Copilot adapter: error: planted crash in review-freeze"
+    }
+   ],
+   "doctor_exit": 0,
+   "doctor_lines": [
+    "fix: a hook hit a failure it could not report at the time and carried on. Read C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-wNCtP4\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\hooks-health\\review-freeze.drops for every line an"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 4,
+  "selectedFiles": 4,
+  "recordedFiles": 4,
+  "files": [
+    {
+      "file": "tests/integration/t-guard-matrix-plugin.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 8,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 8
+      },
+      "complete": true
+    },
+    {
+      "file": "tests/integration/t-guard-matrix-pull.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 6,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 6
+      },
+      "complete": true
+    },
+    {
+      "file": "tests/integration/t-guard-matrix-revert.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 6,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 6
+      },
+      "complete": true
+    },
+    {
+      "file": "tests/integration/t-guard-matrix-unclaimed-edit.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 4,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 4
+      },
+      "complete": true
+    }
+  ]
+}

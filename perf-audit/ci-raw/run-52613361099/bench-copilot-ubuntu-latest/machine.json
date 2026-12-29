@@ -1,0 +1,11 @@
+{
+ "platform": "linux",
+ "arch": "x64",
+ "release": "7.0.0-1021-aws",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "cores": 4,
+ "memory_gb": 15,
+ "bun": "1.4.4",
+ "image": "ubuntu26",
+ "image_version": "20261214.36.1"
+}

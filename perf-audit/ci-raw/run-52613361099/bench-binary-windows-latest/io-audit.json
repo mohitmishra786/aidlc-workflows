@@ -1,0 +1,4021 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "rows": [
+  {
+   "host": "claude",
+   "scenario": "aidlc --version",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 364,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "--version"
+     ],
+     "wall_ms": 142,
+     "count": {
+      "existsSync": 12,
+      "readdirSync": 1,
+      "realpathSync": 3,
+      "readFileSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.4,
+      "readdirSync": 0.33,
+      "realpathSync": 0.7,
+      "readFileSync": 0.14,
+      "writeSync": 0.13
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "aidlc --status",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 2392,
+     "ppid": 5636,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-utility.ts",
+      "status"
+     ],
+     "wall_ms": 282,
+     "count": {
+      "readdirSync": 17,
+      "existsSync": 161,
+      "lstatSync": 75,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 96,
+      "realpathSync": 8,
+      "openSync": 5,
+      "readSync": 4,
+      "closeSync": 5,
+      "statSync": 5
+     },
+     "ms": {
+      "readdirSync": 1.27,
+      "existsSync": 4.92,
+      "lstatSync": 1.07,
+      "mkdirSync": 0.21,
+      "writeFileSync": 0.1,
+      "readFileSync": 4.31,
+      "realpathSync": 1.63,
+      "openSync": 0.18,
+      "readSync": 0.18,
+      "closeSync": 0.08,
+      "statSync": 0.08
+     },
+     "read_bytes": 197766,
+     "distinct_files_read": 25,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\pids\\7992",
+       15
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       14
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "fd",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\org.md",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\team.md",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\project.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 5636,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "--status"
+     ],
+     "wall_ms": 452,
+     "count": {
+      "existsSync": 66,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 1
+     },
+     "ms": {
+      "existsSync": 1.67,
+      "realpathSync": 1.59,
+      "readdirSync": 0.43,
+      "readFileSync": 0.27
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-tes",
+       "ms": 300.47
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "aidlc doctor",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 2512,
+     "ppid": 3348,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-doctor.ts",
+      "doctor"
+     ],
+     "wall_ms": 1123,
+     "count": {
+      "existsSync": 906,
+      "realpathSync": 103,
+      "statSync": 699,
+      "readdirSync": 171,
+      "readFileSync": 579,
+      "lstatSync": 370,
+      "mkdirSync": 13,
+      "writeFileSync": 11,
+      "openSync": 28,
+      "closeSync": 28,
+      "readSync": 30,
+      "renameSync": 12,
+      "rmSync": 6,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 18.76,
+      "realpathSync": 9.52,
+      "statSync": 14.95,
+      "readdirSync": 9.31,
+      "readFileSync": 25.24,
+      "lstatSync": 4.69,
+      "mkdirSync": 2.48,
+      "writeFileSync": 14.4,
+      "openSync": 0.76,
+      "closeSync": 0.32,
+      "readSync": 0.39,
+      "renameSync": 4.54,
+      "rmSync": 3.67,
+      "writeSync": 0.21
+     },
+     "read_bytes": 2804456,
+     "distinct_files_read": 108,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\pids\\7992",
+       38
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       38
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       34
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       21
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       13
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\active-space",
+       11
+      ],
+      [
+       "fd",
+       10
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       10
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\org.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\team.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\project.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\phases\\ideation.md",
+       9
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "C:\\Program Files\\Git\\ucrt64\\bin\\git.exe --version",
+       "ms": 36.01
+      },
+      {
+       "cmd": "C:\\Program Files\\Git\\ucrt64\\bin\\git.exe --version",
+       "ms": 35.3
+      },
+      {
+       "cmd": "C:\\Program Files\\Git\\ucrt64\\bin\\git.exe --version",
+       "ms": 33.74
+      },
+      {
+       "cmd": "powershell -NoProfile -NonInteractive -Command [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Environment]::GetEnvironmentVariable('Path','User')",
+       "ms": 245.51
+      },
+      {
+       "cmd": "git -C <project> branch --list bolt-*",
+       "ms": 26.3
+      },
+      {
+       "cmd": "git -C <project> ls-files -z -- aidlc/.aidlc-engine/request-text aidlc/.aidlc-request-text",
+       "ms": 27.43
+      },
+      {
+       "cmd": "git -C <project> ls-files -z --others --exclude-standard --",
+       "ms": 28.49
+      },
+      {
+       "cmd": "git -C <project> diff --cached --relative --no-renames --name-only",
+       "ms": 32.83
+      },
+      {
+       "cmd": "git -C <project> ls-files -z -- aidlc/.aidlc-forwarding-latch",
+       "ms": 25.67
+      },
+      {
+       "cmd": "git -C <project> ls-files -z --others --exclude-standard --",
+       "ms": 25.95
+      },
+      {
+       "cmd": "git -C <project> diff --cached --relative --no-renames --name-only",
+       "ms": 26.8
+      },
+      {
+       "cmd": "git ls-files -z -- .claude/tools/data/aidlc-manifest.json",
+       "ms": 25.66
+      },
+      {
+       "cmd": "git check-ignore -q -- .claude/tools/data/aidlc-manifest.json",
+       "ms": 26.32
+      },
+      {
+       "cmd": "git -C <project> -c status.showUntrackedFiles=all status --porcelain=v1 -z",
+       "ms": 29.54
+      },
+      {
+       "cmd": "git rev-parse --show-toplevel --show-prefix",
+       "ms": 25.91
+      },
+      {
+       "cmd": "git -C <project> check-ignore -v -z --stdin --no-index",
+       "ms": 26.67
+      },
+      {
+       "cmd": "git for-each-ref --format=%(refname) refs/aidlc/parked/",
+       "ms": 25.77
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3348,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "doctor"
+     ],
+     "wall_ms": 1189,
+     "count": {
+      "existsSync": 20,
+      "realpathSync": 6
+     },
+     "ms": {
+      "existsSync": 0.58,
+      "realpathSync": 0.81
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-tes",
+       "ms": 1143.17
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "engine orchestrate next",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 5228,
+     "ppid": 6372,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-orchestrate.ts",
+      "next"
+     ],
+     "wall_ms": 614,
+     "count": {
+      "readdirSync": 59,
+      "existsSync": 942,
+      "lstatSync": 311,
+      "mkdirSync": 8,
+      "writeFileSync": 7,
+      "readFileSync": 514,
+      "openSync": 18,
+      "realpathSync": 55,
+      "statSync": 21,
+      "closeSync": 17,
+      "readSync": 8,
+      "writeSync": 1,
+      "renameSync": 6,
+      "rmSync": 5
+     },
+     "ms": {
+      "readdirSync": 4.16,
+      "existsSync": 21.78,
+      "lstatSync": 4.07,
+      "mkdirSync": 1.61,
+      "writeFileSync": 7.5,
+      "readFileSync": 20.35,
+      "openSync": 0.58,
+      "realpathSync": 6.69,
+      "statSync": 0.37,
+      "closeSync": 0.25,
+      "readSync": 0.16,
+      "writeSync": 0.23,
+      "renameSync": 2.42,
+      "rmSync": 2.32
+     },
+     "read_bytes": 868853,
+     "distinct_files_read": 45,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\pids\\7992",
+       88
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       87
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       26
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       23
+      ],
+      [
+       "fd",
+       12
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       11
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\org.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\team.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\project.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       6
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\aidlc-common\\protocols\\stage-protocol.md",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git rev-parse --show-toplevel --show-prefix",
+       "ms": 28.06
+      },
+      {
+       "cmd": "git remote",
+       "ms": 26.64
+      },
+      {
+       "cmd": "git -C <project> rev-list --left-right --count HEAD...@{upstream}",
+       "ms": 29.5
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 25.7
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 25.91
+      },
+      {
+       "cmd": "git -C <project> rev-list --left-right --count HEAD...@{upstream}",
+       "ms": 29.71
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6372,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "orchestrate",
+      "next"
+     ],
+     "wall_ms": 781,
+     "count": {
+      "existsSync": 66,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 1
+     },
+     "ms": {
+      "existsSync": 1.7,
+      "realpathSync": 1.55,
+      "readdirSync": 0.42,
+      "readFileSync": 0.14
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-tes",
+       "ms": 634.45
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Bash: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 844,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 182,
+     "count": {
+      "existsSync": 192,
+      "readdirSync": 16,
+      "readFileSync": 32,
+      "realpathSync": 18,
+      "lstatSync": 8,
+      "mkdirSync": 4,
+      "writeFileSync": 5,
+      "openSync": 5,
+      "readSync": 2,
+      "closeSync": 4,
+      "renameSync": 3
+     },
+     "ms": {
+      "existsSync": 4.23,
+      "readdirSync": 1.72,
+      "readFileSync": 1.57,
+      "realpathSync": 1.64,
+      "lstatSync": 0.15,
+      "mkdirSync": 0.5,
+      "writeFileSync": 0.49,
+      "openSync": 0.6,
+      "readSync": 0.08,
+      "closeSync": 0.16,
+      "renameSync": 1.26
+     },
+     "read_bytes": 36453,
+     "distinct_files_read": 8,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Bash: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 1664,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "guard-tool-call"
+     ],
+     "wall_ms": 224,
+     "count": {
+      "existsSync": 468,
+      "readdirSync": 37,
+      "readFileSync": 105,
+      "realpathSync": 26,
+      "lstatSync": 39,
+      "mkdirSync": 7,
+      "writeFileSync": 1,
+      "openSync": 7,
+      "writeSync": 3,
+      "closeSync": 6,
+      "statSync": 2,
+      "readSync": 6
+     },
+     "ms": {
+      "existsSync": 8.52,
+      "readdirSync": 2.93,
+      "readFileSync": 4.29,
+      "realpathSync": 2.71,
+      "lstatSync": 0.64,
+      "mkdirSync": 0.95,
+      "writeFileSync": 0.11,
+      "openSync": 2.72,
+      "writeSync": 0.3,
+      "closeSync": 0.15,
+      "statSync": 0.02,
+      "readSync": 0.13
+     },
+     "read_bytes": 242238,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       31
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       29
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       15
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Bash: rebuild-stage-graph",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 856,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "rebuild-stage-graph"
+     ],
+     "wall_ms": 165,
+     "count": {
+      "existsSync": 162,
+      "readdirSync": 12,
+      "readFileSync": 18,
+      "realpathSync": 20,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1
+     },
+     "ms": {
+      "existsSync": 3.71,
+      "readdirSync": 1.74,
+      "readFileSync": 1.16,
+      "realpathSync": 1.58,
+      "statSync": 0.11,
+      "lstatSync": 0.1,
+      "mkdirSync": 0.21,
+      "writeFileSync": 0.13
+     },
+     "read_bytes": 31752,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       8
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Bash: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 8028,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 182,
+     "count": {
+      "existsSync": 192,
+      "readdirSync": 16,
+      "readFileSync": 31,
+      "realpathSync": 18,
+      "lstatSync": 8,
+      "mkdirSync": 4,
+      "writeFileSync": 5,
+      "openSync": 5,
+      "readSync": 2,
+      "closeSync": 4,
+      "renameSync": 3
+     },
+     "ms": {
+      "existsSync": 4.36,
+      "readdirSync": 1.79,
+      "readFileSync": 1.55,
+      "realpathSync": 1.65,
+      "lstatSync": 0.15,
+      "mkdirSync": 0.48,
+      "writeFileSync": 0.5,
+      "openSync": 0.67,
+      "readSync": 0.08,
+      "closeSync": 0.15,
+      "renameSync": 1.78
+     },
+     "read_bytes": 32872,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       7
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Write: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 5380,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 176,
+     "count": {
+      "existsSync": 192,
+      "readdirSync": 16,
+      "readFileSync": 32,
+      "realpathSync": 18,
+      "lstatSync": 8,
+      "mkdirSync": 4,
+      "writeFileSync": 5,
+      "openSync": 5,
+      "readSync": 2,
+      "closeSync": 4,
+      "renameSync": 3
+     },
+     "ms": {
+      "existsSync": 3.94,
+      "readdirSync": 1.74,
+      "readFileSync": 1.52,
+      "realpathSync": 1.5,
+      "lstatSync": 0.14,
+      "mkdirSync": 0.57,
+      "writeFileSync": 0.46,
+      "openSync": 0.65,
+      "readSync": 0.08,
+      "closeSync": 0.14,
+      "renameSync": 1.47
+     },
+     "read_bytes": 36729,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PreToolUse Write: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 636,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "guard-tool-call"
+     ],
+     "wall_ms": 276,
+     "count": {
+      "existsSync": 502,
+      "readdirSync": 45,
+      "readFileSync": 121,
+      "realpathSync": 74,
+      "lstatSync": 70,
+      "mkdirSync": 9,
+      "writeFileSync": 2,
+      "openSync": 10,
+      "writeSync": 3,
+      "closeSync": 8,
+      "statSync": 7,
+      "readSync": 6,
+      "renameSync": 1
+     },
+     "ms": {
+      "existsSync": 9.17,
+      "readdirSync": 3.22,
+      "readFileSync": 5.13,
+      "realpathSync": 6.75,
+      "lstatSync": 1.1,
+      "mkdirSync": 1.13,
+      "writeFileSync": 0.17,
+      "openSync": 0.97,
+      "writeSync": 0.26,
+      "closeSync": 0.21,
+      "statSync": 0.09,
+      "readSync": 0.13,
+      "renameSync": 0.59
+     },
+     "read_bytes": 260733,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       34
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       30
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       19
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\src rev-parse --show-toplevel",
+       "ms": 28.11
+      },
+      {
+       "cmd": "git -C C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE rev-parse --verify -q HEAD",
+       "ms": 26.2
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: write-audit-log",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 576,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "write-audit-log"
+     ],
+     "wall_ms": 179,
+     "count": {
+      "existsSync": 178,
+      "readdirSync": 12,
+      "readFileSync": 28,
+      "realpathSync": 21,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 4.14,
+      "readdirSync": 1.45,
+      "readFileSync": 1.4,
+      "realpathSync": 2.06,
+      "lstatSync": 0.2,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.1,
+      "statSync": 0.08,
+      "openSync": 0.19,
+      "writeSync": 0.19,
+      "closeSync": 0.04
+     },
+     "read_bytes": 32248,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       7
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       5
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: run-sensors",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 7252,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "run-sensors"
+     ],
+     "wall_ms": 179,
+     "count": {
+      "existsSync": 199,
+      "readdirSync": 13,
+      "readFileSync": 55,
+      "realpathSync": 20,
+      "lstatSync": 8,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "statSync": 3
+     },
+     "ms": {
+      "existsSync": 4.63,
+      "readdirSync": 1.54,
+      "readFileSync": 2.66,
+      "realpathSync": 1.7,
+      "lstatSync": 0.16,
+      "mkdirSync": 0.16,
+      "writeFileSync": 0.12,
+      "statSync": 0.08
+     },
+     "read_bytes": 91232,
+     "distinct_files_read": 19,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       10
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "PostToolUse Write: fold-usage",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 3800,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "fold-usage"
+     ],
+     "wall_ms": 170,
+     "count": {
+      "existsSync": 192,
+      "readdirSync": 16,
+      "readFileSync": 31,
+      "realpathSync": 18,
+      "lstatSync": 8,
+      "mkdirSync": 4,
+      "writeFileSync": 5,
+      "openSync": 5,
+      "readSync": 2,
+      "closeSync": 4,
+      "renameSync": 3
+     },
+     "ms": {
+      "existsSync": 4,
+      "readdirSync": 1.77,
+      "readFileSync": 1.41,
+      "realpathSync": 1.46,
+      "lstatSync": 0.14,
+      "mkdirSync": 0.51,
+      "writeFileSync": 0.53,
+      "openSync": 0.63,
+      "readSync": 0.1,
+      "closeSync": 0.15,
+      "renameSync": 1.6
+     },
+     "read_bytes": 32872,
+     "distinct_files_read": 9,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       7
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "UserPromptSubmit: record-human-turn",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 4296,
+     "ppid": 4776,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\hooks\\aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 627,
+     "count": {
+      "existsSync": 225,
+      "readFileSync": 84,
+      "readdirSync": 13,
+      "openSync": 37,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "unlinkSync": 1,
+      "renameSync": 20,
+      "realpathSync": 66,
+      "rmSync": 9,
+      "closeSync": 12,
+      "statSync": 10,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "existsSync": 5.72,
+      "readFileSync": 3.76,
+      "readdirSync": 0.88,
+      "openSync": 3.48,
+      "lstatSync": 2.42,
+      "mkdirSync": 4.93,
+      "writeFileSync": 22.98,
+      "unlinkSync": 0.05,
+      "renameSync": 9.03,
+      "realpathSync": 7.32,
+      "rmSync": 5.31,
+      "closeSync": 0.29,
+      "statSync": 0.11,
+      "readSync": 0.22,
+      "writeSync": 0.33
+     },
+     "read_bytes": 46850,
+     "distinct_files_read": 13,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       27
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-b3ba2633.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-bda3f480.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 4776,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "record-human-turn"
+     ],
+     "wall_ms": 800,
+     "count": {
+      "existsSync": 144,
+      "readdirSync": 9,
+      "readFileSync": 15,
+      "realpathSync": 17
+     },
+     "ms": {
+      "existsSync": 3.01,
+      "readdirSync": 1.26,
+      "readFileSync": 0.76,
+      "realpathSync": 1.39
+     },
+     "read_bytes": 27895,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       7
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-tes",
+       "ms": 3.96
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "claude",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 7276,
+     "ppid": 8256,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-orchestrate.ts",
+      "next",
+      "--project-dir",
+      "<project>"
+     ],
+     "wall_ms": 423,
+     "count": {
+      "readdirSync": 43,
+      "existsSync": 402,
+      "lstatSync": 213,
+      "mkdirSync": 1,
+      "writeFileSync": 2,
+      "readFileSync": 230,
+      "openSync": 12,
+      "realpathSync": 26,
+      "statSync": 12,
+      "closeSync": 12,
+      "readSync": 6
+     },
+     "ms": {
+      "readdirSync": 3.24,
+      "existsSync": 11.05,
+      "lstatSync": 2.81,
+      "mkdirSync": 0.2,
+      "writeFileSync": 0.19,
+      "readFileSync": 10.17,
+      "openSync": 0.33,
+      "realpathSync": 3.76,
+      "statSync": 0.18,
+      "closeSync": 0.16,
+      "readSync": 0.16
+     },
+     "read_bytes": 620509,
+     "distinct_files_read": 34,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       62
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       19
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       15
+      ],
+      [
+       "fd",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\org.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\team.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\memory\\project.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\scope-grid.json",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\aidlc-common\\protocols\\stage-protocol.md",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 28.84
+      },
+      {
+       "cmd": "git rev-parse --git-common-dir --git-dir",
+       "ms": 26.69
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 8256,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc.ts",
+      "engine",
+      "hook",
+      "continue-workflow"
+     ],
+     "wall_ms": 708,
+     "count": {
+      "existsSync": 302,
+      "readdirSync": 27,
+      "readFileSync": 80,
+      "realpathSync": 65,
+      "lstatSync": 107,
+      "mkdirSync": 29,
+      "writeFileSync": 19,
+      "openSync": 12,
+      "writeSync": 2,
+      "closeSync": 11,
+      "renameSync": 21,
+      "readSync": 10,
+      "rmSync": 9,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 6.98,
+      "readdirSync": 2.5,
+      "readFileSync": 3.74,
+      "realpathSync": 7.87,
+      "lstatSync": 1.87,
+      "mkdirSync": 4.84,
+      "writeFileSync": 22.25,
+      "openSync": 1.13,
+      "writeSync": 0.27,
+      "closeSync": 0.28,
+      "renameSync": 10.46,
+      "readSync": 0.17,
+      "rmSync": 5.57,
+      "statSync": 0.01
+     },
+     "read_bytes": 55239,
+     "distinct_files_read": 13,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\.aidlc-engine\\sessions\\scope-run-session-1.binding.json",
+       16
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\aidlc-stamp.json",
+       8
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\data\\harness.json",
+       7
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\active-intent",
+       7
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\intents.json",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-bda3f480.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\aidlc-test-G5ruoE\\.claude\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-test-G",
+       "ms": 444.07
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: state-transition-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 5140,
+     "ppid": 4272,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 80,
+     "count": {},
+     "ms": {},
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 4272,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "state-transition-guard"
+     ],
+     "wall_ms": 253,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 1.96,
+      "realpathSync": 1.47,
+      "readdirSync": 0.43,
+      "readFileSync": 0.49
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 96.41
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 720,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "guard-tool-call"
+     ],
+     "wall_ms": 156,
+     "count": {
+      "existsSync": 82,
+      "realpathSync": 17,
+      "readdirSync": 3,
+      "readFileSync": 6,
+      "lstatSync": 6,
+      "mkdirSync": 1,
+      "writeFileSync": 1
+     },
+     "ms": {
+      "existsSync": 2.14,
+      "realpathSync": 1.42,
+      "readdirSync": 0.53,
+      "readFileSync": 0.51,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.17,
+      "writeFileSync": 0.11
+     },
+     "read_bytes": 11651,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: review-freeze",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 9036,
+     "ppid": 7228,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 81,
+     "count": {
+      "existsSync": 15,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 8,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.45,
+      "lstatSync": 0.18,
+      "mkdirSync": 0.49,
+      "writeFileSync": 0.1,
+      "readFileSync": 0.37,
+      "readdirSync": 0.08,
+      "realpathSync": 0.5,
+      "openSync": 0.18,
+      "writeSync": 0.16,
+      "closeSync": 0.04
+     },
+     "read_bytes": 314,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 7228,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "review-freeze"
+     ],
+     "wall_ms": 253,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 1.96,
+      "realpathSync": 1.47,
+      "readdirSync": 0.4,
+      "readFileSync": 0.44
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 96.67
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse shell: plan-approval-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 4772,
+     "ppid": 5296,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 127,
+     "count": {
+      "existsSync": 55,
+      "lstatSync": 27,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 26,
+      "readdirSync": 5,
+      "realpathSync": 7,
+      "openSync": 5,
+      "statSync": 2,
+      "readSync": 6,
+      "closeSync": 4,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.44,
+      "lstatSync": 0.36,
+      "mkdirSync": 0.37,
+      "writeFileSync": 0.1,
+      "readFileSync": 1.34,
+      "readdirSync": 0.42,
+      "realpathSync": 1.55,
+      "openSync": 0.24,
+      "statSync": 0.03,
+      "readSync": 0.16,
+      "closeSync": 0.08,
+      "writeSync": 0.17
+     },
+     "read_bytes": 114596,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       7
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       5
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 5296,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "plan-approval-guard"
+     ],
+     "wall_ms": 298,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 1.98,
+      "realpathSync": 1.4,
+      "readdirSync": 0.42,
+      "readFileSync": 0.41
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 145.62
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "postToolUse shell: rebuild-stage-graph",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 3680,
+     "ppid": 6608,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 99,
+     "count": {
+      "existsSync": 16,
+      "realpathSync": 3,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 1,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.71,
+      "realpathSync": 0.55,
+      "statSync": 0.1,
+      "lstatSync": 0.09,
+      "mkdirSync": 0.17,
+      "writeFileSync": 0.09,
+      "readFileSync": 0.05,
+      "readdirSync": 0.09
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6608,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "rebuild-stage-graph"
+     ],
+     "wall_ms": 270,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 2.02,
+      "realpathSync": 1.42,
+      "readdirSync": 0.48,
+      "readFileSync": 0.45
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 115.58
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse write: review-freeze",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 7488,
+     "ppid": 5684,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 94,
+     "count": {
+      "existsSync": 33,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 18,
+      "readdirSync": 4,
+      "realpathSync": 3,
+      "openSync": 2,
+      "writeSync": 1,
+      "closeSync": 2,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 0.9,
+      "lstatSync": 0.33,
+      "mkdirSync": 0.42,
+      "writeFileSync": 0.11,
+      "readFileSync": 0.93,
+      "readdirSync": 0.26,
+      "realpathSync": 0.88,
+      "openSync": 0.24,
+      "writeSync": 0.17,
+      "closeSync": 0.05,
+      "statSync": 0.01
+     },
+     "read_bytes": 101929,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       6
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 5684,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "review-freeze"
+     ],
+     "wall_ms": 264,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 2.02,
+      "realpathSync": 1.51,
+      "readdirSync": 0.41,
+      "readFileSync": 0.43
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 109.7
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "preToolUse write: plan-approval-guard",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 1348,
+     "ppid": 7372,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 186,
+     "count": {
+      "existsSync": 72,
+      "lstatSync": 50,
+      "mkdirSync": 5,
+      "writeFileSync": 2,
+      "readFileSync": 30,
+      "readdirSync": 10,
+      "realpathSync": 53,
+      "openSync": 7,
+      "statSync": 8,
+      "readSync": 6,
+      "closeSync": 5,
+      "renameSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.84,
+      "lstatSync": 0.78,
+      "mkdirSync": 0.73,
+      "writeFileSync": 0.19,
+      "readFileSync": 1.53,
+      "readdirSync": 0.58,
+      "realpathSync": 5.72,
+      "openSync": 0.47,
+      "statSync": 0.11,
+      "readSync": 0.14,
+      "closeSync": 0.12,
+      "renameSync": 0.57,
+      "writeSync": 0.16
+     },
+     "read_bytes": 114335,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\src rev-parse --show-toplevel",
+       "ms": 28
+      },
+      {
+       "cmd": "git -C C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj rev-parse --verify -q HEAD",
+       "ms": 27.17
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 7372,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "plan-approval-guard"
+     ],
+     "wall_ms": 361,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 2.39,
+      "realpathSync": 1.49,
+      "readdirSync": 0.4,
+      "readFileSync": 0.44
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 203.58
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "postToolUse write: audit-and-sensors",
+   "exit": 0,
+   "processes": 3,
+   "detail": [
+    {
+     "pid": 4544,
+     "ppid": 3096,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-write-audit-log.ts"
+     ],
+     "wall_ms": 86,
+     "count": {
+      "existsSync": 36,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 15,
+      "readdirSync": 1,
+      "realpathSync": 4,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.07,
+      "lstatSync": 0.2,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.11,
+      "readFileSync": 0.58,
+      "readdirSync": 0.1,
+      "realpathSync": 0.64,
+      "statSync": 0.07,
+      "openSync": 2.17,
+      "writeSync": 0.21,
+      "closeSync": 0.05
+     },
+     "read_bytes": 4254,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       4
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 4616,
+     "ppid": 3096,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-run-sensors.ts"
+     ],
+     "wall_ms": 92,
+     "count": {
+      "existsSync": 61,
+      "lstatSync": 8,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 43,
+      "readdirSync": 2,
+      "realpathSync": 3,
+      "statSync": 3
+     },
+     "ms": {
+      "existsSync": 1.59,
+      "lstatSync": 0.21,
+      "mkdirSync": 0.2,
+      "writeFileSync": 0.11,
+      "readFileSync": 1.68,
+      "readdirSync": 0.19,
+      "realpathSync": 0.59,
+      "statSync": 0.07
+     },
+     "read_bytes": 51653,
+     "distinct_files_read": 17,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3096,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "audit-and-sensors"
+     ],
+     "wall_ms": 376,
+     "count": {
+      "existsSync": 76,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 2.19,
+      "realpathSync": 1.6,
+      "readdirSync": 0.5,
+      "readFileSync": 0.43
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 102.71
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 108.49
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "userPromptSubmit: verb-intercept",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 2052,
+     "ppid": 7632,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 625,
+     "count": {
+      "existsSync": 233,
+      "readdirSync": 13,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "readFileSync": 88,
+      "unlinkSync": 1,
+      "renameSync": 20,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "openSync": 36,
+      "closeSync": 12,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "existsSync": 5.8,
+      "readdirSync": 0.89,
+      "lstatSync": 2.23,
+      "mkdirSync": 4.57,
+      "writeFileSync": 23.55,
+      "readFileSync": 3.72,
+      "unlinkSync": 0.05,
+      "renameSync": 8.65,
+      "realpathSync": 7.11,
+      "rmSync": 6.3,
+      "openSync": 2.36,
+      "closeSync": 0.36,
+      "statSync": 0.11,
+      "readSync": 0.23,
+      "writeSync": 0.33
+     },
+     "read_bytes": 43094,
+     "distinct_files_read": 13,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       9
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-dfd32203.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-a80e9978.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 7632,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "verb-intercept"
+     ],
+     "wall_ms": 800,
+     "count": {
+      "existsSync": 80,
+      "realpathSync": 17,
+      "readdirSync": 4,
+      "readFileSync": 6,
+      "mkdirSync": 2,
+      "lstatSync": 5,
+      "writeFileSync": 2
+     },
+     "ms": {
+      "existsSync": 2.14,
+      "realpathSync": 1.69,
+      "readdirSync": 0.53,
+      "readFileSync": 0.53,
+      "mkdirSync": 0.33,
+      "lstatSync": 0.07,
+      "writeFileSync": 0.29
+     },
+     "read_bytes": 11651,
+     "distinct_files_read": 3,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 641.21
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro",
+   "scenario": "stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 1392,
+     "ppid": 4188,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\hooks\\aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 168,
+     "count": {
+      "existsSync": 87,
+      "lstatSync": 83,
+      "mkdirSync": 27,
+      "writeFileSync": 16,
+      "readFileSync": 42,
+      "readdirSync": 5,
+      "realpathSync": 45,
+      "openSync": 4,
+      "writeSync": 2,
+      "closeSync": 4,
+      "renameSync": 18,
+      "rmSync": 9,
+      "readSync": 4
+     },
+     "ms": {
+      "existsSync": 2.41,
+      "lstatSync": 1.24,
+      "mkdirSync": 4.59,
+      "writeFileSync": 20.93,
+      "readFileSync": 1.97,
+      "readdirSync": 0.4,
+      "realpathSync": 5.8,
+      "openSync": 0.45,
+      "writeSync": 0.27,
+      "closeSync": 0.12,
+      "renameSync": 8.43,
+      "rmSync": 6.11,
+      "readSync": 0.11
+     },
+     "read_bytes": 18325,
+     "distinct_files_read": 8,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\.aidlc-engine\\sessions\\0c11a000-0001-4000-8000-000000000001.binding.json",
+       11
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-a80e9978.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 4188,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro",
+      "continue-workflow"
+     ],
+     "wall_ms": 341,
+     "count": {
+      "existsSync": 75,
+      "realpathSync": 17,
+      "readdirSync": 2,
+      "readFileSync": 4
+     },
+     "ms": {
+      "existsSync": 1.97,
+      "realpathSync": 1.43,
+      "readdirSync": 0.43,
+      "readFileSync": 0.46
+     },
+     "read_bytes": 11649,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-xW2r2p\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Temp\\s",
+       "ms": 184.6
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "PreToolUse execute_bash: guard-tool-call",
+   "exit": 0,
+   "processes": 6,
+   "detail": [
+    {
+     "pid": 4724,
+     "ppid": 5612,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 108,
+     "count": {
+      "existsSync": 78,
+      "realpathSync": 12,
+      "statSync": 8,
+      "lstatSync": 53,
+      "mkdirSync": 5,
+      "writeFileSync": 1,
+      "readFileSync": 34,
+      "readdirSync": 5,
+      "openSync": 4,
+      "closeSync": 4,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 1.97,
+      "realpathSync": 2.01,
+      "statSync": 0.17,
+      "lstatSync": 0.59,
+      "mkdirSync": 0.65,
+      "writeFileSync": 0.07,
+      "readFileSync": 1.21,
+      "readdirSync": 0.31,
+      "openSync": 0.39,
+      "closeSync": 0.11,
+      "writeSync": 0.22
+     },
+     "read_bytes": 14706,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       9
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\clone-id",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6132,
+     "ppid": 5612,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-sync-workflow-state.ts"
+     ],
+     "wall_ms": 171,
+     "count": {
+      "existsSync": 38,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 17,
+      "readdirSync": 3,
+      "realpathSync": 5,
+      "statSync": 4,
+      "openSync": 2,
+      "closeSync": 2,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.27,
+      "lstatSync": 0.36,
+      "mkdirSync": 0.5,
+      "writeFileSync": 0.1,
+      "readFileSync": 0.76,
+      "readdirSync": 0.22,
+      "realpathSync": 1.05,
+      "statSync": 0.08,
+      "openSync": 0.18,
+      "closeSync": 0.05,
+      "writeSync": 0.16
+     },
+     "read_bytes": 11324,
+     "distinct_files_read": 4,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 8292,
+     "ppid": 5612,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 130,
+     "count": {
+      "existsSync": 55,
+      "lstatSync": 27,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 26,
+      "readdirSync": 5,
+      "realpathSync": 7,
+      "openSync": 5,
+      "statSync": 2,
+      "readSync": 6,
+      "closeSync": 4,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.53,
+      "lstatSync": 0.4,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.12,
+      "readFileSync": 1.39,
+      "readdirSync": 0.42,
+      "realpathSync": 1.24,
+      "openSync": 0.25,
+      "statSync": 0.03,
+      "readSync": 0.16,
+      "closeSync": 0.09,
+      "writeSync": 0.22
+     },
+     "read_bytes": 114596,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       7
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       5
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 4544,
+     "ppid": 5612,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 81,
+     "count": {
+      "existsSync": 15,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 8,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 0.49,
+      "lstatSync": 0.17,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.1,
+      "readFileSync": 0.37,
+      "readdirSync": 0.08,
+      "realpathSync": 0.5,
+      "openSync": 0.16,
+      "writeSync": 0.16,
+      "closeSync": 0.04
+     },
+     "read_bytes": 314,
+     "distinct_files_read": 2,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 4616,
+     "ppid": 5612,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 80,
+     "count": {},
+     "ms": {},
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 5612,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "guard-tool-call"
+     ],
+     "wall_ms": 833,
+     "count": {
+      "existsSync": 150,
+      "realpathSync": 30,
+      "readdirSync": 13,
+      "readFileSync": 10,
+      "statSync": 7,
+      "lstatSync": 29,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "renameSync": 1,
+      "unlinkSync": 1
+     },
+     "ms": {
+      "existsSync": 4.44,
+      "realpathSync": 2.88,
+      "readdirSync": 1.14,
+      "readFileSync": 0.72,
+      "statSync": 0.2,
+      "lstatSync": 0.47,
+      "mkdirSync": 0.32,
+      "writeFileSync": 0.39,
+      "renameSync": 0.57,
+      "unlinkSync": 0.31
+     },
+     "read_bytes": 441,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\active-space",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 124.54
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 186.89
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 144.74
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 95.95
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 94.79
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "PreToolUse fs_write: guard-tool-call",
+   "exit": 0,
+   "processes": 6,
+   "detail": [
+    {
+     "pid": 2608,
+     "ppid": 8952,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 106,
+     "count": {
+      "existsSync": 78,
+      "realpathSync": 12,
+      "statSync": 8,
+      "lstatSync": 53,
+      "mkdirSync": 5,
+      "writeFileSync": 1,
+      "readFileSync": 34,
+      "readdirSync": 5,
+      "openSync": 4,
+      "closeSync": 4,
+      "writeSync": 2
+     },
+     "ms": {
+      "existsSync": 1.99,
+      "realpathSync": 2.03,
+      "statSync": 0.19,
+      "lstatSync": 0.6,
+      "mkdirSync": 0.61,
+      "writeFileSync": 0.09,
+      "readFileSync": 1.34,
+      "readdirSync": 0.36,
+      "openSync": 0.33,
+      "closeSync": 0.11,
+      "writeSync": 0.23
+     },
+     "read_bytes": 14706,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       9
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\clone-id",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 5200,
+     "ppid": 8952,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-sync-workflow-state.ts"
+     ],
+     "wall_ms": 170,
+     "count": {
+      "existsSync": 38,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 17,
+      "readdirSync": 3,
+      "realpathSync": 5,
+      "statSync": 4,
+      "openSync": 2,
+      "closeSync": 2,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.39,
+      "lstatSync": 0.45,
+      "mkdirSync": 0.55,
+      "writeFileSync": 0.1,
+      "readFileSync": 0.8,
+      "readdirSync": 0.2,
+      "realpathSync": 0.96,
+      "statSync": 0.09,
+      "openSync": 0.2,
+      "closeSync": 0.05,
+      "writeSync": 0.17
+     },
+     "read_bytes": 11324,
+     "distinct_files_read": 4,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 7332,
+     "ppid": 8952,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-plan-approval-guard.ts"
+     ],
+     "wall_ms": 187,
+     "count": {
+      "existsSync": 72,
+      "lstatSync": 40,
+      "mkdirSync": 5,
+      "writeFileSync": 2,
+      "readFileSync": 30,
+      "readdirSync": 10,
+      "realpathSync": 51,
+      "openSync": 7,
+      "statSync": 8,
+      "readSync": 6,
+      "closeSync": 5,
+      "renameSync": 1,
+      "writeSync": 1
+     },
+     "ms": {
+      "existsSync": 2.08,
+      "lstatSync": 0.65,
+      "mkdirSync": 0.62,
+      "writeFileSync": 0.17,
+      "readFileSync": 1.59,
+      "readdirSync": 0.55,
+      "realpathSync": 5.39,
+      "openSync": 0.48,
+      "statSync": 0.1,
+      "readSync": 0.14,
+      "closeSync": 0.12,
+      "renameSync": 0.52,
+      "writeSync": 0.17
+     },
+     "read_bytes": 117008,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       8
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\src rev-parse --show-toplevel",
+       "ms": 28.25
+      },
+      {
+       "cmd": "git -C C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj rev-parse --verify -q HEAD",
+       "ms": 26.82
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 6856,
+     "ppid": 8952,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-review-freeze.ts"
+     ],
+     "wall_ms": 86,
+     "count": {
+      "existsSync": 33,
+      "lstatSync": 32,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 18,
+      "readdirSync": 4,
+      "realpathSync": 3,
+      "openSync": 2,
+      "writeSync": 1,
+      "closeSync": 2,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 0.93,
+      "lstatSync": 0.33,
+      "mkdirSync": 0.43,
+      "writeFileSync": 0.11,
+      "readFileSync": 0.99,
+      "readdirSync": 0.25,
+      "realpathSync": 0.72,
+      "openSync": 0.21,
+      "writeSync": 0.17,
+      "closeSync": 0.05,
+      "statSync": 0.01
+     },
+     "read_bytes": 101929,
+     "distinct_files_read": 6,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       6
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 8116,
+     "ppid": 8952,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-state-transition-guard.ts"
+     ],
+     "wall_ms": 88,
+     "count": {
+      "realpathSync": 42,
+      "lstatSync": 2,
+      "existsSync": 2
+     },
+     "ms": {
+      "realpathSync": 4.37,
+      "lstatSync": 0.06,
+      "existsSync": 0.14
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 8952,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "guard-tool-call"
+     ],
+     "wall_ms": 895,
+     "count": {
+      "existsSync": 139,
+      "realpathSync": 29,
+      "readdirSync": 11,
+      "readFileSync": 6,
+      "statSync": 5,
+      "lstatSync": 30,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "renameSync": 1,
+      "unlinkSync": 1
+     },
+     "ms": {
+      "existsSync": 3.75,
+      "realpathSync": 2.56,
+      "readdirSync": 1.05,
+      "readFileSync": 0.48,
+      "statSync": 0.13,
+      "lstatSync": 0.57,
+      "mkdirSync": 0.37,
+      "writeFileSync": 0.39,
+      "renameSync": 0.54,
+      "unlinkSync": 0.31
+     },
+     "read_bytes": 332,
+     "distinct_files_read": 4,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 124.16
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 186.3
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 203.1
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 100.54
+      },
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 102.9
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "UserPromptSubmit: person-message",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 7728,
+     "ppid": 8516,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 616,
+     "count": {
+      "existsSync": 233,
+      "readdirSync": 13,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "readFileSync": 88,
+      "unlinkSync": 1,
+      "renameSync": 20,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "openSync": 36,
+      "closeSync": 12,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "existsSync": 5.38,
+      "readdirSync": 0.84,
+      "lstatSync": 1.93,
+      "mkdirSync": 4.5,
+      "writeFileSync": 20.69,
+      "readFileSync": 3.54,
+      "unlinkSync": 0.07,
+      "renameSync": 8.52,
+      "realpathSync": 7.04,
+      "rmSync": 5.59,
+      "openSync": 2.34,
+      "closeSync": 0.32,
+      "statSync": 0.1,
+      "readSync": 0.17,
+      "writeSync": 0.32
+     },
+     "read_bytes": 43099,
+     "distinct_files_read": 13,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       9
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-1fd7a2d4.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-07f381bc.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 8516,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "person-message"
+     ],
+     "wall_ms": 822,
+     "count": {
+      "existsSync": 116,
+      "realpathSync": 21,
+      "readdirSync": 7,
+      "readFileSync": 13,
+      "statSync": 3,
+      "lstatSync": 6,
+      "mkdirSync": 3,
+      "writeFileSync": 6,
+      "renameSync": 2,
+      "unlinkSync": 1,
+      "openSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 3.36,
+      "realpathSync": 1.88,
+      "readdirSync": 0.66,
+      "readFileSync": 0.72,
+      "statSync": 0.09,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.5,
+      "writeFileSync": 0.81,
+      "renameSync": 1.11,
+      "unlinkSync": 0.2,
+      "openSync": 2.41,
+      "closeSync": 0.05
+     },
+     "read_bytes": 586,
+     "distinct_files_read": 5,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\kiro-terminal\\9e1f4ac75668d31751bdc3d021ef2c321d4030cb93b39e7c7c436e97ac8b1fa9\\turn",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 632.98
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "kiro-ide",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 6208,
+     "ppid": 3016,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\hooks\\aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 175,
+     "count": {
+      "existsSync": 87,
+      "lstatSync": 83,
+      "mkdirSync": 27,
+      "writeFileSync": 16,
+      "readFileSync": 42,
+      "readdirSync": 5,
+      "realpathSync": 45,
+      "openSync": 4,
+      "writeSync": 2,
+      "closeSync": 4,
+      "renameSync": 18,
+      "rmSync": 9,
+      "readSync": 4
+     },
+     "ms": {
+      "existsSync": 2.52,
+      "lstatSync": 1.23,
+      "mkdirSync": 4.93,
+      "writeFileSync": 24.62,
+      "readFileSync": 1.96,
+      "readdirSync": 0.4,
+      "realpathSync": 5.91,
+      "openSync": 0.45,
+      "writeSync": 0.27,
+      "closeSync": 0.12,
+      "renameSync": 8.73,
+      "rmSync": 5.67,
+      "readSync": 0.15
+     },
+     "read_bytes": 18325,
+     "distinct_files_read": 8,
+     "repeated_reads": [
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\.aidlc-engine\\sessions\\sess_c0de0002-0000-4000-8000-000000000001.binding.json",
+       11
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       4
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       3
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ],
+      [
+       "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-07f381bc.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3016,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc.ts",
+      "engine",
+      "adapter",
+      "kiro-ide",
+      "continue-workflow"
+     ],
+     "wall_ms": 364,
+     "count": {
+      "existsSync": 87,
+      "realpathSync": 19,
+      "readdirSync": 5,
+      "readFileSync": 3,
+      "statSync": 3,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 2.57,
+      "realpathSync": 1.78,
+      "readdirSync": 0.63,
+      "readFileSync": 0.23,
+      "statSync": 0.11,
+      "lstatSync": 0.06,
+      "mkdirSync": 0.19,
+      "writeFileSync": 0.09,
+      "rmSync": 0.35
+     },
+     "read_bytes": 112,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-kiro-ide-pcbjlo\\proj\\.kiro\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 191.09
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PreToolUse Bash: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 5436,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "guard-tool-call"
+     ],
+     "wall_ms": 153,
+     "count": {
+      "existsSync": 95,
+      "lstatSync": 39,
+      "mkdirSync": 10,
+      "writeFileSync": 4,
+      "readFileSync": 53,
+      "readdirSync": 5,
+      "realpathSync": 10,
+      "rmSync": 3,
+      "openSync": 7,
+      "writeSync": 3,
+      "closeSync": 6,
+      "statSync": 2,
+      "readSync": 6
+     },
+     "ms": {
+      "existsSync": 2.75,
+      "lstatSync": 0.66,
+      "mkdirSync": 1.99,
+      "writeFileSync": 0.88,
+      "readFileSync": 2.6,
+      "readdirSync": 0.42,
+      "realpathSync": 1.78,
+      "rmSync": 0.93,
+      "openSync": 0.53,
+      "writeSync": 0.26,
+      "closeSync": 0.21,
+      "statSync": 0.03,
+      "readSync": 0.14
+     },
+     "read_bytes": 122903,
+     "distinct_files_read": 8,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       15
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-copilot-subagents-6ce3c6f0acaa86bc.json.lock\\owner.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PostToolUse Bash: post-tool",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 8980,
+     "ppid": 1784,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-rebuild-stage-graph.ts"
+     ],
+     "wall_ms": 96,
+     "count": {
+      "existsSync": 16,
+      "realpathSync": 3,
+      "statSync": 3,
+      "readFileSync": 4,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readdirSync": 1
+     },
+     "ms": {
+      "existsSync": 0.66,
+      "realpathSync": 0.59,
+      "statSync": 0.13,
+      "readFileSync": 0.43,
+      "lstatSync": 0.09,
+      "mkdirSync": 0.17,
+      "writeFileSync": 0.09,
+      "readdirSync": 0.09
+     },
+     "read_bytes": 9636,
+     "distinct_files_read": 1,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 1784,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "post-tool"
+     ],
+     "wall_ms": 206,
+     "count": {
+      "existsSync": 7,
+      "lstatSync": 5,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "readFileSync": 4,
+      "readdirSync": 1,
+      "realpathSync": 1,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 0.44,
+      "lstatSync": 0.13,
+      "mkdirSync": 0.55,
+      "writeFileSync": 0.39,
+      "readFileSync": 0.3,
+      "readdirSync": 0.11,
+      "realpathSync": 0.39,
+      "rmSync": 0.41
+     },
+     "read_bytes": 86,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 112.56
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PreToolUse Write: guard-tool-call",
+   "exit": 0,
+   "processes": 1,
+   "detail": [
+    {
+     "pid": 8888,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "guard-tool-call"
+     ],
+     "wall_ms": 211,
+     "count": {
+      "existsSync": 150,
+      "lstatSync": 73,
+      "mkdirSync": 10,
+      "writeFileSync": 3,
+      "readFileSync": 68,
+      "readdirSync": 13,
+      "realpathSync": 35,
+      "rmSync": 1,
+      "openSync": 10,
+      "writeSync": 3,
+      "closeSync": 8,
+      "statSync": 7,
+      "readSync": 6,
+      "renameSync": 1
+     },
+     "ms": {
+      "existsSync": 4.07,
+      "lstatSync": 1.25,
+      "mkdirSync": 1.51,
+      "writeFileSync": 0.46,
+      "readFileSync": 3.49,
+      "readdirSync": 0.78,
+      "realpathSync": 4.44,
+      "rmSync": 0.39,
+      "openSync": 0.76,
+      "writeSync": 0.25,
+      "closeSync": 0.19,
+      "statSync": 0.09,
+      "readSync": 0.12,
+      "renameSync": 0.57
+     },
+     "read_bytes": 138025,
+     "distinct_files_read": 11,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       17
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\pids\\7992",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\data\\harness.json",
+       3
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "git -C C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\src rev-parse --show-toplevel",
+       "ms": 27.44
+      },
+      {
+       "cmd": "git -C C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj rev-parse --verify -q HEAD",
+       "ms": 25.8
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "PostToolUse Write: post-tool",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 1392,
+     "ppid": 8936,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-write-audit-log.ts"
+     ],
+     "wall_ms": 87,
+     "count": {
+      "existsSync": 48,
+      "lstatSync": 11,
+      "mkdirSync": 3,
+      "writeFileSync": 1,
+      "readFileSync": 19,
+      "readdirSync": 1,
+      "realpathSync": 4,
+      "statSync": 3,
+      "openSync": 1,
+      "writeSync": 1,
+      "closeSync": 1
+     },
+     "ms": {
+      "existsSync": 1.32,
+      "lstatSync": 0.25,
+      "mkdirSync": 0.51,
+      "writeFileSync": 0.1,
+      "readFileSync": 0.81,
+      "readdirSync": 0.08,
+      "realpathSync": 0.72,
+      "statSync": 0.08,
+      "openSync": 0.2,
+      "writeSync": 0.2,
+      "closeSync": 0.05
+     },
+     "read_bytes": 4614,
+     "distinct_files_read": 4,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\pids\\7992",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       4
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 8936,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "post-tool"
+     ],
+     "wall_ms": 190,
+     "count": {
+      "existsSync": 7,
+      "lstatSync": 7,
+      "mkdirSync": 2,
+      "writeFileSync": 2,
+      "readFileSync": 3,
+      "readdirSync": 1,
+      "realpathSync": 2,
+      "rmSync": 1
+     },
+     "ms": {
+      "existsSync": 0.41,
+      "lstatSync": 0.17,
+      "mkdirSync": 0.48,
+      "writeFileSync": 0.39,
+      "readFileSync": 0.23,
+      "readdirSync": 0.08,
+      "realpathSync": 0.62,
+      "rmSync": 0.43
+     },
+     "read_bytes": 86,
+     "distinct_files_read": 1,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 102.26
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "UserPromptSubmit: record-human-turn",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 7240,
+     "ppid": 8196,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\aidlc.ts",
+      "--internal-aidlc-record-human-turn",
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-record-human-turn.ts"
+     ],
+     "wall_ms": 620,
+     "count": {
+      "existsSync": 233,
+      "readFileSync": 89,
+      "readdirSync": 13,
+      "lstatSync": 174,
+      "mkdirSync": 26,
+      "writeFileSync": 18,
+      "unlinkSync": 1,
+      "renameSync": 20,
+      "realpathSync": 66,
+      "rmSync": 10,
+      "openSync": 36,
+      "closeSync": 12,
+      "statSync": 11,
+      "readSync": 10,
+      "writeSync": 3
+     },
+     "ms": {
+      "existsSync": 5.48,
+      "readFileSync": 3.86,
+      "readdirSync": 0.84,
+      "lstatSync": 2.24,
+      "mkdirSync": 5,
+      "writeFileSync": 21.71,
+      "unlinkSync": 0.05,
+      "renameSync": 8.68,
+      "realpathSync": 7.41,
+      "rmSync": 5.77,
+      "openSync": 2.9,
+      "closeSync": 0.29,
+      "statSync": 0.14,
+      "readSync": 0.18,
+      "writeSync": 0.31
+     },
+     "read_bytes": 46306,
+     "distinct_files_read": 14,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       29
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       9
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-edbb4630.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-0de1e49a.lock.reap\\owner.json",
+       2
+      ],
+      [
+       "fd",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 21,
+     "slept_ms": 420
+    },
+    {
+     "pid": 8196,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "record-human-turn"
+     ],
+     "wall_ms": 753,
+     "count": {
+      "existsSync": 37,
+      "lstatSync": 24,
+      "mkdirSync": 11,
+      "writeFileSync": 9,
+      "readFileSync": 23,
+      "readdirSync": 3,
+      "realpathSync": 15,
+      "rmSync": 5,
+      "renameSync": 7,
+      "openSync": 2,
+      "readSync": 2,
+      "closeSync": 2
+     },
+     "ms": {
+      "existsSync": 1.26,
+      "lstatSync": 0.52,
+      "mkdirSync": 2.29,
+      "writeFileSync": 7.51,
+      "readFileSync": 1.2,
+      "readdirSync": 0.25,
+      "realpathSync": 2.78,
+      "rmSync": 2.6,
+      "renameSync": 4.23,
+      "openSync": 0.32,
+      "readSync": 0.09,
+      "closeSync": 0.07
+     },
+     "read_bytes": 8958,
+     "distinct_files_read": 7,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\aidlc-copilot-subagents-6ce3c6f0acaa86bc.json.lock\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 636.38
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  },
+  {
+   "host": "copilot",
+   "scenario": "Stop: continue-workflow",
+   "exit": 0,
+   "processes": 2,
+   "detail": [
+    {
+     "pid": 8824,
+     "ppid": 3904,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-continue-workflow.ts"
+     ],
+     "wall_ms": 179,
+     "count": {
+      "existsSync": 145,
+      "lstatSync": 113,
+      "mkdirSync": 27,
+      "writeFileSync": 17,
+      "readFileSync": 61,
+      "readdirSync": 14,
+      "realpathSync": 50,
+      "openSync": 8,
+      "writeSync": 2,
+      "closeSync": 8,
+      "renameSync": 19,
+      "rmSync": 9,
+      "readSync": 8,
+      "statSync": 1
+     },
+     "ms": {
+      "existsSync": 4.03,
+      "lstatSync": 2.01,
+      "mkdirSync": 4.97,
+      "writeFileSync": 21.2,
+      "readFileSync": 2.68,
+      "readdirSync": 0.98,
+      "realpathSync": 8.03,
+      "openSync": 0.78,
+      "writeSync": 0.3,
+      "closeSync": 0.23,
+      "renameSync": 10.76,
+      "rmSync": 5.33,
+      "readSync": 0.22,
+      "statSync": 0.02
+     },
+     "read_bytes": 18990,
+     "distinct_files_read": 10,
+     "repeated_reads": [
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\.aidlc-engine\\sessions\\c0b11070-0003-4000-8000-000000000001.binding.json",
+       17
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\active-intent",
+       6
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\intents.json",
+       5
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock.reap\\owner.json",
+       4
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\aidlc-state.md",
+       3
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\aidlc\\spaces\\default\\intents\\261229-scope-run\\.aidlc-engine\\active-directive.lock\\owner.json",
+       2
+      ],
+      [
+       "C:\\Users\\RUNNER~1\\AppData\\Local\\Temp\\.aidlc-audit-0de1e49a.lock.reap\\owner.json",
+       2
+      ]
+     ],
+     "spawns": [],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    },
+    {
+     "pid": 3904,
+     "ppid": 7992,
+     "argv": [
+      "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\hooks\\aidlc-copilot-adapter.ts",
+      "continue-workflow"
+     ],
+     "wall_ms": 281,
+     "count": {
+      "existsSync": 4,
+      "lstatSync": 5,
+      "mkdirSync": 1,
+      "writeFileSync": 1,
+      "readFileSync": 1,
+      "readdirSync": 1,
+      "realpathSync": 1
+     },
+     "ms": {
+      "existsSync": 0.33,
+      "lstatSync": 0.11,
+      "mkdirSync": 0.19,
+      "writeFileSync": 0.12,
+      "readFileSync": 0.04,
+      "readdirSync": 0.09,
+      "realpathSync": 0.37
+     },
+     "read_bytes": 0,
+     "distinct_files_read": 0,
+     "repeated_reads": [],
+     "spawns": [
+      {
+       "cmd": "bun --config=C:\\Users\\runneradmin\\AppData\\Local\\Temp\\scope-host-copilot-KruZbU\\proj\\.aidlc\\tools\\aidlc-bunfig.toml --no-env-file C:\\Users\\runneradmin\\AppData\\Local\\Te",
+       "ms": 196.17
+      }
+     ],
+     "sleep_calls": 0,
+     "slept_ms": 0
+    }
+   ]
+  }
+ ]
+}

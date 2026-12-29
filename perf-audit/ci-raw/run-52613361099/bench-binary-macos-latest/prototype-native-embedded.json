@@ -1,0 +1,128 @@
+{
+ "bun": "1.4.4",
+ "platform": "darwin",
+ "arch": "arm64",
+ "cpu": "Apple M1 (Virtual)",
+ "bun_options": null,
+ "date": "2026-12-29T21:09:59.292Z",
+ "rows": [
+  {
+   "build": "shipped",
+   "flags": "",
+   "bytes": 97003106,
+   "commands": 4,
+   "n": 15,
+   "min": 1678.8,
+   "p50": 1852,
+   "p95": 2249.2
+  },
+  {
+   "build": "splitting",
+   "flags": "--splitting",
+   "bytes": 97333346,
+   "commands": 4,
+   "n": 15,
+   "min": 672.7,
+   "p50": 787.1,
+   "p95": 927.2
+  },
+  {
+   "build": "splitting+bytecode",
+   "flags": "--splitting --minify --bytecode --format=esm",
+   "bytes": 107719394,
+   "commands": 4,
+   "n": 15,
+   "min": 583.8,
+   "p50": 637.5,
+   "p95": 963.3
+  },
+  {
+   "build": "embedded+group, splitting only",
+   "flags": "--splitting",
+   "bytes": 97729634,
+   "commands": 1,
+   "n": 15,
+   "min": 103.8,
+   "p50": 131.5,
+   "p95": 213.7
+  },
+  {
+   "build": "embedded+group",
+   "flags": "--splitting --minify --bytecode --format=esm",
+   "bytes": 108478946,
+   "commands": 1,
+   "n": 15,
+   "min": 29.1,
+   "p50": 48.6,
+   "p95": 97.1
+  }
+ ],
+ "verdicts": [
+  {
+   "command": "ls -la",
+   "codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "same_text": true,
+   "text": "",
+   "last_text": ""
+  },
+  {
+   "command": "bun test",
+   "codes": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "same_text": true,
+   "text": "",
+   "last_text": ""
+  },
+  {
+   "command": "echo x > aidlc/.aidlc-engine/sessions/foo.json",
+   "codes": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+   "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+  },
+  {
+   "command": "rm .kiro/hooks/aidlc-review-freeze.ts",
+   "codes": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+   "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+  },
+  {
+   "command": "printf x | tee aidlc/.aidlc-sessions/s.json",
+   "codes": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "same_text": true,
+   "text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them.",
+   "last_text": "AIDLC runtime records and hooks belong to the harness: hooks write them when the person acts, and the engine reads them."
+  }
+ ],
+ "failures": []
+}

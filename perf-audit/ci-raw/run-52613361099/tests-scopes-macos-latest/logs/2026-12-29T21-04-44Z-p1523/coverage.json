@@ -1,0 +1,48 @@
+{
+  "required": false,
+  "complete": true,
+  "requestedFiles": 3,
+  "selectedFiles": 3,
+  "recordedFiles": 3,
+  "files": [
+    {
+      "file": "tests/integration/t-scope-run-bugfix.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 1,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "complete": true
+    },
+    {
+      "file": "tests/integration/t-scope-run-express.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 1,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "complete": true
+    },
+    {
+      "file": "tests/integration/t-scope-run-poc.test.ts",
+      "requested": true,
+      "prerequisite": false,
+      "state": "PASS",
+      "cases": {
+        "total": 1,
+        "failed": 0,
+        "skipped": 0,
+        "passed": 1
+      },
+      "complete": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "arch": "x64",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "bun_options": null,
+ "date": "2026-12-29T21:19:29.167Z",
+ "command": "engine adapter kiro guard-tool-call",
+ "rows": [
+  {
+   "channel": "bun",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 65,
+     "kept": 0,
+     "written": 65
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 65,
+     "kept": 65,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 65,
+     "kept": 65,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 65,
+     "kept": 65,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 5199725,
+   "n": 15,
+   "p50_cache_on": 172,
+   "p50_cache_off": 229.9,
+   "exit": 0,
+   "stderr": ""
+  },
+  {
+   "channel": "native",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 45,
+     "kept": 0,
+     "written": 45
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 3274104,
+   "n": 15,
+   "p50_cache_on": 311.7,
+   "p50_cache_off": 416.4,
+   "exit": 0,
+   "stderr": ""
+  }
+ ]
+}

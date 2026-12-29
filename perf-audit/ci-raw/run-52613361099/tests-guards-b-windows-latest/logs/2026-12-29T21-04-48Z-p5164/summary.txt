@@ -1,0 +1,24 @@
+AI-DLC Test Run Summary
+======================
+Timestamp: 2026-12-29T21:14:43Z
+Tiers: integration
+Guard profile: fixture (synthetic guard skips and direct audit authority enabled)
+
+Per-file results:
+  File                                     Status Assertions     Failed   Duration
+  ----                                     ------ ----------     ------   --------
+  t-guard-matrix-plugin                    PASS            8          0 505.1258425s
+  t-guard-matrix-pull                      PASS            6          0 352.1159755s
+  t-guard-matrix-revert                    PASS            6          0 371.514648s
+  t-guard-matrix-unclaimed-edit            PASS            4          0 242.7811661s
+
+Totals:
+  Test files: 4
+  Failed files: 0
+  Total assertions: 24
+  Failed assertions: 0
+  Coverage: COMPLETE
+  Executed test cases: 24
+  Skipped test cases: 0
+  Skipped files: 0
+  Result: PASS

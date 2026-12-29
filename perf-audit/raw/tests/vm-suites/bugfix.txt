@@ -1,0 +1,5 @@
+bugfix | --integration --filter 't-scope-run-bugfix\.test' | exit 0 | 59 s
+=== START t-scope-run-bugfix.test.ts ===
+ 1 pass
+ 0 fail
+Ran 1 test across 1 file. [58.99s]

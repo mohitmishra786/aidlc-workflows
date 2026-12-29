@@ -1,0 +1,62 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "arch": "x64",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "bun_options": null,
+ "date": "2026-12-29T21:17:11.574Z",
+ "rows": [
+  {
+   "host": "claude",
+   "hook": "hook record-human-turn",
+   "n": 15,
+   "shipped_p50": 810.1,
+   "shipped_p95": 823.1,
+   "prototype_p50": 395,
+   "prototype_p95": 414.2,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro",
+   "hook": "adapter kiro verb-intercept",
+   "n": 15,
+   "shipped_p50": 824.6,
+   "shipped_p95": 834.6,
+   "prototype_p50": 409.6,
+   "prototype_p95": 421.4,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "kiro-ide",
+   "hook": "adapter kiro-ide person-message",
+   "n": 15,
+   "shipped_p50": 843.9,
+   "shipped_p95": 852.2,
+   "prototype_p50": 433,
+   "prototype_p95": 1025,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  },
+  {
+   "host": "copilot",
+   "hook": "adapter copilot record-human-turn",
+   "n": 15,
+   "shipped_p50": 851,
+   "shipped_p95": 871,
+   "prototype_p50": 438.7,
+   "prototype_p95": 449.9,
+   "exit": [
+    0
+   ],
+   "same_stdout_ids_masked": true
+  }
+ ]
+}

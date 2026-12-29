@@ -1,0 +1,16 @@
+package | exit 0 | 11520 ms | bun scripts/package.ts
+[plugins] emitted dist/plugins/.claude-plugin/marketplace.json
+[plugins] emitted dist/plugins/.agents/plugins/marketplace.json
+[plugins] emitted dist/plugins/.plugin/marketplace.json
+[plugins] emitted dist/plugins/.cursor-plugin/marketplace.json
+lint | exit 0 | 10413 ms | bunx biome check --error-on-warnings core harness scripts plugins tests
+The number of diagnostics exceeds the limit allowed. Use --max-diagnostics to increase it.
+Diagnostics not shown: 63.
+Checked 1952 files in 10s. No fixes applied.
+Found 83 infos.
+package-check | exit 0 | 26445 ms | bun scripts/package.ts --check
+package --check: deterministic across two independent build(s) for claude, codex, copilot, cursor, kiro, kiro-ide, opencode.
+tsc-main | exit 0 | 37062 ms | env NODE_OPTIONS=--max-old-space-size=8192 bunx tsc --noEmit -p tsconfig.json
+tsc-adapters | exit 0 | 79038 ms | env NODE_OPTIONS=--max-old-space-size=8192 bunx tsc --noEmit -p tsconfig.adapters.json
+tsc-tests | exit 124 | 180244 ms | env NODE_OPTIONS=--max-old-space-size=8192 bunx tsc --noEmit -p tsconfig.tests.json
+tsc-tests uncapped, alone | exit 0 | 172 s

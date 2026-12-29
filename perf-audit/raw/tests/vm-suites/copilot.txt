@@ -1,0 +1,3 @@
+copilot | --integration --filter 't-scope-host-copilot\.test' | exit 1 | 129 s
+=== START t-scope-host-copilot.test.ts ===
+error: test file exceeded its allocated file/run deadline (file ceiling 172s)

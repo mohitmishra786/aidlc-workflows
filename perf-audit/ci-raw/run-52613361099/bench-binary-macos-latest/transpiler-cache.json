@@ -1,0 +1,89 @@
+{
+ "bun": "1.4.4",
+ "platform": "darwin",
+ "arch": "arm64",
+ "cpu": "Apple M1 (Virtual)",
+ "bun_options": null,
+ "date": "2026-12-29T21:16:30.624Z",
+ "command": "engine adapter kiro guard-tool-call",
+ "rows": [
+  {
+   "channel": "bun",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 45,
+     "kept": 0,
+     "written": 45
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 3274321,
+   "n": 15,
+   "p50_cache_on": 80.1,
+   "p50_cache_off": 111,
+   "exit": 0,
+   "stderr": ""
+  },
+  {
+   "channel": "native",
+   "starts": [
+    {
+     "start": 1,
+     "exit": 0,
+     "entries": 45,
+     "kept": 0,
+     "written": 45
+    },
+    {
+     "start": 2,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 3,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    },
+    {
+     "start": 4,
+     "exit": 0,
+     "entries": 45,
+     "kept": 45,
+     "written": 0
+    }
+   ],
+   "cache_bytes": 3274104,
+   "n": 15,
+   "p50_cache_on": 195.5,
+   "p50_cache_off": 262.6,
+   "exit": 0,
+   "stderr": ""
+  }
+ ]
+}

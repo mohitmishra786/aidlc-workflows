@@ -1,0 +1,426 @@
+{
+ "bun": "1.4.4",
+ "platform": "win32",
+ "arch": "x64",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "cores": 4,
+ "bun_options": null,
+ "date": "2026-12-29T21:10:31.423Z",
+ "entry": "dist-release/claude/.claude/tools/aidlc.ts",
+ "built": [
+  {
+   "name": "base",
+   "flags": [],
+   "exit": 0,
+   "seconds": 2.1,
+   "bytes": 123086336,
+   "error": null
+  },
+  {
+   "name": "minify",
+   "flags": [
+    "--minify"
+   ],
+   "exit": 0,
+   "seconds": 2.1,
+   "bytes": 119455744,
+   "error": null
+  },
+  {
+   "name": "splitting",
+   "flags": [
+    "--splitting"
+   ],
+   "exit": 0,
+   "seconds": 2,
+   "bytes": 123419648,
+   "error": null
+  },
+  {
+   "name": "bytecode-cjs",
+   "flags": [
+    "--bytecode"
+   ],
+   "exit": 1,
+   "seconds": 0.1,
+   "bytes": 0,
+   "error": "1720 |   await main(process.argv.slice(2));\n               ^\nerror: \"await\" can only be used inside an \"async\" function\n    at <repo>\\dist-release\\claude\\.claude\\tools\\aidlc-bolt.ts:1720:9\n\n3968 |   await main(process.argv.slice(2));\n               ^\nerror: \"await\" can only be used inside an \"async\" function\n    at <repo>\\dist-release\\claude\\.claude\\tools\\aidlc-plugin.ts:3968:9\n"
+  },
+  {
+   "name": "bytecode-esm",
+   "flags": [
+    "--bytecode",
+    "--format=esm"
+   ],
+   "exit": 0,
+   "seconds": 4.7,
+   "bytes": 137377792,
+   "error": null
+  },
+  {
+   "name": "splitting-minify-bytecode-esm",
+   "flags": [
+    "--splitting",
+    "--minify",
+    "--bytecode",
+    "--format=esm"
+   ],
+   "exit": 0,
+   "seconds": 4.6,
+   "bytes": 133788160,
+   "error": null
+  }
+ ],
+ "rows": [
+  {
+   "scenario": "aidlc --version",
+   "variant": "base",
+   "n": 15,
+   "min": 217.9,
+   "p50": 220.8,
+   "p95": 239,
+   "max": 239,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "aidlc --version",
+   "variant": "minify",
+   "n": 15,
+   "min": 184.4,
+   "p50": 188.4,
+   "p95": 201.7,
+   "max": 201.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "aidlc --version",
+   "variant": "splitting",
+   "n": 15,
+   "min": 140.7,
+   "p50": 143.3,
+   "p95": 172,
+   "max": 172,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "aidlc --version",
+   "variant": "bytecode-esm",
+   "n": 15,
+   "min": 42.7,
+   "p50": 43.8,
+   "p95": 49.5,
+   "max": 49.5,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "aidlc --version",
+   "variant": "splitting-minify-bytecode-esm",
+   "n": 15,
+   "min": 39.2,
+   "p50": 40.3,
+   "p95": 44.6,
+   "max": 44.6,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: guard-tool-call",
+   "variant": "base",
+   "n": 15,
+   "min": 306.9,
+   "p50": 310.8,
+   "p95": 328,
+   "max": 328,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: guard-tool-call",
+   "variant": "minify",
+   "n": 15,
+   "min": 273.1,
+   "p50": 281.2,
+   "p95": 303.2,
+   "max": 303.2,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: guard-tool-call",
+   "variant": "splitting",
+   "n": 15,
+   "min": 225,
+   "p50": 228.6,
+   "p95": 250.8,
+   "max": 250.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: guard-tool-call",
+   "variant": "bytecode-esm",
+   "n": 15,
+   "min": 127.3,
+   "p50": 132.1,
+   "p95": 150.9,
+   "max": 150.9,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: guard-tool-call",
+   "variant": "splitting-minify-bytecode-esm",
+   "n": 15,
+   "min": 123.8,
+   "p50": 126.7,
+   "p95": 136.7,
+   "max": 136.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: review-freeze (starts a child engine)",
+   "variant": "base",
+   "n": 15,
+   "min": 584.3,
+   "p50": 595.3,
+   "p95": 649.6,
+   "max": 649.6,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: review-freeze (starts a child engine)",
+   "variant": "minify",
+   "n": 15,
+   "min": 523.5,
+   "p50": 533.8,
+   "p95": 561.3,
+   "max": 561.3,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: review-freeze (starts a child engine)",
+   "variant": "splitting",
+   "n": 15,
+   "min": 424,
+   "p50": 434.7,
+   "p95": 471.3,
+   "max": 471.3,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: review-freeze (starts a child engine)",
+   "variant": "bytecode-esm",
+   "n": 15,
+   "min": 227.1,
+   "p50": 232.7,
+   "p95": 255.8,
+   "max": 255.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: review-freeze (starts a child engine)",
+   "variant": "splitting-minify-bytecode-esm",
+   "n": 15,
+   "min": 219.1,
+   "p50": 226.5,
+   "p95": 258.5,
+   "max": 258.5,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: plan-approval-guard (starts a child engine)",
+   "variant": "base",
+   "n": 15,
+   "min": 633.3,
+   "p50": 648.4,
+   "p95": 694.2,
+   "max": 694.2,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: plan-approval-guard (starts a child engine)",
+   "variant": "minify",
+   "n": 15,
+   "min": 569.8,
+   "p50": 587.6,
+   "p95": 627.3,
+   "max": 627.3,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: plan-approval-guard (starts a child engine)",
+   "variant": "splitting",
+   "n": 15,
+   "min": 467.4,
+   "p50": 479.5,
+   "p95": 519.8,
+   "max": 519.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: plan-approval-guard (starts a child engine)",
+   "variant": "bytecode-esm",
+   "n": 15,
+   "min": 269.6,
+   "p50": 280,
+   "p95": 297.1,
+   "max": 297.1,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "hook: plan-approval-guard (starts a child engine)",
+   "variant": "splitting-minify-bytecode-esm",
+   "n": 15,
+   "min": 265.2,
+   "p50": 273.8,
+   "p95": 296,
+   "max": 296,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "engine orchestrate next",
+   "variant": "base",
+   "n": 15,
+   "min": 622.5,
+   "p50": 631.3,
+   "p95": 714.4,
+   "max": 714.4,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "engine orchestrate next",
+   "variant": "minify",
+   "n": 15,
+   "min": 588.6,
+   "p50": 603.4,
+   "p95": 655.8,
+   "max": 655.8,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "engine orchestrate next",
+   "variant": "splitting",
+   "n": 15,
+   "min": 588.4,
+   "p50": 603.1,
+   "p95": 673.3,
+   "max": 673.3,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "engine orchestrate next",
+   "variant": "bytecode-esm",
+   "n": 15,
+   "min": 392.1,
+   "p50": 402.2,
+   "p95": 457.7,
+   "max": 457.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  },
+  {
+   "scenario": "engine orchestrate next",
+   "variant": "splitting-minify-bytecode-esm",
+   "n": 15,
+   "min": 384.7,
+   "p50": 394.3,
+   "p95": 441.7,
+   "max": 441.7,
+   "exit": [
+    0
+   ],
+   "same_stdout_as_base": true,
+   "stderr": ""
+  }
+ ]
+}
