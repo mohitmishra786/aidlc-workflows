@@ -677,7 +677,7 @@ describe("t-copy-launch-project-config: the issue report on a native install wit
     mkdirSync(install);
     program = join(install, exe);
     const built = spawnSync(process.execPath, [
-      "build", "--compile", "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig",
+      "build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig",
       join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--outfile", program,
     ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
     expect(built.status, `${built.stdout ?? ""}${built.stderr ?? ""}`).toBe(0);

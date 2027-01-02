@@ -377,7 +377,7 @@ describe("t-engine-from-code-repo: the compiled engine", () => {
     made.push(scratch);
     binary = join(scratch, process.platform === "win32" ? "aidlc.exe" : "aidlc");
     const build = spawnSync(process.execPath, [
-      "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", "--outfile", binary,
+      "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", binary,
     ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
     expect(build.status, `${build.stdout}\n${build.stderr}`).toBe(0);
     cpSync(join(REPO_ROOT, "dist-release", "claude"), join(scratch, "runtime", "claude"), { recursive: true });

@@ -93,7 +93,7 @@ function cachedWindowsStub(): { path: string; offsets: number[] } {
           writeFileSync(sourcePath, WINDOWS_STUB_SOURCE);
           const built = spawnSync(
             process.execPath,
-            ["build", "--compile", sourcePath, "--outfile", temporaryBinary],
+            ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), sourcePath, "--outfile", temporaryBinary],
             { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS, { deadlineMs: deadline, phase: "release stub compile" }) },
           );
           if (built.status !== 0) {

@@ -105,7 +105,7 @@ function installFakeCompiledWorker(): { executable: string; captures: string } {
     const built = Bun.spawnSync([
       process.execPath,
       "build",
-      "--compile",
+      "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
       source,
       "--outfile",
       executable,

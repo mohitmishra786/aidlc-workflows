@@ -261,7 +261,7 @@ beforeAll(async () => {
   // install verifies it as it would a published one and a pin can use it.
   const engine = join(root, process.platform === "win32" ? "aidlc-engine.exe" : "aidlc-engine");
   const built = spawnSync(process.execPath, [
-    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", "--outfile", engine,
+    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", engine,
   ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
   expect(built.status, built.stdout + built.stderr).toBe(0);
   const release = join(root, "release");

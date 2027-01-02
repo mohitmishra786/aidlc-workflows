@@ -1,0 +1,65 @@
+name: tmp size bench
+on:
+  push:
+    branches: ["tmp/size-*"]
+permissions:
+  contents: read
+env:
+  GIT_CONFIG_COUNT: "1"
+  GIT_CONFIG_KEY_0: core.autocrlf
+  GIT_CONFIG_VALUE_0: "false"
+defaults:
+  run:
+    shell: bash
+jobs:
+  bench:
+    name: bench (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15, windows-latest, ubuntu-24.04-arm]
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with: {persist-credentials: false}
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with: {bun-version: "1.4.4"}
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/package.ts
+      - name: Get Bun 1.5.0 into a temp folder
+        run: |
+          case "$RUNNER_OS-$RUNNER_ARCH" in Linux-X64) t=linux-x64;; Linux-ARM64) t=linux-aarch64;; macOS-ARM64) t=darwin-aarch64;; macOS-X64) t=darwin-x64;; Windows-X64) t=windows-x64;; esac
+          mkdir -p "$RUNNER_TEMP/b150" && cd "$RUNNER_TEMP/b150" && npm pack "@oven/bun-$t@1.5.0" >/dev/null && tar -xzf ./*.tgz
+          e=""; [ "$RUNNER_OS" = Windows ] && e=.exe; chmod +x "package/bin/bun$e"
+          p="$PWD/package/bin/bun$e"; [ "$RUNNER_OS" = Windows ] && p=$(cygpath -m "$p"); "$p" --version; echo "B150=$p" >>"$GITHUB_ENV"
+      - run: mkdir -p "$RUNNER_TEMP/size"; bun size-ci/clone.ts | tee "$RUNNER_TEMP/size/clone.json"
+      - run: bun size-ci/bench.ts --bun150 "$B150" --n 25 --out "$RUNNER_TEMP/size"
+      - name: Print the results
+        if: always()
+        run: cd "$RUNNER_TEMP/size" && for f in *.json; do echo "@@FILE ./$f"; cat "$f"; echo; echo "@@END ./$f"; done
+  compare:
+    name: compare (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15, windows-latest]
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with: {persist-credentials: false}
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with: {bun-version: "1.4.4"}
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/package.ts
+      - name: Get Bun 1.5.0 into a temp folder
+        run: |
+          case "$RUNNER_OS-$RUNNER_ARCH" in Linux-X64) t=linux-x64;; Linux-ARM64) t=linux-aarch64;; macOS-ARM64) t=darwin-aarch64;; macOS-X64) t=darwin-x64;; Windows-X64) t=windows-x64;; esac
+          mkdir -p "$RUNNER_TEMP/b150" && cd "$RUNNER_TEMP/b150" && npm pack "@oven/bun-$t@1.5.0" >/dev/null && tar -xzf ./*.tgz
+          e=""; [ "$RUNNER_OS" = Windows ] && e=.exe; chmod +x "package/bin/bun$e"
+          p="$PWD/package/bin/bun$e"; [ "$RUNNER_OS" = Windows ] && p=$(cygpath -m "$p"); "$p" --version; echo "B150=$p" >>"$GITHUB_ENV"
+      - run: bun size-ci/compare.ts --bun150 "$B150" --aot 1 --out "$RUNNER_TEMP/size"
+      - name: Print the results
+        if: always()
+        run: cd "$RUNNER_TEMP/size" && for f in *.json; do echo "@@FILE ./$f"; cat "$f"; echo; echo "@@END ./$f"; done

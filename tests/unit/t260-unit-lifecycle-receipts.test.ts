@@ -409,7 +409,7 @@ describe("t260 single active unit", () => {
       const built = Bun.spawnSync([
         process.execPath,
         "build",
-        "--compile",
+        "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
         dispatcherSource,
         "--outfile",
         dispatcher,

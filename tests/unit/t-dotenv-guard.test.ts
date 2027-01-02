@@ -556,7 +556,7 @@ describe("t-dotenv-guard: a script the aidlc executable runs as Bun", () => {
     const show = "console.log(JSON.stringify({ loaded: dotenvLoaded(), seen: process.env.AIDLC_DOTENV_PROBE ?? null }));\n";
     // The stand-in's own entry bundles the owner, as the engine does.
     writeFileSync(join(root, "entry.ts"), `import { dotenvLoaded } from ${JSON.stringify(owner)};\n${show}`);
-    const built = spawnSync(BUN, ["build", "--compile", "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig", join(root, "entry.ts"), "--outfile", standin], { encoding: "utf-8", timeout: 120_000 });
+    const built = spawnSync(BUN, ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig", join(root, "entry.ts"), "--outfile", standin], { encoding: "utf-8", timeout: 120_000 });
     expect(built.status, `${built.stdout ?? ""}${built.stderr ?? ""}`).toBe(0);
     const folder = join(root, "project");
     mkdirSync(folder);
