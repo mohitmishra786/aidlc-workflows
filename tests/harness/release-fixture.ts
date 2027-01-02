@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
 import {
   createTarGz,
+  createTarZst,
   type ArchiveEntry,
 } from "../../core/tools/aidlc-archive.ts";
 import {
@@ -183,12 +184,18 @@ export type ReleaseFixture = {
   hostileArchives: string[];
 };
 
-function writeDownloads(root: string, assets: ReleaseManifest["assets"]): ReleaseManifest["downloads"] {
+function writeDownloads(
+  root: string,
+  assets: ReleaseManifest["assets"],
+  runtimeEntries: readonly ArchiveEntry[],
+): ReleaseManifest["downloads"] {
   return assets.flatMap((asset) => {
     const name = releaseDownloadName(asset);
     if (!name) return [];
     const path = join(root, name);
-    writeFileSync(path, gzipSync(readFileSync(join(root, asset.name)), { level: 1 }));
+    writeFileSync(path, asset.kind === "runtime"
+      ? createTarZst(runtimeEntries, 1)
+      : gzipSync(readFileSync(join(root, asset.name)), { level: 1 }));
     return [{ name, asset: asset.name, sha256: digest(path), bytes: statSync(path).size }];
   });
 }
@@ -336,7 +343,7 @@ export function writeReleaseFixture(options: ReleaseFixtureOptions): ReleaseFixt
     sourceDigest: "0".repeat(40),
     distributions: distributionRows,
     assets,
-    ...(options.downloads ? { downloads: writeDownloads(options.root, assets) } : {}),
+    ...(options.downloads ? { downloads: writeDownloads(options.root, assets, runtimeEntries) } : {}),
   };
   writeFileSync(
     join(options.root, "version.json"),

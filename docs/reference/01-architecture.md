@@ -704,10 +704,10 @@ seven-target matrix in release mode), archives each `dist/<harness>/` into the
 out-of-band Bun-shaped `aidlc-copy-runtime-X.Y.Z.tar.gz` and each
 `dist-release/<harness>/` into the manifest-listed native
 `aidlc-runtime-X.Y.Z.tar.gz`, and emits the flat `version.json` plus
-`checksums.txt`, both installers, and binaries, each also as a gzip file listed
-under `downloads` in `version.json`. The staging job re-verifies and
-uploads that candidate without signing. Unix and Windows lifecycle jobs verify
-its checksums and test it. The `update-from-previous` job, on Linux, macOS and
+`checksums.txt`, both installers, and binaries. Each binary is also written
+as `.gz` and the native runtime as `.tar.zst`, listed under `downloads` in
+`version.json`. The staging job re-verifies and uploads that candidate without
+signing. Unix and Windows lifecycle jobs verify its checksums and test it. The `update-from-previous` job, on Linux, macOS and
 Windows, installs the last stable release with its own installer, sets up a
 project for every harness with the person's work waiting at a gate, runs
 `aidlc update` to the candidate, and checks that each project's hooks,

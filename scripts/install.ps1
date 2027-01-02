@@ -155,27 +155,30 @@ function Get-ReleaseFile {
   }
 }
 
-# Writes the program from its gzip file, which version.json lists with its own
-# checksum. Only the download is smaller: the program it unpacks to is checked
-# against the plain program's checksum, like a downloaded one. False when the
-# file is not there, as on a mirror that holds only the files it always had.
-function Expand-PackedProgram {
+# Takes the smaller file a release may have for one of its files, checked against
+# its checksum in version.json. False when it is not there, as on a mirror that
+# holds only the files it always had.
+function Get-SmallerFile {
   param([string]$Url, [string]$From, [string]$Output, [string]$Expected)
-  $packed = "$Output.gz"
-  $name = [IO.Path]::GetFileName($packed)
+  $name = [IO.Path]::GetFileName($Output)
   if ($From) {
     $source = Join-Path $From $name
     if (-not (Test-Path -LiteralPath $source -PathType Leaf)) { return $false }
-    Copy-Item -LiteralPath $source -Destination $packed
-  } elseif (-not (Get-ReleaseFile -Url "$Url.gz" -Output $packed -Optional)) {
+    Copy-Item -LiteralPath $source -Destination $Output
+  } elseif (-not (Get-ReleaseFile -Url $Url -Output $Output -Optional)) {
     return $false
   }
-  if ((Get-FileHash -Algorithm SHA256 -LiteralPath $packed).Hash.ToLowerInvariant() -ne $Expected) {
+  if ((Get-FileHash -Algorithm SHA256 -LiteralPath $Output).Hash.ToLowerInvariant() -ne $Expected) {
     Stop-Install -Code 4 -Status 'failed' -Message "checksum mismatch for $name"
   }
+  return $true
+}
+
+function Expand-Program {
+  param([string]$Packed, [string]$Output)
   $unpacked = $false
   try {
-    $reader = [IO.File]::OpenRead($packed)
+    $reader = [IO.File]::OpenRead($Packed)
     try {
       $gzip = New-Object IO.Compression.GZipStream($reader, [IO.Compression.CompressionMode]::Decompress)
       $writer = [IO.File]::Create($Output)
@@ -186,9 +189,8 @@ function Expand-PackedProgram {
     $unpacked = $false
   }
   if (-not $unpacked) {
-    Stop-Install -Code 4 -Status 'failed' -Message "$name could not be unpacked"
+    Stop-Install -Code 4 -Status 'failed' -Message "$([IO.Path]::GetFileName($Packed)) could not be unpacked"
   }
-  return $true
 }
 
 function Get-ExpectedHash {
@@ -704,19 +706,26 @@ try {
         -Message "$name checksum metadata does not match version.json"
     }
     $output = Join-Path $temporary $name
-    $url = if ($From) { '' } else { "$($ReleaseBaseUrl.TrimEnd('/'))/download/v$Version/$name" }
-    $packed = @(@($manifest.downloads) | Where-Object { $_ -and $_.name -eq "$name.gz" -and $_.asset -eq $name })
+    $site = "$($ReleaseBaseUrl.TrimEnd('/'))/download/v$Version"
+    $smallerName = if ($name -eq $runtimeAsset) { "aidlc-runtime-$Version.tar.zst" } else { "$name.gz" }
+    $smaller = @(@($manifest.downloads) | Where-Object { $_ -and $_.name -eq $smallerName -and $_.asset -eq $name })
     $inFolder = $From -and (Test-Path -LiteralPath (Join-Path $From $name) -PathType Leaf)
-    $written = $packed.Count -eq 1 -and -not $inFolder -and
-      (Expand-PackedProgram -Url $url -From $From -Output $output -Expected $packed[0].sha256)
-    if (-not $written -and $From) {
+    $taken = $smaller.Count -eq 1 -and -not $inFolder -and
+      (Get-SmallerFile -Url "$site/$smallerName" -From $From `
+        -Output (Join-Path $temporary $smallerName) -Expected $smaller[0].sha256)
+    if ($taken) {
+      # The program unpacks the runtime. It is itself unpacked here, and then
+      # checked against its own checksum like a downloaded one.
+      if ($name -eq $runtimeAsset) { continue }
+      Expand-Program -Packed (Join-Path $temporary $smallerName) -Output $output
+    } elseif ($From) {
       if (-not $inFolder) {
         Stop-Install -Code 4 -Status 'failed' `
           -Message "offline source is missing $name"
       }
       Copy-Item -LiteralPath (Join-Path $From $name) -Destination $output
-    } elseif (-not $written) {
-      Get-ReleaseFile -Url $url -Output $output
+    } else {
+      Get-ReleaseFile -Url "$site/$name" -Output $output
     }
     $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $output).Hash.ToLowerInvariant()
     if ($actual -ne $expected) {

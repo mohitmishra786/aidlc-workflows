@@ -13,6 +13,7 @@ import {
 import { tmpdir } from "node:os";
 import { basename, isAbsolute, join, resolve } from "node:path";
 import { gunzipSync } from "node:zlib";
+import { extractTarGz, extractTarZst } from "./aidlc-archive.ts";
 import {
   compareVersions,
   parseVersion,
@@ -87,7 +88,8 @@ export function releaseRuntimeAsset(version: string): string {
 
 /** The name of an asset's smaller file, or null for one that has none. */
 export function releaseDownloadName(asset: Pick<ReleaseAsset, "name" | "kind">): string | null {
-  return asset.kind === "binary" ? `${asset.name}.gz` : null;
+  if (asset.kind === "binary") return `${asset.name}.gz`;
+  return asset.kind === "runtime" ? asset.name.replace(/\.gz$/, ".zst") : null;
 }
 
 function releaseDownload(manifest: ReleaseManifest, asset: ReleaseAsset): ReleaseDownload | undefined {
@@ -113,6 +115,25 @@ export function readReleaseProgram(directory: string, manifest: ReleaseManifest,
     throw new Error(`${packed.name}: checksum mismatch for ${name} (expected ${asset.sha256}, got ${actual})`);
   }
   return program;
+}
+
+/** Unpacks the runtime of a verified release directory, which may hold only its .tar.zst file. */
+export function extractReleaseRuntime(
+  directory: string,
+  manifest: ReleaseManifest,
+  destination: string,
+  options: Parameters<typeof extractTarGz>[2],
+): void {
+  const name = releaseRuntimeAsset(manifest.version);
+  const path = join(directory, name);
+  if (existsSync(path)) {
+    extractTarGz(path, destination, options);
+    return;
+  }
+  const asset = manifest.assets.find((candidate) => candidate.name === name);
+  const packed = asset && releaseDownload(manifest, asset);
+  if (!packed) throw new Error(`release is missing ${name}`);
+  extractTarZst(join(directory, packed.name), destination, options);
 }
 
 export function releaseCopyRuntimeAsset(version: string): string {

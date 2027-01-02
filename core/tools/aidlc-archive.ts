@@ -1,4 +1,4 @@
-import { gunzipSync, gzipSync } from "node:zlib";
+import { constants, gunzipSync, gzipSync, zstdCompressSync, zstdDecompressSync } from "node:zlib";
 import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, isAbsolute, join, posix } from "node:path";
 
@@ -37,10 +37,11 @@ function safePath(value: string): string {
   return normalized.replace(/\/$/, "");
 }
 
-export function readTarGz(
+function unpack(
   path: string,
-  options: { maxBytes?: number } = {},
-): ArchiveEntry[] {
+  options: { maxBytes?: number },
+  decompress: (data: Buffer, options: { maxOutputLength: number }) => Buffer,
+): Buffer {
   const maxBytes = options.maxBytes ?? MAX_ARCHIVE_BYTES;
   if (!Number.isSafeInteger(maxBytes) || maxBytes <= 0 || maxBytes > MAX_ARCHIVE_BYTES) {
     throw new Error("archive byte limit must be a positive integer no greater than 1 GiB");
@@ -48,9 +49,8 @@ export function readTarGz(
   if (statSync(path).size > maxBytes) {
     throw new Error("compressed archive exceeds the archive byte limit");
   }
-  let tar: Buffer;
   try {
-    tar = gunzipSync(readFileSync(path), { maxOutputLength: maxBytes });
+    return decompress(readFileSync(path), { maxOutputLength: maxBytes });
   } catch (error) {
     if (
       error instanceof RangeError ||
@@ -60,11 +60,30 @@ export function readTarGz(
     }
     throw error;
   }
+}
+
+export function readTarGz(path: string, options: { maxBytes?: number } = {}): ArchiveEntry[] {
+  return readTar(unpack(path, options, gunzipSync)).entries;
+}
+
+/** Reads what createTarZst writes, for the same files a smaller archive than a .tar.gz. */
+export function readTarZst(path: string, options: { maxBytes?: number } = {}): ArchiveEntry[] {
+  const { entries, ended } = readTar(unpack(path, options, zstdDecompressSync));
+  // A cut gzip file is an error, a cut zstd file only ends early.
+  if (!ended) throw new Error("truncated archive: it has no end marker");
+  return entries;
+}
+
+function readTar(tar: Buffer): { entries: ArchiveEntry[]; ended: boolean } {
   const entries: ArchiveEntry[] = [];
   const seen = new Set<string>();
+  let ended = false;
   for (let offset = 0; offset + 512 <= tar.length;) {
     const header = tar.subarray(offset, offset + 512);
-    if (header.every((byte) => byte === 0)) break;
+    if (header.every((byte) => byte === 0)) {
+      ended = true;
+      break;
+    }
     const stored = octal(header, 148, 8);
     const checksumHeader = Buffer.from(header);
     checksumHeader.fill(0x20, 148, 156);
@@ -105,15 +124,20 @@ export function readTarGz(
       }
     }
   }
-  return entries;
+  return { entries, ended };
 }
 
-export function extractTarGz(
-  path: string,
-  destination: string,
-  options: { reservedTopLevelNames?: readonly string[] } = {},
-): void {
-  const entries = readTarGz(path);
+type ExtractOptions = { reservedTopLevelNames?: readonly string[] };
+
+export function extractTarGz(path: string, destination: string, options: ExtractOptions = {}): void {
+  extract(readTarGz(path), destination, options);
+}
+
+export function extractTarZst(path: string, destination: string, options: ExtractOptions = {}): void {
+  extract(readTarZst(path), destination, options);
+}
+
+function extract(entries: readonly ArchiveEntry[], destination: string, options: ExtractOptions): void {
   const reserved = new Set(
     (options.reservedTopLevelNames ?? []).map((name) => name.toLowerCase()),
   );
@@ -156,7 +180,7 @@ function tarPath(path: string): { name: string; prefix?: string } {
   throw new Error(`tar path is too long for ustar: ${path}`);
 }
 
-export function createTarGz(entries: readonly ArchiveEntry[]): Buffer {
+function createTar(entries: readonly ArchiveEntry[]): Buffer {
   const chunks: Buffer[] = [];
   const seen = new Set<string>();
   const sorted = [...entries].sort((a, b) => a.path.localeCompare(b.path));
@@ -198,5 +222,25 @@ export function createTarGz(entries: readonly ArchiveEntry[]): Buffer {
     }
   }
   chunks.push(Buffer.alloc(1024));
-  return gzipSync(Buffer.concat(chunks));
+  return Buffer.concat(chunks);
+}
+
+export function createTarGz(entries: readonly ArchiveEntry[]): Buffer {
+  return gzipSync(createTar(entries));
+}
+
+/**
+ * The same archive in zstd. A file that repeats one from earlier in the archive
+ * costs a few bytes, however far back that is: gzip looks back 32 KiB, this up
+ * to 128 MiB, which is as far as a zstd reader allows unless told otherwise.
+ */
+export function createTarZst(entries: readonly ArchiveEntry[], level = 19): Buffer {
+  return zstdCompressSync(createTar(entries), {
+    params: {
+      [constants.ZSTD_c_compressionLevel]: level,
+      [constants.ZSTD_c_enableLongDistanceMatching]: 1,
+      [constants.ZSTD_c_windowLog]: 27,
+      [constants.ZSTD_c_checksumFlag]: 1,
+    },
+  });
 }
