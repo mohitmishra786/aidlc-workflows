@@ -1,16 +1,19 @@
 name: tmp windows tests
 on:
   push:
-    branches: [tmp/download-win]
+    branches: [tmp/download-win2]
 permissions:
   contents: read
+defaults:
+  run:
+    shell: bash
 jobs:
   test:
     strategy:
       fail-fast: false
       matrix:
         sha: [670086a4402c56c89674e1e855e9b01164339782, 41721759c45a1ed4ddae6ea8a4e2c43877c7a31d]
-        files: [t-release-smaller-downloads, t-windows-native-launcher]
+        files: [t-windows-native-launcher]
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
