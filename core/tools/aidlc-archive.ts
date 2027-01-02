@@ -1,4 +1,5 @@
-import { gunzipSync, gzipSync } from "node:zlib";
+import { constants as zlib, gunzipSync, gzipSync, zstdCompressSync, zstdDecompressSync } from "node:zlib";
+import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, isAbsolute, join, posix } from "node:path";
 
@@ -10,6 +11,9 @@ export type ArchiveEntry = {
 };
 
 const MAX_ARCHIVE_BYTES = 1024 * 1024 * 1024;
+const ZSTD_MAGIC = 0xfd2fb528;
+// 2^27 = 128 MiB, the largest window a zstd decoder takes without being asked.
+const ZSTD_WINDOW_LOG = 27;
 
 function octal(buffer: Buffer, start: number, length: number): number {
   const value = buffer.subarray(start, start + length).toString("ascii").replace(/\0.*$/, "").trim();
@@ -39,7 +43,7 @@ function safePath(value: string): string {
 
 export function readTarGz(
   path: string,
-  options: { maxBytes?: number } = {},
+  options: { maxBytes?: number; repeatedFiles?: boolean } = {},
 ): ArchiveEntry[] {
   const maxBytes = options.maxBytes ?? MAX_ARCHIVE_BYTES;
   if (!Number.isSafeInteger(maxBytes) || maxBytes <= 0 || maxBytes > MAX_ARCHIVE_BYTES) {
@@ -50,7 +54,10 @@ export function readTarGz(
   }
   let tar: Buffer;
   try {
-    tar = gunzipSync(readFileSync(path), { maxOutputLength: maxBytes });
+    const packed = readFileSync(path);
+    tar = packed.length >= 4 && packed.readUInt32LE(0) === ZSTD_MAGIC
+      ? zstdDecompressSync(packed, { maxOutputLength: maxBytes })
+      : gunzipSync(packed, { maxOutputLength: maxBytes });
   } catch (error) {
     if (
       error instanceof RangeError ||
@@ -62,6 +69,8 @@ export function readTarGz(
   }
   const entries: ArchiveEntry[] = [];
   const seen = new Set<string>();
+  const files = new Map<string, Buffer>();
+  let expanded = 0;
   for (let offset = 0; offset + 512 <= tar.length;) {
     const header = tar.subarray(offset, offset + 512);
     if (header.every((byte) => byte === 0)) break;
@@ -78,6 +87,20 @@ export function readTarGz(
     const size = octal(header, 124, 12);
     const mode = octal(header, 100, 8) || 0o644;
     const typeFlag = String.fromCharCode(header[156] || 0);
+    // A file stored once: the entry names an earlier file of this archive and
+    // becomes a copy of it, never a link on disk, so the two stay separate
+    // files and nothing outside the archive can be named.
+    if (typeFlag === "1" && options.repeatedFiles) {
+      const source = safePath(header.subarray(157, 257).toString("utf-8").replace(/\0.*$/, ""));
+      const data = files.get(source);
+      if (data === undefined) throw new Error(`archive entry ${entryPath} repeats ${source}, which is not an earlier file`);
+      if (size !== 0) throw new Error(`archive entry ${entryPath} repeats a file and has data`);
+      expanded += data.length;
+      if (expanded > maxBytes) throw new Error("expanded archive exceeds the extraction byte limit");
+      entries.push({ path: entryPath, type: "file", mode, data });
+      offset += 512;
+      continue;
+    }
     if (!["\0", "0", "5"].includes(typeFlag)) {
       throw new Error(`archive entry ${entryPath} has unsupported link/special type ${typeFlag}`);
     }
@@ -87,11 +110,14 @@ export function readTarGz(
     if (typeFlag === "5" && size !== 0) {
       throw new Error(`archive directory ${entryPath} has unexpected file data`);
     }
+    const data = Buffer.from(tar.subarray(dataStart, dataEnd));
+    expanded += data.length;
+    if (typeFlag !== "5") files.set(entryPath, data);
     entries.push({
       path: entryPath,
       type: typeFlag === "5" ? "directory" : "file",
       mode,
-      data: Buffer.from(tar.subarray(dataStart, dataEnd)),
+      data,
     });
     offset = dataStart + Math.ceil(size / 512) * 512;
   }
@@ -111,9 +137,9 @@ export function readTarGz(
 export function extractTarGz(
   path: string,
   destination: string,
-  options: { reservedTopLevelNames?: readonly string[] } = {},
+  options: { reservedTopLevelNames?: readonly string[]; repeatedFiles?: boolean } = {},
 ): void {
-  const entries = readTarGz(path);
+  const entries = readTarGz(path, { repeatedFiles: options.repeatedFiles });
   const reserved = new Set(
     (options.reservedTopLevelNames ?? []).map((name) => name.toLowerCase()),
   );
@@ -157,6 +183,22 @@ function tarPath(path: string): { name: string; prefix?: string } {
 }
 
 export function createTarGz(entries: readonly ArchiveEntry[]): Buffer {
+  return gzipSync(Buffer.concat(tarChunks(entries, false)));
+}
+
+/** The same files, each content stored once, in zstd with a window over the whole archive. */
+export function createCompactTar(entries: readonly ArchiveEntry[]): Buffer {
+  return zstdCompressSync(Buffer.concat(tarChunks(entries, true)), {
+    params: {
+      [zlib.ZSTD_c_compressionLevel]: 19,
+      [zlib.ZSTD_c_enableLongDistanceMatching]: 1,
+      [zlib.ZSTD_c_windowLog]: ZSTD_WINDOW_LOG,
+    },
+  });
+}
+
+function tarChunks(entries: readonly ArchiveEntry[], storeOnce: boolean): Buffer[] {
+  const stored = new Map<string, string>();
   const chunks: Buffer[] = [];
   const seen = new Set<string>();
   const sorted = [...entries].sort((a, b) => a.path.localeCompare(b.path));
@@ -183,20 +225,28 @@ export function createTarGz(entries: readonly ArchiveEntry[]): Buffer {
     tarOctal(header, 100, 8, source.mode & 0o777);
     tarOctal(header, 108, 8, 0);
     tarOctal(header, 116, 8, 0);
-    tarOctal(header, 124, 12, source.type === "file" ? source.data.length : 0);
+    const key = storeOnce && source.type === "file" && source.data.length > 0
+      ? createHash("sha256").update(source.data).digest("hex")
+      : null;
+    const first = key === null ? undefined : stored.get(key);
+    // ustar holds a linked name in 100 bytes; a longer one is stored again.
+    const repeats = first !== undefined && Buffer.byteLength(first) <= 100;
+    if (key !== null && (first === undefined || Buffer.byteLength(first) > 100)) stored.set(key, path);
+    tarOctal(header, 124, 12, source.type === "file" && !repeats ? source.data.length : 0);
     tarOctal(header, 136, 12, 0);
     header.fill(0x20, 148, 156);
-    header[156] = source.type === "directory" ? "5".charCodeAt(0) : "0".charCodeAt(0);
+    header[156] = (source.type === "directory" ? "5" : repeats ? "1" : "0").charCodeAt(0);
+    if (repeats) tarString(header, 157, 100, first);
     tarString(header, 257, 6, "ustar");
     tarString(header, 263, 2, "00");
     tarOctal(header, 148, 8, header.reduce((sum, byte) => sum + byte, 0));
     chunks.push(header);
-    if (source.type === "file") {
+    if (source.type === "file" && !repeats) {
       chunks.push(source.data);
       const padding = (512 - (source.data.length % 512)) % 512;
       if (padding) chunks.push(Buffer.alloc(padding));
     }
   }
   chunks.push(Buffer.alloc(1024));
-  return gzipSync(Buffer.concat(chunks));
+  return chunks;
 }

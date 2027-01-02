@@ -32,7 +32,7 @@ export type ReleaseAsset = {
   name: string;
   sha256: string;
   bytes: number;
-  kind: "binary" | "runtime" | "installer";
+  kind: "binary" | "runtime" | "installer" | "binary-gzip" | "runtime-compact";
   target?: string;
   verification?: {
     status: "VERIFIED" | "UNVERIFIED";
@@ -68,6 +68,16 @@ export function releaseRuntimeAsset(version: string): string {
   return `aidlc-runtime-${requireVersion(version)}.tar.gz`;
 }
 
+// The same release in fewer bytes, for the installers and releases that know
+// them; the two assets above and the plain binary stay for those that do not.
+export function releaseCompactRuntimeAsset(version: string): string {
+  return `aidlc-runtime-${requireVersion(version)}.tar.zst`;
+}
+
+export function releaseCompressedBinaryAsset(binary: string): string {
+  return `${binary}.gz`;
+}
+
 export function releaseCopyRuntimeAsset(version: string): string {
   return `aidlc-copy-runtime-${requireVersion(version)}.tar.gz`;
 }
@@ -82,6 +92,16 @@ function validateSelectedAsset(asset: ReleaseAsset, version: string): void {
       throw new Error(`${asset.name}: invalid selected runtime metadata`);
     }
     return;
+  }
+  if (asset.name === releaseCompactRuntimeAsset(version)) {
+    if (asset.kind !== "runtime-compact" || asset.target !== undefined || asset.verification !== undefined) {
+      throw new Error(`${asset.name}: invalid selected runtime metadata`);
+    }
+    return;
+  }
+  if (asset.kind === "binary-gzip" && asset.target && asset.verification === undefined) {
+    const expected = `aidlc-${asset.target}${asset.target.startsWith("windows-") ? ".exe" : ""}.gz`;
+    if (asset.name === expected) return;
   }
   if (asset.name === "install.sh" || asset.name === "install.ps1") {
     if (

@@ -478,6 +478,16 @@ RUNTIME_ASSET="aidlc-runtime-$VERSION.tar.gz"
 ASSETS="$BINARY $RUNTIME_ASSET"
 [ -z "$FROM" ] || ASSETS="$ASSETS install.sh"
 
+# The smaller forms of the same two files, when this release lists them and the
+# machine can unpack a gzip file. The program itself unpacks the .tar.zst.
+listed() { grep -Eq "^[a-f0-9]{64}  $1\$" "$TMP/checksums.txt"; }
+COMPRESSED=
+if [ -z "$FROM" ]; then
+  if listed "$BINARY.gz" && command -v gzip >/dev/null 2>&1; then COMPRESSED="$BINARY.gz"; fi
+  if listed "aidlc-runtime-$VERSION.tar.zst"; then RUNTIME_ASSET="aidlc-runtime-$VERSION.tar.zst"; fi
+  ASSETS="${COMPRESSED:-$BINARY} $RUNTIME_ASSET"
+fi
+
 for asset in $ASSETS; do
   if [ -n "$FROM" ]; then
     [ -f "$FROM/$asset" ] || fail 4 failed "offline source is missing $asset"
@@ -491,6 +501,13 @@ for asset in $ASSETS; do
   [ "$actual" = "$expected" ] || fail 4 failed "Checksum mismatch for $asset."
 done
 
+if [ -n "$COMPRESSED" ]; then
+  gzip -dc "$TMP/$COMPRESSED" >"$TMP/$BINARY" || fail 4 failed "$COMPRESSED could not be unpacked."
+  rm -f "$TMP/$COMPRESSED"
+  expected=$(sed -n "s/^\\([a-f0-9]\\{64\\}\\)  $BINARY\$/\\1/p" "$TMP/checksums.txt")
+  [ -n "$expected" ] || fail 4 failed "No checksum for $BINARY."
+  [ "$(sha256_file "$TMP/$BINARY")" = "$expected" ] || fail 4 failed "Checksum mismatch for $BINARY."
+fi
 chmod 755 "$TMP/$BINARY"
 if ! "$TMP/$BINARY" system lifecycle install-apply --from "$TMP" --version "$VERSION" \
   --quiet >"$TMP/apply.out" 2>"$TMP/apply.err"; then

@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 import { DEFAULT_SUBPROCESS_TIMEOUT_MS } from "./aidlc-runtime-budget.ts";
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import {
   chmodSync,
   cpSync,
@@ -19,6 +19,7 @@ import {
 } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { gunzipSync } from "node:zlib";
 import { extractTarGz } from "./aidlc-archive.ts";
 import { gitCommonDirOf } from "./aidlc-git.ts";
 import { normalizeDriveLetter } from "./aidlc-lib.ts";
@@ -101,6 +102,9 @@ import {
   acquireRelease,
   digest,
   readReleaseManifest,
+  type ReleaseManifest,
+  releaseCompactRuntimeAsset,
+  releaseCompressedBinaryAsset,
   releaseRuntimeAsset,
   releaseSupportsRootLifecycle,
   ReleaseUnavailableError,
@@ -2260,6 +2264,25 @@ async function installVersion(options: {
       })
     : undefined;
   const target = targetTriple();
+  // What is fetched for the program and the runtime: the smaller assets of a
+  // release that has them, else the two every release has. A folder holds the
+  // ones its installer fetched, so there the file that is present decides.
+  const chosen = (manifest: ReleaseManifest): { binary: string; runtime: string } => {
+    const has = (name: string): boolean =>
+      manifest.assets.some((asset) => asset.name === name) &&
+      (!options.from || existsSync(join(options.from, name)));
+    const binary = binaryAsset(target);
+    const compressed = releaseCompressedBinaryAsset(binary);
+    const compact = releaseCompactRuntimeAsset(manifest.version);
+    return {
+      binary: (options.from && existsSync(join(options.from, binary))) || !has(compressed) ? binary : compressed,
+      runtime: has(compact) ? compact : releaseRuntimeAsset(manifest.version),
+    };
+  };
+  let programDigest: string | null = null;
+  // The installed version.json lists the two assets every release has, however
+  // they were fetched, so an older release on this machine reads it as before.
+  let listed: ReleaseManifest["assets"] = [];
   const release = await acquireRelease({
     version: wantedVersion,
     from: options.from,
@@ -2267,7 +2290,14 @@ async function installVersion(options: {
       if (options.notOlderThan && compareVersions(manifest.version, options.notOlderThan) < 0) {
         throw new OlderThanRunningError(manifest.version);
       }
-      return [binaryAsset(target), releaseRuntimeAsset(manifest.version)];
+      const { binary, runtime } = chosen(manifest);
+      // The plain binary's own checksum is kept beside the compressed one's.
+      listed = manifest.assets.filter((asset) =>
+        asset.name === binaryAsset(target) || asset.name === releaseRuntimeAsset(manifest.version));
+      programDigest = manifest.assets.find((asset) => asset.name === binaryAsset(target))?.sha256 ?? null;
+      const installed = installedExecutablePath(manifest.version);
+      const kept = binary !== binaryAsset(target) && existsSync(installed) && digest(installed) === programDigest;
+      return [kept ? binaryAsset(target) : binary, runtime];
     },
     // For a release already installed, the installed binary stands in for the
     // release's own when its bytes are the release's; otherwise the release's
@@ -2279,21 +2309,36 @@ async function installVersion(options: {
     caBundle: options.caBundle,
   });
   const version = release.manifest.version;
-  const runtimeAsset = releaseRuntimeAsset(version);
-  const required = [binaryAsset(target), runtimeAsset];
+  const fetched = new Set(release.manifest.assets.map((asset) => asset.name));
+  const present = (name: string): boolean => fetched.has(name) && existsSync(join(release.directory, name));
+  const runtimeAsset = present(releaseCompactRuntimeAsset(version))
+    ? releaseCompactRuntimeAsset(version)
+    : releaseRuntimeAsset(version);
+  const binaryFetched = present(binaryAsset(target))
+    ? binaryAsset(target)
+    : releaseCompressedBinaryAsset(binaryAsset(target));
+  const required = [binaryAsset(target), releaseRuntimeAsset(version)];
   const releaseReservation = options.dryRun ? null : reserveVersion(version);
   const temporary = mkdtempSync(join(tmpdir(), `aidlc-version-${version}-`));
   try {
     const candidate = join(temporary, version);
     mkdirSync(join(candidate, "runtime"), { recursive: true });
-    const binarySource = join(release.directory, binaryAsset(target));
+    const binarySource = join(release.directory, binaryFetched);
+    const program = binaryFetched === binaryAsset(target)
+      ? readFileSync(binarySource)
+      : gunzipSync(readFileSync(binarySource), { maxOutputLength: 1024 * 1024 * 1024 });
+    // The unpacked program is the one the release lists, byte for byte.
+    if (createHash("sha256").update(program).digest("hex") !== programDigest) {
+      throw new Error(`${binaryFetched}: the program in it is not the release's ${binaryAsset(target)}`);
+    }
     const candidateExecutable = join(
       candidate,
       process.platform === "win32" ? "aidlc.exe" : "aidlc",
     );
-    writeFileSync(candidateExecutable, readFileSync(binarySource), { mode: 0o755 });
+    writeFileSync(candidateExecutable, program, { mode: 0o755 });
     if (process.platform !== "win32") chmodSync(candidateExecutable, 0o755);
     extractTarGz(join(release.directory, runtimeAsset), candidate, {
+      repeatedFiles: runtimeAsset === releaseCompactRuntimeAsset(version),
       reservedTopLevelNames: [
         "aidlc", "aidlc.exe", "runtime-integrity.json", "installed-files.json", "version.json",
       ],
@@ -2326,6 +2371,7 @@ async function installVersion(options: {
       join(candidate, "version.json"),
       `${JSON.stringify({
         ...release.manifest,
+        assets: listed,
         installedRuntime: {
           schemaVersion: 1,
           baseline: basename(baselinePath),
@@ -2353,7 +2399,7 @@ async function installVersion(options: {
             expected: "absent",
           }],
         });
-      } else if (!releaseOnDisk(version, destination, candidate, release.manifest.assets, required, binaryAsset(target))) {
+      } else if (!releaseOnDisk(version, destination, candidate, listed, required, binaryAsset(target))) {
         putBack = putReleaseBack(version, destination, candidate);
       }
       const pluginCatalogue = options.activate

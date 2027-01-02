@@ -13,12 +13,15 @@ import {
 } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { createTarGz, type ArchiveEntry } from "../core/tools/aidlc-archive.ts";
+import { gzipSync } from "node:zlib";
+import { createCompactTar, createTarGz, type ArchiveEntry } from "../core/tools/aidlc-archive.ts";
 import { parseVersion, PREVIEW_CHANNEL, releaseBuildVersion } from "../core/tools/aidlc-channel.ts";
 import { copyChannelOmits, projectionFiles, walkFiles } from "../core/tools/aidlc-distribution.ts";
 import { targetTriple } from "../core/tools/aidlc-install-paths.ts";
 import {
   digest,
+  releaseCompactRuntimeAsset,
+  releaseCompressedBinaryAsset,
   releaseCopyRuntimeAsset,
   releaseRuntimeAsset,
   type ReleaseAsset,
@@ -344,6 +347,15 @@ function build(argv: string[]): void {
     bytes: statSync(runtimePath).size,
     kind: "runtime",
   });
+  const compactName = releaseCompactRuntimeAsset(BUILD_VERSION);
+  const compactPath = join(output, compactName);
+  writeFileSync(compactPath, createCompactTar(runtimeEntries));
+  assets.push({
+    name: compactName,
+    sha256: digest(compactPath),
+    bytes: statSync(compactPath).size,
+    kind: "runtime-compact",
+  });
   const copyRuntimeName = releaseCopyRuntimeAsset(BUILD_VERSION);
   const copyRuntimePath = join(output, copyRuntimeName);
   writeFileSync(copyRuntimePath, createTarGz(copyRuntimeEntries));
@@ -370,6 +382,16 @@ function build(argv: string[]): void {
       kind: "binary",
       target: input.target,
       ...(verification ? { verification } : {}),
+    });
+    const compressedName = releaseCompressedBinaryAsset(name);
+    const compressedPath = join(output, compressedName);
+    writeFileSync(compressedPath, gzipSync(readFileSync(input.source), { level: 9 }));
+    assets.push({
+      name: compressedName,
+      sha256: digest(compressedPath),
+      bytes: statSync(compressedPath).size,
+      kind: "binary-gzip",
+      target: input.target,
     });
   }
   if (requireReleaseMatrix) {
