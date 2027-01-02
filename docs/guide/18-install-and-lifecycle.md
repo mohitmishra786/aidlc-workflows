@@ -283,7 +283,9 @@ The installer:
    available, re-verifies the attestation against that ref and the
    authenticated `sourceDigest`.
 5. Verifies the selected binary and harness archives by SHA-256 and declared
-   byte length.
+   byte length. From a release that lists a smaller file for the binary
+   ([Smaller Downloads](#smaller-downloads)), it downloads that file, verifies
+   it, unpacks it, and verifies the binary as well.
 6. Lets the verified binary validate and transactionally install the release.
 
 To authenticate the bootstrap script itself before execution, use a current
@@ -1806,6 +1808,20 @@ sh "$tmp/install.sh" --version "$version" --quiet --yes --allow-root
 Harness selection belongs to `aidlc config --harness <name>`. Machine-level
 harness management is not a public command.
 
+## Smaller Downloads
+
+A release publishes each native binary twice: as it is, and as a gzip file with
+the same name plus `.gz`, which is less than half its size. Both unpack to the
+same bytes. The installers and `aidlc update` download the smaller file when
+the release lists it, and the binary itself when the smaller file cannot be
+fetched or, in `install.sh`, when the machine has no `gzip`. AI-DLC
+2.12.0 and earlier download the binary itself.
+
+The smaller files are listed under `downloads` in `version.json`, each with its
+SHA-256, its size, and the release file it stands for. They have no row in
+`checksums.txt`, which covers them through `version.json`; a smaller file whose
+checksum does not match stops the installation.
+
 ## Offline Packages
 
 The release asset set is the offline package. It includes
@@ -1818,6 +1834,20 @@ fails closed if the bundle is missing or does not authenticate
 ```bash
 gh release download v2.5.45 --repo github.com/awslabs/aidlc-workflows --dir ./aidlc-offline
 ```
+
+A complete release holds the binaries of every platform. For one platform, this
+is enough, with `tag` set to the release (Linux x64 here; on Windows, take
+`aidlc-windows-x64.exe.gz` and `install.ps1`):
+
+```bash
+gh release download "$tag" --repo github.com/awslabs/aidlc-workflows --dir ./aidlc-offline \
+  --pattern version.json --pattern checksums.txt --pattern aidlc-release.intoto.jsonl \
+  --pattern install.sh --pattern aidlc-linux-x64.gz --pattern 'aidlc-runtime-*.tar.gz'
+```
+
+A folder may hold a binary, its `.gz` file, or both; the binary is used when it
+is there. For a release whose `version.json` has no `downloads`, take the binary
+itself.
 
 Install on the disconnected machine:
 
@@ -1871,6 +1901,10 @@ cannot contain credentials, a query, or a fragment. The native lifecycle
 client follows at most five redirects; redirected URLs may contain a query but
 still cannot contain credentials or a fragment. Its errors redact URL
 credentials, queries, and fragments.
+
+A mirror that copies only the files listed under `assets` in `version.json`
+keeps working. Add the ones listed under `downloads` for
+[smaller downloads](#smaller-downloads).
 
 The native release client honors `HTTPS_PROXY` / `https_proxy` and
 `NO_PROXY` / `no_proxy`; proxy URLs must use HTTP or HTTPS. It does not read

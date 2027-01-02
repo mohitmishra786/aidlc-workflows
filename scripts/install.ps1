@@ -118,8 +118,9 @@ function Stop-Install {
   exit $Code
 }
 
+# With -Optional, says whether the file was downloaded in place of stopping.
 function Get-ReleaseFile {
-  param([string]$Url, [string]$Output)
+  param([string]$Url, [string]$Output, [switch]$Optional)
   if (-not $Quiet -and -not $Json) {
     [Console]::Error.WriteLine("Downloading $([IO.Path]::GetFileName($Output))...")
   }
@@ -128,6 +129,11 @@ function Get-ReleaseFile {
     $arguments = @('--fail', '--silent', '--show-error', '--location')
     if ($CaBundle) { $arguments += @('--cacert', $CaBundle) }
     $arguments += @('--output', $Output, $Url)
+    if ($Optional) {
+      # No --show-error: Windows PowerShell 5.1 stops on a program's error text.
+      & $curl.Source @($arguments -ne '--show-error')
+      return $LASTEXITCODE -eq 0
+    }
     & $curl.Source @arguments
     if ($LASTEXITCODE -ne 0) {
       Stop-Install -Code 3 -Status 'unavailable' -Message 'download failed' `
@@ -141,10 +147,48 @@ function Get-ReleaseFile {
   }
   try {
     Invoke-WebRequest -UseBasicParsing -Uri $Url -OutFile $Output
+    if ($Optional) { return $true }
   } catch {
+    if ($Optional) { return $false }
     Stop-Install -Code 3 -Status 'unavailable' -Message 'download failed' `
       -Remediation 'check the release URL and proxy'
   }
+}
+
+# Writes the program from its gzip file, which version.json lists with its own
+# checksum. Only the download is smaller: the program it unpacks to is checked
+# against the plain program's checksum, like a downloaded one. False when the
+# file is not there, as on a mirror that holds only the files it always had.
+function Expand-PackedProgram {
+  param([string]$Url, [string]$From, [string]$Output, [string]$Expected)
+  $packed = "$Output.gz"
+  $name = [IO.Path]::GetFileName($packed)
+  if ($From) {
+    $source = Join-Path $From $name
+    if (-not (Test-Path -LiteralPath $source -PathType Leaf)) { return $false }
+    Copy-Item -LiteralPath $source -Destination $packed
+  } elseif (-not (Get-ReleaseFile -Url "$Url.gz" -Output $packed -Optional)) {
+    return $false
+  }
+  if ((Get-FileHash -Algorithm SHA256 -LiteralPath $packed).Hash.ToLowerInvariant() -ne $Expected) {
+    Stop-Install -Code 4 -Status 'failed' -Message "checksum mismatch for $name"
+  }
+  $unpacked = $false
+  try {
+    $reader = [IO.File]::OpenRead($packed)
+    try {
+      $gzip = New-Object IO.Compression.GZipStream($reader, [IO.Compression.CompressionMode]::Decompress)
+      $writer = [IO.File]::Create($Output)
+      try { $gzip.CopyTo($writer) } finally { $writer.Dispose(); $gzip.Dispose() }
+    } finally { $reader.Dispose() }
+    $unpacked = $true
+  } catch {
+    $unpacked = $false
+  }
+  if (-not $unpacked) {
+    Stop-Install -Code 4 -Status 'failed' -Message "$name could not be unpacked"
+  }
+  return $true
 }
 
 function Get-ExpectedHash {
@@ -660,17 +704,19 @@ try {
         -Message "$name checksum metadata does not match version.json"
     }
     $output = Join-Path $temporary $name
-    if ($From) {
-      $source = Join-Path $From $name
-      if (-not (Test-Path -LiteralPath $source -PathType Leaf)) {
+    $url = if ($From) { '' } else { "$($ReleaseBaseUrl.TrimEnd('/'))/download/v$Version/$name" }
+    $packed = @(@($manifest.downloads) | Where-Object { $_ -and $_.name -eq "$name.gz" -and $_.asset -eq $name })
+    $inFolder = $From -and (Test-Path -LiteralPath (Join-Path $From $name) -PathType Leaf)
+    $written = $packed.Count -eq 1 -and -not $inFolder -and
+      (Expand-PackedProgram -Url $url -From $From -Output $output -Expected $packed[0].sha256)
+    if (-not $written -and $From) {
+      if (-not $inFolder) {
         Stop-Install -Code 4 -Status 'failed' `
           -Message "offline source is missing $name"
       }
-      Copy-Item -LiteralPath $source -Destination $output
-    } else {
-      Get-ReleaseFile `
-        -Url "$($ReleaseBaseUrl.TrimEnd('/'))/download/v$Version/$name" `
-        -Output $output
+      Copy-Item -LiteralPath (Join-Path $From $name) -Destination $output
+    } elseif (-not $written) {
+      Get-ReleaseFile -Url $url -Output $output
     }
     $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $output).Hash.ToLowerInvariant()
     if ($actual -ne $expected) {

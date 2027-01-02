@@ -35,6 +35,7 @@ import {
 import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gunzipSync } from "node:zlib";
 import { extractTarGz } from "../../core/tools/aidlc-archive.ts";
 import { walkFiles } from "../../core/tools/aidlc-distribution.ts";
 import { targetTriple } from "../../core/tools/aidlc-install-paths.ts";
@@ -608,6 +609,7 @@ describe("t238 build-binaries release builder", () => {
         kind: string;
         verification?: { status: string; mode: string };
       }>;
+      downloads?: Array<{ name: string; asset: string; sha256: string }>;
     };
     expect(
       releaseManifest.assets.find((asset) => asset.kind === "binary")?.verification,
@@ -619,6 +621,19 @@ describe("t238 build-binaries release builder", () => {
       expect.objectContaining({ name: releaseRuntimeAsset(AIDLC_VERSION) }),
     ]);
     expect(legacy28ManifestError(releaseManifest)).toBeUndefined();
+    // Each program is also published smaller. Releases up to 2.12.0 refuse a
+    // checksums.txt row that is no asset, so the smaller file has none.
+    const binaries = releaseManifest.assets.filter((asset) => asset.kind === "binary");
+    expect(releaseManifest.downloads?.map(({ name, asset }) => [name, asset])).toEqual(
+      binaries.map(({ name }) => [`${name}.gz`, name]),
+    );
+    const checksumRows = readFileSync(join(releaseDir, "checksums.txt"), "utf-8").trim().split("\n")
+      .map((row) => row.split("  ")[1]);
+    expect(checksumRows.sort()).toEqual(["version.json", ...releaseManifest.assets.map(({ name }) => name)].sort());
+    for (const { name, asset, sha256 } of releaseManifest.downloads ?? []) {
+      expect(digest(join(releaseDir, name))).toBe(sha256);
+      expect(gunzipSync(readFileSync(join(releaseDir, name))).equals(readFileSync(join(releaseDir, asset)))).toBe(true);
+    }
     const copyRuntimeName = releaseCopyRuntimeAsset(AIDLC_VERSION);
     const copyRuntimePath = join(releaseDir, copyRuntimeName);
     expect(releaseManifest.assets.some((asset) => asset.name === copyRuntimeName)).toBe(false);

@@ -1,10 +1,12 @@
 #!/usr/bin/env bun
+import { createHash } from "node:crypto";
 import {
   readFileSync,
   readdirSync,
   statSync,
 } from "node:fs";
 import { basename, join, resolve } from "node:path";
+import { gunzipSync } from "node:zlib";
 import {
   parseVersion,
   PREVIEW_CHANNEL,
@@ -13,9 +15,12 @@ import {
   digest,
   readReleaseManifest,
   releaseCopyRuntimeAsset,
+  releaseDownloadName,
+  type ReleaseManifest,
   releaseRuntimeAsset,
   ROOT_LIFECYCLE_CAPABILITY,
   verifyReleaseDirectory,
+  verifyReleaseDownload,
 } from "../core/tools/aidlc-release.ts";
 
 const RELEASE_DISTRIBUTIONS = [
@@ -44,6 +49,20 @@ function releaseAssets(version: string): Map<string, {
     ["install.ps1", { kind: "installer" }],
     ["install.sh", { kind: "installer" }],
   ]);
+}
+
+// A person gets an asset from its smaller file and an older release gets the
+// asset itself, so the two must hold the same content.
+function verifyDownloads(directory: string, manifest: ReleaseManifest): string[] {
+  return (manifest.downloads ?? []).map((item) => {
+    verifyReleaseDownload(directory, item);
+    const asset = manifest.assets.find((candidate) => candidate.name === item.asset);
+    const content = gunzipSync(readFileSync(join(directory, item.name)), { maxOutputLength: asset?.bytes });
+    if (createHash("sha256").update(content).digest("hex") !== asset?.sha256) {
+      throw new Error(`${item.name} does not unpack to ${item.asset}`);
+    }
+    return item.name;
+  });
 }
 
 type JsonRecord = Record<string, unknown>;
@@ -112,6 +131,8 @@ export function verifyCandidateManifest(directory: string, tag: string, expected
       "sourceDigest",
       "distributions",
       "assets",
+      // A preview from before the smaller files has none, and can still be promoted.
+      ...(Object.hasOwn(rawManifest, "downloads") ? ["downloads"] : []),
       "capabilities",
     ],
     "version.json",
@@ -207,6 +228,26 @@ export function verifyCandidateManifest(directory: string, tag: string, expected
       throw new Error(`${asset.name}: invalid release matrix metadata`);
     }
   }
+  if (manifest.downloads) {
+    for (const [index, value] of manifest.downloads.entries()) {
+      exactKeys(
+        record(value, `version.json download ${index}`),
+        ["name", "asset", "sha256", "bytes"],
+        `version.json download ${index}`,
+      );
+    }
+    const expectedDownloads = manifest.assets
+      .map((asset) => `${releaseDownloadName(asset)} for ${asset.name}`)
+      .filter((row) => !row.startsWith("null "));
+    if (
+      !sameStrings(
+        manifest.downloads.map((item) => `${item.name} for ${item.asset}`).sort(),
+        expectedDownloads.sort(),
+      )
+    ) {
+      throw new Error("version.json has an invalid download inventory");
+    }
+  }
   return manifest;
 }
 
@@ -216,6 +257,7 @@ function verifyCandidate(args: string[]): void {
   const manifest = verifyCandidateManifest(directory, tag, option(args, "--source-digest"));
   const assetNames = manifest.assets.map((asset) => asset.name);
   verifyReleaseDirectory(directory, assetNames);
+  const downloadNames = verifyDownloads(directory, manifest);
 
   const bundleName = "aidlc-release.intoto.jsonl";
   const copyRuntimeName = releaseCopyRuntimeAsset(manifest.version);
@@ -228,6 +270,7 @@ function verifyCandidate(args: string[]): void {
   }
   const expectedFiles = new Set([
     ...assetNames,
+    ...downloadNames,
     copyRuntimeName,
     copyRuntimeChecksumName,
     "checksums.txt",

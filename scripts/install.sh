@@ -335,30 +335,36 @@ umask 077
 TMP=$(mktemp -d "${TMPDIR:-/tmp}/aidlc-install.XXXXXX")
 trap 'rm -rf "$TMP"' EXIT HUP INT TERM
 
-download() {
-  url=$1
-  output=$2
-  progress_start "$(basename "$output")"
+# Downloads $1 to $2. False when it could not be fetched.
+fetch() {
+  name=$(basename "$2")
   if command -v curl >/dev/null 2>&1; then
     if [ -n "$CA_BUNDLE" ]; then
-      curl -fsSL --cacert "$CA_BUNDLE" "$url" -o "$output" 2>"$TMP/download.err" ||
-        fail 3 unavailable "download failed" "check the release URL, proxy, and CA bundle"
+      set -- curl -fsSL --cacert "$CA_BUNDLE" "$1" -o "$2"
     else
-      curl -fsSL "$url" -o "$output" 2>"$TMP/download.err" ||
-        fail 3 unavailable "download failed" "check the release URL and proxy"
+      set -- curl -fsSL "$1" -o "$2"
     fi
   elif command -v wget >/dev/null 2>&1; then
     if [ -n "$CA_BUNDLE" ]; then
-      wget -q "--ca-certificate=$CA_BUNDLE" "$url" -O "$output" 2>"$TMP/download.err" ||
-        fail 3 unavailable "download failed" "check the release URL, proxy, and CA bundle"
+      set -- wget -q "--ca-certificate=$CA_BUNDLE" "$1" -O "$2"
     else
-      wget -q "$url" -O "$output" 2>"$TMP/download.err" ||
-        fail 3 unavailable "download failed" "check the release URL and proxy"
+      set -- wget -q "$1" -O "$2"
     fi
   else
     fail 1 failed "curl or wget is required"
   fi
-  progress_done "$(basename "$output")"
+  progress_start "$name"
+  "$@" 2>"$TMP/download.err" || return 1
+  progress_done "$name"
+}
+
+download() {
+  if ! fetch "$1" "$2"; then
+    if [ -n "$CA_BUNDLE" ]; then
+      fail 3 unavailable "download failed" "check the release URL, proxy, and CA bundle"
+    fi
+    fail 3 unavailable "download failed" "check the release URL and proxy"
+  fi
 }
 
 sha256_file() {
@@ -478,8 +484,28 @@ RUNTIME_ASSET="aidlc-runtime-$VERSION.tar.gz"
 ASSETS="$BINARY $RUNTIME_ASSET"
 [ -z "$FROM" ] || ASSETS="$ASSETS install.sh"
 
-for asset in $ASSETS; do
+# The program as gzip, for a release that has it and a machine with gzip. Only
+# the download is smaller: the loop below checks the program it unpacks to
+# against the plain program's own checksum. When it cannot be fetched, as from a
+# mirror that holds only the files it always had, the loop takes the plain one.
+packed_sha=$(sed -n "/\"name\":[[:space:]]*\"$BINARY\\.gz\"/,/}/s/.*\"sha256\":[[:space:]]*\"\\([a-f0-9]\\{64\\}\\)\".*/\\1/p" "$TMP/version.json")
+get_packed() {
   if [ -n "$FROM" ]; then
+    [ ! -f "$FROM/$BINARY" ] && [ -f "$FROM/$BINARY.gz" ] && cp "$FROM/$BINARY.gz" "$TMP/$BINARY.gz"
+  else
+    fetch "$RELEASE_URL/$BINARY.gz" "$TMP/$BINARY.gz"
+  fi
+}
+if [ -n "$packed_sha" ] && command -v gzip >/dev/null 2>&1 && get_packed; then
+  [ "$(sha256_file "$TMP/$BINARY.gz")" = "$packed_sha" ] ||
+    fail 4 failed "Checksum mismatch for $BINARY.gz."
+  gzip -dc "$TMP/$BINARY.gz" >"$TMP/$BINARY" || fail 4 failed "$BINARY.gz could not be unpacked."
+fi
+
+for asset in $ASSETS; do
+  if [ "$asset" = "$BINARY" ] && [ -f "$TMP/$BINARY" ]; then
+    : # unpacked above
+  elif [ -n "$FROM" ]; then
     [ -f "$FROM/$asset" ] || fail 4 failed "offline source is missing $asset"
     cp "$FROM/$asset" "$TMP/$asset"
   else
