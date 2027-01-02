@@ -34,7 +34,7 @@ await run("uninstall", h.aidlc("uninstall", "--purge", "--yes"), h.env); for (le
 for (const old of arg("old", "2.12.0,2.11.0,2.10.0").split(",").filter(Boolean)) {
   const r = join(work, `rel-${old}`); mkdirSync(r); const base = `https://github.com/awslabs/aidlc-workflows/releases/download/v${old}`; const target = `aidlc-${win ? "windows" : process.platform}-${process.arch}${win ? ".exe" : ""}`;
   for (const f of ["version.json", "checksums.txt", win ? "install.ps1" : "install.sh", target, `aidlc-runtime-${old}.tar.gz`, "aidlc-release.intoto.jsonl"]) { const a = await fetch(`${base}/${f}`); if (a.ok) await Bun.write(join(r, f), a); else console.log("missing", old, f, a.status); }
-  const o = home(`old-${old}`); await run(`install ${old} with its own installer`, installer(r, ...(win ? ["-From", r, "-NoModifyPath"] : ["--from", r, "--yes"])), o.env);
+  const o = home(`old-${old}`); await run(`install ${old} with its own installer`, installer(r, ...(win ? ["-From", r, ...(readFileSync(join(r, "install.ps1"), "utf8").includes("NoModifyPath") ? ["-NoModifyPath"] : [])] : ["--from", r, "--yes"])), o.env);
   await run(`update ${old} to ${n}`, o.aidlc("update", "--version", n, "--release-base-url", url), o.env); check("version after update", (await run("aidlc version", o.aidlc("version"), o.env)).includes(n));
   const now = tree(join(o.root, "versions", n, "runtime")); check("same runtime as a fresh install", JSON.stringify(Object.entries(now).sort()) === JSON.stringify(Object.entries(fresh).sort()), `${Object.keys(now).length} files`);
   await run(`roll back to ${old}`, o.aidlc("system", "rollback"), o.env); check("old version works again", (await run("aidlc version", o.aidlc("version"), o.env)).includes(old));

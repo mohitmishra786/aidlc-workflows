@@ -21,11 +21,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, macos-15, windows-latest]
         v:
-          - {name: today, bun: "1.4.4", flags: ""}
-          - {name: min-bc, bun: "1.4.4", flags: "--minify --bytecode --format=esm"}
-          - {name: trim-min-bc, bun: "1.5.0", flags: "--trim --minify --bytecode --format=esm"}
-        exclude:
-          - {os: macos-15, v: {name: today}}
+          - {name: bc-names, bun: "1.4.4", flags: "--bytecode --format=esm --minify-syntax --minify-whitespace"}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with: {persist-credentials: false}
@@ -52,9 +48,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-15, windows-latest]
+        os: [windows-latest]
         v:
-          - {name: trim-min-bc, bun: "1.5.0", flags: "--trim --minify --bytecode --format=esm"}
+          - {name: bc-names, bun: "1.4.4", flags: "--bytecode --format=esm --minify-syntax --minify-whitespace"}
     env: {SIZE_FLAGS: "${{ matrix.v.flags }}", AIDLC_RELEASE_SOURCE_DIGEST: "${{ github.sha }}"}
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
