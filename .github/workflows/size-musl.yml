@@ -1,0 +1,50 @@
+name: tmp size musl
+on:
+  push:
+    branches: ["tmp/size-*"]
+permissions:
+  contents: read
+env:
+  GIT_CONFIG_COUNT: "1"
+  GIT_CONFIG_KEY_0: core.autocrlf
+  GIT_CONFIG_VALUE_0: "false"
+defaults:
+  run:
+    shell: bash
+jobs:
+  musl:
+    name: musl (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, t: linux-x64-musl, p: linux-x64}
+          - {os: ubuntu-24.04-arm, t: linux-arm64-musl, p: linux-aarch64}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with: {persist-credentials: false}
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with: {bun-version: "1.4.4"}
+      - run: bun install --frozen-lockfile && bun scripts/package.ts
+      - name: Build for musl on a glibc runner, as the release does, and run in Alpine
+        env: {T: "${{ matrix.t }}", P: "${{ matrix.p }}"}
+        run: |
+          mkdir -p "$RUNNER_TEMP/b150" out; (cd "$RUNNER_TEMP/b150" && npm pack "@oven/bun-$P@1.5.0" >/dev/null && tar -xzf ./*.tgz)
+          b150="$RUNNER_TEMP/b150/package/bin/bun"; E=dist-release/claude/.claude/tools/aidlc.ts; C="--compile --splitting --no-compile-autoload-dotenv --no-compile-autoload-bunfig"
+          bun build $E $C --target=bun-$T --outfile out/today
+          bun build $E $C --target=bun-$T --minify --bytecode --format=esm --outfile out/min-bc
+          "$b150" build $E $C --target=bun-$T --trim --minify --bytecode --format=esm --outfile out/trim-min-bc
+          cp -R dist-release out/runtime
+          cat >out/go.sh <<'S'
+          apk add libgcc libstdc++ git >/dev/null
+          mkdir /p; cd /p; git init -q
+          for v in today min-bc trim-min-bc; do cp /out/$v /out/aidlc
+            echo "@@MUSL $v size $(stat -c %s /out/$v) version: $(/out/aidlc --version) exit $?"
+            BUN_JSC_verboseDiskCache=1 /out/aidlc --version 2>&1 | grep -c "Cache hit" | sed "s/^/@@MUSL $v cache hits /"
+            echo '{"tool_name":"Bash","tool_input":{"command":"ls"},"cwd":"/p","hook_event_name":"PreToolUse","session_id":"s"}' | /out/aidlc engine hook guard-tool-call >/dev/null 2>&1; echo "@@MUSL $v guard exit $?"
+            i=0; s=$(date +%s%N 2>/dev/null); /out/aidlc engine sensor list | head -1 | sed "s/^/@@MUSL $v sensor: /"
+          done
+          S
+          docker run --rm -v "$PWD/out:/out" alpine:3.20 sh /out/go.sh
