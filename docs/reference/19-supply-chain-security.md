@@ -148,6 +148,14 @@ installers select `aidlc-runtime-X.Y.Z.tar.gz`; manual-copy users download
 outside the manifest and main checksum inventory for older client compatibility.
 Provenance authenticates them independently. No installer trust rule changes.
 
+Each binary is also published as a gzip file, `<binary>.gz`, for a smaller
+download. `version.json` lists these files under `downloads`, not under `assets`,
+and `checksums.txt` has no row for them: clients of 2.8.x refuse an asset kind
+they do not know, and clients up to 2.12.0 refuse a checksum row that is no
+asset. Their SHA-256 is in `version.json`, which `checksums.txt` covers and the
+provenance authenticates. `verify-release.ts` unpacks each one and requires the
+bytes of the binary it stands for.
+
 ## Provenance
 
 The `publish` job receives `id-token: write` and `attestations: write` only

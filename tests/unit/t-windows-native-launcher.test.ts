@@ -9,7 +9,7 @@
 
 import { describe, expect, test } from "bun:test";
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { activationProbeCommands, windowsPosixShim, windowsShim } from "../../core/tools/aidlc-lifecycle.ts";
@@ -76,7 +76,7 @@ describe("a native Windows install hands aidlc's arguments on as typed", () => {
 
   test.skipIf(process.platform !== "win32")(
     "from PowerShell and Git Bash, & ^ %NAME% | > reach AI-DLC as typed, and nothing else runs",
-    () => {
+    async () => {
       const root = mkdtempSync(join(tmpdir(), "aidlc-native-launcher-"));
       try {
         const built = join(root, "aidlc.exe");
@@ -87,7 +87,7 @@ describe("a native Windows install hands aidlc's arguments on as typed", () => {
         expect(compiled.status, `${compiled.stdout}\n${compiled.stderr}`).toBe(0);
         const release = join(root, "release");
         mkdirSync(release);
-        writeReleaseFixture({ root: release, repoRoot: REPO_ROOT, version: AIDLC_VERSION, binaryFrom: built });
+        writeReleaseFixture({ root: release, repoRoot: REPO_ROOT, version: AIDLC_VERSION, binaryFrom: built, downloads: true });
         const machine = join(root, "machine");
         const bin = join(machine, "bin");
         const work = join(root, "work");
@@ -171,6 +171,36 @@ describe("a native Windows install hands aidlc's arguments on as typed", () => {
         expect(folder, out).toBeDefined();
         expect(out).toContain(`${folder}\\plugins`);
         expect(out).toContain("code page after: 437");
+
+        // From a site, the installer takes the program's smaller file, and the
+        // program itself where the site has no such file. Each site lacks the
+        // other one, so only the file it has can have been installed.
+        for (const [site, missing] of [["smaller", "aidlc-windows-x64.exe"], ["mirror", "aidlc-windows-x64.exe.gz"]] as const) {
+          const folder = join(root, site);
+          cpSync(release, folder, { recursive: true });
+          rmSync(join(folder, missing));
+          const server = Bun.spawn([
+            process.execPath, join(REPO_ROOT, ".github", "scripts", "serve-release-directory.ts"), folder,
+          ], { stdout: "pipe", stderr: "ignore" });
+          try {
+            const { value } = await server.stdout.getReader().read();
+            const { baseUrl } = JSON.parse(new TextDecoder().decode(value)) as { baseUrl: string };
+            const target = join(root, `${site}-machine`);
+            const downloaded = spawnSync("powershell.exe", [
+              "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", join(release, "install.ps1"),
+              "-Version", AIDLC_VERSION, "-ReleaseBaseUrl", baseUrl, "-NoModifyPath",
+            ], {
+              cwd: work,
+              encoding: "utf-8",
+              env: { ...env, AIDLC_INSTALL_ROOT: target, AIDLC_BIN_DIR: join(target, "bin"), AIDLC_OFFLINE: "0", NO_PROXY: "127.0.0.1" },
+              timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS),
+            });
+            expect(downloaded.status, `${site}: ${downloaded.stdout}${downloaded.stderr}`).toBe(0);
+            expect(existsSync(join(target, "bin", "aidlc.exe")), site).toBe(true);
+          } finally {
+            server.kill();
+          }
+        }
       } finally {
         rmSync(root, { recursive: true, force: true });
       }

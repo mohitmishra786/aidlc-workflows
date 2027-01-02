@@ -27,6 +27,7 @@ import {
 import { homedir, tmpdir } from "node:os";
 import { delimiter, dirname, join, parse } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import {
   activeExecutablePath,
   activeVersionPath,
@@ -67,7 +68,11 @@ import {
 } from "../../core/tools/aidlc-update.ts";
 import { _resetSettingsCacheForTests } from "../../core/tools/aidlc-settings.ts";
 import { transactionState } from "../../core/tools/aidlc-transaction.ts";
-import { releaseSupportsRootLifecycle, ROOT_LIFECYCLE_CAPABILITY } from "../../core/tools/aidlc-release.ts";
+import {
+  releaseDownloadName,
+  releaseSupportsRootLifecycle,
+  ROOT_LIFECYCLE_CAPABILITY,
+} from "../../core/tools/aidlc-release.ts";
 import { assertSafeUninstallRoot } from "../../core/tools/aidlc-uninstall-plan.ts";
 import { aidlcInvocation, typedHarnessName } from "../../core/tools/aidlc-runtime-paths.ts";
 import { AIDLC_VERSION } from "../../core/tools/aidlc-version.ts";
@@ -216,6 +221,18 @@ function writeVerifierCandidate(root: string): void {
         : {}),
     };
   });
+  const downloads = assets.flatMap((asset) => {
+    const name = releaseDownloadName(asset);
+    if (!name) return [];
+    const bytes = gzipSync(readFileSync(join(root, asset.name)));
+    writeFileSync(join(root, name), bytes);
+    return [{
+      name,
+      asset: asset.name,
+      sha256: createHash("sha256").update(bytes).digest("hex"),
+      bytes: bytes.length,
+    }];
+  });
   const manifest = {
     schemaVersion: 1,
     capabilities: [ROOT_LIFECYCLE_CAPABILITY],
@@ -228,6 +245,7 @@ function writeVerifierCandidate(root: string): void {
       productName: `AI-DLC ${name}`,
     })),
     assets,
+    downloads,
   };
   writeFileSync(join(root, "version.json"), `${JSON.stringify(manifest, null, 2)}\n`);
   writeFileSync(join(root, COPY_RUNTIME_ASSET), "copy runtime\n");
@@ -4528,6 +4546,54 @@ describe("t244 Windows and completion release surfaces", () => {
       ], REPO_ROOT);
       expect(result.status, JSON.stringify(capabilities)).toBe(1);
       expect(result.stderr).toMatch(/has unexpected fields|capabilities must be/);
+    }
+
+    // The smaller files: each is there, is the one listed, and holds its
+    // asset's own content. A preview from before them has none at all.
+    type Downloads = Array<{ name: string; sha256: string; bytes: number }>;
+    const first = (root: string) =>
+      (JSON.parse(readFileSync(join(root, "version.json"), "utf-8")) as { downloads: Downloads }).downloads[0];
+    const withDownloads = (root: string, change: (manifest: { downloads?: Downloads }) => void) => {
+      const manifestPath = join(root, "version.json");
+      const manifest = JSON.parse(readFileSync(manifestPath, "utf-8")) as { downloads?: Downloads };
+      change(manifest);
+      writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
+      const checksumsPath = join(root, "checksums.txt");
+      writeFileSync(
+        checksumsPath,
+        readFileSync(checksumsPath, "utf-8").replace(
+          /^[a-f0-9]{64} {2}version\.json$/m,
+          `${createHash("sha256").update(readFileSync(manifestPath)).digest("hex")}  version.json`,
+        ),
+      );
+    };
+    const cases: Array<[string, (root: string) => void, string | null]> = [
+      ["none", (root) => withDownloads(root, (manifest) => {
+        for (const { name } of manifest.downloads ?? []) rmSync(join(root, name));
+        delete manifest.downloads;
+      }), null],
+      ["one fewer", (root) => withDownloads(root, (manifest) => {
+        manifest.downloads?.pop();
+      }), "invalid download inventory"],
+      ["changed", (root) => writeFileSync(join(root, first(root).name), "changed\n"), "checksum mismatch"],
+      ["other content", (root) => withDownloads(root, (manifest) => {
+        const item = manifest.downloads?.[0];
+        if (!item) throw new Error("the candidate has no downloads");
+        const bytes = gzipSync("x\n");
+        writeFileSync(join(root, item.name), bytes);
+        item.sha256 = createHash("sha256").update(bytes).digest("hex");
+        item.bytes = bytes.length;
+      }), "does not unpack to"],
+    ];
+    for (const [name, change, reason] of cases) {
+      const candidate = temp("aidlc-t244-release-downloads-");
+      writeVerifierCandidate(candidate);
+      change(candidate);
+      const result = run(RELEASE_VERIFIER, [
+        "candidate", "--directory", candidate, "--tag", `v${AIDLC_VERSION}`,
+      ], REPO_ROOT);
+      expect(result.status, `${name}: ${result.stderr}`).toBe(reason === null ? 0 : 1);
+      if (reason !== null) expect(result.stderr, name).toContain(reason);
     }
 
     const extra = temp("aidlc-t244-release-extra-");

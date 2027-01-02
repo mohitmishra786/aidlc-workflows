@@ -19,6 +19,7 @@ import {
 import { tmpdir } from "node:os";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import {
   createTarGz,
   type ArchiveEntry,
@@ -37,6 +38,7 @@ import { targetTriple } from "../../core/tools/aidlc-install-paths.ts";
 import {
   digest,
   releaseCopyRuntimeAsset,
+  releaseDownloadName,
   releaseRuntimeAsset,
   type ReleaseManifest,
 } from "../../core/tools/aidlc-release.ts";
@@ -168,6 +170,8 @@ export type ReleaseFixtureOptions = {
   distributions?: readonly string[];
   target?: string;
   hostileRoot?: string;
+  /** Also publish the smaller files, as package-release does; without them it is a release from before they existed. */
+  downloads?: boolean;
   /** The plugins tree the release carries; `<repoRoot>/dist/plugins` by default. */
   pluginsRoot?: string;
 };
@@ -178,6 +182,16 @@ export type ReleaseFixture = {
   binaryName: string;
   hostileArchives: string[];
 };
+
+function writeDownloads(root: string, assets: ReleaseManifest["assets"]): ReleaseManifest["downloads"] {
+  return assets.flatMap((asset) => {
+    const name = releaseDownloadName(asset);
+    if (!name) return [];
+    const path = join(root, name);
+    writeFileSync(path, gzipSync(readFileSync(join(root, asset.name)), { level: 1 }));
+    return [{ name, asset: asset.name, sha256: digest(path), bytes: statSync(path).size }];
+  });
+}
 
 export function writeReleaseFixture(options: ReleaseFixtureOptions): ReleaseFixture {
   const repoRoot = options.repoRoot ?? REPO_ROOT;
@@ -322,6 +336,7 @@ export function writeReleaseFixture(options: ReleaseFixtureOptions): ReleaseFixt
     sourceDigest: "0".repeat(40),
     distributions: distributionRows,
     assets,
+    ...(options.downloads ? { downloads: writeDownloads(options.root, assets) } : {}),
   };
   writeFileSync(
     join(options.root, "version.json"),

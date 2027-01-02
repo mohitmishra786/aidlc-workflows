@@ -13,6 +13,7 @@ import {
 } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import { createTarGz, type ArchiveEntry } from "../core/tools/aidlc-archive.ts";
 import { parseVersion, PREVIEW_CHANNEL, releaseBuildVersion } from "../core/tools/aidlc-channel.ts";
 import { copyChannelOmits, projectionFiles, walkFiles } from "../core/tools/aidlc-distribution.ts";
@@ -20,8 +21,10 @@ import { targetTriple } from "../core/tools/aidlc-install-paths.ts";
 import {
   digest,
   releaseCopyRuntimeAsset,
+  releaseDownloadName,
   releaseRuntimeAsset,
   type ReleaseAsset,
+  type ReleaseDownload,
   ROOT_LIFECYCLE_CAPABILITY,
   type ReleaseManifest,
 } from "../core/tools/aidlc-release.ts";
@@ -281,6 +284,14 @@ function build(argv: string[]): void {
   rmSync(output, { recursive: true, force: true });
   mkdirSync(output, { recursive: true });
   const assets: ReleaseAsset[] = [];
+  const downloads: ReleaseDownload[] = [];
+  const addDownload = (asset: ReleaseAsset, data: Buffer): void => {
+    const name = releaseDownloadName(asset);
+    if (!name) throw new Error(`${asset.name} has no smaller file`);
+    const path = join(output, name);
+    writeFileSync(path, data);
+    downloads.push({ name, asset: asset.name, sha256: digest(path), bytes: data.length });
+  };
   const distributions: ReleaseManifest["distributions"] = [];
 
   const copyRuntimeEntries: ArchiveEntry[] = [];
@@ -363,14 +374,16 @@ function build(argv: string[]): void {
     const path = join(output, name);
     copyFileSync(input.source, path);
     chmodSync(path, 0o755);
-    assets.push({
+    const asset: ReleaseAsset = {
       name,
       sha256: input.sha256,
       bytes: input.bytes,
       kind: "binary",
       target: input.target,
       ...(verification ? { verification } : {}),
-    });
+    };
+    assets.push(asset);
+    addDownload(asset, gzipSync(readFileSync(path), { level: 9 }));
   }
   if (requireReleaseMatrix) {
     const expected = [
@@ -450,6 +463,7 @@ function build(argv: string[]): void {
     sourceDigest: releaseSourceDigest(),
     distributions,
     assets,
+    downloads,
     capabilities: [ROOT_LIFECYCLE_CAPABILITY],
   };
   writeFileSync(join(output, "version.json"), `${JSON.stringify(manifest, null, 2)}\n`);

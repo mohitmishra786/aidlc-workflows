@@ -101,6 +101,7 @@ import {
   acquireRelease,
   digest,
   readReleaseManifest,
+  readReleaseProgram,
   releaseRuntimeAsset,
   releaseSupportsRootLifecycle,
   ReleaseUnavailableError,
@@ -2286,12 +2287,15 @@ async function installVersion(options: {
   try {
     const candidate = join(temporary, version);
     mkdirSync(join(candidate, "runtime"), { recursive: true });
-    const binarySource = join(release.directory, binaryAsset(target));
     const candidateExecutable = join(
       candidate,
       process.platform === "win32" ? "aidlc.exe" : "aidlc",
     );
-    writeFileSync(candidateExecutable, readFileSync(binarySource), { mode: 0o755 });
+    writeFileSync(
+      candidateExecutable,
+      readReleaseProgram(release.directory, release.manifest, binaryAsset(target)),
+      { mode: 0o755 },
+    );
     if (process.platform !== "win32") chmodSync(candidateExecutable, 0o755);
     extractTarGz(join(release.directory, runtimeAsset), candidate, {
       reservedTopLevelNames: [

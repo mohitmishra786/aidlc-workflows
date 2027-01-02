@@ -12,6 +12,7 @@ import {
 } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, isAbsolute, join, resolve } from "node:path";
+import { gunzipSync } from "node:zlib";
 import {
   compareVersions,
   parseVersion,
@@ -41,6 +42,20 @@ export type ReleaseAsset = {
   };
 };
 
+// A smaller file that holds the same content as one of the assets, for the
+// installers and releases that know it; the asset stays published for the rest.
+// It is listed here and not among the assets: 2.8 refuses a release with an
+// asset kind it does not know, and every release up to 2.12.0 refuses a
+// checksums.txt row that is no asset. Its checksum is version.json's, which
+// checksums.txt covers.
+export type ReleaseDownload = {
+  name: string;
+  /** The asset it stands in for. */
+  asset: string;
+  sha256: string;
+  bytes: number;
+};
+
 export type ReleaseManifest = {
   schemaVersion: 1;
   version: string;
@@ -49,6 +64,8 @@ export type ReleaseManifest = {
   sourceDigest?: string;
   distributions: Array<{ name: string; productName: string }>;
   assets: ReleaseAsset[];
+  // Older releases omit the field, and older readers ignore it.
+  downloads?: ReleaseDownload[];
   // What this release's own lifecycle can do. Older releases omit the field,
   // and older readers ignore it.
   capabilities?: string[];
@@ -66,6 +83,36 @@ export function releaseSupportsRootLifecycle(manifest: Pick<ReleaseManifest, "ca
 
 export function releaseRuntimeAsset(version: string): string {
   return `aidlc-runtime-${requireVersion(version)}.tar.gz`;
+}
+
+/** The name of an asset's smaller file, or null for one that has none. */
+export function releaseDownloadName(asset: Pick<ReleaseAsset, "name" | "kind">): string | null {
+  return asset.kind === "binary" ? `${asset.name}.gz` : null;
+}
+
+function releaseDownload(manifest: ReleaseManifest, asset: ReleaseAsset): ReleaseDownload | undefined {
+  const name = releaseDownloadName(asset);
+  return manifest.downloads?.find((item) => item.asset === asset.name && item.name === name);
+}
+
+/** The program of a verified release directory, which may hold only its gzip file. */
+export function readReleaseProgram(directory: string, manifest: ReleaseManifest, name: string): Buffer {
+  const path = join(directory, name);
+  if (existsSync(path)) return readFileSync(path);
+  const asset = manifest.assets.find((candidate) => candidate.name === name);
+  const packed = asset && releaseDownload(manifest, asset);
+  if (!packed) throw new Error(`release is missing ${name}`);
+  let program: Buffer;
+  try {
+    program = gunzipSync(readFileSync(join(directory, packed.name)), { maxOutputLength: asset.bytes });
+  } catch {
+    throw new Error(`${packed.name}: could not be unpacked`);
+  }
+  const actual = createHash("sha256").update(program).digest("hex");
+  if (actual !== asset.sha256) {
+    throw new Error(`${packed.name}: checksum mismatch for ${name} (expected ${asset.sha256}, got ${actual})`);
+  }
+  return program;
 }
 
 export function releaseCopyRuntimeAsset(version: string): string {
@@ -413,6 +460,19 @@ export function readReleaseManifest(directory: string): ReleaseManifest {
   ) {
     throw new Error("version.json contains invalid capabilities");
   }
+  if (manifest.downloads !== undefined) {
+    if (!Array.isArray(manifest.downloads)) throw new Error("version.json contains invalid downloads");
+    for (const item of manifest.downloads) {
+      if (
+        !item || typeof item.name !== "string" || typeof item.asset !== "string" ||
+        !/^[a-f0-9]{64}$/.test(item.sha256) ||
+        !Number.isSafeInteger(item.bytes) || item.bytes < 0 || item.bytes > MAX_ASSET_BYTES
+      ) {
+        throw new Error("version.json contains invalid downloads");
+      }
+      safeAssetName(item.name);
+    }
+  }
   if (!Array.isArray(manifest.distributions) || manifest.distributions.length === 0) {
     throw new Error("version.json contains no distributions");
   }
@@ -455,6 +515,15 @@ export function readReleaseManifest(directory: string): ReleaseManifest {
   return manifest;
 }
 
+export function verifyReleaseDownload(directory: string, item: ReleaseDownload): void {
+  const path = join(directory, item.name);
+  const actual = digest(path);
+  if (actual !== item.sha256) {
+    throw new Error(`${item.name}: checksum mismatch (expected ${item.sha256}, got ${actual})`);
+  }
+  if (statSync(path).size !== item.bytes) throw new Error(`${item.name}: size mismatch`);
+}
+
 export function verifyReleaseDirectory(
   directory: string,
   required: readonly string[] = [],
@@ -472,6 +541,11 @@ export function verifyReleaseDirectory(
   for (const asset of manifest.assets) {
     const path = join(root, asset.name);
     if (!existsSync(path)) {
+      const packed = releaseDownload(manifest, asset);
+      if (packed && existsSync(join(root, packed.name))) {
+        verifyReleaseDownload(root, packed);
+        continue;
+      }
       if (allowSubset && !required.includes(asset.name)) continue;
       throw new Error(`release is missing ${asset.name}`);
     }
@@ -994,23 +1068,36 @@ export async function acquireRelease(options: {
     if (names?.length) {
       for (const asset of selected) validateSelectedAsset(asset, manifest.version);
     }
+    const fetchFile = (file: { name: string; bytes: number }): Promise<void> =>
+      download(
+        releaseUrl(
+          settings.baseUrl ||
+            defaultReleaseBaseUrl(),
+          version || manifest.version,
+          file.name,
+        ),
+        join(temporary, file.name),
+        Math.max(EXTENDED_SUBPROCESS_TIMEOUT_MS, Math.ceil(file.bytes / (128 * 1024)) * 1000),
+        settings.caBundle,
+      );
     for (const asset of selected) {
       if (releasedChecksums.get(asset.name) !== asset.sha256) {
         throw new Error(`${asset.name}: released checksum does not match version.json`);
       }
       const local = () => options.onMachine?.(manifest, asset.name) ?? null;
       if (assetFromMachine(local, asset, join(temporary, asset.name))) continue;
-      await download(
-        releaseUrl(
-          settings.baseUrl ||
-            defaultReleaseBaseUrl(),
-          version || manifest.version,
-          asset.name,
-        ),
-        join(temporary, asset.name),
-        Math.max(EXTENDED_SUBPROCESS_TIMEOUT_MS, Math.ceil(asset.bytes / (128 * 1024)) * 1000),
-        settings.caBundle,
-      );
+      const packed = releaseDownload(manifest, asset);
+      if (packed) {
+        try {
+          await fetchFile(packed);
+          continue;
+        } catch (error) {
+          // A mirror may hold only the files it always had: the asset itself
+          // is downloaded then, and its own failure is the one reported.
+          if (!(error instanceof ReleaseUnavailableError)) throw error;
+        }
+      }
+      await fetchFile(asset);
     }
     const subset: ReleaseManifest = { ...manifest, assets: selected };
     writeFileSync(join(temporary, "version.json"), `${JSON.stringify(subset, null, 2)}\n`);
