@@ -647,7 +647,16 @@ try {
   $Version = $manifest.version
 
   $runtimeAsset = "aidlc-runtime-$Version.tar.gz"
-  $assets = @("aidlc-windows-x64.exe", $runtimeAsset)
+  $program = 'aidlc-windows-x64.exe'
+  # The smaller forms of the same two files, when this release lists them. .NET
+  # unpacks the .gz here; the program itself unpacks the .tar.zst.
+  $compressed = $null
+  if (-not $From) {
+    $listed = @($manifest.assets | ForEach-Object { $_.name })
+    if ($listed -contains "$program.gz") { $compressed = "$program.gz" }
+    if ($listed -contains "aidlc-runtime-$Version.tar.zst") { $runtimeAsset = "aidlc-runtime-$Version.tar.zst" }
+  }
+  $assets = @($(if ($compressed) { $compressed } else { $program }), $runtimeAsset)
   foreach ($name in $assets) {
     $asset = @($manifest.assets | Where-Object { $_.name -eq $name })
     if ($asset.Count -ne 1) {
@@ -682,7 +691,21 @@ try {
     Unblock-File -LiteralPath $output -ErrorAction SilentlyContinue
   }
 
-  $binary = Join-Path $temporary 'aidlc-windows-x64.exe'
+  $binary = Join-Path $temporary $program
+  if ($compressed) {
+    $packed = Join-Path $temporary $compressed
+    $source = [IO.File]::OpenRead($packed)
+    try {
+      $gzip = New-Object IO.Compression.GZipStream($source, [IO.Compression.CompressionMode]::Decompress)
+      $target = [IO.File]::Create($binary)
+      try { $gzip.CopyTo($target) } finally { $target.Dispose(); $gzip.Dispose() }
+    } finally { $source.Dispose() }
+    Remove-Item -LiteralPath $packed -Force
+    $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $binary).Hash.ToLowerInvariant()
+    if ($actual -ne (Get-ExpectedHash -Checksums $checksumsPath -Name $program)) {
+      Stop-Install -Code 4 -Status 'failed' -Message "checksum mismatch for $program"
+    }
+  }
   $arguments = @('system', 'lifecycle', 'install-apply', '--version', $Version, '--from', $temporary)
   # -Yes also answers yes to replacing a bin\aidlc that AI-DLC did not write
   # (the file is kept as a backup); at a terminal the binary asks instead.
