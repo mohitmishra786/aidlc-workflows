@@ -1,0 +1,38 @@
+name: tmp size tests
+on:
+  push:
+    branches: ["tmp/size-*"]
+permissions:
+  contents: read
+env:
+  GIT_CONFIG_COUNT: "1"
+  GIT_CONFIG_KEY_0: core.autocrlf
+  GIT_CONFIG_VALUE_0: "false"
+defaults:
+  run:
+    shell: bash
+jobs:
+  tests:
+    name: tests ${{ matrix.v.name }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15, windows-latest]
+        v:
+          - {name: today, bun: "1.4.4", flags: ""}
+          - {name: bc-names, bun: "1.4.4", flags: "--bytecode --format=esm --minify-syntax --minify-whitespace"}
+          - {name: trim-min-bc, bun: "1.5.0", flags: "--trim --minify --bytecode --format=esm"}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with: {persist-credentials: false}
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with: {bun-version: "${{ matrix.v.bun }}"}
+      - run: bun install --frozen-lockfile
+      - run: bun scripts/package.ts
+      - name: Every test file that compiles or installs the program, with the repository's own runner
+        env: {SIZE_FLAGS: "${{ matrix.v.flags }}"}
+        run: |
+          set +eo pipefail; r=0; bash tests/run-tests.sh --debug -P 4 --no-llm --unit --integration --file-timeout 2400 --run-timeout 4800 --filter '^(t-ci-update-from-previous|t-config-pin-mid-workflow|t-copilot-directive-budget|t-copy-launch-project-config|t-dotenv-guard|t-engine-from-code-repo|t-guard-native-remedies|t-kiro-ide-native-recovery|t-native-catch-up|t-native-engine-caller-lines|t-native-hook-project-root|t-native-install-hooks|t-native-plugin-command|t-native-plugin-test|t-plugin-named-commands|t-summary-plan-prerequisite-native|t-windows-native-launcher|t198-compose-surfaces|t230-dispatcher-routes|t238-build-binaries|t242-plugin-state|t243-install-mechanism|t244-install-management|t260-unit-lifecycle-receipts|t270-metrics-transport|t305-public-cli-color|t314-plugin-reinstall-doctor|t326-team-unit-merge)(\.|$)' > run.log 2>&1 || r=$?
+          tail -60 run.log; grep -E "\(fail\)" run.log | sort -u | sed 's/^/@@BAD /' | head -60; f=$(ls -td tests/logs/*/ | head -1); find "$f" -name 'summary*' | head; cat "$f"/summary.txt | sed 's/^/@@SUM /' | head -120; exit $r
