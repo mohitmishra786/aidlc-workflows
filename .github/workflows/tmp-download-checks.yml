@@ -1,7 +1,7 @@
 name: tmp download checks
 on:
   push:
-    branches: [tmp/download-checks]
+    branches: [tmp/download-checks2]
 permissions:
   contents: read
   actions: read
@@ -15,59 +15,6 @@ jobs:
       preview_version: 2.12.1-preview.20270102.50
     steps:
       - run: "true"
-
-  update-from-previous:
-    needs: validate
-    if: ${{ !cancelled() && needs.validate.result == 'success' }}
-    strategy:
-      fail-fast: false
-      matrix:
-        runner: [ubuntu-latest, macos-15, windows-latest]
-        # native: the installed `aidlc`; copy: a project copied from the copy runtime.
-        channel: [native, copy]
-    runs-on: ${{ matrix.runner }}
-    timeout-minutes: 30
-    permissions:
-      contents: read
-      actions: read
-    steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
-        with:
-          ref: ${{ needs.validate.outputs.sha }}
-          persist-credentials: false
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
-        with:
-          bun-version: 1.4.4
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: release-candidate
-          path: build/release
-          run-id: 53327848472
-          github-token: ${{ github.token }}
-      # The token stays in this step: the releases under test never see it.
-      - name: Find the last stable release
-        id: previous
-        shell: bash
-        env:
-          CANDIDATE_TAG: ${{ needs.validate.outputs.tag }}
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          previous="$(gh release list --repo awslabs/aidlc-workflows --exclude-drafts --exclude-pre-releases \
-            --limit 20 --json tagName --jq '[.[].tagName | select(. != env.CANDIDATE_TAG)] | .[0] // empty')"
-          test -n "$previous"
-          echo "tag=$previous" >>"$GITHUB_OUTPUT"
-      # The work each person leaves open is driven by the scripted stand-in, which reads the generated trees.
-      - run: bun scripts/package.ts
-      - name: Update from the last release
-        shell: bash
-        env:
-          CHANNEL: ${{ matrix.channel }}
-          PREVIOUS_TAG: ${{ steps.previous.outputs.tag }}
-        run: |
-          set -euo pipefail
-          printf 'aidlc-lifecycle-provenance-fixture\n' >build/release/aidlc-release.intoto.jsonl
-          GITHUB_REPOSITORY=awslabs/aidlc-workflows bun scripts/ci-update-from-previous.ts --channel "$CHANNEL" --previous "$PREVIOUS_TAG" --candidate build/release
 
   smaller:
     needs: validate

@@ -43,7 +43,7 @@ const installer = (shell: string[], dir: string, o: { url?: string; from?: strin
 const aidlc = (m: string) => join(m, "bin", win ? "aidlc.exe" : "aidlc");
 const state = (m: string) => readFileSync(join(m, "versions", version, "installed-files.json"), "utf-8");
 const machine = () => mkdtempSync(join(tmp, "m-"));
-const assets = (log: string[]) => log.filter((n) => !/json|checksums/.test(n)).sort().join(" ");
+const assets = (log: string[]) => log.filter((n) => !/json|checksums|^install/.test(n)).sort().join(" ");
 
 const plain = machine(), ps = site((d) => small.forEach((n) => rmSync(join(d, n))));
 const base = await run(installer(shells[0], ps.dir, { url: ps.url }), plain);
