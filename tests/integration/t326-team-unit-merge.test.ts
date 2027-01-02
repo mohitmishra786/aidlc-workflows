@@ -100,7 +100,7 @@ describe("t326 pinned team Unit merge", () => {
       process.execPath,
       [
         "build",
-        "--compile",
+        "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
         join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"),
         "--outfile",
         executable,

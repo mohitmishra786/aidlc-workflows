@@ -290,7 +290,7 @@ describe("t198 mid-flow compose -> in-flight dispatch, not an advance", () => {
       if (native) {
         mkdirSync(binDir);
         const built = spawnSync(BUN, [
-          "build", "--compile", join(harnessRoot, "tools", "aidlc.ts"),
+          "build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(harnessRoot, "tools", "aidlc.ts"),
           "--outfile", executable,
         ], { encoding: "utf-8", timeout: 60_000 });
         expect(built.status, `${built.stdout}\n${built.stderr}`).toBe(0);

@@ -2706,7 +2706,7 @@ describe("t230 native review-brief dispatch", () => {
     // reaches its bundled delegate.
     const built = spawnSync(
       BUN,
-      ["build", "--compile", join(RELEASE_TOOLS_DIR, "aidlc.ts"), "--outfile", executable],
+      ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(RELEASE_TOOLS_DIR, "aidlc.ts"), "--outfile", executable],
       { cwd: REPO_ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) },
     );
     if (built.error) throw built.error;

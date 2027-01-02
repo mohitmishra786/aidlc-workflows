@@ -81,7 +81,7 @@ describe("a native Windows install hands aidlc's arguments on as typed", () => {
       try {
         const built = join(root, "aidlc.exe");
         const compiled = spawnSync(process.execPath, [
-          "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile",
+          "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
           "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig", "--outfile", built,
         ], { cwd: REPO_ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) });
         expect(compiled.status, `${compiled.stdout}\n${compiled.stderr}`).toBe(0);

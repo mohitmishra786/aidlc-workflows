@@ -113,7 +113,7 @@ beforeAll(() => {
   binary = join(root, process.platform === "win32" ? "aidlc.exe" : "aidlc");
   const built = spawnSync(
     process.execPath,
-    ["build", "--compile", join(RELEASE_ROOT, "claude", ".claude", "tools", "aidlc.ts"), "--outfile", binary],
+    ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(RELEASE_ROOT, "claude", ".claude", "tools", "aidlc.ts"), "--outfile", binary],
     { cwd: REPO_ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) },
   );
   expect(built.status, `${built.stdout}\n${built.stderr}`).toBe(0);

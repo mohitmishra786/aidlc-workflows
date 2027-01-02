@@ -118,7 +118,7 @@ beforeAll(() => {
   // own runs never load the .env files or the bunfig.toml of the folder they run in.
   const engine = join(root, fixture.binaryName);
   const built = spawnSync(process.execPath, [
-    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile",
+    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
     "--no-compile-autoload-dotenv", "--no-compile-autoload-bunfig", "--outfile", engine,
   ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
   expect(built.status, built.stdout + built.stderr).toBe(0);

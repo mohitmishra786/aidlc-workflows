@@ -59,7 +59,7 @@ beforeAll(() => {
   binary = join(install, process.platform === "win32" ? "aidlc.exe" : "aidlc");
   const result = spawnSync(process.execPath, [
     "build", join(runtimeRoot, "claude", ".claude", "tools", "aidlc.ts"),
-    "--compile", "--outfile", binary,
+    "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", binary,
   ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
   expect(result.status, result.stdout + result.stderr).toBe(0);
   // Copy rather than link the payload, as an install does, so a write into it

@@ -18,7 +18,7 @@ test("native Codex summary receipt precedes the plan without authorizing generat
   try {
     const runtime = join(ROOT, "dist-release");
     const binary = join(scratch, process.platform === "win32" ? "aidlc.exe" : "aidlc");
-    const build = spawnSync(process.execPath, ["build", join(runtime, "claude", ".claude", "tools", "aidlc.ts"), "--compile", "--outfile", binary], {
+    const build = spawnSync(process.execPath, ["build", join(runtime, "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", binary], {
       cwd: ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS),
     });
     expect(build.status, `${build.stdout}\n${build.stderr}`).toBe(0);

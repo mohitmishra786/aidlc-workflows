@@ -7817,7 +7817,7 @@ describe("t243 release lifecycle", () => {
     const source = join(machine, "started-in.ts");
     writeFileSync(source, 'require("node:fs").writeFileSync(process.env.AIDLC_T243_STARTED_IN, process.cwd());\n');
     const binary = join(machine, INSTALLED_EXECUTABLE);
-    const built = spawnSync(BUN, ["build", "--compile", source, "--outfile", binary], {
+    const built = spawnSync(BUN, ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), source, "--outfile", binary], {
       encoding: "utf-8",
       timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS),
     });

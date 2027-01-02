@@ -1350,7 +1350,7 @@ if (${once === undefined ? "true" : `!(await Bun.file(${JSON.stringify(once)}).e
     const machine = temp("aidlc-plugin-engine-");
     const engine = join(machine, process.platform === "win32" ? "aidlc.exe" : "aidlc");
     const built = spawnSync(process.execPath, [
-      "build", "--compile", join(release, ".claude", "tools", "aidlc.ts"), "--outfile", engine,
+      "build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(release, ".claude", "tools", "aidlc.ts"), "--outfile", engine,
     ], { cwd: machine, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
     expect(built.status, `${built.stdout}${built.stderr}`).toBe(0);
 

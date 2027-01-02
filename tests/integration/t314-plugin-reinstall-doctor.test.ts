@@ -138,7 +138,7 @@ describe("t314 doctor detects plugin composition erased by an engine reinstall",
       mkdirSync(binDir, { recursive: true });
       executable = join(binDir, process.platform === "win32" ? "aidlc.exe" : "aidlc");
       const built = spawnSync(BUN, [
-        "build", "--compile", join(nativeRoot, ".claude", "tools", "aidlc.ts"),
+        "build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(nativeRoot, ".claude", "tools", "aidlc.ts"),
         "--outfile", executable,
       ], { encoding: "utf-8", timeout: TIMEOUT_MS - 5_000 });
       expect(built.status, `${built.stdout}\n${built.stderr}`).toBe(0);

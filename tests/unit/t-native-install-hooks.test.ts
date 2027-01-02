@@ -217,7 +217,7 @@ beforeAll(() => {
   // engine in its place so the installed launcher runs real hooks.
   const engine = join(root, fixture.binaryName);
   const built = spawnSync(process.execPath, [
-    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", "--outfile", engine,
+    "build", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", engine,
   ], { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS) });
   expect(built.status, built.stdout + built.stderr).toBe(0);
   const active = join(machine, "versions", AIDLC_VERSION, process.platform === "win32" ? "aidlc.exe" : "aidlc");

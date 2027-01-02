@@ -3242,7 +3242,7 @@ describe("t244 removal commands say what they remove and ask nothing", () => {
         const dispatcher = join(machine, "versions", newer, "aidlc.exe");
         const built = spawnSync(
           process.execPath,
-          ["build", "--compile", join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--outfile", dispatcher],
+          ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), join(REPO_ROOT, "dist-release", "claude", ".claude", "tools", "aidlc.ts"), "--outfile", dispatcher],
           { cwd: REPO_ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) },
         );
         expect(built.status, `${built.stdout}\n${built.stderr}`).toBe(0);
@@ -3441,7 +3441,7 @@ describe("t244 Windows and completion release surfaces", () => {
       );
       const build = spawnSync(
         process.execPath,
-        ["build", "--compile", source, "--outfile", output],
+        ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), source, "--outfile", output],
         { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) },
       );
       expect(build.status, `${build.stdout}\n${build.stderr}`).toBe(0);
@@ -3646,7 +3646,7 @@ describe("t244 Windows and completion release surfaces", () => {
         process.execPath,
         [
           "build",
-          "--compile",
+          "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
           join(runtime, ".claude", "tools", "aidlc.ts"),
           "--outfile",
           executable,
@@ -3662,7 +3662,7 @@ describe("t244 Windows and completion release surfaces", () => {
       );
       const build = spawnSync(
         process.execPath,
-        ["build", "--compile", source, "--outfile", probe],
+        ["build", "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), source, "--outfile", probe],
         { encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) },
       );
       expect(build.status, `${build.stdout}\n${build.stderr}`).toBe(0);

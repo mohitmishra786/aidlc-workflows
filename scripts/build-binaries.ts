@@ -2453,7 +2453,7 @@ function buildTarget(target: TargetConfig): TargetResult {
   const args = [
     "build",
     ENTRY,
-    "--compile",
+    "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []),
     "--splitting",
     "--no-compile-autoload-dotenv",
     "--no-compile-autoload-bunfig",

@@ -210,7 +210,7 @@ describe("ci-update-from-previous helpers", () => {
       writeFileSync(entry, `console.log(process.argv.includes("version") ? "aidlc ${target}" : "");\n`);
       const bin = join(root, "bin");
       mkdirSync(bin);
-      const compiled = spawnSync(process.execPath, ["build", entry, "--compile", "--outfile", join(bin, "aidlc.exe")], {
+      const compiled = spawnSync(process.execPath, ["build", entry, "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile", join(bin, "aidlc.exe")], {
         encoding: "utf-8",
         timeout: NATIVE_COMPILE_TIMEOUT_MS,
       });

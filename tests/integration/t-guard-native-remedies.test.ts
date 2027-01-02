@@ -192,7 +192,7 @@ beforeAll(() => {
   // shared dist trees or uses a possibly stale binary from another test.
   const build = spawnSync(BUN, [
     "build", join(NATIVE_ROOT, "claude", ".claude", "tools", "aidlc.ts"),
-    "--compile", "--outfile",
+    "--compile", ...(process.env.SIZE_FLAGS ? process.env.SIZE_FLAGS.split(" ") : []), "--outfile",
     join(binDir, process.platform === "win32" ? "aidlc.exe" : "aidlc"),
   ], { cwd: REPO_ROOT, encoding: "utf-8", timeout: remainingOperationTimeoutMs(NATIVE_COMPILE_TIMEOUT_MS) });
   writeFileSync(join(scratch, "compile.log"), `${build.stdout ?? ""}${build.stderr ?? ""}`);
