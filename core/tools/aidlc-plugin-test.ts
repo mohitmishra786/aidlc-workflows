@@ -3,7 +3,7 @@
 
 import { discoverInstalledPluginNames } from "./aidlc-config-diagnostics.ts";
 import { LONG_SUBPROCESS_TIMEOUT_MS } from "./aidlc-runtime-budget.ts";
-import { bunLaunchFlags, discoverProjectHarnesses, harnessIdFromTyped, isCompiledExecutable, typedHarnessName } from "./aidlc-runtime-paths.ts";
+import { bunLaunchFlags, discoverProjectHarnesses, harnessIdFromTyped, isCompiledExecutable, RUN_SCRIPT_ENV, typedHarnessName } from "./aidlc-runtime-paths.ts";
 import { createHash } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import {
@@ -137,7 +137,7 @@ function candidateProcessEnv(): NodeJS.ProcessEnv {
   // AIDLC_COMPILED_EXECUTABLE compose spawns those tools by path too; its
   // native spelling (`aidlc engine ...`) would reach Bun as a file name.
   if (isCompiledExecutable()) {
-    env.BUN_BE_BUN = "1";
+    env[RUN_SCRIPT_ENV] = "tree";
     delete env.AIDLC_COMPILED_EXECUTABLE;
   }
   return env;

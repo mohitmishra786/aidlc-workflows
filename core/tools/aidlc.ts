@@ -40,6 +40,8 @@ import {
   discoverProjectHarnesses,
   enclosingProjectDir,
   isCompiledExecutable,
+  isCompiledModuleUrl,
+  RUN_SCRIPT_ENV,
   kiroTreeLayout,
   packagedHarnessRoot,
   discoverableRuntimeHarness,
@@ -4545,7 +4547,28 @@ async function runPluginCommand(
   }
 }
 
+// A program the engine starts to run one script file with its own runtime: the
+// compiled engine has no `bun` command line (Bun's --trim leaves it out), so a
+// plugin's script runs here, in a process of its own, as the main module. Bun's
+// two launch options may stand before the script; they have nothing to do in a
+// compiled engine, which loads no .env file and no bunfig.toml.
+async function runScriptAsMain(args: readonly string[]): Promise<void> {
+  const at = args.findIndex((word) => word !== "--no-env-file" && !word.startsWith("--config="));
+  if (at < 0) throw new Error(`${RUN_SCRIPT_ENV} is set, but no script is named`);
+  const script = resolve(args[at]);
+  if (!existsSync(script)) throw new Error(`Module not found "${args[at]}"`);
+  if (process.env[RUN_SCRIPT_ENV] === "once") delete process.env[RUN_SCRIPT_ENV];
+  process.argv = [process.argv[0], script, ...args.slice(at + 1)];
+  // import.meta.main and require.main are read against Bun.main.
+  (Bun as { main: string }).main = script;
+  await import(pathToFileURL(script).href);
+}
+
 export async function main(rawArgv: string[]): Promise<void> {
+  if (isCompiledModuleUrl(import.meta.url) && process.env[RUN_SCRIPT_ENV]) {
+    await runScriptAsMain(rawArgv);
+    return;
+  }
   if (
     rawArgv[0] === "--internal-aidlc-record-human-turn" &&
     rawArgv.length === 2 &&

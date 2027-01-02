@@ -209,6 +209,12 @@ const PROJECTED_INVOKE = "{{INVOKE}}";
 // to start. The compiled engine is built with both autoloads off.
 export const BUN_LAUNCH_CONFIG = "aidlc-bunfig.toml";
 
+// Set for a child of the compiled engine that is to run a script file as its
+// main module: "once" for that child alone (a plugin's script, whose own
+// `aidlc` is the engine again), "tree" for it and every program it starts with
+// its own process.execPath (`aidlc plugin test`).
+export const RUN_SCRIPT_ENV = "AIDLC_RUN_SCRIPT";
+
 // The two words a Bun child of engine code gets after the executable, its
 // config path absolute (a child may run from any folder). None for a child of
 // the compiled engine, which is the engine again, unless the caller says the

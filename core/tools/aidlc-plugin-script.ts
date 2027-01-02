@@ -26,6 +26,7 @@ import {
   isCompiledExecutable,
   packagedDistributionRoot,
   packagedHarnessRoot,
+  RUN_SCRIPT_ENV,
 } from "./aidlc-runtime-paths.ts";
 
 export const PLUGIN_SCRIPT_PRELOAD = "aidlc-plugin-script-preload.ts";
@@ -84,25 +85,14 @@ export function pluginScriptLaunch(options: {
   }
   if (!pathContainedBy(realToolsDir, realScript)) return { ok: false, reason: "real-outside", script, toolsDir };
   const executable = compiledExecutable();
-  const runtimeTools = executable ? nativeTools(options.harnessDir) : undefined;
-  const preload = runtimeTools !== undefined && existsSync(join(runtimeTools, PLUGIN_SCRIPT_PRELOAD))
-    ? join(runtimeTools, PLUGIN_SCRIPT_PRELOAD)
-    : null;
   return {
     ok: true,
     script: realScript,
     command: executable ?? process.execPath,
-    // The compiled engine's own children get no Bun options, since they are
-    // the engine; this one is Bun, so it says so, and in the compiled engine
-    // names the runtime's tools folder.
-    args: [
-      ...bunLaunchFlags(isCompiledExecutable() ? runtimeTools : undefined, true),
-      ...(preload ? ["--preload", preload] : []),
-      realScript,
-    ],
+    args: [...bunLaunchFlags(), realScript],
     env: {
       ...(options.env ?? process.env),
-      ...(executable ? { BUN_BE_BUN: "1" } : {}),
+      ...(executable ? { [RUN_SCRIPT_ENV]: "once" } : {}),
       AIDLC_PROJECT_DIR: options.projectDir,
       AIDLC_HARNESS_DIR: options.harnessDir,
       AIDLC_PLUGIN_NAME: options.plugin,

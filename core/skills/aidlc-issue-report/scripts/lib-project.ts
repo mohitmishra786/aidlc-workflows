@@ -273,7 +273,7 @@ export function doctorEnv(cmd: string[], execPath: string, base: NodeJS.ProcessE
   const { BUN_BE_BUN: _inherited, CLAUDE_PROJECT_DIR: _claude, AIDLC_PROJECT_DIR: _aidlc, AIDLC_HARNESS_NAME: _name, AIDLC_HARNESS_DIR: _dir, ...env } = base;
   if (harnessDir) env.AIDLC_HARNESS_DIR = harnessDir;
   const isBun = /(^|[\\/])bun(\.exe)?$/i.test(execPath);
-  if (cmd[0] === execPath && cmd.length > 1 && !isBun) env.BUN_BE_BUN = "1";
+  if (cmd[0] === execPath && cmd.length > 1 && !isBun) env.AIDLC_RUN_SCRIPT = "once";
   return env;
 }
 
