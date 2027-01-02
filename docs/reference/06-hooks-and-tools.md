@@ -428,14 +428,31 @@ cost one card up to six engine loads instead of one (#4779).
 
 #### Kiro CLI (V2) adapter
 
-Each guard the agent files register before a tool call (`state-transition-guard`,
-`reviewer-scope`, `review-freeze`, `plan-approval-guard`) and
-`deliver-stage-rules` runs its core hook inside the adapter's process, as on the
-other hosts: imported from beside the adapter through `runHookHere`, in the
-working folder and with the project pins its child would have been given. A hook
-that cannot be imported runs as a child as before; every other core hook the
-adapter starts, the human-turn hook among them, keeps its child. Run as children,
-they cost a shell call seven engine loads instead of four (#4252).
+Before a shell call, a file write or a subagent launch, each agent file
+registers one command, and the adapter runs that agent's guards for the call in
+its one process, in order (`GUARD_GROUPS` in the adapter):
+
+| Target | Registered by | Guards |
+|--------|---------------|--------|
+| `guards` | the `aidlc` agent | state-transition, the roll-forward check after a read-only command (`guard-tool-call`), review-freeze, `deliver-stage-rules`, plan-approval |
+| `agent-guards <agent>` | the agents it hands work to | state-transition, review-freeze, plan-approval |
+| `reviewer-guards <agent>` | the three reviewers | state-transition, reviewer-scope, review-freeze, plan-approval |
+
+Each guard keeps the tools it judges by its own check of the payload, so a write
+reaches no state-transition guard here, and a reviewer's read still registers
+`reviewer-scope` alone. Every guard runs even after one refuses; the call is
+refused when any guard refuses, with each refusal once on stderr; and a guard
+that fails on its own refuses nothing. Each guard is also a target of its own, for
+a project whose agent files still register them one by one: the next
+`aidlc config` there writes the one command.
+
+Each guard's core hook runs inside the adapter's process, as on the other hosts:
+imported from beside the adapter through `runHookHere`, in the working folder and
+with the project pins its child would have been given. A hook that cannot be
+imported runs as a child as before; every other core hook the adapter starts, the
+human-turn hook among them, keeps its child. As rows of their own with their
+hooks as children, the guards cost a shell call seven engine loads instead of one
+(#4252).
 
 #### Copilot adapter
 

@@ -111,6 +111,7 @@ const ADAPTER_TOOL_NAMES = FIXTURES._adapter_tool_names as {
 // the per-intent workspace shell + the state fixture into the default record (so
 // the active-intent cursor resolves) + the resolved audit SHARD (pinned clone-id
 // so audit reads are deterministic).
+const REVIEWERS = ["aidlc-architecture-reviewer-agent", "aidlc-code-reviewer-agent", "aidlc-product-lead-agent"];
 const PINNED_CLONE_ID = "testcloneid147";
 function pinnedShardName(): string {
   const host =
@@ -2295,27 +2296,16 @@ if (args[0] === "engine" && args[1] === "orchestrate") {
           }>;
         };
       };
-      expect(config.hooks?.preToolUse ?? [], name).toContainEqual({
-        matcher: "execute_bash",
-        command: withCopyLaunchOptions(
-          `bun .kiro/tools/aidlc.ts engine adapter kiro state-transition-guard ${config.name}${kiroManifest.hookCommandSuffix}`,
-        ),
-        timeout_ms: EXTENDED_SUBPROCESS_TIMEOUT_MS,
-      });
-      expect(config.hooks?.preToolUse ?? [], name).toContainEqual({
-        matcher: "fs_write",
-        command: withCopyLaunchOptions(
-          `bun .kiro/tools/aidlc.ts engine adapter kiro plan-approval-guard${kiroManifest.hookCommandSuffix}`,
-        ),
-        timeout_ms: EXTENDED_SUBPROCESS_TIMEOUT_MS,
-      });
-      expect(config.hooks?.preToolUse ?? [], name).toContainEqual({
-        matcher: "execute_bash",
-        command: withCopyLaunchOptions(
-          `bun .kiro/tools/aidlc.ts engine adapter kiro plan-approval-guard${kiroManifest.hookCommandSuffix}`,
-        ),
-        timeout_ms: EXTENDED_SUBPROCESS_TIMEOUT_MS,
-      });
+      const group = REVIEWERS.includes(config.name) ? "reviewer-guards" : "agent-guards";
+      for (const matcher of ["execute_bash", "fs_write"]) {
+        expect((config.hooks?.preToolUse ?? []).filter((row) => row.matcher === matcher), `${name} ${matcher}`).toEqual([{
+          matcher,
+          command: withCopyLaunchOptions(
+            `bun .kiro/tools/aidlc.ts engine adapter kiro ${group} ${config.name}${kiroManifest.hookCommandSuffix}`,
+          ),
+          timeout_ms: EXTENDED_SUBPROCESS_TIMEOUT_MS,
+        }]);
+      }
     }
   });
 
@@ -3318,21 +3308,26 @@ describe("t147 Kiro CLI runs each guard's core hook inside the adapter's process
     return { pid: r.pid, code: r.status ?? -1, stdout: r.stdout ?? "", stderr: r.stderr ?? "" };
   }
 
-  // A hook that records the process it ran in, and whether `sees` existed then.
-  function standIn(dir: string, target: string, sees = dir): () => Array<{ pid: number; sees: boolean }> {
+  // A hook that records its name, the process it ran in and whether `sees`
+  // existed then, and answers as told.
+  type Answer = { code: number; stderr?: string; throws?: string; sees?: string };
+  function standIn(dir: string, target: string, answer: Answer = { code: 0 }): () => Array<{ target: string; pid: number; sees: boolean }> {
     const capture = join(dir, "guard-hooks.jsonl");
     writeFileSync(hookFile(dir, target), [
       'import { appendFileSync, existsSync } from "node:fs";',
       "export function run(_input: string): number {",
-      `  appendFileSync(${JSON.stringify(capture)}, JSON.stringify({ pid: process.pid, sees: existsSync(${JSON.stringify(sees)}) }) + "\\n");`,
-      "  return 0;",
+      `  const seen = { target: ${JSON.stringify(target)}, pid: process.pid, sees: existsSync(${JSON.stringify(answer.sees ?? dir)}) };`,
+      `  appendFileSync(${JSON.stringify(capture)}, JSON.stringify(seen) + "\\n");`,
+      answer.throws ? `  throw new Error(${JSON.stringify(answer.throws)});` : "",
+      answer.stderr ? `  process.stderr.write(${JSON.stringify(answer.stderr)});` : "",
+      `  return ${answer.code};`,
       "}",
       "if (import.meta.main) process.exit(run(await Bun.stdin.text()));",
     ].join("\n"), "utf-8");
     return () => {
       const lines = existsSync(capture) ? readFileSync(capture, "utf-8").trim().split("\n") : [];
       rmSync(capture, { force: true });
-      return lines.map((line) => JSON.parse(line) as { pid: number; sees: boolean });
+      return lines.map((line) => JSON.parse(line) as { target: string; pid: number; sees: boolean });
     };
   }
 
@@ -3386,7 +3381,7 @@ describe("t147 Kiro CLI runs each guard's core hook inside the adapter's process
         const pending = join(dir, CLAUDE_TURNS_PENDING_DIR, "chat-waiting.json");
         mkdirSync(dirname(pending), { recursive: true });
         writeFileSync(pending, "[]\n");
-        const ran = standIn(dir, "review-freeze", pending);
+        const ran = standIn(dir, "review-freeze", { code: 0, sees: pending });
         const r = guard(dir, GUARDS[2], compiled ? { AIDLC_COMPILED_EXECUTABLE: join(dir, "no-engine-here") } : {});
         expect(r.code, r.stderr).toBe(0);
         expect(ran().map((hook) => hook.sees), `compiled: ${compiled}`).toEqual([!compiled]);
@@ -3459,6 +3454,131 @@ describe("t147 Kiro CLI runs each guard's core hook inside the adapter's process
       expect(answers[0].code, `${item.name}: ${answers[0].stderr}`).toBe(item.code);
       expect(answers[0], item.name).toEqual(answers[1]);
     }
+  });
+
+  // The agent files register one command per tool. It runs the guards that had
+  // a row of their own, each for the tools it had one for.
+  describe("one command runs the guards of a call", () => {
+    const AGENT = "aidlc-quality-agent";
+    const report = 'bun .kiro/tools/aidlc.ts engine orchestrate report --stage requirements-analysis --result approved --user-input "Approve"';
+    type Group = Omit<Guard, "call">;
+    const MAIN: Group = { target: "guards", extra: [] };
+    const HELPER: Group = { target: "agent-guards", extra: [AGENT] };
+    const REVIEW: Group = { target: "reviewer-guards", extra: [REVIEWER] };
+    const SHELL = ["state-transition-guard", "review-freeze", "plan-approval-guard"];
+    const WRITE = ["review-freeze", "plan-approval-guard"];
+
+    test("each group runs its guards' hooks in the adapter's process, in order, for the tool of the call", () => {
+      inTree((dir) => {
+        let ran = () => [] as Array<{ target: string; pid: number }>;
+        for (const { target } of GUARDS) ran = standIn(dir, target);
+        const expected: Array<[Group, Guard["call"], string[]]> = [
+          [MAIN, shell("ls"), SHELL],
+          [MAIN, write("README.md"), WRITE],
+          [MAIN, DISPATCH, ["deliver-stage-rules", "plan-approval-guard"]],
+          [HELPER, shell("ls"), SHELL],
+          [HELPER, write("README.md"), WRITE],
+          [REVIEW, shell("ls"), ["state-transition-guard", "reviewer-scope", "review-freeze", "plan-approval-guard"]],
+          [REVIEW, write("README.md"), ["reviewer-scope", "review-freeze", "plan-approval-guard"]],
+        ];
+        for (const [group, call, hooks] of expected) {
+          const r = guard(dir, { ...group, call });
+          expect(r, `${group.target} ${call.tool_name}`).toEqual({ pid: r.pid, code: 0, stdout: "", stderr: "" });
+          expect(ran().map(({ target, pid }) => ({ target, pid })), `${group.target} ${call.tool_name}`)
+            .toEqual(hooks.map((target) => ({ target, pid: r.pid })));
+        }
+      });
+    });
+
+    test("every guard runs after one refuses, and each refusal is said once", () => {
+      inTree((dir) => {
+        standIn(dir, "state-transition-guard", { code: 2, stderr: "REFUSED-ALIKE\n" });
+        standIn(dir, "review-freeze", { code: 2, stderr: "REFUSED-ALIKE\n" });
+        const ran = standIn(dir, "plan-approval-guard", { code: 2, stderr: "REFUSED-TOO\n" });
+        const r = guard(dir, { ...MAIN, call: shell("ls") });
+        expect(r).toEqual({ pid: r.pid, code: 2, stdout: "", stderr: "REFUSED-ALIKE\nREFUSED-TOO\n" });
+        expect(ran().map((hook) => hook.target)).toEqual(SHELL);
+      });
+    });
+
+    test("a guard that throws refuses nothing, is recorded for doctor, and hides no later refusal", () => {
+      inTree((dir) => {
+        standIn(dir, "review-freeze");
+        const ran = standIn(dir, "state-transition-guard", { code: 0, throws: "STANDIN-THREW" });
+        for (const answer of [{ code: 0 }, { code: 2, stderr: "REFUSED\n" }]) {
+          standIn(dir, "plan-approval-guard", answer);
+          const r = guard(dir, { ...MAIN, call: shell("ls") });
+          expect(r).toEqual({ pid: r.pid, code: answer.code, stdout: "", stderr: answer.stderr ?? "" });
+          expect(ran().map((hook) => hook.target)).toEqual(SHELL);
+        }
+        const drops = join(seededRecordDir(dir), ".aidlc-engine", "hooks-health", "state-transition-guard.drops");
+        expect(readFileSync(drops, "utf-8")).toContain("state-transition-guard exited 1 under the Kiro CLI adapter: error: STANDIN-THREW");
+      });
+    });
+
+    // Only the aidlc agent registered this guard: an agent it hands work to
+    // types no command of the person's.
+    test("the guard against rolling forward after a read-only command holds the aidlc agent alone", () => {
+      inTree((dir) => {
+        const status = runAdapter(dir, "verb-intercept", { cwd: dir, prompt: "/aidlc --status" });
+        expect(status.code, status.stderr).toBe(0);
+        const next = shell("bun .kiro/tools/aidlc.ts engine orchestrate next");
+        const refused = guard(dir, { ...MAIN, call: next });
+        expect(refused.code, refused.stderr).toBe(2);
+        expect(refused.stderr).toContain("This was a read-only command and AIDLC already ran it this turn");
+        const helper = guard(dir, { ...HELPER, call: next });
+        expect(helper.stderr).not.toContain("This was a read-only command");
+      });
+    });
+
+    test("a group answers as the rows it replaced did, run one by one", () => {
+      const rows: Record<string, Record<string, string[]>> = {
+        guards: {
+          shell: ["state-transition-guard", "guard-tool-call", "review-freeze", "plan-approval-guard"],
+          write: WRITE,
+          subagent: ["deliver-stage-rules", "plan-approval-guard"],
+        },
+        "agent-guards": { shell: SHELL, write: WRITE },
+        "reviewer-guards": {
+          shell: ["state-transition-guard", "reviewer-scope", "review-freeze", "plan-approval-guard"],
+          write: ["reviewer-scope", "review-freeze", "plan-approval-guard"],
+        },
+      };
+      const planned = (dir: string) => seedUnapprovedCodeGeneration(dir, "todo-core");
+      const cases: Array<{ group: Group; call: Guard["call"]; code: number; seed?: (dir: string) => void }> = [
+        { group: MAIN, call: shell("ls -la"), code: 0 },
+        { group: MAIN, call: write("README.md"), code: 0 },
+        { group: MAIN, call: { tool_name: "subagent", tool_input: { name: "aidlc-architect-agent", prompt: "Draw the components" } }, code: 0 },
+        { group: MAIN, call: DISPATCH, code: 2 },
+        // Two guards refuse this one in the same words, said once.
+        { group: MAIN, call: shell("echo x > .kiro/hooks/aidlc-review-freeze.ts"), code: 2 },
+        { group: MAIN, call: write(".kiro/hooks/aidlc-kiro-adapter.ts"), code: 2 },
+        { group: MAIN, call: write("src/blocked.ts"), seed: planned, code: 2 },
+        { group: MAIN, call: shell("uniq input.txt src/blocked.txt"), seed: planned, code: 2 },
+        { group: MAIN, call: DISPATCH, seed: planned, code: 2 },
+        { group: HELPER, call: shell(report), code: 2 },
+        { group: HELPER, call: write("src/blocked.ts"), seed: planned, code: 2 },
+        { group: REVIEW, call: shell(report), code: 2 },
+        { group: REVIEW, call: write("README.md"), code: 0 },
+      ];
+      for (const { group, call, code, seed } of cases) {
+        const name = `${group.target}: ${call.tool_name} ${JSON.stringify(call.tool_input)}`;
+        const answers = [[group.target], rows[group.target][call.tool_name]].map((targets) => {
+          const dir = scratchProject(true);
+          try {
+            seed?.(dir);
+            const said = targets.map((target) => guard(dir, { target, extra: group.extra, call }));
+            expect(said.every((r) => r.stdout === ""), name).toBe(true);
+            const refusals = new Set(said.filter((r) => r.code === 2).map((r) => r.stderr.replaceAll(dir, "<project>")));
+            return { code: Math.max(...said.map((r) => r.code)), refusals: [...refusals].join(""), audit: auditEvents(dir) };
+          } finally {
+            rmSync(dir, { recursive: true, force: true });
+          }
+        });
+        expect(answers[0].code, `${name}: ${answers[0].refusals}`).toBe(code);
+        expect(answers[0], name).toEqual(answers[1]);
+      }
+    });
   });
 
   const auditEvents = (dir: string) => [...readAudit(dir).matchAll(/^\*\*Event\*\*: (\S+)/gm)].map((match) => match[1]);

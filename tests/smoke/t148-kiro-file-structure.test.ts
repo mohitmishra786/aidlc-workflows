@@ -21,6 +21,7 @@ import {
   HARNESS_MATRIX,
   manifestGrantsIdeAgentTools,
 } from "../harness/harness-matrix.ts";
+import { kiroCliGuardsOf } from "../harness/kiro-cli-guards.ts";
 import { delegatedLifecycleCommand } from "../../core/hooks/aidlc-state-transition-guard.ts";
 import { CONFIG_SECTIONS } from "../../core/tools/aidlc-command.ts";
 import { copyChannelDispatcherCommands, ROUTES } from "../../core/tools/aidlc.ts";
@@ -75,7 +76,7 @@ function registrationMatchers(
 ): string[] {
   const hooks = config.hooks as Record<string, HookRegistration[]>;
   const matchers = (hooks[event] ?? [])
-    .filter((hook) => hook.command.includes(target))
+    .filter((hook) => kiroCliGuardsOf(hook.command).includes(target))
     .map((hook) => hook.matcher)
     .filter((matcher): matcher is string => typeof matcher === "string");
   if (matchers.length === 0) throw new Error(`missing ${event} matcher for ${target}`);
@@ -1318,31 +1319,13 @@ describe("t148 dist/kiro file structure", () => {
       expect(h.command).toContain("aidlc.ts engine adapter kiro");
     }
     const preMatchers = (hooks.preToolUse ?? []).map((h) => h.matcher).sort();
-    expect(preMatchers).toEqual([
-      "execute_bash",
-      "execute_bash",
-      "execute_bash",
-      "execute_bash",
-      "fs_write",
-      "fs_write",
-      "subagent",
-      "subagent",
-    ]);
-    expect(
-      (hooks.preToolUse ?? []).find((h) => h.matcher === "fs_write")?.command,
-    ).toContain("aidlc.ts engine adapter kiro review-freeze");
-    expect(
-      (hooks.preToolUse ?? []).filter((h) => h.matcher === "execute_bash")
-        .some((h) => h.command.includes("aidlc.ts engine adapter kiro review-freeze")),
-    ).toBe(true);
-    const subagentCommands = (hooks.preToolUse ?? [])
-      .filter((h) => h.matcher === "subagent")
-      .map((h) => h.command)
-      .sort();
-    expect(subagentCommands).toEqual([
-      withCopyLaunchOptions(`bun .kiro/tools/aidlc.ts engine adapter kiro deliver-stage-rules${kiroManifest.hookCommandSuffix}`),
-      withCopyLaunchOptions(`bun .kiro/tools/aidlc.ts engine adapter kiro plan-approval-guard${kiroManifest.hookCommandSuffix}`),
-    ]);
+    expect(preMatchers).toEqual(["execute_bash", "fs_write", "subagent"]);
+    // One command per tool runs all its guards (GUARD_GROUPS in the adapter).
+    for (const h of hooks.preToolUse ?? []) {
+      expect(h.command).toBe(
+        withCopyLaunchOptions(`bun .kiro/tools/aidlc.ts engine adapter kiro guards${kiroManifest.hookCommandSuffix}`),
+      );
+    }
     const matchers = (hooks.postToolUse ?? []).map((h) => h.matcher).sort();
     expect(matchers).toEqual(["execute_bash", "fs_write", "subagent", "todo_list"]);
   });

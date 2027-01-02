@@ -85,7 +85,7 @@ describe("a Kiro CLI hook's exit code reaches Kiro as the hook set it", () => {
         prompt: skill.replaceAll("$ARGUMENTS", typed),
       }), path);
       const entry = `${DISPATCHER} engine orchestrate next --entry`;
-      const guard = () => asKiroRuns(shipped("guard-tool-call"), dir, JSON.stringify({
+      const guard = () => asKiroRuns(shipped("guards"), dir, JSON.stringify({
         hook_event_name: "preToolUse",
         cwd: dir,
         tool_name: "shell",
@@ -117,7 +117,7 @@ describe("a Kiro CLI hook's exit code reaches Kiro as the hook set it", () => {
       } else {
         writeFileSync(join(bin, "aidlc"), "#!/bin/sh\necho refused >&2\nexit 2\n", { mode: 0o755 });
       }
-      const line = shipped("guard-tool-call").replace(DISPATCHER, "aidlc");
+      const line = shipped("guards").replace(DISPATCHER, "aidlc");
       mkdirSync(join(bin, "proj"));
       const run = asKiroRuns(line, join(bin, "proj"), "{}", `${bin}${delimiter}${process.env.PATH ?? ""}`);
       expect(run.status, `${line}: ${run.stderr}`).toBe(2);

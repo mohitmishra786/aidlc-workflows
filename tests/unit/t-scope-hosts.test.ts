@@ -229,17 +229,16 @@ describe("Kiro CLI: the agent JSON's hooks and Kiro CLI 2.29's own payloads", ()
 
   test("each event fires the conductor's registrations in file order, and a helper its own agent's, named", () => {
     const aidlc = agent("aidlc");
-    expect(kiroCliWired(aidlc, "preToolUse", "shell")).toEqual(
-      ["state-transition-guard", "guard-tool-call", "review-freeze", "plan-approval-guard"].map(kiro));
-    expect(kiroCliWired(aidlc, "preToolUse", "write")).toEqual(["review-freeze", "plan-approval-guard"].map(kiro));
-    expect(kiroCliWired(aidlc, "preToolUse", "subagent")).toEqual(["deliver-stage-rules", "plan-approval-guard"].map(kiro));
+    for (const tool of ["shell", "write", "subagent"]) {
+      expect(kiroCliWired(aidlc, "preToolUse", tool), tool).toEqual([kiro("guards")]);
+    }
     expect(kiroCliWired(aidlc, "postToolUse", "shell")).toEqual([kiro("rebuild-stage-graph")]);
     expect(kiroCliWired(aidlc, "postToolUse", "write")).toEqual([kiro("audit-and-sensors")]);
     expect(kiroCliWired(aidlc, "postToolUse", "subagent")).toEqual([kiro("log-subagent")]);
     expect(kiroCliWired(aidlc, "userPromptSubmit", null)).toEqual([kiro("verb-intercept")]);
     expect(kiroCliWired(aidlc, "stop", null)).toEqual([kiro("continue-workflow")]);
     expect(kiroCliWired(aidlc, "preToolUse", "summary")).toEqual([]);
-    expect(kiroCliWired(agent("aidlc-developer-agent"), "preToolUse", "shell")).toContain(kiro("state-transition-guard aidlc-developer-agent"));
+    expect(kiroCliWired(agent("aidlc-developer-agent"), "preToolUse", "shell")).toEqual([kiro("agent-guards aidlc-developer-agent")]);
   });
 
   test("every payload carries the fields the CLI's recorded payload for that event carries, a helper's under its own session", () => {

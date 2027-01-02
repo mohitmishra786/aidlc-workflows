@@ -82,6 +82,7 @@ import {
   seedStateFile,
 } from "../harness/fixtures.ts";
 import { readConductorSurface } from "../harness/conductor-skill.ts";
+import { kiroCliGuardsOf } from "../harness/kiro-cli-guards.ts";
 
 const BUN = process.execPath;
 const DIST_CLAUDE = join(REPO_ROOT, "dist", "claude", ".claude");
@@ -1508,11 +1509,11 @@ describe("t264 (c) harness registration", () => {
         const pre = agent.hooks?.preToolUse ?? [];
         const post = agent.hooks?.postToolUse ?? [];
         expect(
-          pre.some((h) => h.matcher === "fs_write" && h.command?.includes("review-freeze")),
+          pre.some((h) => h.matcher === "fs_write" && kiroCliGuardsOf(h.command ?? "").includes("review-freeze")),
           `${root}/${name}: fs_write freeze`,
         ).toBe(true);
         expect(
-          pre.some((h) => h.matcher === "execute_bash" && h.command?.includes("review-freeze")),
+          pre.some((h) => h.matcher === "execute_bash" && kiroCliGuardsOf(h.command ?? "").includes("review-freeze")),
           `${root}/${name}: execute_bash freeze`,
         ).toBe(true);
         expect(

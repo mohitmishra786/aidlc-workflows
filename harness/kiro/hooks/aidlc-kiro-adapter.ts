@@ -33,8 +33,9 @@
 //   bun .kiro/hooks/aidlc-kiro-adapter.ts <target>
 // where <target> ∈ session-start | audit-and-sensors | rebuild-stage-graph |
 //                  sync-workflow-state | log-subagent | continue-workflow | verb-intercept |
-//                  guard-tool-call | state-transition-guard | plan-approval-guard |
-//                  reviewer-scope | review-freeze | deliver-stage-rules
+//                  guards | agent-guards | reviewer-guards | guard-tool-call |
+//                  state-transition-guard | plan-approval-guard | reviewer-scope |
+//                  review-freeze | deliver-stage-rules
 
 import {
   existsSync,
@@ -53,6 +54,7 @@ import {
   activeSpace,
   agentsDir,
   classifyTerminalCommand,
+  collectHookOutput,
   readNextLine,
   resolveWorkflowSelection,
   runHookHere,
@@ -324,11 +326,39 @@ function nativePreloadError(projectDir: string, agents: string[]): PreloadFailur
   return null;
 }
 
+// One registration, several guards. Kiro starts every command registered for a
+// tool call as its own process, and each one loads the whole engine, so the
+// agent files register one command per tool and it runs these targets in this
+// process, in order. Each target keeps the tools it judges by its own check of
+// the payload, so a call reaches exactly the guards it reached as rows of their
+// own. `guards` is the row of the aidlc agent, `agent-guards <agent>` of the
+// agents it hands work to, and `reviewer-guards <agent>` of the three reviewers,
+// the only ones held to a unit's read scope. The targets stay runnable by name,
+// for a project whose agent files still register them one by one.
+export const GUARD_GROUPS: Readonly<Record<string, readonly string[]>> = {
+  guards: ["state-transition-guard", "guard-tool-call", "review-freeze", "deliver-stage-rules", "plan-approval-guard"],
+  "agent-guards": ["state-transition-guard", "review-freeze", "plan-approval-guard"],
+  "reviewer-guards": ["state-transition-guard", "reviewer-scope", "review-freeze", "plan-approval-guard"],
+};
+
+// Every guard runs even after one refuses, as Kiro ran every row. The call is
+// refused when any guard refuses, with each refusal once; a guard that fails on
+// its own refuses nothing, as its own failed process did.
+async function runGuardGroup(guards: readonly string[], input: string, extraArgs: string[]): Promise<number> {
+  const results = [];
+  for (const guard of guards) results.push(await collectHookOutput(() => run(guard, input, extraArgs)));
+  const refused = results.filter((result) => result.code === 2);
+  const said = refused.length > 0 ? refused : results;
+  process.stderr.write([...new Set(said.map((result) => result.stderr))].join(""));
+  return refused.length > 0 ? 2 : results.find((result) => result.code !== 0)?.code ?? 0;
+}
+
 export async function run(
   target: string,
   input: string,
   extraArgs: string[] = [],
 ): Promise<number> {
+if (Object.hasOwn(GUARD_GROUPS, target)) return runGuardGroup(GUARD_GROUPS[target], input, extraArgs);
 let kiro: KiroHookInput = {};
 if (!process.stdin.isTTY) {
   try {

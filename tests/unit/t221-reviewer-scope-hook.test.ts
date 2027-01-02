@@ -62,6 +62,7 @@ import {
   UNIT,
   workspace,
 } from "../harness/source-work-layouts.ts";
+import { kiroCliGuardsOf } from "../harness/kiro-cli-guards.ts";
 
 setDefaultTimeout(NATIVE_MULTI_WORKTREE_CASE_TIMEOUT_MS);
 
@@ -1609,21 +1610,25 @@ describe("t221 (c) harness registration and protocol prose", () => {
         ) as { hooks?: { preToolUse?: Array<{ matcher?: string; command?: string }> } };
         const entries = a.hooks?.preToolUse ?? [];
         const reviewerEntries = entries.filter((entry) =>
-          entry.command?.includes("aidlc.ts engine adapter kiro reviewer-scope")
+          kiroCliGuardsOf(entry.command ?? "").includes("reviewer-scope")
         );
         expect(reviewerEntries.length, `${harness.name}/${agent}`).toBe(3);
         const matchers = reviewerEntries.map((e) => e.matcher).sort();
         expect(matchers).toEqual(["execute_bash", "fs_read", "fs_write"]);
         for (const e of reviewerEntries) {
-          // The registration passes its own agent name so the adapter forwards
-          // a real identity instead of a bare scoped_registration.
+          // A read reaches this guard alone; a write or a shell call reaches it
+          // in the reviewers' one guard command. The registration passes its own
+          // agent name so the adapter forwards a real identity instead of a bare
+          // scoped_registration.
           expect(e.command).toBe(withCopyLaunchOptions(
-            `bun ${harness.manifest.harnessDir}/tools/aidlc.ts engine adapter kiro reviewer-scope ${agent}${kiroManifest.hookCommandSuffix}`,
+            `bun ${harness.manifest.harnessDir}/tools/aidlc.ts engine adapter kiro ${
+              e.matcher === "fs_read" ? "reviewer-scope" : "reviewer-guards"
+            } ${agent}${kiroManifest.hookCommandSuffix}`,
           ));
         }
         expect(
           entries.some((entry) =>
-            entry.command?.includes(`aidlc.ts engine adapter kiro state-transition-guard ${agent}`)
+            entry.matcher === "execute_bash" && kiroCliGuardsOf(entry.command ?? "").includes("state-transition-guard")
           ),
           `${harness.name}/${agent}`,
         ).toBe(true);

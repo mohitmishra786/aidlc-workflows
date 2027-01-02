@@ -88,6 +88,7 @@ import {
   NATIVE_STARTUP_TIMEOUT_MS,
   remainingOperationTimeoutMs,
 } from "../harness/test-budget.ts";
+import { kiroCliGuardsOf } from "../harness/kiro-cli-guards.ts";
 
 setDefaultTimeout(NATIVE_FIXTURE_SETUP_TIMEOUT_MS);
 const BUN = process.execPath;
@@ -5755,12 +5756,11 @@ describe("t265c registrations", () => {
       join(REPO_ROOT, "dist", "kiro", ".kiro", "agents", "aidlc.json"),
       "utf-8",
     );
-    expect(agent).toContain("plan-approval-guard");
     const parsed = JSON.parse(agent) as {
       hooks: { preToolUse: Array<{ matcher?: string; command: string }> };
     };
     const entries = parsed.hooks.preToolUse.filter((h) =>
-      h.command.includes("plan-approval-guard")
+      kiroCliGuardsOf(h.command).includes("plan-approval-guard")
     );
     expect(entries.map((entry) => entry.matcher).sort()).toEqual(
       ["execute_bash", "fs_write", "subagent"],

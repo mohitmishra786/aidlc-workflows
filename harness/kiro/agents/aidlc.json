@@ -78,42 +78,17 @@
     "preToolUse": [
       {
         "matcher": "execute_bash",
-        "command": "{{INVOKE}} engine adapter kiro state-transition-guard",
-        "timeout_ms": 1800000
-      },
-      {
-        "matcher": "execute_bash",
-        "command": "{{INVOKE}} engine adapter kiro guard-tool-call",
+        "command": "{{INVOKE}} engine adapter kiro guards",
         "timeout_ms": 1800000
       },
       {
         "matcher": "fs_write",
-        "command": "{{INVOKE}} engine adapter kiro review-freeze",
-        "timeout_ms": 1800000
-      },
-      {
-        "matcher": "execute_bash",
-        "command": "{{INVOKE}} engine adapter kiro review-freeze",
+        "command": "{{INVOKE}} engine adapter kiro guards",
         "timeout_ms": 1800000
       },
       {
         "matcher": "subagent",
-        "command": "{{INVOKE}} engine adapter kiro deliver-stage-rules",
-        "timeout_ms": 1800000
-      },
-      {
-        "matcher": "subagent",
-        "command": "{{INVOKE}} engine adapter kiro plan-approval-guard",
-        "timeout_ms": 1800000
-      },
-      {
-        "matcher": "fs_write",
-        "command": "{{INVOKE}} engine adapter kiro plan-approval-guard",
-        "timeout_ms": 1800000
-      },
-      {
-        "matcher": "execute_bash",
-        "command": "{{INVOKE}} engine adapter kiro plan-approval-guard",
+        "command": "{{INVOKE}} engine adapter kiro guards",
         "timeout_ms": 1800000
       }
     ],
