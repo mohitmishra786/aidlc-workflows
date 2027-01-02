@@ -14,7 +14,7 @@ import {
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gzipSync } from "node:zlib";
-import { createTarGz, type ArchiveEntry } from "../core/tools/aidlc-archive.ts";
+import { createTarGz, createTarZst, type ArchiveEntry } from "../core/tools/aidlc-archive.ts";
 import { parseVersion, PREVIEW_CHANNEL, releaseBuildVersion } from "../core/tools/aidlc-channel.ts";
 import { copyChannelOmits, projectionFiles, walkFiles } from "../core/tools/aidlc-distribution.ts";
 import { targetTriple } from "../core/tools/aidlc-install-paths.ts";
@@ -349,12 +349,14 @@ function build(argv: string[]): void {
   const runtimeName = releaseRuntimeAsset(BUILD_VERSION);
   const runtimePath = join(output, runtimeName);
   writeFileSync(runtimePath, createTarGz(runtimeEntries));
-  assets.push({
+  const runtime: ReleaseAsset = {
     name: runtimeName,
     sha256: digest(runtimePath),
     bytes: statSync(runtimePath).size,
     kind: "runtime",
-  });
+  };
+  assets.push(runtime);
+  addDownload(runtime, createTarZst(runtimeEntries));
   const copyRuntimeName = releaseCopyRuntimeAsset(BUILD_VERSION);
   const copyRuntimePath = join(output, copyRuntimeName);
   writeFileSync(copyRuntimePath, createTarGz(copyRuntimeEntries));

@@ -484,27 +484,34 @@ RUNTIME_ASSET="aidlc-runtime-$VERSION.tar.gz"
 ASSETS="$BINARY $RUNTIME_ASSET"
 [ -z "$FROM" ] || ASSETS="$ASSETS install.sh"
 
-# The program as gzip, for a release that has it and a machine with gzip. Only
-# the download is smaller: the loop below checks the program it unpacks to
-# against the plain program's own checksum. When it cannot be fetched, as from a
-# mirror that holds only the files it always had, the loop takes the plain one.
-packed_sha=$(sed -n "/\"name\":[[:space:]]*\"$BINARY\\.gz\"/,/}/s/.*\"sha256\":[[:space:]]*\"\\([a-f0-9]\\{64\\}\\)\".*/\\1/p" "$TMP/version.json")
-get_packed() {
-  if [ -n "$FROM" ]; then
-    [ ! -f "$FROM/$BINARY" ] && [ -f "$FROM/$BINARY.gz" ] && cp "$FROM/$BINARY.gz" "$TMP/$BINARY.gz"
+# Takes $2, the smaller file a release may have for $1, checked against its
+# checksum in version.json. False when the release has none, when a folder holds
+# $1 itself, or when it cannot be fetched, as from a mirror that holds only the
+# files it always had: $1 is taken then.
+take_smaller() {
+  smaller_sha=$(sed -n "/\"name\":[[:space:]]*\"$2\"/,/}/s/.*\"sha256\":[[:space:]]*\"\\([a-f0-9]\\{64\\}\\)\".*/\\1/p" "$TMP/version.json")
+  [ -n "$smaller_sha" ] || return 1
+  if [ -z "$FROM" ]; then
+    fetch "$RELEASE_URL/$2" "$TMP/$2" || return 1
+  elif [ ! -f "$FROM/$1" ] && [ -f "$FROM/$2" ]; then
+    cp "$FROM/$2" "$TMP/$2"
   else
-    fetch "$RELEASE_URL/$BINARY.gz" "$TMP/$BINARY.gz"
+    return 1
   fi
+  [ "$(sha256_file "$TMP/$2")" = "$smaller_sha" ] || fail 4 failed "Checksum mismatch for $2."
 }
-if [ -n "$packed_sha" ] && command -v gzip >/dev/null 2>&1 && get_packed; then
-  [ "$(sha256_file "$TMP/$BINARY.gz")" = "$packed_sha" ] ||
-    fail 4 failed "Checksum mismatch for $BINARY.gz."
+
+# The program is unpacked here, so the loop below checks it against its own
+# checksum like a downloaded one. The runtime is unpacked by the program.
+if command -v gzip >/dev/null 2>&1 && take_smaller "$BINARY" "$BINARY.gz"; then
   gzip -dc "$TMP/$BINARY.gz" >"$TMP/$BINARY" || fail 4 failed "$BINARY.gz could not be unpacked."
 fi
 
 for asset in $ASSETS; do
   if [ "$asset" = "$BINARY" ] && [ -f "$TMP/$BINARY" ]; then
     : # unpacked above
+  elif [ "$asset" = "$RUNTIME_ASSET" ] && take_smaller "$asset" "${asset%.gz}.zst"; then
+    continue
   elif [ -n "$FROM" ]; then
     [ -f "$FROM/$asset" ] || fail 4 failed "offline source is missing $asset"
     cp "$FROM/$asset" "$TMP/$asset"

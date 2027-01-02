@@ -35,7 +35,7 @@ import {
 import { tmpdir } from "node:os";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { gunzipSync } from "node:zlib";
+import { gunzipSync, zstdDecompressSync } from "node:zlib";
 import { extractTarGz } from "../../core/tools/aidlc-archive.ts";
 import { walkFiles } from "../../core/tools/aidlc-distribution.ts";
 import { targetTriple } from "../../core/tools/aidlc-install-paths.ts";
@@ -621,18 +621,28 @@ describe("t238 build-binaries release builder", () => {
       expect.objectContaining({ name: releaseRuntimeAsset(AIDLC_VERSION) }),
     ]);
     expect(legacy28ManifestError(releaseManifest)).toBeUndefined();
-    // Each program is also published smaller. Releases up to 2.12.0 refuse a
-    // checksums.txt row that is no asset, so the smaller file has none.
+    // The runtime and each program are also published smaller. Releases up to
+    // 2.12.0 refuse a checksums.txt row that is no asset, so these have none.
     const binaries = releaseManifest.assets.filter((asset) => asset.kind === "binary");
-    expect(releaseManifest.downloads?.map(({ name, asset }) => [name, asset])).toEqual(
-      binaries.map(({ name }) => [`${name}.gz`, name]),
-    );
+    const runtimeName = releaseRuntimeAsset(AIDLC_VERSION);
+    expect(releaseManifest.downloads?.map(({ name, asset }) => [name, asset])).toEqual([
+      [`aidlc-runtime-${AIDLC_VERSION}.tar.zst`, runtimeName],
+      ...binaries.map(({ name }) => [`${name}.gz`, name]),
+    ]);
     const checksumRows = readFileSync(join(releaseDir, "checksums.txt"), "utf-8").trim().split("\n")
       .map((row) => row.split("  ")[1]);
     expect(checksumRows.sort()).toEqual(["version.json", ...releaseManifest.assets.map(({ name }) => name)].sort());
     for (const { name, asset, sha256 } of releaseManifest.downloads ?? []) {
       expect(digest(join(releaseDir, name))).toBe(sha256);
-      expect(gunzipSync(readFileSync(join(releaseDir, name))).equals(readFileSync(join(releaseDir, asset)))).toBe(true);
+      const smaller = readFileSync(join(releaseDir, name));
+      const whole = readFileSync(join(releaseDir, asset));
+      expect(
+        asset === runtimeName
+          ? zstdDecompressSync(smaller).equals(gunzipSync(whole))
+          : gunzipSync(smaller).equals(whole),
+        name,
+      ).toBe(true);
+      expect(smaller.length, name).toBeLessThan(whole.length / (asset === runtimeName ? 4 : 2));
     }
     const copyRuntimeName = releaseCopyRuntimeAsset(AIDLC_VERSION);
     const copyRuntimePath = join(releaseDir, copyRuntimeName);

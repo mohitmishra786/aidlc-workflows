@@ -19,7 +19,6 @@ import {
 } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { basename, dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
-import { extractTarGz } from "./aidlc-archive.ts";
 import { gitCommonDirOf } from "./aidlc-git.ts";
 import { normalizeDriveLetter } from "./aidlc-lib.ts";
 import {
@@ -100,6 +99,7 @@ import {
 import {
   acquireRelease,
   digest,
+  extractReleaseRuntime,
   readReleaseManifest,
   readReleaseProgram,
   releaseRuntimeAsset,
@@ -2280,8 +2280,7 @@ async function installVersion(options: {
     caBundle: options.caBundle,
   });
   const version = release.manifest.version;
-  const runtimeAsset = releaseRuntimeAsset(version);
-  const required = [binaryAsset(target), runtimeAsset];
+  const required = [binaryAsset(target), releaseRuntimeAsset(version)];
   const releaseReservation = options.dryRun ? null : reserveVersion(version);
   const temporary = mkdtempSync(join(tmpdir(), `aidlc-version-${version}-`));
   try {
@@ -2297,7 +2296,7 @@ async function installVersion(options: {
       { mode: 0o755 },
     );
     if (process.platform !== "win32") chmodSync(candidateExecutable, 0o755);
-    extractTarGz(join(release.directory, runtimeAsset), candidate, {
+    extractReleaseRuntime(release.directory, release.manifest, candidate, {
       reservedTopLevelNames: [
         "aidlc", "aidlc.exe", "runtime-integrity.json", "installed-files.json", "version.json",
       ],

@@ -143,18 +143,20 @@ nightly previews provide the broader harness coverage. Lifecycle and upgrade
 failures in the newly built stable candidate still block publication.
 
 The release manifest records the stable tag ref and exact release commit. Native
-installers select `aidlc-runtime-X.Y.Z.tar.gz`; manual-copy users download
+installers select `aidlc-runtime-X.Y.Z.tar.gz` or its `.tar.zst`; manual-copy
+users download
 `aidlc-copy-runtime-X.Y.Z.tar.gz`. The copy archive and its checksum sidecar stay
 outside the manifest and main checksum inventory for older client compatibility.
 Provenance authenticates them independently. No installer trust rule changes.
 
-Each binary is also published as a gzip file, `<binary>.gz`, for a smaller
-download. `version.json` lists these files under `downloads`, not under `assets`,
-and `checksums.txt` has no row for them: clients of 2.8.x refuse an asset kind
-they do not know, and clients up to 2.12.0 refuse a checksum row that is no
-asset. Their SHA-256 is in `version.json`, which `checksums.txt` covers and the
-provenance authenticates. `verify-release.ts` unpacks each one and requires the
-bytes of the binary it stands for.
+For a smaller download, each binary is also published as a gzip file,
+`<binary>.gz`, and the runtime as `aidlc-runtime-X.Y.Z.tar.zst`. `version.json`
+lists these files under `downloads`, not under `assets`, and `checksums.txt` has
+no row for them: clients of 2.8.x refuse an asset kind they do not know, and
+clients up to 2.12.0 refuse a checksum row that is no asset. Their SHA-256 is in
+`version.json`, which `checksums.txt` covers and the provenance authenticates.
+`verify-release.ts` unpacks each one and requires the content of the file it
+stands for.
 
 ## Provenance
 

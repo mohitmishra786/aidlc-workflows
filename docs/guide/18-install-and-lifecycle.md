@@ -283,9 +283,9 @@ The installer:
    available, re-verifies the attestation against that ref and the
    authenticated `sourceDigest`.
 5. Verifies the selected binary and harness archives by SHA-256 and declared
-   byte length. From a release that lists a smaller file for the binary
-   ([Smaller Downloads](#smaller-downloads)), it downloads that file, verifies
-   it, unpacks it, and verifies the binary as well.
+   byte length. From a release that lists smaller files for them
+   ([Smaller Downloads](#smaller-downloads)), it downloads and verifies those,
+   unpacks the binary, and verifies the binary as well.
 6. Lets the verified binary validate and transactionally install the release.
 
 To authenticate the bootstrap script itself before execution, use a current
@@ -1810,12 +1810,19 @@ harness management is not a public command.
 
 ## Smaller Downloads
 
-A release publishes each native binary twice: as it is, and as a gzip file with
-the same name plus `.gz`, which is less than half its size. Both unpack to the
-same bytes. The installers and `aidlc update` download the smaller file when
-the release lists it, and the binary itself when the smaller file cannot be
-fetched or, in `install.sh`, when the machine has no `gzip`. AI-DLC
-2.12.0 and earlier download the binary itself.
+A release publishes each native binary and the runtime archive twice, with the
+same content:
+
+| File | Smaller file | Format |
+|------|--------------|--------|
+| `aidlc-<target>` | `aidlc-<target>.gz` | gzip, less than half the size |
+| `aidlc-runtime-X.Y.Z.tar.gz` | `aidlc-runtime-X.Y.Z.tar.zst` | zstd, about a ninth of the size; most files repeat across harnesses, and zstd stores a repeated file once |
+
+The installers and `aidlc update` download the smaller files when the release
+lists them. They download a file itself when its smaller one cannot be fetched
+and, in `install.sh`, the binary itself when the machine has no `gzip`. The
+binary unpacks the runtime, so no `zstd` program is needed. AI-DLC 2.12.0 and
+earlier download the files themselves.
 
 The smaller files are listed under `downloads` in `version.json`, each with its
 SHA-256, its size, and the release file it stands for. They have no row in
@@ -1842,12 +1849,12 @@ is enough, with `tag` set to the release (Linux x64 here; on Windows, take
 ```bash
 gh release download "$tag" --repo github.com/awslabs/aidlc-workflows --dir ./aidlc-offline \
   --pattern version.json --pattern checksums.txt --pattern aidlc-release.intoto.jsonl \
-  --pattern install.sh --pattern aidlc-linux-x64.gz --pattern 'aidlc-runtime-*.tar.gz'
+  --pattern install.sh --pattern aidlc-linux-x64.gz --pattern 'aidlc-runtime-*.tar.zst'
 ```
 
-A folder may hold a binary, its `.gz` file, or both; the binary is used when it
-is there. For a release whose `version.json` has no `downloads`, take the binary
-itself.
+A folder may hold a file, its smaller file, or both; the file itself is used
+when it is there. For a release whose `version.json` has no `downloads`, take the
+binary and the `.tar.gz` runtime.
 
 Install on the disconnected machine:
 
@@ -2228,8 +2235,8 @@ names are the ones that tool's release reads (for Kiro, see
 The archive is assembled from the freshly regenerated Bun projections under
 `dist/`. Its generated hooks and tools invoke the included TypeScript through
 Bun. The native installers and lifecycle commands instead consume
-`aidlc-runtime-X.Y.Z.tar.gz`, assembled from `dist-release/`; users do
-not normally download that archive directly.
+`aidlc-runtime-X.Y.Z.tar.gz` or its `.tar.zst`, assembled from `dist-release/`;
+users do not normally download that archive directly.
 
 The copy archive stays outside `version.json` and `checksums.txt` so existing
 2.8.x native clients can continue to parse release metadata and self-update.

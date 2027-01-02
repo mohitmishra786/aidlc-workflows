@@ -6,7 +6,7 @@ import {
   statSync,
 } from "node:fs";
 import { basename, join, resolve } from "node:path";
-import { gunzipSync } from "node:zlib";
+import { gunzipSync, zstdDecompressSync } from "node:zlib";
 import {
   parseVersion,
   PREVIEW_CHANNEL,
@@ -57,10 +57,16 @@ function verifyDownloads(directory: string, manifest: ReleaseManifest): string[]
   return (manifest.downloads ?? []).map((item) => {
     verifyReleaseDownload(directory, item);
     const asset = manifest.assets.find((candidate) => candidate.name === item.asset);
-    const content = gunzipSync(readFileSync(join(directory, item.name)), { maxOutputLength: asset?.bytes });
-    if (createHash("sha256").update(content).digest("hex") !== asset?.sha256) {
-      throw new Error(`${item.name} does not unpack to ${item.asset}`);
+    const smaller = readFileSync(join(directory, item.name));
+    let same: boolean;
+    if (asset?.kind === "runtime") {
+      const tar = gunzipSync(readFileSync(join(directory, item.asset)));
+      same = zstdDecompressSync(smaller, { maxOutputLength: tar.length }).equals(tar);
+    } else {
+      const program = gunzipSync(smaller, { maxOutputLength: asset?.bytes });
+      same = createHash("sha256").update(program).digest("hex") === asset?.sha256;
     }
+    if (!same) throw new Error(`${item.name} does not hold the content of ${item.asset}`);
     return item.name;
   });
 }

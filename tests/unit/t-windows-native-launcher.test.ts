@@ -172,13 +172,17 @@ describe("a native Windows install hands aidlc's arguments on as typed", () => {
         expect(out).toContain(`${folder}\\plugins`);
         expect(out).toContain("code page after: 437");
 
-        // From a site, the installer takes the program's smaller file, and the
-        // program itself where the site has no such file. Each site lacks the
-        // other one, so only the file it has can have been installed.
-        for (const [site, missing] of [["smaller", "aidlc-windows-x64.exe"], ["mirror", "aidlc-windows-x64.exe.gz"]] as const) {
+        // From a site, the installer takes the smaller files, and the files
+        // themselves where the site has no smaller ones. Each site lacks the
+        // other ones, so only the files it has can have been installed.
+        const runtime = `aidlc-runtime-${AIDLC_VERSION}.tar`;
+        for (const [site, ...missing] of [
+          ["smaller", "aidlc-windows-x64.exe", `${runtime}.gz`],
+          ["mirror", "aidlc-windows-x64.exe.gz", `${runtime}.zst`],
+        ]) {
           const folder = join(root, site);
           cpSync(release, folder, { recursive: true });
-          rmSync(join(folder, missing));
+          for (const name of missing) rmSync(join(folder, name));
           const server = Bun.spawn([
             process.execPath, join(REPO_ROOT, ".github", "scripts", "serve-release-directory.ts"), folder,
           ], { stdout: "pipe", stderr: "ignore" });

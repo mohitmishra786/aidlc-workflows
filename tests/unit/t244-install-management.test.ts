@@ -27,7 +27,7 @@ import {
 import { homedir, tmpdir } from "node:os";
 import { delimiter, dirname, join, parse } from "node:path";
 import { fileURLToPath } from "node:url";
-import { gzipSync } from "node:zlib";
+import { gzipSync, zstdCompressSync } from "node:zlib";
 import {
   activeExecutablePath,
   activeVersionPath,
@@ -186,6 +186,8 @@ function temp(prefix: string): string {
   return path;
 }
 
+const RUNTIME_TAR = Buffer.from("the runtime's files\n");
+
 function writeVerifierCandidate(root: string): void {
   mkdirSync(root, { recursive: true });
   const specifications = [
@@ -201,13 +203,13 @@ function writeVerifierCandidate(root: string): void {
     ["install.sh", "installer", undefined],
   ] as const;
   const assets = specifications.map(([name, kind, target]) => {
-    const content = `${name}\n`;
+    const content = kind === "runtime" ? gzipSync(RUNTIME_TAR) : Buffer.from(`${name}\n`);
     const path = join(root, name);
     writeFileSync(path, content);
     return {
       name,
       sha256: createHash("sha256").update(content).digest("hex"),
-      bytes: Buffer.byteLength(content),
+      bytes: content.length,
       kind,
       ...(target
         ? {
@@ -224,7 +226,9 @@ function writeVerifierCandidate(root: string): void {
   const downloads = assets.flatMap((asset) => {
     const name = releaseDownloadName(asset);
     if (!name) return [];
-    const bytes = gzipSync(readFileSync(join(root, asset.name)));
+    const bytes = asset.kind === "runtime"
+      ? zstdCompressSync(RUNTIME_TAR)
+      : gzipSync(readFileSync(join(root, asset.name)));
     writeFileSync(join(root, name), bytes);
     return [{
       name,
@@ -4576,14 +4580,20 @@ describe("t244 Windows and completion release surfaces", () => {
         manifest.downloads?.pop();
       }), "invalid download inventory"],
       ["changed", (root) => writeFileSync(join(root, first(root).name), "changed\n"), "checksum mismatch"],
-      ["other content", (root) => withDownloads(root, (manifest) => {
-        const item = manifest.downloads?.[0];
-        if (!item) throw new Error("the candidate has no downloads");
-        const bytes = gzipSync("x\n");
-        writeFileSync(join(root, item.name), bytes);
-        item.sha256 = createHash("sha256").update(bytes).digest("hex");
-        item.bytes = bytes.length;
-      }), "does not unpack to"],
+      ...([["a program", ".gz", gzipSync], ["the runtime", ".tar.zst", zstdCompressSync]] as const).map(
+        ([name, ending, compress]): [string, (root: string) => void, string] => [
+          `other content in ${name}`,
+          (root) => withDownloads(root, (manifest) => {
+            const item = manifest.downloads?.find((candidate) => candidate.name.endsWith(ending));
+            if (!item) throw new Error(`the candidate has no ${ending} file`);
+            const bytes = compress(Buffer.from("x\n"));
+            writeFileSync(join(root, item.name), bytes);
+            item.sha256 = createHash("sha256").update(bytes).digest("hex");
+            item.bytes = bytes.length;
+          }),
+          "does not hold the content of",
+        ],
+      ),
     ];
     for (const [name, change, reason] of cases) {
       const candidate = temp("aidlc-t244-release-downloads-");
