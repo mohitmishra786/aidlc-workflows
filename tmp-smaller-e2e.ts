@@ -31,7 +31,7 @@ function site(change: (dir: string) => void = () => {}) {
 function run(cmd: string[], machine: string, cwd = tmp): Promise<{ code: number; out: string; ms: number }> {
   const t = performance.now();
   return new Promise((done) => {
-    const c = spawn(cmd[0], cmd.slice(1), { cwd, env: { ...process.env, AIDLC_INSTALL_ROOT: machine, AIDLC_BIN_DIR: join(machine, "bin"), AIDLC_GH_BIN: join(tmp, "no-gh"), NO_PROXY: "127.0.0.1", AIDLC_BUILD_VERSION: "" } });
+    const c = spawn(cmd[0], cmd.slice(1), { cwd, env: { ...process.env, AIDLC_INSTALL_ROOT: machine, AIDLC_BIN_DIR: join(machine, "bin"), AIDLC_GH_BIN: join(tmp, "no-gh"), NO_PROXY: "127.0.0.1", AIDLC_BUILD_VERSION: "", ...(cmd[0] === "powershell.exe" ? { PSModulePath: undefined } : {}) } });
     let out = ""; c.stdout.on("data", (d) => out += d); c.stderr.on("data", (d) => out += d);
     c.on("close", (code) => done({ code: code ?? -1, out, ms: Math.round(performance.now() - t) }));
   });
