@@ -79,6 +79,7 @@ import {
   seededStateFile,
 } from "../harness/fixtures.ts";
 import { envWithoutCommandOnPath } from "../harness/test-command-paths.ts";
+import { CLAUDE_TURNS_PENDING_DIR } from "../../core/tools/aidlc-claude-turn-pending.ts";
 import { listMessages } from "../../core/tools/aidlc-message-store.ts";
 import { withoutCommentBlocks } from "../../core/tools/aidlc-markdown.ts";
 import { resolveAction } from "../../core/tools/aidlc.ts";
@@ -3259,4 +3260,206 @@ describe("5e3: a delegation's own session is noted as the chat's", () => {
       rmSync(dir, { recursive: true, force: true });
     }
   });
+});
+
+// A child process loads the whole engine again, so each guard that ran its core
+// hook as a child cost two engine loads (#4252). The guards run it inside the
+// adapter's process, as on Codex, Copilot, Cursor and Kiro IDE. The same calls
+// through a twin project whose hook files export no run() show that each answer
+// is the one the hook's own process gave (without run() the adapter starts the
+// hook as a child).
+describe("t147 Kiro CLI runs each guard's core hook inside the adapter's process (#4252)", () => {
+  const REVIEWER = "aidlc-architecture-reviewer-agent";
+  const DISPATCH = {
+    tool_name: "subagent",
+    tool_input: { name: "aidlc-developer-agent", prompt: "AIDLC-UNIT: todo-core\nImplement todo-core" },
+  };
+  const shell = (command: string) => ({ tool_name: "shell", tool_input: { command } });
+  const write = (path: string) => ({ tool_name: "write", tool_input: { command: "create", path, content: "x" } });
+  type Guard = { target: string; extra: string[]; call: { tool_name: string; tool_input: Record<string, unknown> } };
+  const GUARDS: Guard[] = [
+    { target: "state-transition-guard", extra: [], call: shell("node --version") },
+    { target: "reviewer-scope", extra: [REVIEWER], call: shell("node --version") },
+    { target: "review-freeze", extra: [], call: write("README.md") },
+    { target: "plan-approval-guard", extra: [], call: write("README.md") },
+    { target: "deliver-stage-rules", extra: [], call: DISPATCH },
+  ];
+  const hookFile = (dir: string, target: string, tail = ".ts") => join(dir, ".kiro", "hooks", `aidlc-${target}${tail}`);
+
+  function inTree(check: (dir: string) => void): void {
+    const dir = scratchProject(true);
+    try {
+      check(dir);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  }
+
+  function guard(
+    dir: string,
+    { target, extra, call }: Guard,
+    env: NodeJS.ProcessEnv = {},
+    from = dir,
+  ): { pid: number; code: number; stdout: string; stderr: string } {
+    const r = spawnSync(process.execPath, [join(dir, ".kiro", "hooks", "aidlc-kiro-adapter.ts"), target, ...extra], {
+      cwd: from,
+      input: JSON.stringify({ hook_event_name: "preToolUse", cwd: dir, session_id: "S-ONE", ...call }),
+      encoding: "utf-8",
+      env: {
+        ...process.env,
+        AIDLC_UNATTENDED: undefined,
+        AIDLC_PROJECT_DIR: undefined,
+        AIDLC_COMPILED_EXECUTABLE: undefined,
+        CLAUDE_PROJECT_DIR: undefined,
+        ...env,
+      } as NodeJS.ProcessEnv,
+      timeout: remainingOperationTimeoutMs(NATIVE_STARTUP_TIMEOUT_MS),
+    });
+    return { pid: r.pid, code: r.status ?? -1, stdout: r.stdout ?? "", stderr: r.stderr ?? "" };
+  }
+
+  // A hook that records the process it ran in, and whether `sees` existed then.
+  function standIn(dir: string, target: string, sees = dir): () => Array<{ pid: number; sees: boolean }> {
+    const capture = join(dir, "guard-hooks.jsonl");
+    writeFileSync(hookFile(dir, target), [
+      'import { appendFileSync, existsSync } from "node:fs";',
+      "export function run(_input: string): number {",
+      `  appendFileSync(${JSON.stringify(capture)}, JSON.stringify({ pid: process.pid, sees: existsSync(${JSON.stringify(sees)}) }) + "\\n");`,
+      "  return 0;",
+      "}",
+      "if (import.meta.main) process.exit(run(await Bun.stdin.text()));",
+    ].join("\n"), "utf-8");
+    return () => {
+      const lines = existsSync(capture) ? readFileSync(capture, "utf-8").trim().split("\n") : [];
+      rmSync(capture, { force: true });
+      return lines.map((line) => JSON.parse(line) as { pid: number; sees: boolean });
+    };
+  }
+
+  // The shipped hooks, each behind a file whose run is no function. The file
+  // keeps the hook's other exports, since one hook imports from another.
+  function childOnly(dir: string): void {
+    for (const { target } of GUARDS) {
+      cpSync(hookFile(dir, target), hookFile(dir, target, ".real.ts"));
+      writeFileSync(hookFile(dir, target), [
+        `export * from "./aidlc-${target}.real.ts";`,
+        "export const run = undefined;",
+        "if (import.meta.main) {",
+        `  const { run } = await import("./aidlc-${target}.real.ts");`,
+        "  process.exit(await run(await Bun.stdin.text()));",
+        "}",
+      ].join("\n"), "utf-8");
+    }
+  }
+
+  test("each guard's core hook runs in the adapter's own process", () => {
+    inTree((dir) => {
+      for (const item of GUARDS) {
+        const ran = standIn(dir, item.target);
+        const r = guard(dir, item);
+        expect(r.code, `${item.target}: ${r.stderr}`).toBe(0);
+        expect(ran().map((hook) => hook.pid), item.target).toEqual([r.pid]);
+      }
+    });
+  });
+
+  // With no engine to start, a guard that fell back to its own process could not
+  // run: the shipped guard answering at all shows it ran here.
+  test("the shipped guards refuse with no engine child to start", () => {
+    inTree((dir) => {
+      const env = { AIDLC_COMPILED_EXECUTABLE: join(dir, "no-engine-here") };
+      for (const item of [
+        { target: "state-transition-guard", extra: [], call: shell("echo x > .kiro/hooks/aidlc-review-freeze.ts") },
+        { target: "plan-approval-guard", extra: [], call: write(".kiro/hooks/aidlc-kiro-adapter.ts") },
+      ]) {
+        const r = guard(dir, item, env);
+        expect(r.code, `${item.target}: ${r.stderr}`).toBe(2);
+        expect(r.stderr, item.target).toContain("AIDLC runtime records and hooks belong to the harness");
+      }
+    });
+  });
+
+  test("under the compiled engine a Claude Code turn waiting in the project is settled before the hook", () => {
+    // On the copy channel the guard settles nothing, so its hook still sees the file.
+    for (const compiled of [true, false]) {
+      inTree((dir) => {
+        const pending = join(dir, CLAUDE_TURNS_PENDING_DIR, "chat-waiting.json");
+        mkdirSync(dirname(pending), { recursive: true });
+        writeFileSync(pending, "[]\n");
+        const ran = standIn(dir, "review-freeze", pending);
+        const r = guard(dir, GUARDS[2], compiled ? { AIDLC_COMPILED_EXECUTABLE: join(dir, "no-engine-here") } : {});
+        expect(r.code, r.stderr).toBe(0);
+        expect(ran().map((hook) => hook.sees), `compiled: ${compiled}`).toEqual([!compiled]);
+      });
+    }
+  });
+
+  test("every answer is byte for byte the one the hook's own process gave", () => {
+    const planned = (dir: string) => seedUnapprovedCodeGeneration(dir, "todo-core");
+    const reviewed = (dir: string) => {
+      const record = join(seededRecordDir(dir), ".aidlc-engine", "reviewer-dispatch.json");
+      mkdirSync(dirname(record), { recursive: true });
+      writeFileSync(record, JSON.stringify({ reviewer: REVIEWER, stage: "nfr-design", unit: "todo-core", exempt: [] }), "utf-8");
+    };
+    const report = 'bun .kiro/tools/aidlc.ts engine orchestrate report --stage requirements-analysis --result approved --user-input "Approve"';
+    const cases: Array<Guard & {
+      name: string;
+      code: number;
+      seed?: (dir: string) => void;
+      env?: (dir: string) => NodeJS.ProcessEnv;
+      from?: string;
+    }> = [
+      ...GUARDS.map((item) => ({ ...item, name: `${item.target}, an ordinary call`, code: 0 })),
+      { name: "a command into the hooks folder", target: "state-transition-guard", extra: [], call: shell("echo x > .kiro/hooks/aidlc-review-freeze.ts"), code: 2 },
+      {
+        // The path is read from the project, where the hook's own process was
+        // started, so it names no hook; read from .kiro it would.
+        name: "a relative path in a call from a folder below the project",
+        target: "state-transition-guard",
+        extra: [],
+        call: shell("echo x > hooks/aidlc-review-freeze.ts"),
+        env: (dir) => ({ AIDLC_PROJECT_DIR: dir }),
+        from: ".kiro",
+        code: 0,
+      },
+      { name: "a helper's report", target: "state-transition-guard", extra: ["aidlc-architect-agent"], call: shell(report), code: 2 },
+      {
+        name: "a reviewer's read of another unit",
+        target: "reviewer-scope",
+        extra: [REVIEWER],
+        call: { tool_name: "fs_read", tool_input: { path: "construction/sibling-unit/design.md" } },
+        seed: reviewed,
+        code: 2,
+      },
+      { name: "a code write before the plan is approved", target: "plan-approval-guard", extra: [], call: write("src/blocked.ts"), seed: planned, code: 2 },
+      {
+        name: "a shell code write before the plan is approved",
+        target: "plan-approval-guard",
+        extra: [],
+        call: shell("uniq input.txt src/blocked.txt"),
+        seed: planned,
+        code: 2,
+      },
+      { name: "a developer hand-off before the plan is approved", target: "plan-approval-guard", extra: [], call: DISPATCH, seed: planned, code: 2 },
+    ];
+    for (const item of cases) {
+      const answers = [false, true].map((child) => {
+        const dir = scratchProject(true);
+        try {
+          if (child) childOnly(dir);
+          item.seed?.(dir);
+          mkdirSync(join(dir, "src"), { recursive: true });
+          const r = guard(dir, item, item.env?.(dir), item.from ? join(dir, item.from) : dir);
+          const text = (value: string) => value.replaceAll(JSON.stringify(dir).slice(1, -1), "<project>").replaceAll(dir, "<project>");
+          return { code: r.code, stdout: text(r.stdout), stderr: text(r.stderr), audit: auditEvents(dir) };
+        } finally {
+          rmSync(dir, { recursive: true, force: true });
+        }
+      });
+      expect(answers[0].code, `${item.name}: ${answers[0].stderr}`).toBe(item.code);
+      expect(answers[0], item.name).toEqual(answers[1]);
+    }
+  });
+
+  const auditEvents = (dir: string) => [...readAudit(dir).matchAll(/^\*\*Event\*\*: (\S+)/gm)].map((match) => match[1]);
 });

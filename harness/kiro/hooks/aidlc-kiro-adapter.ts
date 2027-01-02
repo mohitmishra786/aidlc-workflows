@@ -16,9 +16,10 @@
 //      no status/activeForm transition.
 //
 // This shim normalizes a Kiro payload into the ClaudeCodeHookInput shape the
-// core hooks parse, then pipes it into the named core hook (same directory)
-// as a bun subprocess, forwarding stdout and the exit code. Two outputs need
-// post-processing:
+// core hooks parse, then hands it to the named core hook (same directory),
+// forwarding stdout and the exit code. The guards before a tool call run inside
+// this process (runGuardHere), the other hooks as a bun subprocess (runCore).
+// Two outputs need post-processing:
 //   - session-start emits {"additionalContext": "..."} — Kiro's context
 //     channel is plain stdout at exit 0, so the shim unwraps the JSON and
 //     prints the text.
@@ -54,6 +55,7 @@ import {
   classifyTerminalCommand,
   readNextLine,
   resolveWorkflowSelection,
+  runHookHere,
   decodeHarnessPlainText,
   terminalCommandRelay,
   hookDebug,
@@ -70,6 +72,7 @@ import {
   unrecordedKiroCliSteers,
   workspaceEngineFile,
 } from "../tools/aidlc-lib.ts";
+import { settleClaudeTurnsFirst } from "../tools/aidlc-claude-turn-pending.ts";
 import { recordFailedCoreHook } from "../tools/aidlc-hook-failure.ts";
 import { terminalDispatcherArgv } from "../tools/aidlc.ts";
 import { SAY_ONCE_BEFORE_THEY_REPLY } from "../tools/aidlc-directive.ts";
@@ -363,15 +366,9 @@ const childCwd = process.env.AIDLC_PROJECT_DIR ? projectDir : process.cwd();
 // Kiro shows the person nothing of a core hook that fails on its own, and the
 // call goes ahead, so its reason goes where doctor reads it.
 const noteFailure = (
-  hook: string,
-  r: { exitCode: number | null; signalCode?: string; stderr?: Uint8Array },
-): void => recordFailedCoreHook(
-  projectDir,
-  "Kiro CLI",
-  hook,
-  { code: r.exitCode, signal: r.signalCode, stderr: new TextDecoder().decode(r.stderr) },
-  kiro.session_id,
-);
+  hookFile: string,
+  result: { code: number | null; signal?: string; stderr: string },
+): void => recordFailedCoreHook(projectDir, "Kiro CLI", hookFile.replace(/^aidlc-|\.ts$/g, ""), result, kiro.session_id);
 
 // --- verb-intercept: the deterministic terminal-command seam (userPromptSubmit) ---
 //
@@ -861,38 +858,22 @@ if (target === "guard-tool-call") {
 // --- state-transition-guard: engine ownership of lifecycle mutations -------
 if (target === "state-transition-guard") {
   const tool = kiro.tool_name ?? "";
-  if (canonicalTool(tool) !== "Bash") process.exit(0);
+  if (canonicalTool(tool) !== "Bash") return 0;
   const command = String(kiro.tool_input?.command ?? "");
   const registeredAgent = extraArgs[0] ?? "";
   // The first shell hook of the chat's own agent, so the guards and the
   // AI-DLC command after it read the person's message as theirs.
   if (!registeredAgent) recordMessagesTypedWhileWorking(command);
-  const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
-  const hookCommand = executable
-    ? [executable, "engine", "hook", "state-transition-guard"]
-    : [process.execPath, ...bunLaunchFlags(), join(HOOKS_DIR, "aidlc-state-transition-guard.ts")];
-  const r = Bun.spawnSync(
-    hookCommand,
-    {
-      stdin: Buffer.from(
-        JSON.stringify({
-          hook_event_name: "PreToolUse",
-          // The guards judge the workflow of the session named in their payload.
-          ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
-          tool_name: "Bash",
-          tool_input: { command },
-          ...(registeredAgent ? { agent_type: registeredAgent } : {}),
-        }),
-        "utf-8",
-      ),
-      cwd: childCwd,
-      stdout: "pipe",
-      stderr: "pipe",
-      env: projectEnv,
-    },
-  );
-  if (r.exitCode === 2) {
-    process.stderr.write(r.stderr?.toString() ?? "");
+  const r = await runGuardHere("aidlc-state-transition-guard.ts", {
+    hook_event_name: "PreToolUse",
+    // The guards judge the workflow of the session named in their payload.
+    ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
+    tool_name: "Bash",
+    tool_input: { command },
+    ...(registeredAgent ? { agent_type: registeredAgent } : {}),
+  }, childCwd);
+  if (r.code === 2) {
+    process.stderr.write(r.stderr);
     // A helper picked in /agent holds the person's own chat: its tool calls
     // carry the chat's session id (KIRO_SESSION_ID), where a delegation has
     // its own (measured live). What the person types to it never reaches
@@ -906,10 +887,9 @@ if (target === "state-transition-guard") {
           "pick aidlc, then give it once more.\" Never offer to turn a check off for them. Then end your turn.\n",
       );
     }
-    process.exit(2);
+    return 2;
   }
-  noteFailure(target, r);
-  process.exit(0);
+  return 0;
 }
 
 // --- plan-approval-guard: code-generation plan-before-generation (preToolUse) ---
@@ -953,28 +933,11 @@ if (target === "plan-approval-guard") {
   }
   // The core guard judges the workflow of the session named in its payload.
   if (kiro.session_id) payload.session_id = kiro.session_id;
-  const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
-  const command = executable
-    ? [executable, "engine", "hook", "plan-approval-guard"]
-    : [process.execPath, ...bunLaunchFlags(), join(HOOKS_DIR, "aidlc-plan-approval-guard.ts")];
-  const r = Bun.spawnSync(
-    command,
-    {
-      stdin: Buffer.from(
-        JSON.stringify(payload),
-        "utf-8",
-      ),
-      cwd: childCwd,
-      stdout: "pipe",
-      stderr: "pipe",
-      env: projectEnv,
-    },
-  );
-  if (r.exitCode === 2) {
-    process.stderr.write(r.stderr?.toString() ?? "");
+  const r = await runGuardHere("aidlc-plan-approval-guard.ts", payload, childCwd);
+  if (r.code === 2) {
+    process.stderr.write(r.stderr);
     return 2;
   }
-  noteFailure(target, r);
   return 0;
 }
 
@@ -992,7 +955,7 @@ if (target === "plan-approval-guard") {
 // and mutation aliases -> Write/Edit) and forwards the
 // core hook's stderr + exit code verbatim - exit 2 + stderr is Kiro's
 // reject contract, the same channel guard-tool-call uses. Fail-open: a
-// missing name (scoped_registration fallback) or an unspawnable core hook
+// missing name (scoped_registration fallback) or a core hook that cannot run
 // allows the call.
 if (target === "reviewer-scope") {
   const tool = kiro.tool_name ?? "";
@@ -1015,34 +978,19 @@ if (target === "reviewer-scope") {
     return 0;
   }
   const registeredAgent = extraArgs[0] ?? "";
-  const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
-  const command = executable
-    ? [executable, "engine", "hook", "reviewer-scope"]
-    : [process.execPath, ...bunLaunchFlags(), join(HOOKS_DIR, "aidlc-reviewer-scope.ts")];
-  const r = Bun.spawnSync(command, {
-    stdin: Buffer.from(
-      JSON.stringify({
-        hook_event_name: "PreToolUse",
-        ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
-        tool_name: coreTool,
-        tool_input: coreInput,
-        ...(registeredAgent.length > 0
-          ? { agent_type: registeredAgent }
-          : { scoped_registration: true }),
-      }),
-      "utf-8",
-    ),
-    cwd: projectDir,
-    stdout: "pipe",
-    stderr: "pipe",
-    env: projectEnv,
-  });
-  const stderrText = r.stderr?.toString() ?? "";
-  if (r.exitCode === 2) {
-    process.stderr.write(stderrText);
+  const r = await runGuardHere("aidlc-reviewer-scope.ts", {
+    hook_event_name: "PreToolUse",
+    ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
+    tool_name: coreTool,
+    tool_input: coreInput,
+    ...(registeredAgent.length > 0
+      ? { agent_type: registeredAgent }
+      : { scoped_registration: true }),
+  }, projectDir);
+  if (r.code === 2) {
+    process.stderr.write(r.stderr);
     return 2; // Kiro reject contract: exit 2 + stderr BLOCKS the tool call.
   }
-  noteFailure(target, r);
   return 0;
 }
 
@@ -1052,7 +1000,7 @@ if (target === "reviewer-scope") {
 // execute_bash surface. The shim normalizes mutations to the core hook's
 // Write/Edit shape and shell calls to its
 // Bash shape, then forwards stderr + exit code verbatim. Fail-open: an
-// unspawnable core hook allows the call.
+// core hook that cannot run allows the call.
 if (target === "review-freeze") {
   const tool = kiro.tool_name ?? "";
   const ti = kiro.tool_input ?? {};
@@ -1064,33 +1012,18 @@ if (target === "review-freeze") {
   const coreInput: Record<string, unknown> = shell
     ? { command: (ti.command as string) ?? "" }
     : { file_path: paths[0] ?? "", paths };
-  const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
-  const command = executable
-    ? [executable, "engine", "hook", "review-freeze"]
-    : [process.execPath, ...bunLaunchFlags(), join(HOOKS_DIR, "aidlc-review-freeze.ts")];
-  const r = Bun.spawnSync(command, {
-    stdin: Buffer.from(
-      JSON.stringify({
-        hook_event_name: "PreToolUse",
-        ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
-        tool_name: shell ? "Bash" : canonical === "Write" ? "Write" : "Edit",
-        tool_input: coreInput,
-        cwd: projectDir,
-        ...(shell ? shellReading(tool) : {}),
-      }),
-      "utf-8",
-    ),
+  const r = await runGuardHere("aidlc-review-freeze.ts", {
+    hook_event_name: "PreToolUse",
+    ...(kiro.session_id ? { session_id: kiro.session_id } : {}),
+    tool_name: shell ? "Bash" : canonical === "Write" ? "Write" : "Edit",
+    tool_input: coreInput,
     cwd: projectDir,
-    stdout: "pipe",
-    stderr: "pipe",
-    env: projectEnv,
-  });
-  const stderrText = r.stderr?.toString() ?? "";
-  if (r.exitCode === 2) {
-    process.stderr.write(stderrText);
+    ...(shell ? shellReading(tool) : {}),
+  }, projectDir);
+  if (r.code === 2) {
+    process.stderr.write(r.stderr);
     return 2; // Kiro reject contract: exit 2 + stderr BLOCKS the tool call.
   }
-  noteFailure(target, r);
   return 0;
 }
 
@@ -1137,42 +1070,26 @@ if (target === "deliver-stage-rules") {
     process.stderr.write(leadError);
     return 2;
   }
-  const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
-  const command = executable
-    ? [executable, "engine", "hook", "deliver-stage-rules"]
-    : [process.execPath, ...bunLaunchFlags(), join(HOOKS_DIR, "aidlc-deliver-stage-rules.ts")];
-  const r = Bun.spawnSync(command, {
-    stdin: Buffer.from(
-      JSON.stringify({
-        ...kiro,
-        tool_name: dispatch.coreTool,
-        tool_input: dispatch.coreInput,
-      }),
-      "utf-8",
-    ),
-    cwd: projectDir,
-    stdout: "pipe",
-    stderr: "pipe",
-    env: {
-      ...projectEnv,
-      AIDLC_DISPATCH_RULES_PRELOAD_FALLBACK: "1",
-    },
-  });
-  if (r.exitCode === 2) {
+  const r = await runGuardHere(
+    "aidlc-deliver-stage-rules.ts",
+    { ...kiro, tool_name: dispatch.coreTool, tool_input: dispatch.coreInput },
+    projectDir,
+    { AIDLC_DISPATCH_RULES_PRELOAD_FALLBACK: "1" },
+  );
+  if (r.code === 2) {
     // A required rule file could not be loaded at all (missing/unreadable):
     // a resolving glob alone cannot supply that missing steering.
-    process.stderr.write(r.stderr?.toString() ?? "");
+    process.stderr.write(r.stderr);
     return 2;
   }
-  if (r.exitCode === 3) {
+  if (r.code === 3) {
     // The bundle is valid but too large for the hook rewrite channel. Kiro's
     // agent-v1 resources preload the same active memory files, so this is the
     // advisory fallback case rather than an unloadable-rule block.
-    process.stderr.write(r.stderr?.toString() ?? "");
+    process.stderr.write(r.stderr);
     return 0;
   }
-  noteFailure(target, r);
-  if ((r.stdout?.toString().trim() ?? "") !== "") {
+  if (r.stdout.trim() !== "") {
     hookDebug(
       projectDir,
       "kiro-adapter",
@@ -1344,7 +1261,42 @@ function buildForward(): Forward {
   }
 }
 
-function runCore(hookFile: string, input: Record<string, unknown>): { stdout: string; code: number } {
+// The guards run their core hook inside this process, as on Codex, Copilot,
+// Cursor and Kiro IDE: a child loads the whole engine again. The hook runs in
+// the working folder and with the project pins its child had. A hook that cannot
+// be imported or exports no run() runs as a child. The engine's hook route
+// settles the project's waiting Claude Code turns before a hook runs; a hook run
+// here skips that route, so under the compiled engine this settles them first.
+async function runGuardHere(
+  hookFile: string,
+  input: Record<string, unknown>,
+  cwd: string,
+  extraEnv: Record<string, string> = {},
+): Promise<{ stdout: string; stderr: string; code: number }> {
+  if (process.env.AIDLC_COMPILED_EXECUTABLE) settleClaudeTurnsFirst(projectDir);
+  const env = {
+    ...(process.env.AIDLC_PROJECT_DIR ? { AIDLC_PROJECT_DIR: projectDir, CLAUDE_PROJECT_DIR: projectDir } : {}),
+    ...extraEnv,
+  };
+  const from = process.cwd();
+  let here: Awaited<ReturnType<typeof runHookHere>>;
+  process.chdir(cwd);
+  try {
+    here = await runHookHere(join(HOOKS_DIR, hookFile), JSON.stringify(input), env);
+  } finally {
+    process.chdir(from);
+  }
+  if (here === null) return runCore(hookFile, input, cwd, extraEnv);
+  noteFailure(hookFile, here);
+  return here;
+}
+
+function runCore(
+  hookFile: string,
+  input: Record<string, unknown>,
+  cwd = childCwd,
+  extraEnv: Record<string, string> = {},
+): { stdout: string; stderr: string; code: number } {
   // Reuse the exact bun binary running this adapter; the child must not depend on
   // PATH containing bun (the hook environment often lacks the bun install dir).
   const executable = process.env.AIDLC_COMPILED_EXECUTABLE;
@@ -1366,16 +1318,20 @@ function runCore(hookFile: string, input: Record<string, unknown>): { stdout: st
     stdin: Buffer.from(JSON.stringify(input), "utf-8"),
     stdout: "pipe",
     stderr: "pipe",
-    cwd: childCwd,
-    env: authorityToken
-      ? { ...projectEnv, AIDLC_INTERNAL_HUMAN_TURN_TOKEN: authorityToken }
-      : projectEnv,
+    cwd,
+    env: {
+      ...projectEnv,
+      ...extraEnv,
+      ...(authorityToken ? { AIDLC_INTERNAL_HUMAN_TURN_TOKEN: authorityToken } : {}),
+    },
   });
-  noteFailure(hook, r);
+  const stderr = new TextDecoder().decode(r.stderr);
+  noteFailure(hookFile, { code: r.exitCode, signal: r.signalCode, stderr });
   return {
     stdout: new TextDecoder("utf-8").decode(
       r.stdout ?? new Uint8Array(),
     ),
+    stderr,
     code: r.exitCode ?? 0,
   };
 }

@@ -426,6 +426,17 @@ be imported runs as a child as before; every other core hook the adapter starts,
 the human-turn hook among them, keeps its child. Run as children, the five would
 cost one card up to six engine loads instead of one (#4779).
 
+#### Kiro CLI (V2) adapter
+
+Each guard the agent files register before a tool call (`state-transition-guard`,
+`reviewer-scope`, `review-freeze`, `plan-approval-guard`) and
+`deliver-stage-rules` runs its core hook inside the adapter's process, as on the
+other hosts: imported from beside the adapter through `runHookHere`, in the
+working folder and with the project pins its child would have been given. A hook
+that cannot be imported runs as a child as before; every other core hook the
+adapter starts, the human-turn hook among them, keeps its child. Run as children,
+they cost a shell call seven engine loads instead of four (#4252).
+
 #### Copilot adapter
 
 Copilot forwards UserPromptSubmit to the core human-turn hook even before a

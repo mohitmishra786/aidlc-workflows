@@ -187,12 +187,12 @@ describe("a core hook that fails under a Kiro adapter leaves its reason for doct
   }
 
   // Windows reports a killed process as an exit code, not a signal.
-  test.skipIf(process.platform === "win32")("Kiro CLI: a guard that is killed lets the call through and is recorded", () => {
+  test.skipIf(process.platform === "win32")("Kiro CLI: a hook that is killed is recorded", () => {
     const proj = installed(CLI);
-    writeFileSync(hookPath(proj, "review-freeze"), 'process.kill(process.pid, "SIGKILL");\nawait Bun.sleep(60_000);\n');
-    expect(adapter(proj, "review-freeze", shellCall)).toEqual({ code: 0, stdout: "", stderr: "" });
-    expect(drops(join(proj, "aidlc"))["review-freeze"]).toEqual([
-      "review-freeze was stopped by SIGKILL under the Kiro CLI adapter: no error output",
+    writeFileSync(hookPath(proj, "session-start"), 'process.kill(process.pid, "SIGKILL");\nawait Bun.sleep(60_000);\n');
+    expect(adapter(proj, "session-start", { hook_event_name: "agentSpawn" })).toEqual({ code: 0, stdout: "", stderr: "" });
+    expect(drops(join(proj, "aidlc"))["session-start"]).toEqual([
+      "session-start was stopped by SIGKILL under the Kiro CLI adapter: no error output",
     ]);
   });
 
